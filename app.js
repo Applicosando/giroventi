@@ -114,8 +114,11 @@ function filteredEvents() {
     areaOk(e) && queryOk(e) && dateOk(e) &&
     (state.category === "tutti" || e.category === state.category));
   if (state.userPos) {
+    // Il raggio "vicino a me" non deve nascondere i risultati di una
+    // ricerca testuale o di una città/regione scelta a mano.
+    const applyRadius = !norm(state.query) && !state.area;
     list = list.map((e) => ({ e, km: haversineKm(state.userPos, e) }))
-      .filter((x) => state.radius == null || x.km <= state.radius)
+      .filter((x) => !applyRadius || state.radius == null || x.km <= state.radius)
       .sort((a, b) => a.km - b.km)
       .map((x) => Object.assign({}, x.e, { _km: x.km }));
   } else {
@@ -420,7 +423,24 @@ function bindEvents() {
   els.searchInput.addEventListener("input", () => {
     state.query = els.searchInput.value;
     els.clearSearch.hidden = !state.query;
+    const q = norm(state.query);
+    if (q) {
+      // La ricerca con la lente vince su area scelta dai menu.
+      state.area = null;
+      els.regionSelect.value = "";
+      els.citySelect.value = "";
+      // Cercare una città/regione per nome azzera anche categoria e data,
+      // così "Firenze" mostra sempre tutti gli eventi di Firenze.
+      const isPlace = CITIES.concat(REGIONS).some((p) => norm(p) === q);
+      if (isPlace) { state.category = "tutti"; state.dateFilter = "tutti"; }
+    }
     render();
+  });
+  els.searchInput.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Enter") return;
+    ev.preventDefault();
+    els.searchInput.blur();
+    document.querySelector(".list-wrap").scrollIntoView({ behavior: "smooth" });
   });
   els.clearSearch.addEventListener("click", () => {
     els.searchInput.value = ""; state.query = "";
