@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Giroventi — Eventi vicino a te, in tutta la città</title>
+<meta name="description" content="Giroventi: mercatini, concerti, mostre, teatro ed eventi su mappa, con ricerca per zona, città e regione, eventi vicino a te e parcheggi consigliati.">
+<meta name="theme-color" content="#0f5132">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="app-header">
+  <div class="brand">
+    <img class="brand-icon" src="icon.svg" alt="" width="44" height="44">
+    <div>
+      <h1>Giroventi</h1>
+      <p class="tagline">Eventi vicino a te, in tutta la città</p>
+    </div>
+  </div>
+  <p class="meta" id="metaLine">Caricamento eventi…</p>
+  <div class="search-row">
+    <label class="search-box">
+      <span class="search-icon" aria-hidden="true">🔍</span>
+      <input id="searchInput" type="search" inputmode="search" autocomplete="off"
+             placeholder="Cerca evento, zona, città o regione…" aria-label="Cerca evento, zona, città o regione">
+      <button id="clearSearch" class="clear-btn" type="button" aria-label="Cancella ricerca" hidden>×</button>
+    </label>
+    <button id="nearBtn" class="near-btn" type="button">📍 Vicino a me</button>
+  </div>
+  <div class="radius-row" id="radiusRow" hidden>
+    <span>Entro:</span>
+    <div class="chip-group" id="radiusChips" role="group" aria-label="Raggio di ricerca"></div>
+    <button id="clearPos" class="link-btn" type="button">Rimuovi posizione</button>
+  </div>
+  <nav class="filters" aria-label="Filtri eventi">
+    <div class="chip-group" id="dateChips"></div>
+    <div class="chip-group" id="catChips"></div>
+  </nav>
+</header>
+
+<main>
+  <section class="map-wrap" aria-label="Mappa degli eventi">
+    <div id="map"></div>
+    <p class="map-hint">Tocca un pin sulla mappa per aprire la scheda dell'evento.</p>
+  </section>
+
+  <section class="list-wrap" aria-label="Elenco eventi">
+    <h2 id="listTitle">Eventi</h2>
+    <p class="list-sub" id="listSub"></p>
+    <div id="emptyState" class="empty" hidden></div>
+    <div id="eventList" class="event-list"></div>
+  </section>
+
+  <section class="explore" aria-label="Esplora un'altra città o regione">
+    <h2>Esplora un'altra città o regione</h2>
+    <p>Gli eventi già caricati coprono Roma e dintorni, Milano, Napoli, Firenze e Bologna. Le altre zone arrivano con gli aggiornamenti: se una zona non è ancora caricata, te lo diciamo chiaramente.</p>
+    <div class="chip-group wrap" id="shortcutChips"></div>
+    <div class="picker-row">
+      <label>Regione
+        <select id="regionSelect" aria-label="Scegli una regione"></select>
+      </label>
+      <label>Città
+        <select id="citySelect" aria-label="Scegli una città"></select>
+      </label>
+    </div>
+    <button id="resetArea" class="link-btn" type="button">Mostra tutti gli eventi caricati</button>
+  </section>
+</main>
+
+<footer class="app-footer">
+  <p><strong>Giroventi</strong> — eventi da fonti pubbliche, con link alla fonte in ogni scheda. Date e orari possono cambiare: verifica sempre sul sito ufficiale prima di partire.</p>
+  <nav>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="cookie.html">Cookie Policy</a>
+    <a href="termini.html">Termini d'uso</a>
+    <button id="cookiePrefsBtn" class="link-btn" type="button">Preferenze cookie</button>
+  </nav>
+</footer>
+
+<!-- Scheda dettaglio evento -->
+<div id="detailOverlay" class="overlay" hidden>
+  <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
+    <button id="detailClose" class="sheet-close" type="button" aria-label="Chiudi scheda">×</button>
+    <div id="detailContent"></div>
+  </div>
+</div>
+
+<!-- Spiegazione geolocalizzazione -->
+<div id="geoOverlay" class="overlay" hidden>
+  <div class="sheet small" role="dialog" aria-modal="true" aria-labelledby="geoTitle">
+    <h2 id="geoTitle">📍 Eventi vicino a te</h2>
+    <p>Per ordinare gli eventi per distanza, Giroventi chiede al telefono la tua posizione <strong>solo quando tocchi tu il pulsante</strong>. La posizione resta sul tuo dispositivo: non viene salvata né inviata a nessuno.</p>
+    <p>Se preferisci non condividerla, puoi cercare a mano una zona, una città o una regione con la lente.</p>
+    <div class="btn-row">
+      <button id="geoConfirm" class="btn primary" type="button">Usa la mia posizione</button>
+      <button id="geoCancel" class="btn" type="button">Cerca a mano</button>
+    </div>
+    <p class="form-msg" id="geoMsg" role="status"></p>
+  </div>
+</div>
+
+<!-- Banner cookie -->
+<div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Informativa cookie" hidden>
+  <p><strong>Cookie.</strong> Usiamo solo cookie tecnici necessari per far funzionare Giroventi e ricordare le tue scelte. Nessuna pubblicità e nessuna statistica senza il tuo consenso. Dettagli nella <a href="cookie.html">Cookie Policy</a>.</p>
+  <div class="btn-row">
+    <button id="cookieAccept" class="btn primary" type="button">Accetta</button>
+    <button id="cookieReject" class="btn" type="button">Rifiuta</button>
+    <button id="cookieCustomize" class="btn" type="button">Personalizza</button>
+  </div>
+</div>
+
+<!-- Preferenze cookie -->
+<div id="cookieOverlay" class="overlay" hidden>
+  <div class="sheet small" role="dialog" aria-modal="true" aria-labelledby="cookieTitle">
+    <h2 id="cookieTitle">Preferenze cookie</h2>
+    <label class="pref-row">
+      <span><strong>Tecnici</strong><br><small>Necessari per funzionamento e memoria delle scelte. Sempre attivi.</small></span>
+      <input type="checkbox" checked disabled>
+    </label>
+    <label class="pref-row">
+      <span><strong>Statistiche</strong><br><small>Al momento Giroventi non usa strumenti di statistica. La scelta resta salvata per il futuro.</small></span>
+      <input type="checkbox" id="prefAnalytics">
+    </label>
+    <label class="pref-row">
+      <span><strong>Marketing</strong><br><small>Al momento Giroventi non mostra pubblicità. La scelta resta salvata per il futuro.</small></span>
+      <input type="checkbox" id="prefMarketing">
+    </label>
+    <div class="btn-row">
+      <button id="cookieSave" class="btn primary" type="button">Salva preferenze</button>
+      <button id="cookieClose" class="btn" type="button">Chiudi</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
