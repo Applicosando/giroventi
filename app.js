@@ -19,6 +19,26 @@ const REGIONS = ["Abruzzo","Basilicata","Calabria","Campania","Emilia-Romagna","
 const CITIES = ["Roma","Milano","Napoli","Torino","Firenze","Bologna","Venezia","Genova","Palermo","Bari","Catania","Verona","Padova","Trieste","Brescia","Parma","Modena","Perugia","Ancona","Cagliari","Sassari","Trento","Bolzano","Udine","Pescara","L'Aquila","Potenza","Catanzaro","Campobasso","Aosta","Ostia","Frascati","Tivoli"];
 const SHORTCUTS = ["Roma","Milano","Napoli","Firenze","Bologna","Torino","Venezia","Toscana","Campania","Sicilia","Puglia"];
 const RADII = [3, 5, 10, 25];
+const PLACE_COORDS = {
+  "Roma":[41.9028,12.4964],"Milano":[45.4642,9.19],"Napoli":[40.8518,14.2681],
+  "Torino":[45.0703,7.6869],"Firenze":[43.7696,11.2558],"Bologna":[44.4949,11.3426],
+  "Venezia":[45.4408,12.3155],"Genova":[44.4056,8.9463],"Palermo":[38.1157,13.3615],
+  "Bari":[41.1171,16.8719],"Catania":[37.5079,15.083],"Verona":[45.4384,10.9916],
+  "Padova":[45.4064,11.8768],"Trieste":[45.6495,13.7768],"Brescia":[45.5416,10.2118],
+  "Parma":[44.8015,10.3279],"Modena":[44.6471,10.9252],"Perugia":[43.1107,12.3908],
+  "Ancona":[43.6158,13.5189],"Cagliari":[39.2238,9.1217],"Sassari":[40.7259,8.5557],
+  "Trento":[46.0748,11.1217],"Bolzano":[46.4983,11.3548],"Udine":[46.0711,13.2346],
+  "Pescara":[42.4618,14.2161],"L'Aquila":[42.3498,13.3995],"Potenza":[40.6404,15.8056],
+  "Catanzaro":[38.9098,16.5877],"Campobasso":[41.5603,14.6627],"Aosta":[45.7372,7.3201],
+  "Ostia":[41.7606,12.2869],"Frascati":[41.8073,12.6806],"Tivoli":[41.9634,12.7983],
+  "Abruzzo":[42.35,13.4],"Basilicata":[40.5,16.13],"Calabria":[39.3,16.6],
+  "Campania":[40.85,14.78],"Emilia-Romagna":[44.6,10.8],
+  "Friuli-Venezia Giulia":[46.23,13.1],"Lazio":[41.9,12.7],"Liguria":[44.32,8.8],
+  "Lombardia":[45.48,9.7],"Marche":[43.3,13.0],"Molise":[41.67,14.6],
+  "Piemonte":[45.13,8.0],"Puglia":[41.12,16.87],"Sardegna":[40.12,9.01],
+  "Sicilia":[37.6,14.15],"Toscana":[43.42,10.95],"Trentino-Alto Adige":[46.43,11.35],
+  "Umbria":[42.98,12.62],"Valle d'Aosta":[45.74,7.32],"Veneto":[45.73,11.85]
+};
 
 const state = {
   events: [], updatedAt: null,
@@ -420,30 +440,60 @@ function openCookiePrefs() {
 
 /* ---------- avvio ---------- */
 function bindEvents() {
+  const resolvePlace = (text, allowPrefix) => {
+    const q = norm(text);
+    if (!q) return null;
+    const places = CITIES.concat(REGIONS);
+    const exact = places.find((p) => norm(p) === q);
+    if (exact) return exact;
+    if (!allowPrefix || q.length < 3) return null;
+    const pref = places.filter((p) => norm(p).startsWith(q));
+    return pref.length === 1 ? pref[0] : null;
+  };
+  const goToPlace = (name) => {
+    // Città/regione cercata per nome: mostra TUTTI i suoi eventi,
+    // azzerando categoria, data e raggio "vicino a me".
+    state.category = "tutti";
+    state.dateFilter = "tutti";
+    state.query = "";
+    state.area = REGIONS.some((r) => norm(r) === norm(name))
+      ? { kind: "region", name } : { kind: "city", name };
+    els.regionSelect.value = state.area.kind === "region" ? name : "";
+    els.citySelect.value = state.area.kind === "city" ? name : "";
+    render();
+    // Se la zona non ha ancora eventi, centra comunque la mappa lì.
+    if (map && !filteredEvents().length && PLACE_COORDS[name])
+      map.setView(PLACE_COORDS[name], state.area.kind === "region" ? 8 : 12);
+  };
   els.searchInput.addEventListener("input", () => {
     state.query = els.searchInput.value;
     els.clearSearch.hidden = !state.query;
-    const q = norm(state.query);
-    if (q) {
+    const place = resolvePlace(state.query, false);
+    if (place) { goToPlace(place); return; }
+    if (norm(state.query)) {
       // La ricerca con la lente vince su area scelta dai menu.
       state.area = null;
       els.regionSelect.value = "";
       els.citySelect.value = "";
-      // Cercare una città/regione per nome azzera anche categoria e data,
-      // così "Firenze" mostra sempre tutti gli eventi di Firenze.
-      const isPlace = CITIES.concat(REGIONS).some((p) => norm(p) === q);
-      if (isPlace) { state.category = "tutti"; state.dateFilter = "tutti"; }
     }
     render();
   });
   els.searchInput.addEventListener("keydown", (ev) => {
     if (ev.key !== "Enter") return;
     ev.preventDefault();
+    const place = resolvePlace(els.searchInput.value, true);
+    if (place) {
+      els.searchInput.value = place;
+      els.clearSearch.hidden = false;
+      goToPlace(place);
+    }
     els.searchInput.blur();
-    document.querySelector(".list-wrap").scrollIntoView({ behavior: "smooth" });
+    // Porta l'utente sulla mappa della città cercata; sotto c'è l'elenco.
+    document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
   });
   els.clearSearch.addEventListener("click", () => {
-    els.searchInput.value = ""; state.query = "";
+    els.searchInput.value = ""; state.query = ""; state.area = null;
+    els.regionSelect.value = ""; els.citySelect.value = "";
     els.clearSearch.hidden = true; render(); els.searchInput.focus();
   });
   els.nearBtn.addEventListener("click", () => { els.geoOverlay.hidden = false; });
