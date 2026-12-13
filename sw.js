@@ -1,6 +1,6 @@
 "use strict";
 /* Giroventi service worker: shell in cache, eventi sempre freschi se c'è rete. */
-const CACHE = "giroventi-v6";
+const CACHE = "giroventi-v7";
 const SHELL = ["./", "index.html", "style.css", "app.js", "icon.svg",
                "manifest.webmanifest", "privacy.html", "cookie.html", "termini.html"];
 
