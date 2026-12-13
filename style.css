@@ -5,7 +5,7 @@
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+body{margin:0;overflow-x:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
 h1,h2{line-height:1.15}
 a{color:var(--green-2)}
 button{font:inherit;cursor:pointer}
@@ -16,10 +16,10 @@ button{font:inherit;cursor:pointer}
 .tagline{margin:1px 0 0;opacity:.92;font-size:.95rem}
 .meta{max-width:980px;margin:8px auto 0;font-size:.85rem;opacity:.88}
 .search-row{display:flex;gap:8px;max-width:980px;margin:12px auto 0}
-.search-box{flex:1;display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:0 8px 0 16px;min-height:48px}
+.search-box{flex:1;min-width:0;display:flex;align-items:center;gap:8px;background:#fff;border-radius:999px;padding:0 8px 0 16px;min-height:48px}
 .search-box input{flex:1;border:0;outline:0;font:inherit;min-width:0;background:transparent;color:var(--text)}
 .clear-btn{border:0;background:#eef1ee;width:34px;height:34px;border-radius:50%;font-size:1.1rem;line-height:1}
-.near-btn{border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;padding:0 18px;min-height:48px;white-space:nowrap}
+.near-btn{flex:0 0 auto;border:0;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;padding:0 18px;min-height:48px;white-space:nowrap}
 .near-btn:active{transform:scale(.98)}
 .radius-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;max-width:980px;margin:10px auto 0;font-size:.9rem}
 .filters{max-width:980px;margin:12px auto 0;display:grid;gap:8px}
@@ -92,3 +92,5 @@ main{max-width:980px;margin:0 auto;padding:0 0 8px}
 .placeholder{background:#fff3cd;border:1px dashed #d9a400;border-radius:8px;padding:1px 7px;font-weight:700}
 .back{display:inline-block;margin-bottom:14px;font-weight:700}
 .leaflet-container{font:inherit}
+
+@media(max-width:480px){.near-btn{padding:0 12px}.app-header{padding:12px 12px 10px}}
