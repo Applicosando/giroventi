@@ -102,3 +102,5 @@ main{max-width:980px;margin:0 auto;padding:0 0 8px}
 
 .report-btn{text-decoration:none;display:inline-flex;align-items:center;background:#fff;color:var(--green-2);border:2px solid var(--green-2)}
 #segnala{scroll-margin-top:235px}
+
+.report-row{margin-top:10px}.report-row .report-btn{justify-content:center}
