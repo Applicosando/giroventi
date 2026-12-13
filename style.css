@@ -94,3 +94,8 @@ main{max-width:980px;margin:0 auto;padding:0 0 8px}
 .leaflet-container{font:inherit}
 
 @media(max-width:480px){.near-btn{padding:0 12px}.app-header{padding:12px 12px 10px}}
+
+.report-section{max-width:980px;margin:24px auto;padding:0 16px}
+.report-form{display:grid;gap:10px;max-width:560px}
+.report-form input{padding:12px 14px;border:1px solid var(--border);border-radius:12px;font:inherit;background:#fff;width:100%}
+.report-msg{margin:0;font-size:.92rem;color:var(--green-2)}
