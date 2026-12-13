@@ -1,6 +1,6 @@
 "use strict";
 /* Giroventi service worker: shell in cache, eventi sempre freschi se c'è rete. */
-const CACHE = "giroventi-v1";
+const CACHE = "giroventi-v2";
 const SHELL = ["./", "index.html", "style.css", "app.js", "icon.svg",
                "manifest.webmanifest", "privacy.html", "cookie.html", "termini.html"];
 
@@ -17,8 +17,8 @@ self.addEventListener("activate", (ev) => {
 self.addEventListener("fetch", (ev) => {
   const url = new URL(ev.request.url);
   if (ev.request.method !== "GET" || url.origin !== self.location.origin) return;
-  if (url.pathname.endsWith("events.json")) {
-    // Network-first: eventi aggiornati, cache solo come riserva offline.
+  if (/\.(json|html|js|css)$/.test(url.pathname) || url.pathname.endsWith("/")) {
+    // Network-first: eventi e codice sempre freschi, cache solo offline.
     ev.respondWith(
       fetch(ev.request)
         .then((res) => {
