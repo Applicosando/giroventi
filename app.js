@@ -16,7 +16,7 @@ const CATEGORIES = {
 };
 
 const REGIONS = ["Abruzzo","Basilicata","Calabria","Campania","Emilia-Romagna","Friuli-Venezia Giulia","Lazio","Liguria","Lombardia","Marche","Molise","Piemonte","Puglia","Sardegna","Sicilia","Toscana","Trentino-Alto Adige","Umbria","Valle d'Aosta","Veneto"];
-const CITIES = ["Roma","Milano","Napoli","Torino","Firenze","Bologna","Venezia","Genova","Palermo","Bari","Catania","Verona","Padova","Trieste","Brescia","Parma","Modena","Perugia","Ancona","Cagliari","Sassari","Trento","Bolzano","Udine","Pescara","L'Aquila","Potenza","Catanzaro","Campobasso","Aosta","Ostia","Frascati","Tivoli"];
+const CITIES = ["Roma","Milano","Napoli","Torino","Firenze","Bologna","Venezia","Genova","Palermo","Bari","Catania","Verona","Padova","Trieste","Brescia","Parma","Modena","Perugia","Ancona","Cagliari","Sassari","Trento","Bolzano","Udine","Pescara","L'Aquila","Potenza","Catanzaro","Campobasso","Aosta","Ostia","Frascati","Tivoli","Bergamo","Como","Rimini","Pisa","Siena","Livorno","Lecce","Taranto","Reggio Calabria","Cosenza","Messina","Salerno"];
 const SHORTCUTS = ["Roma","Milano","Napoli","Firenze","Bologna","Torino","Venezia","Toscana","Campania","Sicilia","Puglia"];
 const RADII = [3, 5, 10, 25];
 const PLACE_COORDS = {
@@ -31,6 +31,10 @@ const PLACE_COORDS = {
   "Pescara":[42.4618,14.2161],"L'Aquila":[42.3498,13.3995],"Potenza":[40.6404,15.8056],
   "Catanzaro":[38.9098,16.5877],"Campobasso":[41.5603,14.6627],"Aosta":[45.7372,7.3201],
   "Ostia":[41.7606,12.2869],"Frascati":[41.8073,12.6806],"Tivoli":[41.9634,12.7983],
+  "Bergamo":[45.6983,9.6773],"Como":[45.8081,9.0852],"Rimini":[44.0594,12.5683],
+  "Pisa":[43.7228,10.4017],"Siena":[43.3188,11.3308],"Livorno":[43.5485,10.3106],
+  "Lecce":[40.3515,18.175],"Taranto":[40.4644,17.247],"Reggio Calabria":[38.1113,15.6473],
+  "Cosenza":[39.2983,16.2537],"Messina":[38.1938,15.554],"Salerno":[40.6824,14.7681],
   "Abruzzo":[42.35,13.4],"Basilicata":[40.5,16.13],"Calabria":[39.3,16.6],
   "Campania":[40.85,14.78],"Emilia-Romagna":[44.6,10.8],
   "Friuli-Venezia Giulia":[46.23,13.1],"Lazio":[41.9,12.7],"Liguria":[44.32,8.8],
@@ -245,7 +249,7 @@ function render() {
     if (missing) {
       els.emptyState.appendChild(el("strong", null, "Eventi a " + missing + " non ancora caricati"));
       els.emptyState.appendChild(el("p", null,
-        "Stiamo allargando la copertura regione per regione. Intanto puoi esplorare Roma e dintorni, Milano, Napoli, Firenze e Bologna."));
+        "Stiamo allargando la copertura regione per regione. Intanto puoi esplorare le città già caricate dal menu qui sotto."));
     } else if (state.userPos) {
       els.emptyState.appendChild(el("strong", null, "Nessun evento entro " + state.radius + " km"));
       els.emptyState.appendChild(el("p", null, "Prova ad allargare il raggio qui sopra."));
@@ -526,11 +530,14 @@ async function load() {
   bindEvents();
   initCookies();
   try {
-    const res = await fetch("events.json", { cache: "no-cache" });
-    if (!res.ok) throw new Error("HTTP " + res.status);
-    const data = await res.json();
-    state.events = Array.isArray(data) ? data : (data.events || []);
-    state.updatedAt = data.updatedAt || null;
+    const parts = await Promise.all(
+      ["events.json", "events-2.json", "events-3.json"].map(async (name) => {
+        const res = await fetch(name, { cache: "no-cache" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        return res.json();
+      }));
+    state.events = parts.flatMap((d) => Array.isArray(d) ? d : (d.events || []));
+    state.updatedAt = parts[0].updatedAt || null;
   } catch (err) {
     els.metaLine.textContent = "Eventi non caricati: controlla la connessione e ricarica la pagina.";
     els.emptyState.hidden = false;
@@ -542,7 +549,7 @@ async function load() {
   const when = state.updatedAt ? fmtDate(state.updatedAt) : null;
   els.metaLine.textContent = state.events.length + " eventi caricati" +
     (when ? " · aggiornato il " + when : "") +
-    " · Roma e dintorni, Milano, Napoli, Firenze, Bologna";
+    " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("sw.js").catch(() => { /* PWA opzionale */ });
