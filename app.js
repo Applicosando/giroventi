@@ -16,7 +16,7 @@ const CATEGORIES = {
 };
 
 const REGIONS = ["Abruzzo","Basilicata","Calabria","Campania","Emilia-Romagna","Friuli-Venezia Giulia","Lazio","Liguria","Lombardia","Marche","Molise","Piemonte","Puglia","Sardegna","Sicilia","Toscana","Trentino-Alto Adige","Umbria","Valle d'Aosta","Veneto"];
-const CITIES = ["Roma","Milano","Napoli","Torino","Firenze","Bologna","Venezia","Genova","Palermo","Bari","Catania","Verona","Padova","Trieste","Brescia","Parma","Modena","Perugia","Ancona","Cagliari","Sassari","Trento","Bolzano","Udine","Pescara","L'Aquila","Potenza","Catanzaro","Campobasso","Aosta","Ostia","Frascati","Tivoli","Bergamo","Como","Rimini","Pisa","Siena","Livorno","Lecce","Taranto","Reggio Calabria","Cosenza","Messina","Salerno"];
+const CITIES = ["Agrigento", "Alessandria", "Ancona", "Andria", "Aosta", "Arezzo", "Ascoli Piceno", "Asti", "Avellino", "Bari", "Barletta", "Belluno", "Benevento", "Bergamo", "Biella", "Bologna", "Bolzano", "Brescia", "Brindisi", "Cagliari", "Caltanissetta", "Campobasso", "Carbonia", "Carrara", "Caserta", "Catania", "Catanzaro", "Cesena", "Chieti", "Como", "Cosenza", "Cremona", "Crotone", "Cuneo", "Enna", "Fermo", "Ferrara", "Firenze", "Fiumicino", "Foggia", "Forlì", "Frosinone", "Genova", "Gorizia", "Grosseto", "Iglesias", "Imperia", "Isernia", "L'Aquila", "La Spezia", "Latina", "Lecce", "Lecco", "Livorno", "Lodi", "Lucca", "Macerata", "Mantova", "Massa", "Matera", "Messina", "Milano", "Modena", "Monza", "Napoli", "Novara", "Nuoro", "Oristano", "Padova", "Palermo", "Parma", "Pavia", "Perugia", "Pesaro", "Pescara", "Piacenza", "Pisa", "Pistoia", "Pordenone", "Potenza", "Prato", "Ragusa", "Ravenna", "Reggio Calabria", "Reggio Emilia", "Rieti", "Rimini", "Roma", "Rovigo", "Salerno", "Sassari", "Savona", "Siena", "Siracusa", "Sondrio", "Taranto", "Teramo", "Terni", "Torino", "Trani", "Trapani", "Trento", "Treviso", "Trieste", "Udine", "Urbino", "Valmontone", "Varese", "Venezia", "Verbania", "Vercelli", "Verona", "Vibo Valentia", "Vicenza", "Viterbo", "Ostia", "Frascati", "Tivoli"];
 const SHORTCUTS = ["Roma","Milano","Napoli","Firenze","Bologna","Torino","Venezia","Toscana","Campania","Sicilia","Puglia"];
 const RADII = [3, 5, 10, 25];
 const PLACE_COORDS = {
@@ -42,6 +42,80 @@ const PLACE_COORDS = {
   "Piemonte":[45.13,8.0],"Puglia":[41.12,16.87],"Sardegna":[40.12,9.01],
   "Sicilia":[37.6,14.15],"Toscana":[43.42,10.95],"Trentino-Alto Adige":[46.43,11.35],
   "Umbria":[42.98,12.62],"Valle d'Aosta":[45.74,7.32],"Veneto":[45.73,11.85]
+,
+  "Foggia":[41.4639,15.549],
+  "Brindisi":[40.6378,17.9448],
+  "Matera":[40.667,16.6063],
+  "Forlì":[44.2222,12.0405],
+  "Pesaro":[43.9079,12.9096],
+  "Teramo":[42.6593,13.7003],
+  "Carrara":[44.0368,10.0444],
+  "Ascoli Piceno":[42.8542,13.5788],
+  "Vicenza":[45.5473,11.5466],
+  "Reggio Emilia":[44.6972,10.632],
+  "Vercelli":[45.3252,8.4228],
+  "Mantova":[45.1579,10.7904],
+  "Valmontone":[41.765,12.9604],
+  "Asti":[44.8999,8.2046],
+  "Ravenna":[44.4172,12.2005],
+  "Arezzo":[43.4659,11.8842],
+  "Savona":[44.3105,8.4815],
+  "Ferrara":[44.8346,11.618],
+  "Piacenza":[45.051,9.6937],
+  "Lecco":[45.8543,9.3896],
+  "Viterbo":[42.3684,12.0807],
+  "Monza":[45.5843,9.2751],
+  "Lucca":[43.8427,10.5043],
+  "Pordenone":[45.9569,12.6595],
+  "La Spezia":[44.1056,9.8175],
+  "Belluno":[46.1392,12.216],
+  "Biella":[45.5662,8.0534],
+  "Varese":[45.8172,8.8244],
+  "Nuoro":[40.3213,9.3302],
+  "Barletta":[41.3198,16.2803],
+  "Cesena":[44.1371,12.2462],
+  "Cremona":[45.1326,10.0218],
+  "Rovigo":[45.0708,11.7912],
+  "Treviso":[45.6678,12.2464],
+  "Urbino":[43.7243,12.6355],
+  "Novara":[45.4458,8.6187],
+  "Verbania":[45.9279,8.5613],
+  "Oristano":[39.9037,8.5915],
+  "Macerata":[43.3002,13.4537],
+  "Massa":[44.0359,10.141],
+  "Andria":[41.2297,16.2975],
+  "Lodi":[45.3154,9.5042],
+  "Alessandria":[44.9128,8.6158],
+  "Trani":[41.2777,16.4185],
+  "Pavia":[45.1852,9.1549],
+  "Sondrio":[46.1711,9.8718],
+  "Isernia":[41.5954,14.2386],
+  "Avellino":[40.9143,14.7907],
+  "Cuneo":[44.3718,7.4757],
+  "Iglesias":[39.3127,8.5367],
+  "Pistoia":[43.9336,10.9174],
+  "Fiumicino":[41.8071,12.2948],
+  "Trapani":[38.0174,12.516],
+  "Fermo":[43.1618,13.7185],
+  "Caserta":[41.0721,14.3313],
+  "Frosinone":[41.6407,13.3445],
+  "Latina":[41.4673,12.9039],
+  "Chieti":[42.3491,14.1665],
+  "Caltanissetta":[37.4914,14.0625],
+  "Enna":[37.5681,14.2805],
+  "Carbonia":[39.1656,8.5261],
+  "Grosseto":[42.7597,11.1137],
+  "Vibo Valentia":[38.6739,16.0985],
+  "Agrigento":[37.3102,13.5869],
+  "Siracusa":[37.063,15.2902],
+  "Imperia":[43.8875,8.0404],
+  "Ragusa":[36.8841,14.7552],
+  "Rieti":[42.4028,12.8621],
+  "Gorizia":[45.9454,13.623],
+  "Prato":[43.8797,11.0975],
+  "Benevento":[41.1306,14.7789],
+  "Terni":[42.5595,12.6469],
+  "Crotone":[39.078,17.122]
 };
 
 const state = {
@@ -531,7 +605,7 @@ async function load() {
   initCookies();
   try {
     const parts = await Promise.all(
-      ["events.json", "events-2.json", "events-3.json"].map(async (name) => {
+      ["events.json","events-2.json","events-3.json","events-4.json","events-5.json","events-6.json","events-7.json","events-8.json","events-9.json"].map(async (name) => {
         const res = await fetch(name, { cache: "no-cache" });
         if (!res.ok) throw new Error("HTTP " + res.status);
         return res.json();
@@ -557,3 +631,19 @@ async function load() {
 }
 
 document.addEventListener("DOMContentLoaded", load);
+
+// Segnala un evento mancante: prepara una segnalazione precompilata.
+document.getElementById("repSend")?.addEventListener("click", () => {
+  const v = (id) => document.getElementById(id).value.trim();
+  const title = v("repTitle"), city = v("repCity");
+  const msg = document.getElementById("repMsg");
+  if (!title || !city) { msg.textContent = "Scrivi almeno nome dell'evento e città."; return; }
+  const body = ["Evento: " + title, "Città: " + city,
+    "Data/orario: " + (v("repWhen") || "-"), "Luogo: " + (v("repWhere") || "-"),
+    "Fonte: " + (v("repLink") || "-"), "", "Segnalato da un utente Giroventi."].join("\n");
+  const url = "https://github.com/Applicosando/giroventi/issues/new?title=" +
+    encodeURIComponent("Segnalazione evento: " + title + " (" + city + ")") +
+    "&body=" + encodeURIComponent(body);
+  msg.textContent = "Grazie! Si apre la pagina di invio con la segnalazione già compilata: premi \"Submit new issue\" per mandarla. La verifichiamo e, se è reale, la aggiungiamo.";
+  window.open(url, "_blank", "noopener");
+});
