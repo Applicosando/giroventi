@@ -199,7 +199,7 @@ function queryOk(e) {
   if (!q) return true;
   const hay = norm([e.title, e.zone, e.city, e.region, e.venue, e.address,
                     catOf(e).label, e.category].join(" "));
-  return q.split(/\s+/).every((w) => hay.includes(w));
+  const words = hay.split(/[^a-z0-9]+/); return q.split(/\s+/).every((w) => w.length <= 3 ? words.includes(w) : words.some((x) => x.startsWith(w)));
 }
 function areaOk(e) {
   if (!state.area) return true;
