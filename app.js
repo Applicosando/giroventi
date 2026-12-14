@@ -16,7 +16,7 @@ const CATEGORIES = {
 };
 
 const REGIONS = ["Abruzzo","Basilicata","Calabria","Campania","Emilia-Romagna","Friuli-Venezia Giulia","Lazio","Liguria","Lombardia","Marche","Molise","Piemonte","Puglia","Sardegna","Sicilia","Toscana","Trentino-Alto Adige","Umbria","Valle d'Aosta","Veneto"];
-const CITIES = ["Agrigento", "Alessandria", "Ancona", "Andria", "Aosta", "Arezzo", "Ascoli Piceno", "Asti", "Avellino", "Bari", "Barletta", "Belluno", "Benevento", "Bergamo", "Biella", "Bologna", "Bolzano", "Brescia", "Brindisi", "Cagliari", "Caltanissetta", "Campobasso", "Carbonia", "Carrara", "Caserta", "Catania", "Catanzaro", "Cesena", "Chieti", "Como", "Cosenza", "Cremona", "Crotone", "Cuneo", "Enna", "Fermo", "Ferrara", "Firenze", "Fiumicino", "Foggia", "Forlì", "Frosinone", "Genova", "Gorizia", "Grosseto", "Iglesias", "Imperia", "Isernia", "L'Aquila", "La Spezia", "Latina", "Lecce", "Lecco", "Livorno", "Lodi", "Lucca", "Macerata", "Mantova", "Massa", "Matera", "Messina", "Milano", "Modena", "Monza", "Napoli", "Novara", "Nuoro", "Oristano", "Padova", "Palermo", "Parma", "Pavia", "Perugia", "Pesaro", "Pescara", "Piacenza", "Pisa", "Pistoia", "Pordenone", "Potenza", "Prato", "Ragusa", "Ravenna", "Reggio Calabria", "Reggio Emilia", "Rieti", "Rimini", "Roma", "Rovigo", "Salerno", "Sassari", "Savona", "Siena", "Siracusa", "Sondrio", "Taranto", "Teramo", "Terni", "Torino", "Trani", "Trapani", "Trento", "Treviso", "Trieste", "Udine", "Urbino", "Valmontone", "Varese", "Venezia", "Verbania", "Vercelli", "Verona", "Vibo Valentia", "Vicenza", "Viterbo", "Ostia", "Frascati", "Tivoli"];
+const CITIES = ["Agrigento", "Alessandria", "Ancona", "Andria", "Aosta", "Arezzo", "Ascoli Piceno", "Asti", "Avellino", "Bari", "Barletta", "Belluno", "Benevento", "Bergamo", "Biella", "Bologna", "Bolzano", "Brescia", "Brindisi", "Cagliari", "Caltanissetta", "Campobasso", "Carbonia", "Carrara", "Caserta", "Catania", "Catanzaro", "Cesena", "Chieti", "Como", "Cosenza", "Cremona", "Crotone", "Cuneo", "Enna", "Fermo", "Ferrara", "Firenze", "Foggia", "Forlì", "Frosinone", "Genova", "Gorizia", "Grosseto", "Iglesias", "Imperia", "Isernia", "L'Aquila", "La Spezia", "Latina", "Lecce", "Lecco", "Livorno", "Lodi", "Lucca", "Macerata", "Mantova", "Massa", "Matera", "Messina", "Milano", "Modena", "Monza", "Napoli", "Novara", "Nuoro", "Oristano", "Padova", "Palermo", "Parma", "Pavia", "Perugia", "Pesaro", "Pescara", "Piacenza", "Pisa", "Pistoia", "Pordenone", "Potenza", "Prato", "Ragusa", "Ravenna", "Reggio Calabria", "Reggio Emilia", "Rieti", "Rimini", "Roma", "Rovigo", "Salerno", "Sassari", "Savona", "Siena", "Siracusa", "Sondrio", "Taranto", "Teramo", "Terni", "Torino", "Trani", "Trapani", "Trento", "Treviso", "Trieste", "Udine", "Urbino", "Varese", "Venezia", "Verbania", "Vercelli", "Verona", "Vibo Valentia", "Vicenza", "Viterbo", "Ostia", "Frascati", "Tivoli", "Albano Laziale", "Cerveteri", "Ciampino", "Guidonia Montecelio", "Ladispoli", "Mentana", "Monterotondo", "Pomezia"];
 const SHORTCUTS = ["Roma","Milano","Napoli","Firenze","Bologna","Torino","Venezia","Toscana","Campania","Sicilia","Puglia"];
 const RADII = [3, 5, 10, 25];
 const PLACE_COORDS = {
@@ -115,7 +115,8 @@ const PLACE_COORDS = {
   "Prato":[43.8797,11.0975],
   "Benevento":[41.1306,14.7789],
   "Terni":[42.5595,12.6469],
-  "Crotone":[39.078,17.122]
+  "Crotone":[39.078,17.122],
+  "Albano Laziale":[41.7303,12.6537],"Cerveteri":[41.9967,12.0983],"Ciampino":[41.8005,12.6005],"Guidonia Montecelio":[41.9633,12.7519],"Ladispoli":[41.9542,12.071],"Mentana":[42.0339,12.638],"Monterotondo":[42.0513,12.6134],"Pomezia":[41.6699,12.502]
 };
 
 const state = {
