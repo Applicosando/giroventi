@@ -572,7 +572,12 @@ function bindEvents() {
     }
     els.searchInput.blur();
     // Porta l'utente sulla mappa della città cercata; sotto c'è l'elenco.
-    document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
+    // L'header sticky è alto: senza margine pari alla sua altezza reale,
+    // la parte alta della mappa (col centro città) resta nascosta sotto.
+    const mw = document.querySelector(".map-wrap");
+    const hdr = document.querySelector(".app-header");
+    if (hdr) mw.style.scrollMarginTop = (hdr.offsetHeight + 8) + "px";
+    mw.scrollIntoView({ behavior: "smooth" });
   });
   els.clearSearch.addEventListener("click", () => {
     els.searchInput.value = ""; state.query = ""; state.area = null;
