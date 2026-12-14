@@ -276,7 +276,11 @@ function renderMap(list) {
     }).addTo(map);
     pts.push([state.userPos.lat, state.userPos.lng]);
   }
-  if (pts.length === 1) map.setView(pts[0], 13);
+  map.invalidateSize();
+  if (state.area && PLACE_COORDS[state.area.name] && !state.userPos) {
+    // Città/regione cercata: mappa centrata esattamente lì.
+    map.setView(PLACE_COORDS[state.area.name], state.area.kind === "region" ? 8 : 12);
+  } else if (pts.length === 1) map.setView(pts[0], 13);
   else if (pts.length > 1) map.fitBounds(pts, { padding: [36, 36], maxZoom: 13 });
 }
 
