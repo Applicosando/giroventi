@@ -285,13 +285,44 @@ function renderMap(list) {
 }
 
 /* ---------- elenco ---------- */
+function photosOf(e) {
+  const list = Array.isArray(e.images) ? e.images : (e.imageUrl ? [e.imageUrl] : []);
+  return list.filter((u) => typeof u === "string" && /^https?:\/\//.test(u));
+}
 function heroBlock(e, big) {
   const c = catOf(e);
   const hero = el("div", big ? "detail-hero" : "card-hero");
   hero.style.background = "linear-gradient(135deg," + c.color + ",#0f5132)";
+  const photos = photosOf(e);
+  if (photos.length) {
+    const img = el("img", "hero-photo");
+    img.src = photos[0];
+    img.alt = "Foto: " + e.title;
+    img.loading = "lazy";
+    img.referrerPolicy = "no-referrer";
+    img.addEventListener("error", () => img.remove());
+    hero.appendChild(img);
+  } else {
+    hero.appendChild(el("span", "hero-icon", c.icon));
+  }
   hero.appendChild(el("span", "cat", c.label));
-  hero.appendChild(el("span", "hero-icon", c.icon));
   return hero;
+}
+function galleryBlock(e) {
+  const photos = photosOf(e);
+  if (photos.length < 2) return null;
+  const wrap = el("div", "gallery");
+  photos.forEach((u, i) => {
+    const img = el("img", "gallery-photo");
+    img.src = u;
+    img.alt = "Foto " + (i + 1) + " di " + photos.length + ": " + e.title;
+    img.loading = "lazy";
+    img.referrerPolicy = "no-referrer";
+    img.addEventListener("error", () => img.remove());
+    wrap.appendChild(img);
+  });
+  if (e.sourceName) wrap.appendChild(el("span", "gallery-credit", "Foto: " + e.sourceName));
+  return wrap;
 }
 function cardFor(e) {
   const card = el("button", "card");
@@ -355,6 +386,8 @@ function openDetail(e) {
   const box = els.detailContent;
   box.replaceChildren();
   box.appendChild(heroBlock(e, true));
+  const gallery = galleryBlock(e);
+  if (gallery) box.appendChild(gallery);
   const h = el("h2", null, e.title); h.id = "detailTitle";
   box.appendChild(h);
   if (typeof e._km === "number")
