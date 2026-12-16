@@ -119,10 +119,65 @@ const PLACE_COORDS = {
   "Albano Laziale":[41.7303,12.6537],"Cerveteri":[41.9967,12.0983],"Ciampino":[41.8005,12.6005],"Guidonia Montecelio":[41.9633,12.7519],"Ladispoli":[41.9542,12.071],"Mentana":[42.0339,12.638],"Monterotondo":[42.0513,12.6134],"Pomezia":[41.6699,12.502],"Ardea":[41.568,12.5348],"Marino":[41.76907,12.66276],"Grottaferrata":[41.79288,12.6702]
 };
 
+/* Ricerca per CAP: prima risoluzione locale (nessun dato esce dal telefono),
+   poi, solo per i CAP fuori dalle zone coperte, il servizio pubblico
+   gratuito Zippopotam (api.zippopotam.us) riceve il solo CAP cercato. */
+const CAP_RADIUS_KM = 15;
+// CAP esatti noti: Roma e dintorni + esempi principali.
+const CAP_EXACT = {
+  "00100": "Roma", "20121": "Milano", "80100": "Napoli", "10100": "Torino",
+  "50100": "Firenze", "40100": "Bologna", "30100": "Venezia", "16100": "Genova",
+  "90100": "Palermo", "70100": "Bari", "95100": "Catania",
+  "00043": "Ciampino", "00044": "Frascati", "00019": "Tivoli",
+  "00041": "Albano Laziale", "00052": "Cerveteri", "00055": "Ladispoli",
+  "00013": "Mentana", "00015": "Monterotondo", "00040": "Marino",
+  "00046": "Grottaferrata", "00071": "Pomezia", "00121": "Ostia", "00122": "Ostia", "00124": "Ostia", "00125": "Ostia",
+  "00126": "Ostia", "00054": "Fiumicino", "00042": "Ardea"
+};
+// Prefissi CAP (prime 3 cifre) dei capoluoghi coperti: il CAP è nella città.
+const CAP_PREFIX_CITY = {
+  "001":"Roma","201":"Milano","801":"Napoli","101":"Torino","501":"Firenze",
+  "401":"Bologna","301":"Venezia","161":"Genova","901":"Palermo","701":"Bari",
+  "951":"Catania","371":"Verona","351":"Padova","341":"Trieste","251":"Brescia",
+  "431":"Parma","411":"Modena","061":"Perugia","601":"Ancona","091":"Cagliari",
+  "071":"Sassari","381":"Trento","391":"Bolzano","331":"Udine","651":"Pescara",
+  "671":"L'Aquila","851":"Potenza","881":"Catanzaro","861":"Campobasso",
+  "111":"Aosta","241":"Bergamo","221":"Como","479":"Rimini","561":"Pisa",
+  "531":"Siena","571":"Livorno","731":"Lecce","741":"Taranto",
+  "891":"Reggio Calabria","871":"Cosenza","981":"Messina","841":"Salerno",
+  "711":"Foggia","721":"Brindisi","751":"Matera","471":"Forl\u00ec",
+  "611":"Pesaro","641":"Teramo","541":"Carrara","631":"Ascoli Piceno",
+  "361":"Vicenza","421":"Reggio Emilia","131":"Vercelli","461":"Mantova",
+  "141":"Asti","481":"Ravenna","521":"Arezzo","171":"Savona","441":"Ferrara",
+  "291":"Piacenza","239":"Lecco","011":"Viterbo","209":"Monza","551":"Lucca",
+  "331":"Udine","191":"La Spezia","321":"Belluno","139":"Biella",
+  "211":"Varese","081":"Nuoro","761":"Barletta","475":"Cesena",
+  "261":"Cremona","451":"Rovigo","311":"Treviso","610":"Urbino",
+  "281":"Novara","289":"Verbania","091":"Cagliari","621":"Macerata",
+  "541":"Carrara","761":"Barletta","269":"Lodi","151":"Alessandria",
+  "761":"Barletta","271":"Pavia","231":"Sondrio","861":"Campobasso",
+  "831":"Avellino","121":"Cuneo","090":"Iglesias","511":"Pistoia",
+  "911":"Trapani","639":"Fermo","811":"Caserta","031":"Frosinone",
+  "041":"Latina","661":"Chieti","931":"Caltanissetta","941":"Enna",
+  "090":"Iglesias","581":"Grosseto","899":"Vibo Valentia","921":"Agrigento",
+  "961":"Siracusa","181":"Imperia","971":"Ragusa","021":"Rieti",
+  "341":"Trieste","591":"Prato","821":"Benevento","051":"Terni",
+  "889":"Crotone"
+};
+function parseCap(text) {
+  const t = String(text || "").trim().toLowerCase().replace(/^cap\s*/, "").replace(/[\s-]/g, "");
+  return /^\d{5}$/.test(t) ? t : null;
+}
+function isCapLike(text) {
+  const t = String(text || "").trim().toLowerCase().replace(/^cap\s*/, "").replace(/[\s-]/g, "");
+  return /^\d{1,5}$/.test(t);
+}
+
 const state = {
   events: [], updatedAt: null,
   query: "", category: "tutti", dateFilter: "tutti",
   area: null,            // {kind:"city"|"region", name}
+  cap: null,             // {code,name,lat,lng} oppure {code,unresolved:true}
   userPos: null,         // {lat,lng}
   radius: 10
 };
@@ -211,13 +266,22 @@ function areaOk(e) {
   return norm(state.area.name) === "ostia" && norm(e.zone || "").includes("ostia");
 }
 function filteredEvents() {
+  if (state.cap) {
+    if (state.cap.unresolved) return [];
+    return state.events
+      .map((e) => ({ e, km: haversineKm(state.cap, e) }))
+      .filter((x) => x.km <= CAP_RADIUS_KM &&
+        dateOk(x.e) && (state.category === "tutti" || x.e.category === state.category))
+      .sort((a, b) => a.km - b.km)
+      .map((x) => Object.assign({}, x.e, { _capKm: x.km }));
+  }
   let list = state.events.filter((e) =>
     areaOk(e) && queryOk(e) && dateOk(e) &&
     (state.category === "tutti" || e.category === state.category));
   if (state.userPos) {
     // Il raggio "vicino a me" non deve nascondere i risultati di una
     // ricerca testuale o di una città/regione scelta a mano.
-    const applyRadius = !norm(state.query) && !state.area;
+    const applyRadius = !norm(state.query) && !state.area && !state.cap;
     list = list.map((e) => ({ e, km: haversineKm(state.userPos, e) }))
       .filter((x) => !applyRadius || state.radius == null || x.km <= state.radius)
       .sort((a, b) => a.km - b.km)
@@ -280,7 +344,9 @@ function renderMap(list) {
     pts.push([state.userPos.lat, state.userPos.lng]);
   }
   map.invalidateSize();
-  if (state.area && PLACE_COORDS[state.area.name] && !state.userPos) {
+  if (state.cap && !state.cap.unresolved) {
+    map.setView([state.cap.lat, state.cap.lng], 12);
+  } else if (state.area && PLACE_COORDS[state.area.name] && !state.userPos) {
     // Città/regione cercata: mappa centrata esattamente lì.
     map.setView(PLACE_COORDS[state.area.name], state.area.kind === "region" ? 8 : 12);
   } else if (pts.length === 1) map.setView(pts[0], 13);
@@ -338,6 +404,8 @@ function cardFor(e) {
   body.appendChild(el("p", "card-meta", "🗓️ " + dateRange(e) + (e.hours ? " · " + e.hours : "")));
   if (typeof e._km === "number")
     body.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
+  if (typeof e._capKm === "number")
+    body.appendChild(el("span", "badge", "A " + fmtKm(e._capKm) + " dal CAP"));
   if (e.parking && e.parking.length)
     body.appendChild(el("span", "badge", "🅿️ " + e.parking.length + " parcheggi consigliati"));
   card.appendChild(body);
@@ -347,19 +415,35 @@ function cardFor(e) {
 function render() {
   const list = filteredEvents();
   const areaLabel = state.area ? state.area.name : null;
-  els.listTitle.textContent = state.userPos
+  els.listTitle.textContent = state.cap
+    ? (state.cap.unresolved
+        ? "CAP " + state.cap.code + " non trovato"
+        : "Eventi vicino al CAP " + state.cap.code + (state.cap.name ? " (" + state.cap.name + ")" : ""))
+    : state.userPos
     ? "Eventi vicino a te"
     : areaLabel ? "Eventi a " + areaLabel : "Eventi";
-  els.listSub.textContent = list.length === 1
+  els.listSub.textContent = (list.length === 1
     ? "1 evento trovato"
-    : list.length + " eventi trovati";
+    : list.length + " eventi trovati") +
+    (state.cap && !state.cap.unresolved ? " entro " + CAP_RADIUS_KM + " km dal CAP" : "");
   els.eventList.replaceChildren();
   els.emptyState.hidden = list.length > 0;
   if (!list.length) {
     const missing = knownPlaceWithoutEvents() ||
       (state.area && !state.events.some(areaOk) ? state.area.name : null);
     els.emptyState.replaceChildren();
-    if (missing) {
+    if (state.cap && state.cap.unresolved) {
+      els.emptyState.appendChild(el("strong", null, "CAP " + state.cap.code + " non riconosciuto"));
+      els.emptyState.appendChild(el("p", null,
+        "Controlla le 5 cifre e riprova, oppure cerca la città o la zona per nome."));
+    } else if (state.cap) {
+      els.emptyState.appendChild(el("strong", null,
+        "Nessun evento entro " + CAP_RADIUS_KM + " km dal CAP " + state.cap.code +
+        (state.cap.name ? " (" + state.cap.name + ")" : "")));
+      els.emptyState.appendChild(el("p", null,
+        "La mappa è centrata su quella zona, ma non abbiamo ancora eventi caricati lì. " +
+        "Puoi segnalarne uno con il pulsante \u201cSegnala un evento mancante\u201d."));
+    } else if (missing) {
       els.emptyState.appendChild(el("strong", null, "Eventi a " + missing + " non ancora caricati"));
       els.emptyState.appendChild(el("p", null,
         "Stiamo allargando la copertura regione per regione. Intanto puoi esplorare le città già caricate dal menu qui sotto."));
@@ -395,6 +479,8 @@ function openDetail(e) {
   box.appendChild(h);
   if (typeof e._km === "number")
     box.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
+  if (typeof e._capKm === "number")
+    box.appendChild(el("span", "badge", "A " + fmtKm(e._capKm) + " dal CAP"));
   [
     fact("🗓️ Quando:", dateRange(e)),
     fact("🕐 Orari:", e.hours || "Da verificare sulla fonte"),
@@ -474,6 +560,7 @@ function syncChips() {
     chip(name, !!state.area && norm(state.area.name) === norm(name), () => setArea(name))));
 }
 function setArea(name) {
+  state.cap = null;
   if (!name) { state.area = null; }
   else if (REGIONS.some((r) => norm(r) === norm(name))) state.area = { kind: "region", name };
   else state.area = { kind: "city", name };
@@ -572,6 +659,7 @@ function bindEvents() {
   const goToPlace = (name) => {
     // Città/regione cercata per nome: mostra TUTTI i suoi eventi,
     // azzerando categoria, data e raggio "vicino a me".
+    state.cap = null;
     state.category = "tutti";
     state.dateFilter = "tutti";
     state.query = "";
@@ -584,9 +672,62 @@ function bindEvents() {
     if (map && !filteredEvents().length && PLACE_COORDS[name])
       map.setView(PLACE_COORDS[name], state.area.kind === "region" ? 8 : 12);
   };
+
+  let capSeq = 0;
+  const resolveCapLocal = (code) => {
+    // 1) CAP presente nell'indirizzo di un evento caricato.
+    const hit = state.events.find((e) => String(e.address || "").includes(code));
+    if (hit) return { code, name: hit.city, lat: hit.lat, lng: hit.lng };
+    // 2) CAP esatto noto / prefisso di capoluogo coperto.
+    const city = CAP_EXACT[code] || CAP_PREFIX_CITY[code.slice(0, 3)];
+    if (city && PLACE_COORDS[city]) {
+      const c = PLACE_COORDS[city];
+      return { code, name: city, lat: c[0], lng: c[1] };
+    }
+    return null;
+  };
+  const goToCap = async (code) => {
+    const seq = ++capSeq;
+    state.category = "tutti";
+    state.dateFilter = "tutti";
+    state.query = "";
+    state.area = null;
+    state.userPos = null;
+    els.radiusRow.hidden = true;
+    els.regionSelect.value = "";
+    els.citySelect.value = "";
+    let found = resolveCapLocal(code);
+    if (!found) {
+      // Fallback: solo il CAP viene inviato al servizio pubblico gratuito
+      // Zippopotam per ricavare località e coordinate (vedi Privacy).
+      els.listTitle.textContent = "Cerco il CAP " + code + "\u2026";
+      els.listSub.textContent = "";
+      try {
+        const res = await fetch("https://api.zippopotam.us/it/" + code);
+        if (res.ok) {
+          const data = await res.json();
+          const places = (data && data.places) || [];
+          if (places.length) {
+            const lat = places.reduce((a, p) => a + parseFloat(p.latitude), 0) / places.length;
+            const lng = places.reduce((a, p) => a + parseFloat(p.longitude), 0) / places.length;
+            found = { code, name: places[0]["place name"], lat, lng };
+          }
+        }
+      } catch (_) { /* offline o servizio giù: messaggio onesto sotto */ }
+    }
+    if (seq !== capSeq) return; // l'utente ha già cambiato ricerca
+    state.cap = found || { code, unresolved: true };
+    render();
+    if (map && found) map.setView([found.lat, found.lng], 12);
+  };
   els.searchInput.addEventListener("input", () => {
+    els.clearSearch.hidden = !els.searchInput.value;
+    const cap = parseCap(els.searchInput.value);
+    if (cap) { goToCap(cap); return; }
+    if (isCapLike(els.searchInput.value)) return; // CAP incompleto: aspetta le 5 cifre
+    capSeq++;
+    state.cap = null;
     state.query = els.searchInput.value;
-    els.clearSearch.hidden = !state.query;
     const place = resolvePlace(state.query, false);
     if (place) { goToPlace(place); return; }
     if (norm(state.query)) {
@@ -600,6 +741,13 @@ function bindEvents() {
   els.searchInput.addEventListener("keydown", (ev) => {
     if (ev.key !== "Enter") return;
     ev.preventDefault();
+    const cap = parseCap(els.searchInput.value);
+    if (cap) {
+      goToCap(cap);
+      els.searchInput.blur();
+      document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
+      return;
+    }
     const place = resolvePlace(els.searchInput.value, true);
     if (place) {
       els.searchInput.value = place;
@@ -612,7 +760,8 @@ function bindEvents() {
     document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
   });
   els.clearSearch.addEventListener("click", () => {
-    els.searchInput.value = ""; state.query = ""; state.area = null;
+    capSeq++;
+    els.searchInput.value = ""; state.query = ""; state.area = null; state.cap = null;
     els.regionSelect.value = ""; els.citySelect.value = "";
     els.clearSearch.hidden = true; render(); els.searchInput.focus();
   });
