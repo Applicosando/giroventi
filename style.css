@@ -9,7 +9,9 @@ body{margin:0;overflow-x:hidden;font-family:system-ui,-apple-system,"Segoe UI",R
 h1,h2{line-height:1.15}
 a{color:var(--green-2)}
 button{font:inherit;cursor:pointer}
-.app-header{position:sticky;top:0;z-index:600;background:linear-gradient(160deg,var(--green),#0a3d26);color:#fff;padding:14px 16px 12px;box-shadow:var(--shadow)}
+/* Header NON fisso: scorre via col sito (richiesta Manuel 16/12/2026).
+   Fissa resta solo la barra rapida in basso su mobile (.bottom-nav). */
+.app-header{background:linear-gradient(160deg,var(--green),#0a3d26);color:#fff;padding:14px 16px 12px;box-shadow:var(--shadow)}
 .header-top{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;max-width:980px;margin:0 auto}
 .brand{display:flex;gap:12px;align-items:center;min-width:0}
 .brand-icon{border-radius:12px;background:#fff;padding:3px}
@@ -33,7 +35,8 @@ button{font:inherit;cursor:pointer}
 .explore .chip[aria-pressed="true"],.radius-row .chip[aria-pressed="true"]{background:var(--green);color:#fff;border-color:var(--green)}
 .link-btn{border:0;background:none;color:inherit;text-decoration:underline;padding:4px 2px}
 main{max-width:980px;margin:0 auto;padding:0 0 8px}
-.map-wrap{position:relative;scroll-margin-top:235px}
+.map-wrap{position:relative;scroll-margin-top:12px}
+.list-wrap,.explore{scroll-margin-top:12px}
 #map{height:min(52vh,460px);min-height:300px;width:100%;background:#e8e4d8;z-index:1}
 .map-hint{margin:0;padding:8px 16px;color:var(--muted);font-size:.88rem}
 .pin{width:34px;height:34px;border-radius:50% 50% 50% 4px;transform:rotate(-45deg);border:2px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.35);display:flex;align-items:center;justify-content:center}
@@ -109,7 +112,7 @@ main{max-width:980px;margin:0 auto;padding:0 0 8px}
 .report-msg{margin:0;font-size:.92rem;color:var(--green-2)}
 
 .report-btn{text-decoration:none;display:inline-flex;align-items:center;background:#fff;color:var(--green-2);border:2px solid var(--green-2)}
-#segnala{scroll-margin-top:235px}
+#segnala{scroll-margin-top:16px}
 
 .report-row{margin-top:10px}.report-row .report-btn{justify-content:center}
 /* Su mobile resta la riga sotto i chilometri; il pulsante in alto a destra è solo desktop */
@@ -136,7 +139,7 @@ main{max-width:980px;margin:0 auto;padding:0 0 8px}
   .chip{transition:background .15s ease,color .15s ease}
   .chip:hover{background:rgba(255,255,255,.28)}
   .chip[aria-pressed="true"]:hover{background:#fff}
-  #segnala{scroll-margin-top:210px}
+  #segnala{scroll-margin-top:16px}
 }
 
 /* Desktop: use the screen instead of a narrow mobile column */
