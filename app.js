@@ -693,3 +693,16 @@ document.getElementById("repSend")?.addEventListener("click", () => {
   msg.textContent = "Grazie! Si apre la pagina di invio con la segnalazione già compilata: premi \"Submit new issue\" per mandarla. La verifichiamo e, se è reale, la aggiungiamo.";
   window.open(url, "_blank", "noopener");
 });
+
+// Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
+document.querySelectorAll(".bottom-nav button").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".bottom-nav button").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    const go = (sel) => document.querySelector(sel)?.scrollIntoView({ behavior: "smooth" });
+    if (btn.dataset.nav === "mappa") go(".map-wrap");
+    else if (btn.dataset.nav === "eventi") go(".list-wrap");
+    else if (btn.dataset.nav === "vicino") document.getElementById("nearBtn")?.click();
+    else if (btn.dataset.nav === "segnala") go("#segnala");
+  });
+});

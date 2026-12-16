@@ -10,7 +10,7 @@
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=8">
+<link rel="stylesheet" href="style.css?v=9">
 </head>
 <body>
 <header class="app-header">
@@ -150,7 +150,14 @@
   </div>
 </div>
 
+<nav class="bottom-nav" aria-label="Navigazione rapida">
+  <button type="button" data-nav="mappa" class="active"><span aria-hidden="true">🗺️</span>Mappa</button>
+  <button type="button" data-nav="eventi"><span aria-hidden="true">🎪</span>Eventi</button>
+  <button type="button" data-nav="vicino"><span aria-hidden="true">📍</span>Vicino a me</button>
+  <button type="button" data-nav="segnala"><span aria-hidden="true">➕</span>Segnala</button>
+</nav>
+
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=8"></script>
+<script src="app.js?v=9"></script>
 </body>
 </html>
