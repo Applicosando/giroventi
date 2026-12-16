@@ -1,7 +1,7 @@
 "use strict";
 /* Giroventi service worker: shell in cache, eventi sempre freschi se c'è rete. */
-const CACHE = "giroventi-v10";
-const SHELL = ["./", "index.html", "style.css", "app.js", "icon.svg",
+const CACHE = "giroventi-v11";
+const SHELL = ["./", "index.html", "style.css", "app.js", "icon-192.png", "icon-512.png",
                "manifest.webmanifest", "privacy.html", "cookie.html", "termini.html"];
 
 self.addEventListener("install", (ev) => {
