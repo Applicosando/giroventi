@@ -248,3 +248,24 @@ img{max-width:100%}
   .list-wrap,.explore{padding-left:0;padding-right:0}
 }
 @media(min-width:1100px){.card-hero{height:200px}}
+
+/* --- Correzione dettaglio mobile 26/12/2026 (segnalazione Manuel) ---
+   Causa: overlay e barra in basso avevano lo stesso z-index (1000) e la barra,
+   essendo dopo nel DOM, copriva il fondo della scheda (fonte irraggiungibile);
+   in più il pulsante di chiusura scorreva via col contenuto. */
+.overlay{z-index:1500}
+.sheet{overscroll-behavior:contain;-webkit-overflow-scrolling:touch;scroll-padding-bottom:24px}
+.sheet-close{position:sticky;float:right;top:0;margin:-6px -6px 0 0;z-index:5}
+.source-link{font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:820px){
+  .overlay{align-items:stretch}
+  .sheet{width:100%;max-width:none;height:100dvh;max-height:100dvh;border-radius:0;
+    padding:16px 16px calc(32px + env(safe-area-inset-bottom,0px));font-size:.98rem}
+  .sheet.small{height:auto;max-height:92dvh;margin-top:auto;border-radius:24px 24px 0 0}
+  .detail-hero{height:190px;margin:0 0 12px}
+  .sheet h2{font-size:1.35rem}
+  .gallery-photo{height:190px}
+}
+@media(min-width:821px){
+  .sheet{max-height:calc(100dvh - 48px);padding-bottom:28px}
+}

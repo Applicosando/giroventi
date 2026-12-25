@@ -530,8 +530,7 @@ function openDetail(e) {
 
   if (e.sourceUrl) {
     const p = el("p", "fact");
-    p.appendChild(document.createTextNode("Fonte: "));
-    const a = el("a", null, e.sourceName || "sito ufficiale");
+    const a = el("a", "source-link", "Clicca qui per vedere la fonte");
     a.href = e.sourceUrl; a.target = "_blank"; a.rel = "noopener";
     p.appendChild(a);
     p.appendChild(document.createTextNode(" — verifica orari e biglietti prima di partire."));
