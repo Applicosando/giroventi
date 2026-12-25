@@ -211,7 +211,9 @@ function el(tag, className, text) {
   return n;
 }
 function norm(s) {
-  return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+  // Apostrofi come separatori: "C'è Spazio" cercato per titolo esatto deve trovarsi.
+  return String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
+    .replace(/['’`]/g, " ").replace(/\s+/g, " ").trim();
 }
 function catOf(e) { return CATEGORIES[e.category] || CATEGORIES.altro; }
 function parseDate(s) {
@@ -417,6 +419,8 @@ function cardFor(e) {
     body.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
   if (typeof e._capKm === "number")
     body.appendChild(el("span", "badge", "A " + fmtKm(e._capKm) + " dal CAP"));
+  if (e.price)
+    body.appendChild(el("span", "badge price", "🎟️ " + e.price));
   if (e.parking && e.parking.length)
     body.appendChild(el("span", "badge", "🅿️ " + e.parking.length + " parcheggi consigliati"));
   card.appendChild(body);
