@@ -10,7 +10,8 @@
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
-<link rel="stylesheet" href="style.css?v=12">
+<script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<link rel="stylesheet" href="style.css?v=13">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-512.png" alt=""><p>Giroventi</p></div>
@@ -23,7 +24,10 @@
         <p class="tagline">Eventi vicino a te, in tutta la città</p>
       </div>
     </div>
-    <a href="#segnala" class="report-btn report-btn-desktop">➕ Segnala un evento mancante</a>
+    <div class="header-actions">
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura">🌙</button>
+      <a href="#segnala" class="report-btn report-btn-desktop">➕ Segnala un evento mancante</a>
+    </div>
   </div>
   <p class="meta" id="metaLine">Caricamento eventi…</p>
   <div class="search-row">
@@ -162,6 +166,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=12"></script>
+<script src="app.js?v=13"></script>
 </body>
 </html>

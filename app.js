@@ -866,3 +866,24 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     else if (btn.dataset.nav === "segnala") go("#segnala");
   });
 });
+
+/* Modalità scura: icona luna/sole, scelta ricordata sul dispositivo */
+(function () {
+  var btn = document.getElementById("themeToggle");
+  if (!btn) return;
+  function sync() {
+    var dark = document.documentElement.dataset.theme === "dark";
+    btn.textContent = dark ? "☀️" : "🌙";
+    btn.setAttribute("aria-label", dark ? "Attiva modalità chiara" : "Attiva modalità scura");
+    btn.title = dark ? "Modalità chiara" : "Modalità scura";
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? "#121212" : "#ffffff");
+  }
+  btn.addEventListener("click", function () {
+    var next = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = next;
+    try { localStorage.setItem("giroventi-theme", next); } catch (e) {}
+    sync();
+  });
+  sync();
+})();
