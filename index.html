@@ -3,16 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Giroventi — Eventi vicino a te, in tutta la città</title>
-<meta name="description" content="Giroventi: mercatini, concerti, mostre, teatro ed eventi su mappa, con ricerca per zona, città, CAP e regione, eventi vicino a te e parcheggi consigliati.">
+<title>Giroventi — Eventi vicino a te in tutta Italia: mappa, date e parcheggi</title>
+<meta name="description" content="Giroventi raccoglie eventi in tutta Italia su una mappa: mercatini, concerti, mostre e teatro con date complete, fonte ufficiale e parcheggio consigliato. Cerca per città, zona o CAP e scopri cosa fare vicino a te e nel weekend.">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://giroventi.it/">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Giroventi">
+<meta property="og:title" content="Giroventi — Eventi vicino a te in tutta Italia">
+<meta property="og:description" content="Mercatini, concerti, mostre e teatro su mappa, con date complete, fonte ufficiale e parcheggio consigliato. Cosa fare vicino a te e nel weekend.">
+<meta property="og:url" content="https://giroventi.it/">
+<meta property="og:image" content="https://giroventi.it/icon-512.png">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Giroventi — Eventi vicino a te in tutta Italia">
+<meta name="twitter:description" content="Eventi su mappa con date, fonte ufficiale e parcheggio consigliato, in tutta Italia.">
+<meta name="twitter:image" content="https://giroventi.it/icon-512.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Giroventi","url":"https://giroventi.it/","inLanguage":"it-IT","description":"Eventi in tutta Italia su mappa, con date complete, fonte ufficiale e parcheggio consigliato.","publisher":{"@id":"https://giroventi.it/#org"}},{"@type":"Organization","@id":"https://giroventi.it/#org","name":"Giroventi","url":"https://giroventi.it/","logo":"https://giroventi.it/icon-512.png","email":"info@giroventi.it"}]}</script>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=23">
+<link rel="stylesheet" href="style.css?v=24">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -85,6 +98,16 @@
 
 <footer class="app-footer">
   <p><strong>Giroventi</strong> — eventi da fonti pubbliche, con link alla fonte in ogni scheda. Date e orari possono cambiare: verifica sempre sul sito ufficiale prima di partire.</p>
+  <nav aria-label="Eventi per città">
+    <a href="/eventi/">Eventi per città</a>
+    <a href="/weekend/">Eventi del weekend</a>
+    <a href="/roma/">Eventi a Roma</a>
+    <a href="/milano/">Eventi a Milano</a>
+    <a href="/torino/">Eventi a Torino</a>
+    <a href="/bologna/">Eventi a Bologna</a>
+    <a href="/padova/">Eventi a Padova</a>
+    <a href="/lecce/">Eventi a Lecce</a>
+  </nav>
   <nav>
     <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">info@giroventi.it</a>
     <a href="privacy.html">Privacy Policy</a>
@@ -176,6 +199,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=23"></script>
+<script src="app.js?v=24"></script>
 </body>
 </html>

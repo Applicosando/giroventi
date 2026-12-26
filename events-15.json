@@ -1,1 +1,525 @@
-{"count":852,"events":[{"address":"Corso Vittorio Emanuele II 43, Vigevano","category":"teatro","city":"Vigevano","description":"Galà di danza degli allievi della Scuola di Ballo dell'Accademia Teatro alla Scala.","endDate":"2027-01-23","hours":"21:00","id":1499,"imageUrl":null,"images":[],"lat":45.31865,"lng":8.85915,"parking":[{"address":"Piazza Sant'Ambrogio, Vigevano","lat":45.31751,"lng":8.86031,"name":"Parcheggio Piazza Sant'Ambrogio","note":"Circa 160 m a piedi"},{"address":"Via Guido da Vigevano, Vigevano","lat":45.31847,"lng":8.85991,"name":"Parcheggio Via Guido da Vigevano","note":"Circa 60 m a piedi"}],"price":"A pagamento, vedi biglietteria del teatro","region":"Lombardia","scope":"vigevano","sourceName":"Comune di Vigevano - stagione Teatro Cagnoni 2026/2027","sourceUrl":"https://comune.vigevano.pv.it/wp-content/uploads/sites/182/2026/09/cartella-stampa-2026-2027-web-corretta.pdf","startDate":"2027-01-23","title":"Galà della Scuola di Ballo dell'Accademia Teatro alla Scala","venue":"Civico Teatro Cagnoni","zone":"Lomellina"},{"address":"Corso Vittorio Emanuele II 43, Vigevano","category":"teatro","city":"Vigevano","description":"Nuova produzione musicale della fiaba con Compagnia dell'ORA.","endDate":"2027-02-06","hours":"20:45","id":1500,"imageUrl":null,"images":[],"lat":45.31865,"lng":8.85915,"parking":[{"address":"Piazza Sant'Ambrogio, Vigevano","lat":45.31751,"lng":8.86031,"name":"Parcheggio Piazza Sant'Ambrogio","note":"Circa 160 m a piedi"},{"address":"Via Guido da Vigevano, Vigevano","lat":45.31847,"lng":8.85991,"name":"Parcheggio Via Guido da Vigevano","note":"Circa 60 m a piedi"}],"price":"A pagamento, vedi biglietteria del teatro","region":"Lombardia","scope":"vigevano","sourceName":"Comune di Vigevano - stagione Teatro Cagnoni 2026/2027","sourceUrl":"https://comune.vigevano.pv.it/wp-content/uploads/sites/182/2026/09/cartella-stampa-2026-2027-web-corretta.pdf","startDate":"2027-02-06","title":"Belle e la Bestia - Il musical","venue":"Civico Teatro Cagnoni","zone":"Lomellina"},{"address":"Corso Vittorio Emanuele II 43, Vigevano","category":"teatro","city":"Vigevano","description":"Umberto Orsini protagonista, da un'idea sua e di Massimo Popolizio che firma la regia.","endDate":"2027-02-13","hours":"20:45","id":1501,"imageUrl":null,"images":[],"lat":45.31865,"lng":8.85915,"parking":[{"address":"Piazza Sant'Ambrogio, Vigevano","lat":45.31751,"lng":8.86031,"name":"Parcheggio Piazza Sant'Ambrogio","note":"Circa 160 m a piedi"},{"address":"Via Guido da Vigevano, Vigevano","lat":45.31847,"lng":8.85991,"name":"Parcheggio Via Guido da Vigevano","note":"Circa 60 m a piedi"}],"price":"Intero prosa €35, riduzioni over 65 e under 25","region":"Lombardia","scope":"vigevano","sourceName":"Comune di Vigevano - stagione Teatro Cagnoni 2026/2027","sourceUrl":"https://comune.vigevano.pv.it/wp-content/uploads/sites/182/2026/09/cartella-stampa-2026-2027-web-corretta.pdf","startDate":"2027-02-13","title":"Prima del temporale con Umberto Orsini","venue":"Civico Teatro Cagnoni","zone":"Lomellina"},{"address":"Piazza Giuseppe Dessì, 09039 Villacidro SU","category":"musica","city":"Villacidro","description":"Serata musicale CulturArte per il Natale a Villacidro 2026: live di Sgribaz e Street Smart e dj set di Lucente, Stiff ed Enoomoney in Piazza Giuseppe Dessì.","endDate":"2026-12-26","hours":"Ore 20:30","id":1344,"imageUrl":null,"images":[],"lat":39.45717,"lng":8.73421,"parking":[{"address":"Via San Gavino Monreale 9, 09039 Villacidro SU","lat":39.462898,"lng":8.741556,"name":"Parcheggio Via San Gavino Monreale","note":"Circa 900 m a piedi"}],"price":"Ingresso libero","region":"Sardegna","scope":"villacidro","sourceName":"Informagiovani Villacidro","sourceUrl":"https://www.instagram.com/p/DhPoMExNY4M/","startDate":"2026-12-26","title":"Hype on the Island","venue":"Piazza Giuseppe Dessì","zone":"Centro storico"},{"address":"Piazza Giuseppe Dessì, 09039 Villacidro SU","category":"musica","city":"Villacidro","description":"Musica live con Fantasias de Ballos in Piazza Giuseppe Dessì, appuntamento conclusivo del programma ufficiale Natale a Villacidro 2026 del Comune.","endDate":"2026-12-27","hours":"Ore 20:00","id":1345,"imageUrl":null,"images":[],"lat":39.45717,"lng":8.73421,"parking":[{"address":"Via San Gavino Monreale 9, 09039 Villacidro SU","lat":39.462898,"lng":8.741556,"name":"Parcheggio Via San Gavino Monreale","note":"Circa 900 m a piedi"}],"price":"Ingresso libero","region":"Sardegna","scope":"villacidro","sourceName":"Comune di Villacidro","sourceUrl":"https://www.comune.villacidro.su.it/index.php/tzente/articoli/1814","startDate":"2026-12-27","title":"Fantasias de Ballos - musica live","venue":"Piazza Giuseppe Dessì","zone":"Centro storico"},{"address":null,"category":"bambini","city":"Viterbo","description":"Villaggio natalizio tra fate, elfi e renne nel quartiere medievale; biglietteria e programma sul sito dell'organizzatore.","endDate":"2027-01-06","hours":"giorni/orari su viterbochristmas.it","id":361,"imageUrl":"https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg","images":["https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"],"lat":42.368405,"lng":12.080699,"parking":[{"address":"Via Nino Bixio, Viterbo","lat":42.41331,"lng":12.117219,"name":"Parcheggio pubblico","note":"Circa 7,6 km a piedi"},{"address":"Piazza Martiri d'Ungheria, Viterbo","lat":42.418225,"lng":12.103242,"name":"Parcheggio Piazza Martiri d'Ungheria","note":"Circa 7,6 km a piedi"},{"address":"Piazza dei Caduti, Viterbo","lat":42.418814,"lng":12.104474,"name":"Parcheggio Piazza dei Caduti","note":"Circa 7,7 km a piedi"}],"price":null,"region":"Lazio","scope":"viterbo","sourceName":"Comune di Viterbo","sourceUrl":"https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/","startDate":"2026-11-21","title":"Viterbo Christmas Village","venue":"Quartiere medievale San Pellegrino","zone":"San Pellegrino"},{"address":"Via Saffi","category":"mostra","city":"Viterbo","description":"Percorso espositivo continuo dedicato all'arte della Natività lungo una storica via del centro.","endDate":"2027-01-10","hours":null,"id":363,"imageUrl":"https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg","images":["https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"],"lat":42.41658,"lng":12.106296,"parking":[{"address":"Piazza dei Caduti, Viterbo","lat":42.418814,"lng":12.104474,"name":"Parcheggio Piazza dei Caduti","note":"Circa 400 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"},{"address":"Piazza Martiri d'Ungheria, Viterbo","lat":42.418225,"lng":12.103242,"name":"Parcheggio Piazza Martiri d'Ungheria","note":"Circa 400 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"},{"address":"Piazza Sallupara, 10, Viterbo","lat":42.421014,"lng":12.103358,"name":"Parcheggio Piazza Sallupara","note":"Circa 700 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"}],"price":null,"region":"Lazio","scope":"viterbo","sourceName":"Comune di Viterbo","sourceUrl":"https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/","startDate":"2026-12-04","title":"Via Saffi, la via dei presepi","venue":"Via Saffi","zone":"centro storico"},{"address":"Via Marconi","category":"mercatino","city":"Viterbo","description":"Casette in legno con prodotti tipici e idee regalo, con animazioni in date prestabilite (zampognari 19/12, gospel 20/12, Befana 06/01).","endDate":"2027-01-06","hours":null,"id":362,"imageUrl":"https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg","images":["https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"],"lat":42.368405,"lng":12.080699,"parking":[{"address":"Via Nino Bixio, Viterbo","lat":42.41331,"lng":12.117219,"name":"Parcheggio pubblico","note":"Circa 7,6 km a piedi"},{"address":"Piazza Martiri d'Ungheria, Viterbo","lat":42.418225,"lng":12.103242,"name":"Parcheggio Piazza Martiri d'Ungheria","note":"Circa 7,6 km a piedi"},{"address":"Piazza dei Caduti, Viterbo","lat":42.418814,"lng":12.104474,"name":"Parcheggio Piazza dei Caduti","note":"Circa 7,7 km a piedi"}],"price":null,"region":"Lazio","scope":"viterbo","sourceName":"Comune di Viterbo","sourceUrl":"https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/","startDate":"2026-12-05","title":"Mercatini natalizi in via Marconi","venue":"Via Marconi (tra Largo Marconi e Piazza dei Caduti)","zone":"centro"},{"address":null,"category":"festa","city":"Viterbo","description":"Musica e animazione Radio 105 con Thomas Neville e Fabio Rovazzi guest star.","endDate":"2026-12-31","hours":"countdown e festa fino alle 3 circa","id":364,"imageUrl":"https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg","images":["https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"],"lat":42.32023,"lng":12.055102,"parking":[{"address":"Via Nino Bixio, Viterbo","lat":42.41331,"lng":12.117219,"name":"Parcheggio pubblico","note":"Circa 15,0 km a piedi"},{"address":"Piazza Martiri d'Ungheria, Viterbo","lat":42.418225,"lng":12.103242,"name":"Parcheggio Piazza Martiri d'Ungheria","note":"Circa 15,1 km a piedi"},{"address":"Piazza dei Caduti, Viterbo","lat":42.418814,"lng":12.104474,"name":"Parcheggio Piazza dei Caduti","note":"Circa 15,2 km a piedi"}],"price":null,"region":"Lazio","scope":"viterbo","sourceName":"Comune di Viterbo","sourceUrl":"https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/","startDate":"2026-12-31","title":"Capodanno 2027 con Radio 105","venue":"Piazza della Rocca","zone":"centro"},{"address":"Piazza del Popolo 13, Vittoria","category":"musica","city":"Vittoria","description":"Recital di Santo Stefano del Gala Music Festival, da Bach e Bellini-Liszt a Cajkovskij, in Natale in Festa e in Arte.","endDate":"2026-12-26","hours":"21:00","id":1526,"imageUrl":null,"images":[],"lat":36.95013,"lng":14.53705,"parking":[{"address":"Piazza del Popolo, 97019 Vittoria RG","lat":36.95133,"lng":14.53825,"name":"Sosta pubblica in centro – Piazza del Popolo","note":"Circa 170 m a piedi"}],"price":"€10-€25 a seconda dell'ordine","region":"Sicilia","scope":"vittoria","sourceName":"Gala Music Festival","sourceUrl":"https://www.glartent.com/IT/Ragusa/119513631251066/Gala-Music-Festival","startDate":"2026-12-26","title":"Recital pianistico di Ekaterina Chebotareva","venue":"Teatro Comunale Vittoria Colonna","zone":"Centro"},{"address":"Piazza del Popolo 13, Vittoria","category":"teatro","city":"Vittoria","description":"Spettacolo teatrale per famiglie nel programma Natale in Festa e in Arte 2026/2027.","endDate":"2026-12-28","hours":"Orario da confermare","id":1527,"imageUrl":null,"images":[],"lat":36.95013,"lng":14.53705,"parking":[{"address":"Piazza del Popolo, 97019 Vittoria RG","lat":36.95133,"lng":14.53825,"name":"Sosta pubblica in centro – Piazza del Popolo","note":"Circa 170 m a piedi"}],"price":null,"region":"Sicilia","scope":"vittoria","sourceName":"Buzz Event Map","sourceUrl":"https://buzzeventmap.com/event/7578470a-76fe-4cd9-808b-d8fad072bac2","startDate":"2026-12-28","title":"Pinocchio – Compagnia G.o.D.ot","venue":"Teatro Vittoria Colonna","zone":"Centro"},{"address":"Piazza del Popolo 13, Vittoria","category":"musica","city":"Vittoria","description":"Concerto di Capodanno del cartellone comunale Natale in Festa e in Arte (9 dicembre-12 gennaio).","endDate":"2027-01-01","hours":"Orario da confermare","id":1528,"imageUrl":null,"images":[],"lat":36.95013,"lng":14.53705,"parking":[{"address":"Piazza del Popolo, 97019 Vittoria RG","lat":36.95133,"lng":14.53825,"name":"Sosta pubblica in centro – Piazza del Popolo","note":"Circa 170 m a piedi"}],"price":null,"region":"Sicilia","scope":"vittoria","sourceName":"Buzz Event Map","sourceUrl":"https://buzzeventmap.com/eventi/ragusa/vittoria/gennaio","startDate":"2027-01-01","title":"Concerto di Capodanno al Teatro Vittoria Colonna","venue":"Teatro Vittoria Colonna","zone":"Centro"},{"address":"Piazza dei Priori, Volterra","category":"mostra","city":"Volterra","description":"Appuntamento dedicato all'alabastro volterrano in Piazza dei Priori, nel periodo natalizio.","endDate":"2027-01-15","hours":"vedi programma","id":1460,"imageUrl":null,"images":[],"lat":43.40204,"lng":10.85944,"parking":[{"address":"Viale Francesco Ferrucci, Volterra","lat":43.40521,"lng":10.85601,"name":"Parcheggio Viale Francesco Ferrucci","note":"Circa 450 m a piedi"}],"price":"vedi programma","region":"Toscana","scope":"volterra","sourceName":"Buzz Event Map","sourceUrl":"http://buzzeventmap.com/eventi/pisa/volterra/gennaio","startDate":"2026-11-30","title":"Infinito Alabastro a Volterra","venue":"Piazza dei Priori","zone":"Val di Cecina"},{"address":"Piazza dei Priori, Volterra","category":"musica","city":"Volterra","description":"Capodanno in Piazza dei Priori e Concerto di Capodanno il 1° gennaio al Teatro Persio Flacco.","endDate":"2027-01-01","hours":"31 dicembre sera; 1 gennaio concerto","id":1461,"imageUrl":null,"images":[],"lat":43.40204,"lng":10.85944,"parking":[{"address":"Viale Francesco Ferrucci, Volterra","lat":43.40521,"lng":10.85601,"name":"Parcheggio Viale Francesco Ferrucci","note":"Circa 450 m a piedi"}],"price":"vedi programma","region":"Toscana","scope":"volterra","sourceName":"Buzz Event Map","sourceUrl":"https://buzzeventmap.com/eventi/siena/san-gimignano/gennaio","startDate":"2026-12-31","title":"Capodanno e Concerto di Capodanno a Volterra","venue":"Piazza dei Priori / Teatro Persio Flacco","zone":"Val di Cecina"}],"updatedAt":"2026-12-26"}
+{
+ "count": 854,
+ "events": [
+  {
+   "address": "Corso Vittorio Emanuele II 43, Vigevano",
+   "category": "teatro",
+   "city": "Vigevano",
+   "description": "Galà di danza degli allievi della Scuola di Ballo dell'Accademia Teatro alla Scala.",
+   "endDate": "2027-01-23",
+   "hours": "21:00",
+   "id": 1499,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.31865,
+   "lng": 8.85915,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Sant'Ambrogio",
+     "address": "Piazza Sant'Ambrogio, Vigevano",
+     "lat": 45.31751,
+     "lng": 8.86031,
+     "note": "Circa 160 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Guido da Vigevano",
+     "address": "Via Guido da Vigevano, Vigevano",
+     "lat": 45.31847,
+     "lng": 8.85991,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": "A pagamento, vedi biglietteria del teatro",
+   "region": "Lombardia",
+   "scope": "vigevano",
+   "sourceName": "Comune di Vigevano - stagione Teatro Cagnoni 2026/2027",
+   "sourceUrl": "https://comune.vigevano.pv.it/wp-content/uploads/sites/182/2026/09/cartella-stampa-2026-2027-web-corretta.pdf",
+   "startDate": "2027-01-23",
+   "title": "Galà della Scuola di Ballo dell'Accademia Teatro alla Scala",
+   "venue": "Civico Teatro Cagnoni",
+   "zone": "Lomellina"
+  },
+  {
+   "address": "Corso Vittorio Emanuele II 43, Vigevano",
+   "category": "teatro",
+   "city": "Vigevano",
+   "description": "Nuova produzione musicale della fiaba con Compagnia dell'ORA.",
+   "endDate": "2027-02-06",
+   "hours": "20:45",
+   "id": 1500,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.31865,
+   "lng": 8.85915,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Sant'Ambrogio",
+     "address": "Piazza Sant'Ambrogio, Vigevano",
+     "lat": 45.31751,
+     "lng": 8.86031,
+     "note": "Circa 160 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Guido da Vigevano",
+     "address": "Via Guido da Vigevano, Vigevano",
+     "lat": 45.31847,
+     "lng": 8.85991,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": "A pagamento, vedi biglietteria del teatro",
+   "region": "Lombardia",
+   "scope": "vigevano",
+   "sourceName": "Comune di Vigevano - stagione Teatro Cagnoni 2026/2027",
+   "sourceUrl": "https://comune.vigevano.pv.it/wp-content/uploads/sites/182/2026/09/cartella-stampa-2026-2027-web-corretta.pdf",
+   "startDate": "2027-02-06",
+   "title": "Belle e la Bestia - Il musical",
+   "venue": "Civico Teatro Cagnoni",
+   "zone": "Lomellina"
+  },
+  {
+   "address": "Corso Vittorio Emanuele II 43, Vigevano",
+   "category": "teatro",
+   "city": "Vigevano",
+   "description": "Umberto Orsini protagonista, da un'idea sua e di Massimo Popolizio che firma la regia.",
+   "endDate": "2027-02-13",
+   "hours": "20:45",
+   "id": 1501,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.31865,
+   "lng": 8.85915,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Sant'Ambrogio",
+     "address": "Piazza Sant'Ambrogio, Vigevano",
+     "lat": 45.31751,
+     "lng": 8.86031,
+     "note": "Circa 160 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Guido da Vigevano",
+     "address": "Via Guido da Vigevano, Vigevano",
+     "lat": 45.31847,
+     "lng": 8.85991,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": "Intero prosa €35, riduzioni over 65 e under 25",
+   "region": "Lombardia",
+   "scope": "vigevano",
+   "sourceName": "Comune di Vigevano - stagione Teatro Cagnoni 2026/2027",
+   "sourceUrl": "https://comune.vigevano.pv.it/wp-content/uploads/sites/182/2026/09/cartella-stampa-2026-2027-web-corretta.pdf",
+   "startDate": "2027-02-13",
+   "title": "Prima del temporale con Umberto Orsini",
+   "venue": "Civico Teatro Cagnoni",
+   "zone": "Lomellina"
+  },
+  {
+   "address": "Piazza Giuseppe Dessì, 09039 Villacidro SU",
+   "category": "musica",
+   "city": "Villacidro",
+   "description": "Serata musicale CulturArte per il Natale a Villacidro 2026: live di Sgribaz e Street Smart e dj set di Lucente, Stiff ed Enoomoney in Piazza Giuseppe Dessì.",
+   "endDate": "2026-12-26",
+   "hours": "Ore 20:30",
+   "id": 1344,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.45717,
+   "lng": 8.73421,
+   "parking": [
+    {
+     "name": "Parcheggio Via San Gavino Monreale",
+     "address": "Via San Gavino Monreale 9, 09039 Villacidro SU",
+     "lat": 39.462898,
+     "lng": 8.741556,
+     "note": "Circa 900 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Sardegna",
+   "scope": "villacidro",
+   "sourceName": "Informagiovani Villacidro",
+   "sourceUrl": "https://www.instagram.com/p/DhPoMExNY4M/",
+   "startDate": "2026-12-26",
+   "title": "Hype on the Island",
+   "venue": "Piazza Giuseppe Dessì",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza Giuseppe Dessì, 09039 Villacidro SU",
+   "category": "musica",
+   "city": "Villacidro",
+   "description": "Musica live con Fantasias de Ballos in Piazza Giuseppe Dessì, appuntamento conclusivo del programma ufficiale Natale a Villacidro 2026 del Comune.",
+   "endDate": "2026-12-27",
+   "hours": "Ore 20:00",
+   "id": 1345,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.45717,
+   "lng": 8.73421,
+   "parking": [
+    {
+     "name": "Parcheggio Via San Gavino Monreale",
+     "address": "Via San Gavino Monreale 9, 09039 Villacidro SU",
+     "lat": 39.462898,
+     "lng": 8.741556,
+     "note": "Circa 900 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Sardegna",
+   "scope": "villacidro",
+   "sourceName": "Comune di Villacidro",
+   "sourceUrl": "https://www.comune.villacidro.su.it/index.php/tzente/articoli/1814",
+   "startDate": "2026-12-27",
+   "title": "Fantasias de Ballos - musica live",
+   "venue": "Piazza Giuseppe Dessì",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Viterbo",
+   "description": "Villaggio natalizio tra fate, elfi e renne nel quartiere medievale; biglietteria e programma sul sito dell'organizzatore.",
+   "endDate": "2027-01-06",
+   "hours": "giorni/orari su viterbochristmas.it",
+   "id": 361,
+   "imageUrl": "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg",
+   "images": [
+    "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"
+   ],
+   "lat": 42.368405,
+   "lng": 12.080699,
+   "parking": [
+    {
+     "address": "Via Nino Bixio, Viterbo",
+     "lat": 42.41331,
+     "lng": 12.117219,
+     "name": "Parcheggio pubblico",
+     "note": "Circa 7,6 km a piedi"
+    },
+    {
+     "address": "Piazza Martiri d'Ungheria, Viterbo",
+     "lat": 42.418225,
+     "lng": 12.103242,
+     "name": "Parcheggio Piazza Martiri d'Ungheria",
+     "note": "Circa 7,6 km a piedi"
+    },
+    {
+     "address": "Piazza dei Caduti, Viterbo",
+     "lat": 42.418814,
+     "lng": 12.104474,
+     "name": "Parcheggio Piazza dei Caduti",
+     "note": "Circa 7,7 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "viterbo",
+   "sourceName": "Comune di Viterbo",
+   "sourceUrl": "https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/",
+   "startDate": "2026-11-21",
+   "title": "Viterbo Christmas Village",
+   "venue": "Quartiere medievale San Pellegrino",
+   "zone": "San Pellegrino"
+  },
+  {
+   "address": "Via Saffi",
+   "category": "mostra",
+   "city": "Viterbo",
+   "description": "Percorso espositivo continuo dedicato all'arte della Natività lungo una storica via del centro.",
+   "endDate": "2027-01-10",
+   "hours": null,
+   "id": 363,
+   "imageUrl": "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg",
+   "images": [
+    "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"
+   ],
+   "lat": 42.41658,
+   "lng": 12.106296,
+   "parking": [
+    {
+     "address": "Piazza dei Caduti, Viterbo",
+     "lat": 42.418814,
+     "lng": 12.104474,
+     "name": "Parcheggio Piazza dei Caduti",
+     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Piazza Martiri d'Ungheria, Viterbo",
+     "lat": 42.418225,
+     "lng": 12.103242,
+     "name": "Parcheggio Piazza Martiri d'Ungheria",
+     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Piazza Sallupara, 10, Viterbo",
+     "lat": 42.421014,
+     "lng": 12.103358,
+     "name": "Parcheggio Piazza Sallupara",
+     "note": "Circa 700 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "viterbo",
+   "sourceName": "Comune di Viterbo",
+   "sourceUrl": "https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/",
+   "startDate": "2026-12-04",
+   "title": "Via Saffi, la via dei presepi",
+   "venue": "Via Saffi",
+   "zone": "centro storico"
+  },
+  {
+   "address": "Via Marconi",
+   "category": "mercatino",
+   "city": "Viterbo",
+   "description": "Casette in legno con prodotti tipici e idee regalo, con animazioni in date prestabilite (zampognari 19/12, gospel 20/12, Befana 06/01).",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 362,
+   "imageUrl": "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg",
+   "images": [
+    "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"
+   ],
+   "lat": 42.368405,
+   "lng": 12.080699,
+   "parking": [
+    {
+     "address": "Via Nino Bixio, Viterbo",
+     "lat": 42.41331,
+     "lng": 12.117219,
+     "name": "Parcheggio pubblico",
+     "note": "Circa 7,6 km a piedi"
+    },
+    {
+     "address": "Piazza Martiri d'Ungheria, Viterbo",
+     "lat": 42.418225,
+     "lng": 12.103242,
+     "name": "Parcheggio Piazza Martiri d'Ungheria",
+     "note": "Circa 7,6 km a piedi"
+    },
+    {
+     "address": "Piazza dei Caduti, Viterbo",
+     "lat": 42.418814,
+     "lng": 12.104474,
+     "name": "Parcheggio Piazza dei Caduti",
+     "note": "Circa 7,7 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "viterbo",
+   "sourceName": "Comune di Viterbo",
+   "sourceUrl": "https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/",
+   "startDate": "2026-12-05",
+   "title": "Mercatini natalizi in via Marconi",
+   "venue": "Via Marconi (tra Largo Marconi e Piazza dei Caduti)",
+   "zone": "centro"
+  },
+  {
+   "address": null,
+   "category": "festa",
+   "city": "Viterbo",
+   "description": "Musica e animazione Radio 105 con Thomas Neville e Fabio Rovazzi guest star.",
+   "endDate": "2026-12-31",
+   "hours": "countdown e festa fino alle 3 circa",
+   "id": 364,
+   "imageUrl": "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg",
+   "images": [
+    "https://comune.viterbo.it/wp-content/uploads/2026/11/PHOTO-2026-11-10-10-31-34.jpg"
+   ],
+   "lat": 42.32023,
+   "lng": 12.055102,
+   "parking": [
+    {
+     "address": "Via Nino Bixio, Viterbo",
+     "lat": 42.41331,
+     "lng": 12.117219,
+     "name": "Parcheggio pubblico",
+     "note": "Circa 15,0 km a piedi"
+    },
+    {
+     "address": "Piazza Martiri d'Ungheria, Viterbo",
+     "lat": 42.418225,
+     "lng": 12.103242,
+     "name": "Parcheggio Piazza Martiri d'Ungheria",
+     "note": "Circa 15,1 km a piedi"
+    },
+    {
+     "address": "Piazza dei Caduti, Viterbo",
+     "lat": 42.418814,
+     "lng": 12.104474,
+     "name": "Parcheggio Piazza dei Caduti",
+     "note": "Circa 15,2 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "viterbo",
+   "sourceName": "Comune di Viterbo",
+   "sourceUrl": "https://comune.viterbo.it/il-natale-a-viterbo-2026-2027/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno 2027 con Radio 105",
+   "venue": "Piazza della Rocca",
+   "zone": "centro"
+  },
+  {
+   "address": "Piazza del Popolo 13, Vittoria",
+   "category": "musica",
+   "city": "Vittoria",
+   "description": "Recital di Santo Stefano del Gala Music Festival, da Bach e Bellini-Liszt a Cajkovskij, in Natale in Festa e in Arte.",
+   "endDate": "2026-12-26",
+   "hours": "21:00",
+   "id": 1526,
+   "imageUrl": null,
+   "images": [],
+   "lat": 36.95013,
+   "lng": 14.53705,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza del Popolo",
+     "address": "Piazza del Popolo, 97019 Vittoria RG",
+     "lat": 36.95133,
+     "lng": 14.53825,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": "€10-€25 a seconda dell'ordine",
+   "region": "Sicilia",
+   "scope": "vittoria",
+   "sourceName": "Gala Music Festival",
+   "sourceUrl": "https://www.glartent.com/IT/Ragusa/119513631251066/Gala-Music-Festival",
+   "startDate": "2026-12-26",
+   "title": "Recital pianistico di Ekaterina Chebotareva",
+   "venue": "Teatro Comunale Vittoria Colonna",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza del Popolo 13, Vittoria",
+   "category": "teatro",
+   "city": "Vittoria",
+   "description": "Spettacolo teatrale per famiglie nel programma Natale in Festa e in Arte 2026/2027.",
+   "endDate": "2026-12-28",
+   "hours": "Orario da confermare",
+   "id": 1527,
+   "imageUrl": null,
+   "images": [],
+   "lat": 36.95013,
+   "lng": 14.53705,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza del Popolo",
+     "address": "Piazza del Popolo, 97019 Vittoria RG",
+     "lat": 36.95133,
+     "lng": 14.53825,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "vittoria",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "https://buzzeventmap.com/event/7578470a-76fe-4cd9-808b-d8fad072bac2",
+   "startDate": "2026-12-28",
+   "title": "Pinocchio – Compagnia G.o.D.ot",
+   "venue": "Teatro Vittoria Colonna",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza del Popolo 13, Vittoria",
+   "category": "musica",
+   "city": "Vittoria",
+   "description": "Concerto di Capodanno del cartellone comunale Natale in Festa e in Arte (9 dicembre-12 gennaio).",
+   "endDate": "2027-01-01",
+   "hours": "Orario da confermare",
+   "id": 1528,
+   "imageUrl": null,
+   "images": [],
+   "lat": 36.95013,
+   "lng": 14.53705,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza del Popolo",
+     "address": "Piazza del Popolo, 97019 Vittoria RG",
+     "lat": 36.95133,
+     "lng": 14.53825,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "vittoria",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "https://buzzeventmap.com/eventi/ragusa/vittoria/gennaio",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno al Teatro Vittoria Colonna",
+   "venue": "Teatro Vittoria Colonna",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza dei Priori, Volterra",
+   "category": "mostra",
+   "city": "Volterra",
+   "description": "Appuntamento dedicato all'alabastro volterrano in Piazza dei Priori, nel periodo natalizio.",
+   "endDate": "2027-01-15",
+   "hours": "vedi programma",
+   "id": 1460,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.40204,
+   "lng": 10.85944,
+   "parking": [
+    {
+     "name": "Parcheggio Viale Francesco Ferrucci",
+     "address": "Viale Francesco Ferrucci, Volterra",
+     "lat": 43.40521,
+     "lng": 10.85601,
+     "note": "Circa 450 m a piedi"
+    }
+   ],
+   "price": "vedi programma",
+   "region": "Toscana",
+   "scope": "volterra",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "http://buzzeventmap.com/eventi/pisa/volterra/gennaio",
+   "startDate": "2026-11-30",
+   "title": "Infinito Alabastro a Volterra",
+   "venue": "Piazza dei Priori",
+   "zone": "Val di Cecina"
+  },
+  {
+   "address": "Piazza dei Priori, Volterra",
+   "category": "musica",
+   "city": "Volterra",
+   "description": "Capodanno in Piazza dei Priori e Concerto di Capodanno il 1° gennaio al Teatro Persio Flacco.",
+   "endDate": "2027-01-01",
+   "hours": "31 dicembre sera; 1 gennaio concerto",
+   "id": 1461,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.40204,
+   "lng": 10.85944,
+   "parking": [
+    {
+     "name": "Parcheggio Viale Francesco Ferrucci",
+     "address": "Viale Francesco Ferrucci, Volterra",
+     "lat": 43.40521,
+     "lng": 10.85601,
+     "note": "Circa 450 m a piedi"
+    }
+   ],
+   "price": "vedi programma",
+   "region": "Toscana",
+   "scope": "volterra",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "https://buzzeventmap.com/eventi/siena/san-gimignano/gennaio",
+   "startDate": "2026-12-31",
+   "title": "Capodanno e Concerto di Capodanno a Volterra",
+   "venue": "Piazza dei Priori / Teatro Persio Flacco",
+   "zone": "Val di Cecina"
+  }
+ ],
+ "updatedAt": "2026-12-26"
+}

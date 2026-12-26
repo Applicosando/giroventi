@@ -841,6 +841,12 @@ function bindEvents() {
     render();
     if (map && found) map.setView([found.lat, found.lng], 12);
   };
+  const cittaParam = new URLSearchParams(location.search).get("citta");
+  if (cittaParam) {
+    els.searchInput.value = cittaParam;
+    els.clearSearch.hidden = false;
+    state.query = cittaParam;
+  }
   els.searchInput.addEventListener("input", () => {
     els.clearSearch.hidden = !els.searchInput.value;
     const cap = parseCap(els.searchInput.value);

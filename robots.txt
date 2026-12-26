@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /prepared/
+
+Sitemap: https://giroventi.it/sitemap.xml
