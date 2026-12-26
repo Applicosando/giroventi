@@ -577,3 +577,11 @@ html[data-theme="dark"] .badge.parking-badge{background:#123524;color:#86efac}
   .bottom-nav .nav-icon svg{width:22px;height:22px}
   .bottom-nav .nav-badge{position:absolute;top:5px;right:calc(50% - 22px);min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:#e63946;color:#fff;font-size:.68rem;font-weight:800;line-height:18px;text-align:center}
 }
+
+/* Preferiti: scheda dedicata tutto schermo mobile, centrata desktop */
+.fav-overlay{z-index:1400}
+.fav-sheet{max-width:900px}
+.fav-sub{color:var(--muted);margin:0 0 14px}
+.fav-list{grid-template-columns:1fr}
+@media(min-width:720px){.fav-list{grid-template-columns:1fr 1fr}}
+@media(max-width:719px){.fav-overlay{align-items:stretch}.fav-sheet{width:100%;max-width:none;height:100dvh;max-height:100dvh;border-radius:0}}

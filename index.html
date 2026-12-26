@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=42">
+<link rel="stylesheet" href="style.css?v=43">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -137,6 +137,16 @@
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
     <button id="detailClose" class="sheet-close" type="button" aria-label="Chiudi scheda">×</button>
     <div id="detailContent"></div>
+  </div>
+</div>
+
+<!-- Preferiti: scheda dedicata -->
+<div id="favOverlay" class="overlay fav-overlay" hidden>
+  <div class="sheet fav-sheet" role="dialog" aria-modal="true" aria-labelledby="favTitle">
+    <button id="favClose" class="sheet-close" type="button" aria-label="Chiudi preferiti">×</button>
+    <h2 id="favTitle">❤️ I tuoi preferiti</h2>
+    <p class="fav-sub" id="favSub"></p>
+    <div id="favList" class="event-list fav-list"></div>
   </div>
 </div>
 
@@ -318,6 +328,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=46"></script>
+<script src="app.js?v=47"></script>
 </body>
 </html>

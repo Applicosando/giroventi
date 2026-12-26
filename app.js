@@ -276,8 +276,8 @@ function toggleFav(e) {
   if (favorites.has(id)) favorites.delete(id); else favorites.add(id);
   try { localStorage.setItem(FAV_KEY, JSON.stringify([...favorites])); } catch (_) {}
   syncNativeFavorites();
-  try { if (new URLSearchParams(location.search).has("preferiti")) state.view = "preferiti"; } catch (_) {}
   render();
+  if (!document.getElementById("favOverlay")?.hidden) renderFavorites();
   if (!els.detailOverlay.hidden) openDetail(e);
 }
 function closingDays(e) {
@@ -302,6 +302,45 @@ function favButton(e, big) {
   b.title = isFav(e) ? "Rimuovi dai preferiti" : "Salva nei preferiti";
   b.addEventListener("click", (ev) => { ev.stopPropagation(); toggleFav(e); });
   return b;
+}
+
+let favPushed = false;
+function renderFavorites() {
+  const overlay = document.getElementById("favOverlay");
+  const listEl = document.getElementById("favList");
+  const sub = document.getElementById("favSub");
+  if (!overlay || !listEl) return;
+  const favs = state.events.filter(isFav)
+    .sort((a, b) => (closingDays(a) ?? 9999) - (closingDays(b) ?? 9999));
+  if (sub) sub.textContent = favs.length
+    ? favs.length + (favs.length === 1 ? " evento salvato" : " eventi salvati") + " su questo dispositivo"
+    : "Nessun preferito salvato";
+  listEl.replaceChildren();
+  if (!favs.length) {
+    const empty = el("div", "empty");
+    empty.appendChild(el("strong", null, "Nessun preferito salvato"));
+    empty.appendChild(el("p", null, "Tocca il cuore 🤍 su una scheda o nella pagina dell'evento per salvarlo qui."));
+    listEl.appendChild(empty);
+    return;
+  }
+  favs.forEach((e) => listEl.appendChild(cardFor(e)));
+}
+function openFavorites() {
+  const overlay = document.getElementById("favOverlay");
+  if (!overlay) return;
+  renderFavorites();
+  overlay.hidden = false;
+  document.querySelector('[data-nav="preferiti"]')?.classList.add("active");
+  try { history.pushState({ giroventiFav: true }, "", "#preferiti"); favPushed = true; } catch (_) {}
+  overlay.querySelector(".fav-sheet")?.scrollTo(0, 0);
+}
+function closeFavorites(fromPop) {
+  const overlay = document.getElementById("favOverlay");
+  if (!overlay || overlay.hidden) return;
+  overlay.hidden = true;
+  document.querySelector('[data-nav="preferiti"]')?.classList.remove("active");
+  if (favPushed && !fromPop) { favPushed = false; history.back(); }
+  else favPushed = false;
 }
 
 /* ---------- parcheggi: prezzo solo se verificabile ---------- */
@@ -663,8 +702,7 @@ function render() {
           ? " preferito in chiusura: " + closingFavs[0].title
           : " preferiti in chiusura") + " — vedi");
       b.type = "button";
-      b.addEventListener("click", () => { state.view = "preferiti"; render();
-        document.querySelector(".list-wrap").scrollIntoView({ behavior: "smooth" }); });
+      b.addEventListener("click", openFavorites);
       els.favAlert.appendChild(b);
     }
   }
@@ -1054,12 +1092,17 @@ function bindEvents() {
   els.citySelect.addEventListener("change", () => setArea(els.citySelect.value || null));
   els.resetArea.addEventListener("click", () => setArea(null));
   els.detailClose.addEventListener("click", closeDetail);
+  document.getElementById("favClose")?.addEventListener("click", () => closeFavorites(false));
+  document.getElementById("favOverlay")?.addEventListener("click", (ev) => {
+    if (ev.target.id === "favOverlay") closeFavorites(false);
+  });
+  window.addEventListener("popstate", () => closeFavorites(true));
   els.detailOverlay.addEventListener("click", (ev) => {
     if (ev.target === els.detailOverlay) closeDetail();
   });
   document.addEventListener("keydown", (ev) => {
     if (ev.key === "Escape") {
-      closeDetail();
+      if (!els.detailOverlay.hidden) closeDetail(); else closeFavorites(false);
       els.geoOverlay.hidden = true;
       els.cookieOverlay.hidden = true;
     }
@@ -1093,10 +1136,10 @@ async function load() {
     (when ? " · aggiornato il " + when : "") +
     " · in tutta Italia";
   syncNativeFavorites();
-  try { if (new URLSearchParams(location.search).has("preferiti")) state.view = "preferiti"; } catch (_) {}
   render();
+  try { if (new URLSearchParams(location.search).has("preferiti")) openFavorites(); } catch (_) {}
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=53",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=55",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
@@ -1229,10 +1272,7 @@ document.getElementById("repEmail")?.addEventListener("click", () => {
   location.href="mailto:info@giroventi.it?subject="+encodeURIComponent("Segnalazione evento Giroventi")+"&body="+encodeURIComponent(body);
 });
 
-document.querySelector("[data-fav-open]")?.addEventListener("click", () => {
-  state.view = "preferiti"; render();
-  document.querySelector(".list-wrap")?.scrollIntoView({ behavior: "smooth" });
-});
+document.querySelector("[data-fav-open]")?.addEventListener("click", openFavorites);
 
 // Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
 document.querySelectorAll(".bottom-nav button").forEach((btn) => {
@@ -1243,7 +1283,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     if (btn.dataset.nav === "mappa") go(".map-wrap");
     else if (btn.dataset.nav === "eventi") go(".list-wrap");
     else if (btn.dataset.nav === "vicino") document.getElementById("nearBtn")?.click();
-    else if (btn.dataset.nav === "preferiti") { state.view = "preferiti"; render(); go(".list-wrap"); }
+    else if (btn.dataset.nav === "preferiti") openFavorites();
     else if (btn.dataset.nav === "segnala") window.openReport && window.openReport(btn);
   });
 });
