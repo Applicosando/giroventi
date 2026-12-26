@@ -335,7 +335,7 @@ function initMap() {
   }).setView([41.9028, 12.4964], 11);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19, keepBuffer: 4, updateWhenIdle: true, updateWhenZooming: false,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
   markersLayer = L.layerGroup().addTo(map);
   // A zoom diversi cambia il raggruppamento: ridisegna solo i pin, senza
@@ -933,7 +933,7 @@ async function load() {
     " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=16",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=17",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 

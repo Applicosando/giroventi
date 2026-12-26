@@ -338,3 +338,11 @@ html[data-theme="dark"] .pin-cluster{background:var(--green-2)}
   .pin{box-shadow:none}
   .pin-cluster{box-shadow:none}
 }
+
+/* Attribuzione mappa minima ma conforme: Leaflet/OSM richiedono credito
+   visibile; resta leggibile, solo piccola e semitrasparente nell'angolo. */
+.leaflet-control-attribution{font-size:9px;line-height:1.25;padding:1px 4px;
+  background:rgba(255,255,255,.62)!important;color:#555;opacity:.78}
+.leaflet-control-attribution a{color:#3f6b52}
+html[data-theme="dark"] .leaflet-control-attribution{background:rgba(18,18,18,.55)!important;color:#bbb}
+html[data-theme="dark"] .leaflet-control-attribution a{color:#9fd8b8}
