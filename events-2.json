@@ -1,6 +1,552 @@
 {
- "count": 1291,
+ "count": 1502,
  "events": [
+  {
+   "address": "Piazza Baldaccio Bruni, Anghiari",
+   "category": "altro",
+   "city": "Anghiari",
+   "description": "Rappresentazione natalizia nel centro storico di Anghiari nelle serate del 27 e 29 dicembre.",
+   "endDate": "2026-12-29",
+   "hours": "dalle 17:30",
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.54077354,
+   "lng": 12.0549275,
+   "parking": [
+    {
+     "name": "ANGHIARI Parcheggio gratuito",
+     "address": "Anghiari",
+     "lat": 43.54156392,
+     "lng": 12.0563696,
+     "note": "circa 0,1 km in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Toscana",
+   "scope": "anghiari",
+   "sourceName": "Visit Tuscany",
+   "sourceUrl": "https://www.visittuscany.com/it/idee/valtiberina-toscana-terra-di-presepi-2026/",
+   "startDate": "2026-12-27",
+   "title": "Puer Natus Est ad Anghiari",
+   "venue": "Centro storico",
+   "zone": "Valtiberina",
+   "id": 2080
+  },
+  {
+   "address": "Via Umberto I",
+   "category": "festa",
+   "city": "Anguillara Sabazia",
+   "description": "Sul Lago di Bracciano il borgo si anima con Presepe sul Pontile, Villaggio di Babbo Natale, mercatini in Piazza dei Bastioni e concerti nelle chiese. Il 26 e 27 dicembre il centro storico ospita il Presepe Vivente, mentre il 6 gennaio arrivano la Befana e la Tombola Vivente. I mercatini tornano anche il 23 dicembre e il 6 gennaio.",
+   "endDate": "2027-01-06",
+   "hours": "Mercatini di Natale in Piazza dei Bastioni 10:00-19:00 nelle date in programma",
+   "id": 1118,
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.0929,
+   "lng": 12.26956,
+   "parking": [
+    {
+     "address": "Via di Domenico",
+     "lat": 42.09134,
+     "lng": 12.27264,
+     "name": "Parcheggio in Via di Domenico",
+     "note": "Verso il lungolago, fuori dal borgo"
+    },
+    {
+     "address": null,
+     "lat": 42.09094,
+     "lng": 12.26671,
+     "name": "Parking Anguillara",
+     "note": "Alternativa sul lato ovest"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Eventi nel Lazio",
+   "sourceUrl": "https://lazioeventi.com/eventi/natale-ad-anguillara-sabazia",
+   "startDate": "2026-12-05",
+   "title": "Natale nel Borgo ad Anguillara Sabazia",
+   "venue": "Piazza del Comune, Piazza dei Bastioni e centro storico",
+   "zone": "Anguillara Sabazia"
+  },
+  {
+   "address": "Villa Adele",
+   "category": "festa",
+   "city": "Anzio",
+   "description": "Villa Adele ospita villaggio natalizio e pista del ghiaccio, mentre Piazza Garibaldi accoglie giostra carosello e ruota panoramica. Il calendario comprende il concerto gospel del 27 dicembre nella chiesa di Santa Teresa, animazione nei quartieri e il tuffo di Capodanno del 1° gennaio. Il 6 gennaio la Befana arriva in moto d'acqua al porto e poi distribuisce caramelle in centro.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 1125,
+   "imageUrl": null,
+   "images": [
+    "https://www.comune.anzio.roma.it/sites/comune.anzio.roma.it/files/styles/medium/public/2026-12/021226_cardnatalepersito.jpeg?itok=GIlpuibc"
+   ],
+   "lat": 41.44979,
+   "lng": 12.63042,
+   "parking": [
+    {
+     "address": "Piazza 1° Maggio 1",
+     "lat": 41.44637,
+     "lng": 12.6275,
+     "name": "Parcheggio Piazza I Maggio",
+     "note": "Vicino a Villa Adele e al centro"
+    },
+    {
+     "address": "Via Aldo Moro 18",
+     "lat": 41.44579,
+     "lng": 12.6278,
+     "name": "Parcheggio in Via Aldo Moro",
+     "note": "Alternativa verso il porto"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Comune di Anzio",
+   "sourceUrl": "https://www.comune.anzio.roma.it/novita/natale-ad-anzio-un-mare-di-emozioni",
+   "startDate": "2026-12-08",
+   "title": "Natale ad Anzio: Un mare di emozioni",
+   "venue": "Villa Adele, Piazza Garibaldi e centro città",
+   "zone": "Anzio"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Aosta",
+   "description": "Quarantotto chalet in piazza Chanoux propongono artigianato valdostano, decorazioni e specialità enogastronomiche. In programma dimostrazioni di antichi mestieri e attività per famiglie.",
+   "endDate": "2027-01-06",
+   "hours": "Tutti i giorni 10:00-20:00; 25 dicembre 15:00-20:00; 1 gennaio 11:00-20:00",
+   "id": 72,
+   "imageUrl": "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
+   "images": [
+    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
+    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-original.jpg",
+    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-medium.webp"
+   ],
+   "lat": 45.737431,
+   "lng": 7.320199,
+   "parking": [
+    {
+     "address": "Via 1° Maggio - Rue 1er Mai, Aosta",
+     "lat": 45.732819,
+     "lng": 7.322237,
+     "name": "Parcheggio De la Ville",
+     "note": "Circa 700 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Viale/Avenue Federico Chabod, Aosta",
+     "lat": 45.742271,
+     "lng": 7.32413,
+     "name": "Parcheggio Consolata",
+     "note": "Circa 800 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Viale Gran San Bernardo - Avenue du Grand-Saint-Bernard, Aosta",
+     "lat": 45.742376,
+     "lng": 7.31579,
+     "name": "Parcheggio Ospedale Parini",
+     "note": "Circa 850 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Valle d'Aosta",
+   "scope": "aosta",
+   "sourceName": "Valledaosta365",
+   "sourceUrl": "https://valledaosta365.it/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre/",
+   "startDate": "2026-11-21",
+   "title": "Marché Vert Noël",
+   "venue": "Piazza Émile Chanoux",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Aosta",
+   "description": "All'Arco d'Augusto trovano spazio la Casa di Babbo Natale, l'Ufficio Postale del Polo Nord e la Fabbrica dei Giocattoli. Ci sono anche i Laboratori degli Elfi e l'arrivo della Befana all'Epifania.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 73,
+   "imageUrl": "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
+   "images": [
+    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp"
+   ],
+   "lat": 45.739229,
+   "lng": 7.327908,
+   "parking": [
+    {
+     "address": "Aosta",
+     "lat": 45.739564,
+     "lng": 7.327481,
+     "name": "Parcheggio Arco d'Augusto",
+     "note": "Circa 50 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Mont-Gelé, 13-7, Aosta",
+     "lat": 45.740764,
+     "lng": 7.329815,
+     "name": "Parcheggio Via Mont-Gelé",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Giuseppe Mazzini, 1, Aosta",
+     "lat": 45.736453,
+     "lng": 7.327697,
+     "name": "Parcheggio Via Giuseppe Mazzini",
+     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Valle d'Aosta",
+   "scope": "aosta",
+   "sourceName": "Valledaosta365",
+   "sourceUrl": "https://valledaosta365.it/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre/",
+   "startDate": "2026-11-21",
+   "title": "Villaggio di Babbo Natale",
+   "venue": "Piazza Arco d'Augusto",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Via Xavier de Maistre",
+   "category": "mostra",
+   "city": "Aosta",
+   "description": "La saletta d'arte di via Xavier de Maistre ospita una mostra di presepi per le festività. L'iniziativa è realizzata con il Museo dell'Artigianato Valdostano.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 74,
+   "imageUrl": "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
+   "images": [
+    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp"
+   ],
+   "lat": 45.737938,
+   "lng": 7.320759,
+   "parking": [
+    {
+     "address": "Aosta",
+     "lat": 45.737443,
+     "lng": 7.323457,
+     "name": "Parcheggio bici",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Piazzale Plouves, Aosta",
+     "lat": 45.737094,
+     "lng": 7.323445,
+     "name": "Parcheggio Vicino Mercatini",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Unnamed Road, 11100, Aosta",
+     "lat": 45.740093,
+     "lng": 7.32114,
+     "name": "Parcheggio Unnamed Road",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Valle d'Aosta",
+   "scope": "aosta",
+   "sourceName": "Valledaosta365",
+   "sourceUrl": "https://valledaosta365.it/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre/",
+   "startDate": "2026-12-13",
+   "title": "Mostra di presepi",
+   "venue": "Saletta d'arte di via Xavier de Maistre",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "mostra",
+   "city": "Aosta",
+   "description": "Al MegaMuseo una mostra racconta come si abitava, viveva e produceva dalla Preistoria al mondo romano. È tra le esposizioni segnalate per il periodo delle feste.",
+   "endDate": "2027-06-30",
+   "hours": null,
+   "id": 75,
+   "imageUrl": null,
+   "images": [
+    "https://archeologiavocidalpassato.com/wp-content/uploads/2026/12/aosta_megamuseo_mostra-e-la-casa-com-era_eta-del-rame_foto-megamuseo.jpg",
+    "https://archeologiavocidalpassato.com/wp-content/uploads/2026/12/aosta_megamuseo_mostra-e-la-casa-com-era_neolotico_foto-megamuseo.jpg"
+   ],
+   "lat": 45.738624,
+   "lng": 7.316098,
+   "parking": [
+    {
+     "address": "Avenue de la Paix - Viale della Pace, Aosta",
+     "lat": 45.740032,
+     "lng": 7.317539,
+     "name": "Parcheggio Avenue de la Paix - Viale della Pace",
+     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via San Giocondo / Rue Saint-Joconde, Aosta",
+     "lat": 45.739266,
+     "lng": 7.319569,
+     "name": "Parcheggio Via San Giocondo / Rue Saint-Joconde",
+     "note": "Circa 350 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Corso - Avenue Père-Laurent, Aosta",
+     "lat": 45.73988,
+     "lng": 7.319508,
+     "name": "Parcheggio Corso - Avenue Père-Laurent",
+     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Valle d'Aosta",
+   "scope": "aosta",
+   "sourceName": "Regione Autonoma Valle d'Aosta",
+   "sourceUrl": "https://appweb.regione.vda.it/dbweb/Comunicati.nsf/VediNewsi/F23D6B2CCAD4D07AC1258EBF0029E731?OpenDocument",
+   "startDate": "2026-12-16",
+   "title": "E la casa com'era? Abitare, vivere, produrre. Un viaggio dalla Preistoria al mondo romano",
+   "venue": "MegaMuseo – Museo Archeologico contemporaneo di Aosta",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza Émile Chanoux, Aosta",
+   "category": "mercatino",
+   "city": "Aosta",
+   "description": "Oltre mille artigiani nel centro storico, Atelier des Métiers e Veillà notturna del sabato.",
+   "endDate": "2027-01-31",
+   "hours": "8:00-18:00; Veillà sabato dalle 19:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.737,
+   "lng": 7.32,
+   "parking": [
+    {
+     "name": "Parcheggio Area Ferrando",
+     "address": "Via Paravera, Aosta",
+     "lat": 45.732,
+     "lng": 7.312,
+     "note": "circa 10 minuti a piedi dal centro"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Valle d'Aosta",
+   "scope": "aosta",
+   "sourceName": "Holiday.it su dati ufficiali LoveVDA / Regione Valle d'Aosta",
+   "sourceUrl": "https://holiday.it/magazine/sant-orso-fair-2027-aosta-dates-hours-veilla/",
+   "startDate": "2027-01-30",
+   "title": "Fiera di Sant'Orso di Aosta – 1027ª edizione",
+   "venue": "Centro storico e Piazza Chanoux",
+   "zone": "Aosta e dintorni",
+   "id": 2203
+  },
+  {
+   "address": "Piazza Roma, Aprilia",
+   "category": "festa",
+   "city": "Aprilia",
+   "description": "Pista di pattinaggio sul ghiaccio allestita in Piazza Roma per tutto il periodo delle festività.",
+   "endDate": "2027-01-10",
+   "hours": "Vedi orari in piazza",
+   "id": 1375,
+   "imageUrl": "https://www.sferamagazine.it/blog/wp-content/uploads/2026/11/Locandina-generale--e1795552451606.jpeg",
+   "images": [
+    "https://www.sferamagazine.it/blog/wp-content/uploads/2026/11/Locandina-generale--e1795552451606.jpeg"
+   ],
+   "lat": 41.594,
+   "lng": 12.654,
+   "parking": [
+    {
+     "address": "Piazza Roma, Aprilia",
+     "lat": 41.5945,
+     "lng": 12.6545,
+     "name": "Parcheggio Piazza Roma",
+     "note": "Circa 70 m a piedi"
+    },
+    {
+     "address": "Via dei Lauri, Aprilia",
+     "lat": 41.596,
+     "lng": 12.651,
+     "name": "Parcheggio Via dei Lauri",
+     "note": "Circa 330 m a piedi"
+    }
+   ],
+   "price": "A pagamento",
+   "region": "Lazio",
+   "scope": "aprilia",
+   "sourceName": "Sfera Magazine / Cuore Comico APS",
+   "sourceUrl": "https://www.sferamagazine.it/aprilia/natale-apriliano-2026-presentato-il-programma-ufficiale/",
+   "startDate": "2026-12-08",
+   "title": "Pista di pattinaggio in Piazza Roma",
+   "venue": "Piazza Roma",
+   "zone": "Agro Pontino"
+  },
+  {
+   "address": "Piazza Roma, Aprilia",
+   "category": "festa",
+   "city": "Aprilia",
+   "description": "La Befana in Piazza Roma con esibizioni, caramelle per i bambini e mercatino natalizio, a chiusura del Natale Apriliano.",
+   "endDate": "2027-01-06",
+   "hours": "Dalle 11:00; mercatino 10:00-20:00",
+   "id": 1374,
+   "imageUrl": "https://cuorecomico.it/assets/web/natale-apriliano-2026.webp",
+   "images": [
+    "https://cuorecomico.it/assets/web/natale-apriliano-2026.webp"
+   ],
+   "lat": 41.594,
+   "lng": 12.654,
+   "parking": [
+    {
+     "address": "Piazza Roma, Aprilia",
+     "lat": 41.5945,
+     "lng": 12.6545,
+     "name": "Parcheggio Piazza Roma",
+     "note": "Circa 70 m a piedi"
+    },
+    {
+     "address": "Via dei Lauri, Aprilia",
+     "lat": 41.596,
+     "lng": 12.651,
+     "name": "Parcheggio Via dei Lauri",
+     "note": "Circa 330 m a piedi"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Lazio",
+   "scope": "aprilia",
+   "sourceName": "Cuore Comico APS / Comune di Aprilia",
+   "sourceUrl": "https://www.cuorecomico.it/",
+   "startDate": "2027-01-06",
+   "title": "Natale Apriliano - La Befana in Piazza",
+   "venue": "Piazza Roma",
+   "zone": "Agro Pontino"
+  },
+  {
+   "address": "Via Gian Battista Vico 50, Aprilia",
+   "category": "teatro",
+   "city": "Aprilia",
+   "description": "Nuovo spettacolo di Gianni Bernardo sulle contraddizioni di una società distratta e frenetica.",
+   "endDate": "2027-01-08",
+   "hours": "21:00",
+   "id": 1376,
+   "imageUrl": "https://i0.wp.com/www.spazio47.com/wp-content/uploads/2026/12/Gianni-Bernardo-1.jpg?w=1061&ssl=1",
+   "images": [
+    "https://i0.wp.com/www.spazio47.com/wp-content/uploads/2026/12/Gianni-Bernardo-1.jpg?w=1061&ssl=1"
+   ],
+   "lat": 41.592,
+   "lng": 12.657,
+   "parking": [
+    {
+     "address": "Piazza Roma, Aprilia",
+     "lat": 41.5945,
+     "lng": 12.6545,
+     "name": "Parcheggio Piazza Roma",
+     "note": "Circa 350 m a piedi"
+    },
+    {
+     "address": "Via dei Lauri, Aprilia",
+     "lat": 41.596,
+     "lng": 12.651,
+     "name": "Parcheggio Via dei Lauri",
+     "note": "Circa 670 m a piedi"
+    }
+   ],
+   "price": "A pagamento, vedi teatro",
+   "region": "Lazio",
+   "scope": "aprilia",
+   "sourceName": "Spazio47",
+   "sourceUrl": "https://www.spazio47.com/author/wp_4816975/",
+   "startDate": "2027-01-08",
+   "title": "Disperata Opera Comica di Gianni Bernardo",
+   "venue": "Spazio47",
+   "zone": "Agro Pontino"
+  },
+  {
+   "address": "Via dei Patriarchi, 33051 Aquileia",
+   "category": "altro",
+   "city": "Aquileia",
+   "description": "Presepi nelle piazze e nelle vie del centro di Aquileia, intorno alla Basilica Patriarcale.",
+   "endDate": "2027-01-10",
+   "hours": "Presepi esterni sempre visitabili",
+   "imageUrl": "https://www.familygo.eu/wp-content/uploads/2026/11/fvg-natale-aquileia-ph-DenisMolinari.jpg",
+   "images": [
+    "https://www.familygo.eu/wp-content/uploads/2026/11/fvg-natale-aquileia-ph-DenisMolinari.jpg"
+   ],
+   "lat": 45.76958,
+   "lng": 13.36974,
+   "parking": [
+    {
+     "name": "Parcheggio a pagamento SP91",
+     "address": "SP91, Aquileia",
+     "lat": 45.76852,
+     "lng": 13.36995,
+     "note": "Parcheggio pubblico a pagamento vicino alla Basilica"
+    }
+   ],
+   "price": "Gratuito all'aperto; Basilica con biglietto",
+   "region": "Friuli-Venezia Giulia",
+   "scope": "aquileia",
+   "sourceName": "PromoTurismoFVG",
+   "sourceUrl": "https://www.turismofvg.it/eventi/la-magia-del-natale-rassegna-presepi-360104?LangSetCMS=it",
+   "startDate": "2026-12-08",
+   "title": "La magia del Natale: rassegna presepi ad Aquileia",
+   "venue": "Centro storico e Basilica Patriarcale",
+   "zone": "Bassa Friulana",
+   "id": 2165
+  },
+  {
+   "address": "Piazza 3 Novembre, Arco",
+   "category": "mercatino",
+   "city": "Arco",
+   "description": "Trentesima edizione del mercatino tra vie e piazze del centro, con artigianato, gastronomia e iniziative per famiglie.",
+   "endDate": "2027-01-06",
+   "hours": "10:00-19:00 (26 dicembre fino alle 20:00)",
+   "id": 1402,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.91935,
+   "lng": 10.88592,
+   "parking": [
+    {
+     "address": "Piazzale Giovanni Segantini, Arco",
+     "lat": 45.91859,
+     "lng": 10.88553,
+     "name": "Parcheggio Piazzale Segantini",
+     "note": "Circa 90 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "arco",
+   "sourceName": "Garda Trentino",
+   "sourceUrl": "https://partner.gardatrentino.it/Documenti/PRESS/2026/261112_COMUNICATO_Conferenza_Natale.pdf",
+   "startDate": "2026-11-13",
+   "title": "Mercatino di Natale di Arco",
+   "venue": "Centro storico di Arco",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Centro storico, Arco",
+   "category": "mostra",
+   "city": "Arco",
+   "description": "Percorso di presepi nel centro storico di Arco durante le festività.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 1403,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.91935,
+   "lng": 10.88592,
+   "parking": [
+    {
+     "address": "Piazzale Giovanni Segantini, Arco",
+     "lat": 45.91859,
+     "lng": 10.88553,
+     "name": "Parcheggio Piazzale Segantini",
+     "note": "Circa 90 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "arco",
+   "sourceName": "Garda Trentino",
+   "sourceUrl": "https://www.gardatrentino.it/en/events/musiche-per-il-natale-arco_12614",
+   "startDate": "2026-12-13",
+   "title": "Presepi di Stranfora",
+   "venue": "Centro storico di Arco",
+   "zone": "Centro storico"
+  },
   {
    "address": "Piazza del Popolo",
    "category": "festa",
@@ -78,6 +624,37 @@
    "title": "Natale Ardeatino 2026",
    "venue": "Centro storico e Piazza del Popolo",
    "zone": "Ardea"
+  },
+  {
+   "address": "Lungomare Kennedy, Arenzano",
+   "category": "musica",
+   "city": "Arenzano",
+   "description": "Musica e intrattenimento sul Lungomare Kennedy, in Piazzale del Lido, con brindisi di mezzanotte.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 22:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.4,
+   "lng": 8.685,
+   "parking": [
+    {
+     "name": "Parcheggio Piazzale del Lido",
+     "address": "Piazzale del Lido, Arenzano",
+     "lat": 44.399,
+     "lng": 8.684,
+     "note": "presso la piazza"
+    }
+   ],
+   "price": null,
+   "region": "Liguria",
+   "scope": "arenzano",
+   "sourceName": "La mia Liguria – Regione Liguria",
+   "sourceUrl": "https://lamialiguria.it/eventi/capodanno-in-liguria/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno con i Discoinferno ad Arenzano",
+   "venue": "Piazzale del Lido, Lungomare Kennedy",
+   "zone": "Genovesato",
+   "id": 2204
   },
   {
    "address": null,
@@ -552,6 +1129,37 @@
    "zone": "Costa Smeralda"
   },
   {
+   "address": "Centro storico, Ascea",
+   "category": "mercatino",
+   "city": "Ascea",
+   "description": "Nel borgo di Ascea Paese tre giornate con mercatini, artigianato, prodotti tipici e intrattenimento nel programma Christmas Time.",
+   "endDate": "2026-12-29",
+   "hours": "orari da programma",
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.15,
+   "lng": 15.1833,
+   "parking": [
+    {
+     "name": "Parcheggio Via Parmenide",
+     "address": "Via Parmenide 17, Ascea",
+     "lat": 40.141795,
+     "lng": 15.171605,
+     "note": "Circa 1,3 km in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "ascea",
+   "sourceName": "Cilento Reporter",
+   "sourceUrl": "https://cilentoreporter.it/2026/12/08/natale-2026-eventi-cilento-campania/",
+   "startDate": "2026-12-27",
+   "title": "Ascìa Incantata",
+   "venue": "Borgo di Ascea Paese",
+   "zone": "Cilento",
+   "id": 2247
+  },
+  {
    "address": null,
    "category": "mercatino",
    "city": "Ascoli Piceno",
@@ -741,6 +1349,37 @@
    "zone": "Altopiano dei Sette Comuni"
   },
   {
+   "address": "Località Santa Lucia, Assemini",
+   "category": "musica",
+   "city": "Assemini",
+   "description": "Maxiconcerto in anteprima del Capodanno cagliaritano: il 29 dicembre allo stadio comunale Santa Lucia di Assemini sale sul palco Fabri Fibra con i brani storici del suo repertorio e le ultime produzioni.",
+   "endDate": "2026-12-29",
+   "hours": "Orari sulla fonte",
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.291021,
+   "lng": 8.989369,
+   "parking": [
+    {
+     "name": "Parcheggio Via Piero Gobetti",
+     "address": "Via Piero Gobetti, Assemini",
+     "lat": 39.293572,
+     "lng": 8.989162,
+     "note": "circa 280 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Sardegna",
+   "scope": "assemini",
+   "sourceName": "CagliariToday",
+   "sourceUrl": "https://www.cagliaritoday.it/eventi/concerti/capodanno-2027-sardegna-tutti-concerti-31-dicembre-2026.html",
+   "startDate": "2026-12-29",
+   "title": "Aspettando Capodanno con Fabri Fibra",
+   "venue": "Stadio comunale Santa Lucia",
+   "zone": "Hinterland cagliaritano",
+   "id": 2120
+  },
+  {
    "address": "Viale Gabriele D'Annunzio, Santa Maria degli Angeli, Assisi",
    "category": "teatro",
    "city": "Assisi",
@@ -850,6 +1489,37 @@
    "zone": "centro"
   },
   {
+   "address": "Piazza Castello, Augusta",
+   "category": "musica",
+   "city": "Augusta",
+   "description": "Notte di San Silvestro ad Augusta: il 31 dicembre alle 23:00 in Piazza Castello concerto di Al Bano e Yari Carrisi Power, seguito dalle 00:30 dallo spettacolo Voglio tornare negli anni 90. Servizio bus navetta tra la Borgata e il centro storico.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 23:00; spettacolo anni 90 dalle 00:30",
+   "imageUrl": null,
+   "images": [],
+   "lat": 37.234627,
+   "lng": 15.220516,
+   "parking": [
+    {
+     "name": "Parcheggio Via Giovanni Saraceno",
+     "address": "Via Giovanni Saraceno, Augusta",
+     "lat": 37.235857,
+     "lng": 15.219077,
+     "note": "circa 190 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "augusta",
+   "sourceName": "Raccontiamo Città",
+   "sourceUrl": "https://www.raccontiamocitta.it/siracusa/news/13894-natale-ad-augusta-musica-tradizione-e-solidarieta-fino-all8-gennaio.html",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza Castello con Al Bano e Yari Carrisi Power",
+   "venue": "Piazza Castello",
+   "zone": "Costa ionica siracusana",
+   "id": 2121
+  },
+  {
    "address": null,
    "category": "festa",
    "city": "Avellino",
@@ -942,6 +1612,37 @@
    "title": "Avellino Christmas Village e mercatini",
    "venue": "Corso Vittorio Emanuele, Piazza della Libertà, Viale Italia",
    "zone": "centro"
+  },
+  {
+   "address": "Santa Maria La Nova, Aversa",
+   "category": "altro",
+   "city": "Aversa",
+   "description": "Presepe vivente all'Oratorio Santa Maria La Nova, nel calendario Natale ad Aversa 2026 del Comune.",
+   "endDate": "2026-12-27",
+   "hours": "17:30-21:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.973,
+   "lng": 14.207,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Mazzini",
+     "address": "Piazza Mazzini, Aversa",
+     "lat": 40.972682,
+     "lng": 14.217486,
+     "note": "Circa 900 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "aversa",
+   "sourceName": "Comune di Aversa",
+   "sourceUrl": "https://media.larampa.news/2026/12/Natale_ad_Aversa_2026_revisionato-1.docx.pdf",
+   "startDate": "2026-12-26",
+   "title": "Presepe Vivente a Santa Maria La Nova",
+   "venue": "Oratorio Santa Maria La Nova",
+   "zone": "Agro aversano",
+   "id": 2248
   },
   {
    "address": "Centro, Avezzano",
@@ -1262,6 +1963,130 @@
    "zone": "Centro"
   },
   {
+   "address": "Piazza San Donato, Civita di Bagnoregio",
+   "category": "altro",
+   "city": "Bagnoregio",
+   "description": "Presepe vivente nel borgo di Civita, raggiungibile a piedi dal ponte, nelle serate delle feste.",
+   "endDate": "2027-01-06",
+   "hours": "16:00-18:30 (26-27/12 e 1-2-3-6/01)",
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.6277,
+   "lng": 12.11367,
+   "parking": [
+    {
+     "name": "Parking Civita di Bagnoregio",
+     "address": "Viale Alfonso e Giovanni Agosti, Bagnoregio",
+     "lat": 42.62551361,
+     "lng": 12.10451161,
+     "note": "circa 0,8 km in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": "5 €",
+   "region": "Lazio",
+   "scope": "bagnoregio",
+   "sourceName": "Guida di Viterbo",
+   "sourceUrl": "https://guidadiviterbo.it/natale-viterbo-tuscia",
+   "startDate": "2026-12-26",
+   "title": "Presepe Vivente di Civita di Bagnoregio",
+   "venue": "Civita di Bagnoregio",
+   "zone": "Tuscia",
+   "id": 2081
+  },
+  {
+   "address": "Località Maniva, Bagolino",
+   "category": "festa",
+   "city": "Bagolino",
+   "description": "Cenone e cena spettacolo allo Chalet Maniva, poi party con dj set fino alle quattro; anche solo party.",
+   "endDate": "2027-01-01",
+   "hours": "cenone serale, party fino alle 4:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.852,
+   "lng": 10.425,
+   "parking": [
+    {
+     "name": "Parcheggio Maniva",
+     "address": "Località Maniva, Bagolino",
+     "lat": 45.85,
+     "lng": 10.423,
+     "note": "presso lo chalet"
+    }
+   ],
+   "price": "A pagamento, vedi Maniva Ski",
+   "region": "Lombardia",
+   "scope": "bagolino",
+   "sourceName": "in-Lombardia – Turismo Regione Lombardia",
+   "sourceUrl": "https://www.in-lombardia.it/visitare-la-lombardia/shopping-e-esperienze-lombardia/eventi-delle-feste-lombardia-2026",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Maniva 2027",
+   "venue": "Chalet Maniva",
+   "zone": "Valle Sabbia",
+   "id": 2205
+  },
+  {
+   "address": "Piazza Mercato, Barcellona Pozzo di Gotto",
+   "category": "altro",
+   "city": "Barcellona Pozzo di Gotto",
+   "description": "Dodicesima edizione del presepe vivente della Parrocchia Santi Andrea e Vito in Piazza Mercato: sei serate con fisarmoniche e organetti, ingresso gratuito e percorso accessibile. Il 28 dicembre 16:00-18:00 presepe dei bambini delle scuole dell'infanzia.",
+   "endDate": "2027-01-06",
+   "hours": "26, 27 e 30 dicembre e 1, 3 e 6 gennaio, 18:00-21:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 38.154646,
+   "lng": 15.216349,
+   "parking": [
+    {
+     "name": "Parcheggio Via Don Tullio Rizzo",
+     "address": "Via Don Tullio Rizzo, Barcellona Pozzo di Gotto",
+     "lat": 38.154954,
+     "lng": 15.217008,
+     "note": "circa 70 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": "ingresso gratuito",
+   "region": "Sicilia",
+   "scope": "barcellona-pozzo-di-gotto",
+   "sourceName": "CustonaciWeb (locandina Parrocchia Santi Andrea e Vito)",
+   "sourceUrl": "https://custonaciweb.it/events/presepe-vivente-santandrea-barcellona-pozzo-di-gotto/",
+   "startDate": "2026-12-26",
+   "title": "Presepe vivente di Sant'Andrea in Piazza Mercato",
+   "venue": "Piazza Mercato",
+   "zone": "Costa tirrenica messinese",
+   "id": 2122
+  },
+  {
+   "address": "Via Vittorio Emanuele II 85, Bard",
+   "category": "altro",
+   "city": "Bard",
+   "description": "Videomapping immersivo a 360 gradi in Piazza d'Armi, villaggio di Babbo Natale e programma per famiglie; incluso nel biglietto del Forte.",
+   "endDate": "2026-12-31",
+   "hours": "proiezioni dalle 17:30 alla chiusura; chiuso 25 dicembre",
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.608,
+   "lng": 7.746,
+   "parking": [
+    {
+     "name": "Parcheggio Liéron",
+     "address": "Strada Statale 26, Bard",
+     "lat": 45.605,
+     "lng": 7.742,
+     "note": "circa 300 metri a piedi"
+    }
+   ],
+   "price": "Incluso nel biglietto del Forte (intero €15)",
+   "region": "Valle d'Aosta",
+   "scope": "bard",
+   "sourceName": "LoveVDA / Associazione Forte di Bard",
+   "sourceUrl": "https://balteus.lovevda.it/en/database/2/entertainment-and-shows/bard/christmas-lights-at-the-fortress-of-bard/99326",
+   "startDate": "2026-11-27",
+   "title": "Luci di Natale al Forte di Bard – Alice in ChristmasLand",
+   "venue": "Forte di Bard, Piazza d'Armi",
+   "zone": "Bassa Valle",
+   "id": 2206
+  },
+  {
    "address": "Parco Carrara Bottagisio, Bardolino",
    "category": "mercatino",
    "city": "Bardolino",
@@ -1324,946 +2149,6 @@
    "title": "Capodanno in riva al lago",
    "venue": "Parco Carrara Bottagisio",
    "zone": "Lago di Garda"
-  },
-  {
-   "address": "Centro Nautico, Bardolino",
-   "category": "festa",
-   "city": "Bardolino",
-   "description": "Arrivo della Befana e accensione del tradizionale falò Bruiel.",
-   "endDate": "2027-01-06",
-   "hours": "Orario sul programma ufficiale",
-   "id": 1675,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.5465,
-   "lng": 10.7215,
-   "parking": [
-    {
-     "address": "Lungolago, Bardolino",
-     "lat": 45.5442,
-     "lng": 10.7262,
-     "name": "Parcheggio lungolago Bardolino",
-     "note": "Circa 450 m a piedi"
-    }
-   ],
-   "price": "Ingresso libero",
-   "region": "Veneto",
-   "scope": "bardolino",
-   "sourceName": "GardaSwipe (programma Comune di Bardolino)",
-   "sourceUrl": "https://gardaswipe.com/news/natale-bardolino-2026-pista-sull-acqua-mercatini-eventi.html",
-   "startDate": "2027-01-06",
-   "title": "La Befana e il Bruiel",
-   "venue": "Centro Nautico",
-   "zone": "Lago di Garda"
-  },
-  {
-   "address": "Via Medail, Bardonecchia",
-   "category": "mostra",
-   "city": "Bardonecchia",
-   "description": "Oltre 150 presepi illuminati in vie, vicoli, piazze, cappelle, fontane e vetrine del paese e delle frazioni.",
-   "endDate": "2027-01-17",
-   "hours": null,
-   "id": 1414,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.07817,
-   "lng": 6.70677,
-   "parking": [
-    {
-     "address": "Regione Campo Smith, Bardonecchia",
-     "lat": 45.07166,
-     "lng": 6.69641,
-     "name": "Parcheggio Campo Smith",
-     "note": "Circa 1,1 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Piemonte",
-   "scope": "bardonecchia",
-   "sourceName": "Bardonecchia Turismo",
-   "sourceUrl": "https://bardonecchia.it/wp-content/uploads/2026/12/Bardonecchia-Welcome-News-10-13-dicembre-26.pdf",
-   "startDate": "2026-12-07",
-   "title": "Bardonecchia Paese dei Presepi",
-   "venue": "Via Medail, Borgo Vecchio e frazioni",
-   "zone": "Centro e frazioni"
-  },
-  {
-   "address": "Piazza Valle Stretta 4, Bardonecchia",
-   "category": "mostra",
-   "city": "Bardonecchia",
-   "description": "Mostra collettiva di scultura e intaglio del legno.",
-   "endDate": "2027-01-10",
-   "hours": "14:30-17:30",
-   "id": 1416,
-   "imageUrl": "https://cms2.turismotorino.org/assets/619ec04b-9411-436e-a1b6-662d6a74b775?width=1600&format=jpeg",
-   "images": [
-    "https://cms2.turismotorino.org/assets/619ec04b-9411-436e-a1b6-662d6a74b775?width=1600&format=jpeg"
-   ],
-   "lat": 45.07634,
-   "lng": 6.69668,
-   "parking": [
-    {
-     "address": "Regione Campo Smith, Bardonecchia",
-     "lat": 45.07166,
-     "lng": 6.69641,
-     "name": "Parcheggio Campo Smith",
-     "note": "Circa 520 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Piemonte",
-   "scope": "bardonecchia",
-   "sourceName": "Turismo Torino e Provincia",
-   "sourceUrl": "https://turismotorino.org/en/visit/events/legno-sgorbie-and-fantasie",
-   "startDate": "2026-12-28",
-   "title": "Legno, sgorbie & fantasie",
-   "venue": "Palazzo delle Feste",
-   "zone": "Centro"
-  },
-  {
-   "address": "Piazza Valle Stretta 4, Bardonecchia",
-   "category": "musica",
-   "city": "Bardonecchia",
-   "description": "Concerto dell'ECLETTICA Orchestra diretta da Stefano Maccagno, stagione Bardonecchia Scena 1312.",
-   "endDate": "2027-01-01",
-   "hours": "21:00",
-   "id": 1415,
-   "imageUrl": "https://cms2.turismotorino.org/assets/dc5747c2-2cfa-4a1a-a9fb-bd43b5240061?width=1600&format=jpeg",
-   "images": [
-    "https://cms2.turismotorino.org/assets/dc5747c2-2cfa-4a1a-a9fb-bd43b5240061?width=1600&format=jpeg"
-   ],
-   "lat": 45.07634,
-   "lng": 6.69668,
-   "parking": [
-    {
-     "address": "Regione Campo Smith, Bardonecchia",
-     "lat": 45.07166,
-     "lng": 6.69641,
-     "name": "Parcheggio Campo Smith",
-     "note": "Circa 520 m a piedi"
-    }
-   ],
-   "price": "10 € + prevendita",
-   "region": "Piemonte",
-   "scope": "bardonecchia",
-   "sourceName": "Turismo Torino e Provincia",
-   "sourceUrl": "https://turismotorino.org/en/visit/events/amarcord",
-   "startDate": "2027-01-01",
-   "title": "Amarcord – Concerto di Capodanno",
-   "venue": "Palazzo delle Feste, Sala Viglione",
-   "zone": "Centro"
-  },
-  {
-   "address": "Strada San Benedetto 15",
-   "category": "mostra",
-   "city": "Bari",
-   "description": "Viaggio nell'arte presepiale tra pietra, cartapesta e dettaglio, a cura del Gruppo Presepisti San Nicola. È promossa dalla Fondazione Teatro Petruzzelli.",
-   "endDate": "2027-01-10",
-   "hours": null,
-   "id": 169,
-   "imageUrl": null,
-   "images": [
-    "https://www.ciranopost.com/wp-content/uploads/2026/12/IMG-20261206-WA0000-1024x706.jpg"
-   ],
-   "lat": 41.12,
-   "lng": 16.87,
-   "parking": [
-    {
-     "address": "Bari",
-     "lat": 41.114843,
-     "lng": 16.870536,
-     "name": "Parcheggio Interrato",
-     "note": "Circa 750 m a piedi"
-    },
-    {
-     "address": "Parcheggio, Bari",
-     "lat": 41.104652,
-     "lng": 16.879748,
-     "name": "Parcheggio",
-     "note": "Circa 2,5 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "bari",
-   "sourceName": "Comune di Bari",
-   "sourceUrl": "https://www.comune.bari.it/-/natale-a-bari-2026-il-vero-dono-sei-tu-presentato-il-cartellone-con-oltre-200-eventi-per-il-lungo-mese-di-festa.-domani-il-via-con-l-accensione-dell-albero-in-piazza-del-ferrarese",
-   "startDate": "2026-12-06",
-   "title": "Et Incarnatus Est",
-   "venue": "Palazzo San Michele",
-   "zone": "Bari Vecchia"
-  },
-  {
-   "address": null,
-   "category": "bambini",
-   "city": "Bari",
-   "description": "Villaggio con Casa di Babbo Natale, Casa dell'Elfo, ufficio postale e laboratori per i più piccoli. Le Casette del Dono ospitano le associazioni di volontariato.",
-   "endDate": "2027-01-06",
-   "hours": "Lunedì-venerdì 17:30-20:30; weekend e festivi 09:00-22:00",
-   "id": 167,
-   "imageUrl": null,
-   "images": [
-    "https://ledicola.it/wp-content/uploads/2026/12/07-12-26_Natale_a_Bari_domani_linaugurazione_del_Villaggio_di_Babbo_Natale_in_piazza_Garibaldi.jpg"
-   ],
-   "lat": 41.125593,
-   "lng": 16.86184,
-   "parking": [
-    {
-     "address": "Via Gioacchino Murat, Bari",
-     "lat": 41.127649,
-     "lng": 16.864076,
-     "name": "Parcheggio Via Gioacchino Murat",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "Largo Angelo Fraccacreta, Bari",
-     "lat": 41.128265,
-     "lng": 16.863991,
-     "name": "Parcheggio Largo Angelo Fraccacreta",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Via Abate Giacinto Gimma, Bari",
-     "lat": 41.124669,
-     "lng": 16.870019,
-     "name": "Parcheggio Via Abate Giacinto Gimma",
-     "note": "Circa 900 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "bari",
-   "sourceName": "Comune di Bari",
-   "sourceUrl": "https://www.comune.bari.it/-/natale-a-bari-2026-il-vero-dono-sei-tu-presentato-il-cartellone-con-oltre-200-eventi-per-il-lungo-mese-di-festa.-domani-il-via-con-l-accensione-dell-albero-in-piazza-del-ferrarese",
-   "startDate": "2026-12-06",
-   "title": "Villaggio di Babbo Natale",
-   "venue": "Piazza Garibaldi",
-   "zone": "Murat"
-  },
-  {
-   "address": null,
-   "category": "cibo",
-   "city": "Bari",
-   "description": "Trentasei casette di artigianato e sedici stand di prodotti tipici e gastronomia. La piazza ospita anche lo studio radiofonico a cielo aperto di Radionorba.",
-   "endDate": "2027-01-06",
-   "hours": "Da mattina a sera",
-   "id": 168,
-   "imageUrl": null,
-   "images": [
-    "https://www.nataleabari.it/wp-content/uploads/2026/12/villaggiodelgusto-1.png"
-   ],
-   "lat": 41.120596,
-   "lng": 16.869912,
-   "parking": [
-    {
-     "address": "Parcheggio sotterraneo, Bari",
-     "lat": 41.119921,
-     "lng": 16.867854,
-     "name": "Gestipark Battisti",
-     "note": "Circa 250 m a piedi"
-    },
-    {
-     "address": "Via Abate Giacinto Gimma, Bari",
-     "lat": 41.124669,
-     "lng": 16.870019,
-     "name": "Parcheggio Via Abate Giacinto Gimma",
-     "note": "Circa 600 m a piedi"
-    },
-    {
-     "address": "Via Giuseppe Re David, Bari",
-     "lat": 41.116027,
-     "lng": 16.87415,
-     "name": "Parcheggio Via Giuseppe Re David",
-     "note": "Circa 800 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "bari",
-   "sourceName": "Comune di Bari",
-   "sourceUrl": "https://www.comune.bari.it/-/natale-a-bari-2026-il-vero-dono-sei-tu-presentato-il-cartellone-con-oltre-200-eventi-per-il-lungo-mese-di-festa.-domani-il-via-con-l-accensione-dell-albero-in-piazza-del-ferrarese",
-   "startDate": null,
-   "title": "Villaggio del Gusto",
-   "venue": "Piazza Umberto",
-   "zone": "Murat"
-  },
-  {
-   "address": "Piazza Castello 76121",
-   "category": "mostra",
-   "city": "Barletta",
-   "description": "Confronto tra Pop Art di Andy Warhol e street art di Banksy, due modi opposti di usare le immagini popolari. Vedi nota su data di chiusura in Could not verify.",
-   "endDate": "2027-01-09",
-   "hours": "09:00-19:00, chiuso lunedì",
-   "id": 233,
-   "imageUrl": null,
-   "images": [
-    "https://www.banksywarhol.it/wp-content/uploads/2026/07/IMG_5613-2000x1200.jpeg",
-    "https://www.banksywarhol.it/wp-content/uploads/2026/07/IMG_5600-2000x1200.jpeg"
-   ],
-   "lat": 41.32115,
-   "lng": 16.289021,
-   "parking": [
-    {
-     "address": "Via Ferdinando I d'Aragona, 96, Barletta",
-     "lat": 41.317883,
-     "lng": 16.285614,
-     "name": "Parcheggio Moto",
-     "note": "Circa 600 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 50, Barletta",
-     "lat": 41.31804,
-     "lng": 16.28343,
-     "name": "Parcheggio Moto",
-     "note": "Circa 750 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 950 m a piedi"
-    }
-   ],
-   "price": "intero 13 euro, ridotto gruppi 10 euro",
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "Viaggiare in Puglia",
-   "sourceUrl": "https://viaggiareinpuglia.it/it/dettaglio-evento/mostra-warhol-vs-banksy",
-   "startDate": "2026-11-28",
-   "title": "Warhol vs Banksy",
-   "venue": "Castello di Barletta",
-   "zone": null
-  },
-  {
-   "address": null,
-   "category": "altro",
-   "city": "Barletta",
-   "description": "Percorso di luci tra le vie del centro e i palazzi storici, inaugurato in piazza Aldo Moro, nel programma regionale Segui le stelle.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 234,
-   "imageUrl": "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg",
-   "images": [
-    "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg"
-   ],
-   "lat": 41.319761,
-   "lng": 16.280277,
-   "parking": [
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 250 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 50, Barletta",
-     "lat": 41.31804,
-     "lng": 16.28343,
-     "name": "Parcheggio Moto",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 96, Barletta",
-     "lat": 41.317883,
-     "lng": 16.285614,
-     "name": "Parcheggio Moto",
-     "note": "Circa 650 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "L'Edicola",
-   "sourceUrl": "https://ledicola.it/puglia/segui-le-stelle-il-programma-delle-feste-in-puglia/",
-   "startDate": "2026-11-29",
-   "title": "Luminarie artistiche",
-   "venue": "Piazza Aldo Moro e vie del centro",
-   "zone": "centro"
-  },
-  {
-   "address": null,
-   "category": "festa",
-   "city": "Barletta",
-   "description": "Tre serate della Parrocchia Sacra Famiglia con scena della Natività e quadri viventi dedicati ad arti e antichi mestieri.",
-   "endDate": "2027-01-05",
-   "hours": "date 20 dicembre, 3 e 5 gennaio, 18:30-21:00",
-   "id": 235,
-   "imageUrl": "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531.jpg",
-   "images": [
-    "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531.jpg",
-    "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531-750x375.jpg",
-    "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531-1140x570.jpg"
-   ],
-   "lat": 41.314529,
-   "lng": 16.26913,
-   "parking": [
-    {
-     "address": "Via della Repubblica, Barletta",
-     "lat": 41.319669,
-     "lng": 16.262965,
-     "name": "Parcheggio Auto",
-     "note": "Circa 1,0 km a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 1,4 km a piedi"
-    },
-    {
-     "address": "Barletta",
-     "lat": 41.324943,
-     "lng": 16.26855,
-     "name": "Parcheggio colosseo",
-     "note": "Circa 1,5 km a piedi"
-    }
-   ],
-   "price": "ingresso libero",
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "Viaggiando Italia",
-   "sourceUrl": "https://www.viaggiando-italia.it/presepe-vivente-a-barletta-a-villa-bonelli-tra-nativita-e-antichi-mestieri/",
-   "startDate": "2026-12-20",
-   "title": "Presepe Vivente",
-   "venue": "Villa Bonelli",
-   "zone": null
-  },
-  {
-   "address": null,
-   "category": "musica",
-   "city": "Barletta",
-   "description": "Concerto mattutino dell'Epifania lungo il corso principale, chiusura del programma natalizio regionale in città.",
-   "endDate": "2027-01-06",
-   "hours": "10:30-13:30",
-   "id": 236,
-   "imageUrl": "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg",
-   "images": [
-    "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg"
-   ],
-   "lat": 41.319761,
-   "lng": 16.280277,
-   "parking": [
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 250 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 50, Barletta",
-     "lat": 41.31804,
-     "lng": 16.28343,
-     "name": "Parcheggio Moto",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 96, Barletta",
-     "lat": 41.317883,
-     "lng": 16.285614,
-     "name": "Parcheggio Moto",
-     "note": "Circa 650 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "L'Edicola",
-   "sourceUrl": "https://ledicola.it/puglia/segui-le-stelle-il-programma-delle-feste-in-puglia/",
-   "startDate": "2027-01-06",
-   "title": "Gran Concerto dell'Epifania",
-   "venue": "Corso Vittorio Emanuele II",
-   "zone": "centro"
-  },
-  {
-   "address": "Piazza San Rocco, Miola, 38042 Baselga di Piné TN",
-   "category": "festa",
-   "city": "Baselga di Piné",
-   "description": "Miola si trasforma nel Paese dei Presepi: decine di presepi su finestrelle e antichi portici, tra cui il presepe mobile della Famiglia Anesin, gioco degli oggetti nascosti, Casa dei 1000 Presepi a El Casel e Delizie a km 0 in piazza San Rocco. Appuntamenti: Festa degli Artigiani 26 dicembre, Notte delle Renne 27 dicembre fino alle 21:00, Festa del Tortel di Patate 3 gennaio, Arriva la Befana 6 gennaio. Trenino di Natale gratuito tra Miola, lago di Serraia e centro di Baselga (6 fermate, giro di circa 30 minuti).",
-   "endDate": "2027-01-06",
-   "hours": "Dal 26 dicembre 2026 al 6 gennaio 2027 tutti i giorni 10:30-17:30 (prima: 5-8, 12, 13, 19 e 20 dicembre). Trenino di Natale gratuito 10:00-18:00 il 26-31 dicembre e 4-6 gennaio; Casa dei 1000 Presepi a El Casel 10:30-17:00 nei giorni di apertura",
-   "id": 1260,
-   "imageUrl": null,
-   "images": [
-    "https://www.elpaesdeipresepi.it/wp-content/uploads/2024/10/PRESEPI-300x219.png",
-    "https://www.elpaesdeipresepi.it/wp-content/uploads/2023/12/casel-300x213.png"
-   ],
-   "lat": 46.12695,
-   "lng": 11.24893,
-   "parking": [
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 360 m a piedi"
-    },
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 910 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "El Paes dei Presepi",
-   "sourceUrl": "https://www.elpaesdeipresepi.it/",
-   "startDate": "2026-12-05",
-   "title": "El Paes dei Presepi",
-   "venue": "Centro storico di Miola di Piné",
-   "zone": "Miola"
-  },
-  {
-   "address": "Via del Lido 2/A, 38042 Baselga di Piné TN",
-   "category": "altro",
-   "city": "Baselga di Piné",
-   "description": "La biblioteca LAC di Baselga di Piné propone appuntamenti per grandi e piccini tra lettura e divertimento: gruppo di lettura per adulti e club del libro per ragazzi 11-14 anni.",
-   "endDate": "2027-01-23",
-   "hours": "Prossimi appuntamenti: 8 gennaio 2027 ore 17:30 Gruppo di lettura (Furore di Steinbeck); 23 gennaio 2027 ore 16:00 Il club del libro per ragazzi 11-14 anni. Biblioteca chiusa il 24, 25, 26, 27, 28 e 31 dicembre 2026 e il 1, 3, 4 e 6 gennaio 2027",
-   "id": 1266,
-   "imageUrl": null,
-   "images": [
-    "https://www.visittrentino.info/assets-basic/events/trento/attivita-in-biblioteca-lac_92200845/7873903/image-thumb__7873903__detailGallery/attivita-in-biblioteca-lac_92200845_1.c8f50635.jpg"
-   ],
-   "lat": 46.13338,
-   "lng": 11.25404,
-   "parking": [
-    {
-     "address": "Via Cesare Battisti, Baselga di Piné",
-     "lat": 46.13421,
-     "lng": 11.24928,
-     "name": "Parcheggio APT",
-     "note": "Circa 380 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 410 m a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 730 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrentino",
-   "sourceUrl": "https://www.visittrentino.info/it/guida/eventi/incontri-e-attivita-in-biblioteca_e_92200845",
-   "startDate": "2026-12-22",
-   "title": "Attività in biblioteca LAC",
-   "venue": "Biblioteca LAC",
-   "zone": "Centro"
-  },
-  {
-   "address": "Via Cesare Battisti 106, 38042 Baselga di Piné TN",
-   "category": "teatro",
-   "city": "Baselga di Piné",
-   "description": "Rassegna cinematografica invernale per tutta la famiglia al Centro Congressi Piné 1000: ultime uscite, animazione, commedie e grandi ritorni, da Dune parte tre e Avengers Doomsday a Bentornati al Sud e Angry Birds 3. Programma completo e prevendita su Trentino Spettacoli.",
-   "endDate": "2027-01-31",
-   "hours": "Proiezioni alle 17:00 e/o 20:30 secondo il giorno: 25 dicembre Dune parte tre 20:30; 26 dicembre Hexe 17:00 e Bentornati al Sud 20:30; 28 dicembre Avengers Doomsday 17:00 e Salute! 20:30; 29 dicembre Jumanji Open World 20:30; 30 dicembre Dune parte tre 17:00 e Nella Gioia e nel Dolore 20:30; poi 1, 2, 3, 4, 5, 6, 9, 10, 16, 17, 23, 24, 30 e 31 gennaio. Biglietteria aperta 30 minuti prima",
-   "id": 1262,
-   "imageUrl": null,
-   "images": [
-    "https://www.visittrento.it/imports/images/event/cinema-a-baselga-di-pin-f11aef21-dc97-5028-8173-22bbc418b28f/22306/image-thumb__22306__editorialGallery/content-dam-org-7-images-full-rights-eventi-baselga-di-pine-cinema-baselga-composizione-negli-elementi-del-film-di-vista-superiore-su-fondo-bianco.d886afaa.jpg"
-   ],
-   "lat": 46.13383,
-   "lng": 11.24857,
-   "parking": [
-    {
-     "address": "Via Cesare Battisti, Baselga di Piné",
-     "lat": 46.13421,
-     "lng": 11.24928,
-     "name": "Parcheggio APT",
-     "note": "Circa 70 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 160 m a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 870 m a piedi"
-    }
-   ],
-   "price": "Intero 7 €, ridotto 5 € (over 65, under 14, studenti fino a 25 anni, Trento Guest Card)",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/it/eventi/cinema-a-baselga-di-pine",
-   "startDate": "2026-12-25",
-   "title": "Cinema a Baselga di Piné",
-   "venue": "Centro Congressi Piné 1000 - Sala cinema",
-   "zone": "Centro"
-  },
-  {
-   "address": "Faida, 38042 Baselga di Piné TN",
-   "category": "musica",
-   "city": "Baselga di Piné",
-   "description": "Concerto di Natale del Coro Abete Rosso di Bedollo nella chiesa di Faida di Piné: una serata di musica e ricordi, in ricordo degli amici, nel clima intimo delle festività natalizie.",
-   "endDate": "2026-12-26",
-   "hours": "20:30-22:30",
-   "id": 1264,
-   "imageUrl": "https://www.visittrento.it/imports/images/event/melodie-dal-cuore-coro-abete-rosso-047f34b8-0a6b-5cad-87e6-9376241f67b0/27035/image-thumb__27035__thumb800/content-dam-org-7-images-full-rights-eventi-baselga-di-pine-2026-melodie-dal-cuore.1a8aec79.jpg",
-   "images": [
-    "https://www.visittrento.it/imports/images/event/melodie-dal-cuore-coro-abete-rosso-047f34b8-0a6b-5cad-87e6-9376241f67b0/27035/image-thumb__27035__thumb800/content-dam-org-7-images-full-rights-eventi-baselga-di-pine-2026-melodie-dal-cuore.1a8aec79.jpg"
-   ],
-   "lat": 46.11058,
-   "lng": 11.25269,
-   "parking": [
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 1,8 km a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 1,8 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/it/eventi/melodie-dal-cuore-coro-abete-rosso",
-   "startDate": "2026-12-26",
-   "title": "Melodie dal Cuore - Coro Abete Rosso",
-   "venue": "Chiesa della SS. Trinità di Faida",
-   "zone": "Faida"
-  },
-  {
-   "address": "Via Cesare Battisti 106, 38042 Baselga di Piné TN",
-   "category": "bambini",
-   "city": "Baselga di Piné",
-   "description": "Spettacolo teatrale natalizio per famiglie con bambini dai 3 anni: attraverso cinque casette, come le finestrelle di un calendario dell'Avvento, Benedetta e Marta raccontano storie dolci di Natale tra desideri e sogni.",
-   "endDate": "2026-12-27",
-   "hours": "17:00-18:00 (durata 55 minuti)",
-   "id": 1263,
-   "imageUrl": null,
-   "images": [
-    "https://www.trentinospettacoli.it/wp-content/uploads/2026/09/pandizenzero.jpg"
-   ],
-   "lat": 46.13383,
-   "lng": 11.24857,
-   "parking": [
-    {
-     "address": "Via Cesare Battisti, Baselga di Piné",
-     "lat": 46.13421,
-     "lng": 11.24928,
-     "name": "Parcheggio APT",
-     "note": "Circa 70 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 160 m a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 870 m a piedi"
-    }
-   ],
-   "price": "Ingresso unico 5 €",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/en/events/pandizenzero-sweet-christmas-stories-centro-congressi-pine-1000",
-   "startDate": "2026-12-27",
-   "title": "PanDiZenzero - Storie dolci di Natale",
-   "venue": "Centro Congressi Piné 1000 - Sala cinema",
-   "zone": "Centro"
-  },
-  {
-   "address": "Via della Chiesa, Miola, 38042 Baselga di Piné TN",
-   "category": "musica",
-   "city": "Baselga di Piné",
-   "description": "Concerto folk natalizio del trio Rudemà (provincia di Belluno) nella chiesa di San Rocco a Miola: un viaggio musicale tra tradizioni popolari europee e canti di Natale, promosso da FederReti.",
-   "endDate": "2026-12-28",
-   "hours": "20:30-22:30",
-   "id": 1265,
-   "imageUrl": null,
-   "images": [
-    "https://www.garda-outdoors.com/media/eventi/6051-d06c15e9.jpg"
-   ],
-   "lat": 46.12673,
-   "lng": 11.24718,
-   "parking": [
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 490 m a piedi"
-    },
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 320 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 950 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/en/events/rudema-on-the-shepherds-trail-miola-di-pine",
-   "startDate": "2026-12-28",
-   "title": "Rudemà - Sul Sentiero dei Pastori",
-   "venue": "Chiesa di San Rocco, Miola",
-   "zone": "Miola"
-  },
-  {
-   "address": "Piazza San Rocco, Miola, 38042 Baselga di Piné TN",
-   "category": "bambini",
-   "city": "Baselga di Piné",
-   "description": "Tre laboratori creativi per bambini e ragazzi al Paes dei Presepi di Miola: 30 dicembre addobbo natalizio in pasta di sale, 3 gennaio lanterna personalizzata di inizio anno, 5 gennaio calza della Befana da appendere in casa.",
-   "endDate": "2027-01-05",
-   "hours": "30 dicembre 2026, 3 e 5 gennaio 2027, sempre 14:00-16:00",
-   "id": 1261,
-   "imageUrl": "https://www.visittrento.it/imports/images/event/laboratori-el-paes-dei-presepi-f9d1adaf-b355-540d-8887-05b72ad8aba8/27088/image-thumb__27088__thumb800/content-dam-org-7-images-full-rights-eventi-trento-natale-addobbi-natalizi-3.b9dc1d76.jpg",
-   "images": [
-    "https://www.visittrento.it/imports/images/event/laboratori-el-paes-dei-presepi-f9d1adaf-b355-540d-8887-05b72ad8aba8/27088/image-thumb__27088__thumb800/content-dam-org-7-images-full-rights-eventi-trento-natale-addobbi-natalizi-3.b9dc1d76.jpg"
-   ],
-   "lat": 46.12695,
-   "lng": 11.24893,
-   "parking": [
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 360 m a piedi"
-    },
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 910 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/en/events/workshops-el-paes-dei-presepi",
-   "startDate": "2026-12-30",
-   "title": "Laboratori creativi - El Paes dei Presepi",
-   "venue": "Piazza San Rocco, Miola",
-   "zone": "Miola"
-  },
-  {
-   "address": "Palazzo Bonaguro, Angarano, Bassano del Grappa",
-   "category": "sport",
-   "city": "Bassano del Grappa",
-   "description": "Pista di pattinaggio sul ghiaccio nel Brolo di Palazzo Bonaguro; guanti obbligatori.",
-   "endDate": "2027-01-10",
-   "hours": "Feriali 14:30–20:00; weekend/festivi 10:00–12:30 e 14:30–20:00",
-   "id": 1646,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.7692,
-   "lng": 11.7165,
-   "parking": [
-    {
-     "address": "Via Angarano, Bassano del Grappa",
-     "lat": 45.7685,
-     "lng": 11.715,
-     "name": "Parcheggio Angarano",
-     "note": "Circa 140 m a piedi"
-    }
-   ],
-   "price": "Adulti 10 € con noleggio, 7 € senza; ragazzi fino a 12 anni 8 € / 5 €",
-   "region": "Veneto",
-   "scope": "bassano-del-grappa",
-   "sourceName": "Bassano da Scoprire / Comune di Bassano del Grappa",
-   "sourceUrl": "https://www.bassanodascoprire.com/eventi/mercatini-di-natale-di-bassano",
-   "startDate": "2026-11-28",
-   "title": "Bassano on Ice – pista di pattinaggio",
-   "venue": "Brolo di Palazzo Bonaguro, Angarano",
-   "zone": "Pedemontana veneta"
-  },
-  {
-   "address": "Palazzo Bonaguro, Bassano del Grappa",
-   "category": "mostra",
-   "city": "Bassano del Grappa",
-   "description": "Riproduzioni di monumenti italiani ed europei in mattoncini LEGO® con laboratori creativi e spazio DUPLO®.",
-   "endDate": "2027-01-10",
-   "hours": "Lun–ven 16:00–21:00; sab–dom 10:00–22:00",
-   "id": 1648,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.7692,
-   "lng": 11.7165,
-   "parking": [
-    {
-     "address": "Via Angarano, Bassano del Grappa",
-     "lat": 45.7685,
-     "lng": 11.715,
-     "name": "Parcheggio Angarano",
-     "note": "Circa 140 m a piedi"
-    }
-   ],
-   "price": "Lun–ven adulti 8 €, bambini 6 €; weekend adulti 10 €, bambini 8 €",
-   "region": "Veneto",
-   "scope": "bassano-del-grappa",
-   "sourceName": "Bassano da Scoprire / Comune di Bassano del Grappa",
-   "sourceUrl": "https://www.bassanodascoprire.com/eventi/mercatini-di-natale-di-bassano",
-   "startDate": "2026-11-28",
-   "title": "Monumentini – monumenti in mattoncini LEGO®",
-   "venue": "Palazzo Bonaguro",
-   "zone": "Pedemontana veneta"
-  },
-  {
-   "address": "Piazza Libertà, Bassano del Grappa",
-   "category": "mercatino",
-   "city": "Bassano del Grappa",
-   "description": "Dopo il Mercatino di Natale (fino al 27 dicembre), il Mercatino della Befana con regali, calze, dolci, vin brulé e specialità del territorio.",
-   "endDate": "2027-01-06",
-   "hours": "10:00–19:30 (Piazza Libertà gio e sab 14:00–19:00)",
-   "id": 1645,
-   "imageUrl": "https://www.bassanodascoprire.com/media/eventi/mercatini-natale.jpg",
-   "images": [
-    "https://www.bassanodascoprire.com/media/eventi/mercatini-natale.jpg"
-   ],
-   "lat": 45.7654,
-   "lng": 11.7283,
-   "parking": [
-    {
-     "address": "Prato Santa Caterina, Bassano del Grappa",
-     "lat": 45.7675,
-     "lng": 11.7235,
-     "name": "Parcheggio Prato Santa Caterina",
-     "note": "Circa 440 m a piedi"
-    }
-   ],
-   "price": "Ingresso libero",
-   "region": "Veneto",
-   "scope": "bassano-del-grappa",
-   "sourceName": "Bassano da Scoprire / Comune di Bassano del Grappa",
-   "sourceUrl": "https://www.bassanodascoprire.com/eventi/mercatini-di-natale-di-bassano",
-   "startDate": "2026-12-28",
-   "title": "Mercatino della Befana",
-   "venue": "Piazza Garibaldi e Piazza Libertà",
-   "zone": "Pedemontana veneta"
-  },
-  {
-   "address": "Piazza San Francesco, Bassano del Grappa",
-   "category": "musica",
-   "city": "Bassano del Grappa",
-   "description": "Concerto per il Nuovo Anno dell'Orchestra Sinfonica Lorenzo Da Ponte con il Coro Venice Monteverdi Academy.",
-   "endDate": "2027-01-05",
-   "hours": "20:30",
-   "id": 1647,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.7662,
-   "lng": 11.7302,
-   "parking": [
-    {
-     "address": "Prato Santa Caterina, Bassano del Grappa",
-     "lat": 45.7675,
-     "lng": 11.7235,
-     "name": "Parcheggio Prato Santa Caterina",
-     "note": "Circa 540 m a piedi"
-    }
-   ],
-   "price": "Non indicato",
-   "region": "Veneto",
-   "scope": "bassano-del-grappa",
-   "sourceName": "Bassano da Scoprire / Comune di Bassano del Grappa",
-   "sourceUrl": "https://www.bassanodascoprire.com/eventi/mercatini-di-natale-di-bassano",
-   "startDate": "2027-01-05",
-   "title": "Concerto per il Nuovo Anno – Orchestra Lorenzo Da Ponte",
-   "venue": "Chiesa di San Francesco",
-   "zone": "Pedemontana veneta"
-  },
-  {
-   "address": "Via Cavour, Piazze, 38043 Bedollo TN",
-   "category": "sport",
-   "city": "Bedollo",
-   "description": "Campo scuola sulla neve a Piazze di Bedollo, vicino al Lago delle Piazze: pista di circa 200 metri con impianto di risalita rinnovato, pista bob e slittino, snow tubing, lezioni di sci e snowboard per adulti e bambini, noleggio attrezzatura e ciaspolate. Stagione 2026/2027 aperta dal 19 dicembre 2026.",
-   "endDate": "2027-02-28",
-   "hours": "Dal 19 dicembre 2026 al 6 gennaio 2027 tutti i giorni 9:00-16:00 (chiuso a Natale); dal 7 gennaio al 28 febbraio 2027 lunedì-venerdì 14:00-17:00, sabato e domenica 9:00-17:00. Verificare neve e aperture sul sito ufficiale",
-   "id": 1269,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.15769,
-   "lng": 11.28761,
-   "parking": [
-    {
-     "address": "Via Cavour, Piazze di Bedollo",
-     "lat": 46.15549,
-     "lng": 11.27859,
-     "name": "Parcheggio Lago delle Piazze",
-     "note": "Circa 740 m a piedi"
-    },
-    {
-     "address": "Centrale di Bedollo",
-     "lat": 46.162,
-     "lng": 11.30417,
-     "name": "Parcheggio Campo Sportivo di Centrale",
-     "note": "Circa 1,4 km a piedi"
-    }
-   ],
-   "price": "A pagamento (skipass e noleggio)",
-   "region": "Trentino-Alto Adige",
-   "scope": "bedollo",
-   "sourceName": "Winter Park Pradis-ci",
-   "sourceUrl": "https://www.winterparkpradis-ci.it/",
-   "startDate": "2026-12-19",
-   "title": "Winter Park Pradis-ci - stagione sulla neve",
-   "venue": "Winter Park Pradis-ci, Lago delle Piazze",
-   "zone": "Piazze"
   }
  ],
  "updatedAt": "2026-12-26"

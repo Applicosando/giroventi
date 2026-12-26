@@ -1,6 +1,68 @@
 {
- "count": 1291,
+ "count": 1502,
  "events": [
+  {
+   "address": "Via Valerio Flacco, 35031 Abano Terme",
+   "category": "mercatino",
+   "city": "Abano Terme",
+   "description": "Mercatino al Parco Urbano Termale, villaggio ai Giardini del Kursaal e pista di pattinaggio ad Abano Terme.",
+   "endDate": "2027-01-06",
+   "hours": "Mercatino fino al 6 gennaio; pista Thermal Forum fino al 10 gennaio; mostra presepi San Marco 09:00-12:00 e 16:00-19:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.35256,
+   "lng": 11.78603,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Morosini",
+     "address": "Piazza Cortesi 6, Abano Terme",
+     "lat": 45.35235,
+     "lng": 11.78367,
+     "note": "Parcheggio pubblico vicino al Parco Urbano Termale"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "abano-terme",
+   "sourceName": "Abano.it",
+   "sourceUrl": "https://blog.abano.it/abano-street-christmas-2026/",
+   "startDate": "2026-12-11",
+   "title": "Abano Street Christmas",
+   "venue": "Parco Urbano Termale",
+   "zone": "Colli Euganei",
+   "id": 2163
+  },
+  {
+   "address": "Piazza della Vittoria, Abbasanta",
+   "category": "bambini",
+   "city": "Abbasanta",
+   "description": "Un Natale, tre ludoteche: il 5 gennaio ad Abbasanta in Piazza della Vittoria La Magia del Natale con la Befana, aspettando la Befana con dolciumi e zucchero filato. Appuntamento aperto a tutti i bambini accompagnati da un genitore, promosso dalle ludoteche di Abbasanta, Ghilarza e Norbello.",
+   "endDate": "2027-01-05",
+   "hours": "Orari sulla fonte",
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.124452,
+   "lng": 8.820581,
+   "parking": [
+    {
+     "name": "Parcheggio Via Regina Margherita",
+     "address": "Via Regina Margherita, Abbasanta",
+     "lat": 40.123679,
+     "lng": 8.820972,
+     "note": "circa 90 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Sardegna",
+   "scope": "abbasanta",
+   "sourceName": "Comune di Abbasanta",
+   "sourceUrl": "https://www.facebook.com/comuneabbasanta/posts/pfbid011euuWTTSdAf6ZJie6n2LBcAG8mCzb8vBmk3mwYh95vm7rDgcAqDaGo8ebE29Y9l",
+   "startDate": "2027-01-05",
+   "title": "La Magia del Natale con la Befana in Piazza della Vittoria",
+   "venue": "Piazza della Vittoria",
+   "zone": "Guilcer",
+   "id": 2117
+  },
   {
    "address": "Piazza Fulvio Renella, centro storico, Acerra",
    "category": "musica",
@@ -295,6 +357,37 @@
    "zone": "Monferrato"
   },
   {
+   "address": "Piazza Umberto Primo, Adrano",
+   "category": "mercatino",
+   "city": "Adrano",
+   "description": "Cartellone natalizio del Comune di Adrano fino all'Epifania: mercatini e trenino di Babbo Natale in Piazza Umberto, Casa di Babbo Natale, presepe a Palazzo Bianchi, Sagra della ricotta il 26 dicembre e il 6 gennaio alle 18:00 e presepe vivente il 27 dicembre.",
+   "endDate": "2027-01-06",
+   "hours": "Orari sulla fonte",
+   "imageUrl": null,
+   "images": [],
+   "lat": 37.663,
+   "lng": 14.831846,
+   "parking": [
+    {
+     "name": "Parcheggio Via Aurelio Spampinato",
+     "address": "Via Aurelio Spampinato, Adrano",
+     "lat": 37.66257,
+     "lng": 14.832496,
+     "note": "circa 80 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "adrano",
+   "sourceName": "EtnaLife",
+   "sourceUrl": "https://www.etnalife.it/armonie-natalizie-2026-adrano-programma/",
+   "startDate": "2026-12-08",
+   "title": "Armonie Natalizie 2026: mercatini in Piazza Umberto",
+   "venue": "Piazza Umberto",
+   "zone": "Etna sud-occidentale",
+   "id": 2118
+  },
+  {
    "address": "Piazzale Unicef, Rione Salicelle, Afragola",
    "category": "festa",
    "city": "Afragola",
@@ -388,6 +481,37 @@
    "zone": "Rione Salicelle"
   },
   {
+   "address": "Piazza della Libertà, 32021 Agordo",
+   "category": "bambini",
+   "city": "Agordo",
+   "description": "Laboratori natalizi per bambini ad Agordo, tra Capodanno ed Epifania.",
+   "endDate": "2027-01-05",
+   "hours": "29 dicembre 15:00-17:00 laboratorio 8-12 anni; 5 gennaio 10:00-12:00 Escape broom",
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.28215,
+   "lng": 12.0351,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Libertà",
+     "address": "Piazza della Libertà 32, Agordo",
+     "lat": 46.28238,
+     "lng": 12.03499,
+     "note": "Parcheggio pubblico in piazza"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "agordo",
+   "sourceName": "Visit Dolomiti Bellunesi",
+   "sourceUrl": "https://www.visitdolomitibellunesi.com/en/eventi/natale-agordo-labs",
+   "startDate": "2026-12-29",
+   "title": "Natale Agordo Labs",
+   "venue": "Centro di Agordo",
+   "zone": "Dolomiti Bellunesi",
+   "id": 2164
+  },
+  {
    "address": null,
    "category": "altro",
    "city": "Agrigento",
@@ -435,6 +559,68 @@
    "title": "Natale alla Kolymbethra – presepe contadino e novene",
    "venue": "Giardino della Kolymbethra e Case Montana",
    "zone": "Valle dei Templi"
+  },
+  {
+   "address": "Piazza Vittorio Veneto, Agropoli",
+   "category": "musica",
+   "city": "Agropoli",
+   "description": "Agropoli apre il 2027 in Piazza Vittorio Veneto con il concerto gratuito di Fabio Rovazzi, preceduto da 70 Nights e seguito da Primo Beat, nel cartellone Natale delle Meraviglie.",
+   "endDate": "2027-01-01",
+   "hours": "20:00-23:30, concerto 21:30",
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.3505,
+   "lng": 14.99,
+   "parking": [
+    {
+     "name": "Parcheggio Comunale",
+     "address": "Via Alcide de Gasperi 13b, Agropoli",
+     "lat": 40.351817,
+     "lng": 14.99453,
+     "note": "Circa 400 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": "ingresso gratuito",
+   "region": "Campania",
+   "scope": "agropoli",
+   "sourceName": "Comune di Agropoli",
+   "sourceUrl": "https://comune.agropoli.sa.it/novita/natale-delle-meraviglie-il-cartellone-20262027-con-luminarie-dal-28-novembre-e-fabio-rovazzi-protagonista-il-1-gennaio/",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno di Fabio Rovazzi",
+   "venue": "Piazza Vittorio Veneto",
+   "zone": "Cilento",
+   "id": 2246
+  },
+  {
+   "address": "Piazza Grober, Alagna Valsesia",
+   "category": "festa",
+   "city": "Alagna Valsesia",
+   "description": "Serata in piazza Grober con giochi di luce, fiaccolata dei maestri di sci e musica anni Duemila.",
+   "endDate": "2026-12-30",
+   "hours": "dalle 17:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.866,
+   "lng": 7.936,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Regina Margherita",
+     "address": "Piazza Regina Margherita, Alagna Valsesia",
+     "lat": 45.864,
+     "lng": 7.938,
+     "note": "circa 5 minuti a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Piemonte",
+   "scope": "alagna-valsesia",
+   "sourceName": "Piemonte Italia / ATL Terre dell'Alto Piemonte",
+   "sourceUrl": "https://piemonteitalia.eu/it/node/307492",
+   "startDate": "2026-12-30",
+   "title": "Alagna sotto le stelle",
+   "venue": "Piazza Grober",
+   "zone": "Valsesia",
+   "id": 2201
   },
   {
    "address": "Ex Chiesa Anglicana, Alassio",
@@ -642,6 +828,37 @@
    "title": "Concerto dell'Epifania al Tempio di San Paolo",
    "venue": "Tempio di San Paolo",
    "zone": "Langhe"
+  },
+  {
+   "address": "Via Roma 32, Alba Adriatica",
+   "category": "festa",
+   "city": "Alba Adriatica",
+   "description": "Grande festa di fine anno nel parco di Villa Flaiani con DJ set anni '70-'90, ingresso gratuito.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 23:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.83402,
+   "lng": 13.919293,
+   "parking": [
+    {
+     "name": "Parcheggio autobus",
+     "address": "Piazza del Popolo 1, Alba Adriatica",
+     "lat": 42.83257353,
+     "lng": 13.92263912,
+     "note": "circa 0,3 km in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": "ingresso gratuito",
+   "region": "Abruzzo",
+   "scope": "alba-adriatica",
+   "sourceName": "Go AlbaAdriatica",
+   "sourceUrl": "https://goalbaadriatica.it/2026/12/13/natale-alba-adriatica-2026-2027/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno a Villa Flaiani ad Alba Adriatica",
+   "venue": "Villa Flaiani",
+   "zone": "Costa teramana",
+   "id": 2077
   },
   {
    "address": "Piazza Giuseppe Mazzini, Albano Laziale",
@@ -967,6 +1184,68 @@
    "title": "Capodanno in Largo Martellotta",
    "venue": "Largo Martellotta",
    "zone": "Valle d'Itria"
+  },
+  {
+   "address": "Luceto, Albisola Superiore",
+   "category": "altro",
+   "city": "Albisola Superiore",
+   "description": "Presepe meccanico nella Chiesa di San Matteo a Luceto, aperto feriali e festivi fino al 17 gennaio.",
+   "endDate": "2027-01-17",
+   "hours": "feriali 15:00-18:00; festivi 10:00-12:00 e 15:00-18:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.335,
+   "lng": 8.495,
+   "parking": [
+    {
+     "name": "Parcheggio Luceto",
+     "address": "Via Luceto, Albisola Superiore",
+     "lat": 44.334,
+     "lng": 8.494,
+     "note": "circa 3 minuti a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Liguria",
+   "scope": "albisola-superiore",
+   "sourceName": "La mia Liguria – Regione Liguria",
+   "sourceUrl": "https://lamialiguria.it/2026/11/liguria-mare-presepi/",
+   "startDate": "2026-12-08",
+   "title": "Presepe meccanico di Luceto ad Albisola Superiore",
+   "venue": "Chiesa di San Matteo, Luceto",
+   "zone": "Riviera delle Palme",
+   "id": 2202
+  },
+  {
+   "address": "Piazza Ciullo, Alcamo",
+   "category": "musica",
+   "city": "Alcamo",
+   "description": "Alcamo a Natale 2026 fino al 6 gennaio: il 31 dicembre in Piazza Ciullo il tradizionale Concerto di Fine Anno per salutare il 2026, seguito dal Concerto del Complesso bandistico cittadino per il nuovo anno. Nel programma anche Casa di Babbo Natale in via XV Maggio e jazz con Tatum Winter Time.",
+   "endDate": "2026-12-31",
+   "hours": "Orari sulla fonte",
+   "imageUrl": null,
+   "images": [],
+   "lat": 37.980286,
+   "lng": 12.964995,
+   "parking": [
+    {
+     "name": "Parcheggio sotterraneo Piazza Bagolino",
+     "address": "Piazza Bagolino, Alcamo",
+     "lat": 37.981833,
+     "lng": 12.968738,
+     "note": "circa 370 m in linea d'aria dal luogo dell'evento; gratuito (dati OpenStreetMap)"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "alcamo",
+   "sourceName": "Comune di Alcamo",
+   "sourceUrl": "https://comune.alcamo.tp.it/it/news/2094901",
+   "startDate": "2026-12-31",
+   "title": "Concerto di Fine Anno in Piazza Ciullo",
+   "venue": "Piazza Ciullo",
+   "zone": "Trapanese",
+   "id": 2119
   },
   {
    "address": null,
@@ -1474,6 +1753,68 @@
    "zone": "Costiera Amalfitana"
   },
   {
+   "address": "Piazza Augusto Vera 10, Amelia",
+   "category": "mostra",
+   "city": "Amelia",
+   "description": "Mostra al Museo Civico Archeologico e Pinacoteca di Amelia, aperta anche nel periodo delle feste.",
+   "endDate": "2027-01-17",
+   "hours": "orari museali secondo programma",
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.55421,
+   "lng": 12.4171,
+   "parking": [
+    {
+     "name": "Parcheggio a pagamento",
+     "address": "Via Garibaldi, Amelia",
+     "lat": 42.55877825,
+     "lng": 12.41252531,
+     "note": "circa 0,6 km in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Umbria",
+   "scope": "amelia",
+   "sourceName": "Provincia di Terni",
+   "sourceUrl": "https://www.provincia.terni.it/portal/-/-ptn-amelia-al-via-il-programma-delle-feste-di-natale",
+   "startDate": "2026-12-05",
+   "title": "Mostra Giuseppe Preziosi Aerofuturista ad Amelia",
+   "venue": "Museo Civico Archeologico e Pinacoteca Edilberto Rosa",
+   "zone": "Amerino",
+   "id": 2078
+  },
+  {
+   "address": "Piazza Cavour, Anagni",
+   "category": "festa",
+   "city": "Anagni",
+   "description": "Vacanze di Natale ad Anagni: festa di fine anno in Piazza Cavour con Millennium Party e Hotstuff.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 22:00",
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.742197,
+   "lng": 13.157647,
+   "parking": [
+    {
+     "name": "Parcheggio a pagamento",
+     "address": "Via Giovanni Giminiani 70, Anagni",
+     "lat": 41.74298332,
+     "lng": 13.15682488,
+     "note": "circa 0,1 km in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "anagni",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/vacanze-di-natale-ad-anagni",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza Cavour ad Anagni",
+   "venue": "Piazza Cavour",
+   "zone": "Ciociaria",
+   "id": 2079
+  },
+  {
    "address": null,
    "category": "festa",
    "city": "Ancona",
@@ -1800,457 +2141,6 @@
    "title": "Chapiteau Circo Zoè",
    "venue": "Piazza Vittorio Emanuele II",
    "zone": "centro storico"
-  },
-  {
-   "address": "Via Umberto I",
-   "category": "festa",
-   "city": "Anguillara Sabazia",
-   "description": "Sul Lago di Bracciano il borgo si anima con Presepe sul Pontile, Villaggio di Babbo Natale, mercatini in Piazza dei Bastioni e concerti nelle chiese. Il 26 e 27 dicembre il centro storico ospita il Presepe Vivente, mentre il 6 gennaio arrivano la Befana e la Tombola Vivente. I mercatini tornano anche il 23 dicembre e il 6 gennaio.",
-   "endDate": "2027-01-06",
-   "hours": "Mercatini di Natale in Piazza dei Bastioni 10:00-19:00 nelle date in programma",
-   "id": 1118,
-   "imageUrl": null,
-   "images": [],
-   "lat": 42.0929,
-   "lng": 12.26956,
-   "parking": [
-    {
-     "address": "Via di Domenico",
-     "lat": 42.09134,
-     "lng": 12.27264,
-     "name": "Parcheggio in Via di Domenico",
-     "note": "Verso il lungolago, fuori dal borgo"
-    },
-    {
-     "address": null,
-     "lat": 42.09094,
-     "lng": 12.26671,
-     "name": "Parking Anguillara",
-     "note": "Alternativa sul lato ovest"
-    }
-   ],
-   "price": null,
-   "region": "Lazio",
-   "scope": "roma",
-   "sourceName": "Eventi nel Lazio",
-   "sourceUrl": "https://lazioeventi.com/eventi/natale-ad-anguillara-sabazia",
-   "startDate": "2026-12-05",
-   "title": "Natale nel Borgo ad Anguillara Sabazia",
-   "venue": "Piazza del Comune, Piazza dei Bastioni e centro storico",
-   "zone": "Anguillara Sabazia"
-  },
-  {
-   "address": "Villa Adele",
-   "category": "festa",
-   "city": "Anzio",
-   "description": "Villa Adele ospita villaggio natalizio e pista del ghiaccio, mentre Piazza Garibaldi accoglie giostra carosello e ruota panoramica. Il calendario comprende il concerto gospel del 27 dicembre nella chiesa di Santa Teresa, animazione nei quartieri e il tuffo di Capodanno del 1° gennaio. Il 6 gennaio la Befana arriva in moto d'acqua al porto e poi distribuisce caramelle in centro.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 1125,
-   "imageUrl": null,
-   "images": [
-    "https://www.comune.anzio.roma.it/sites/comune.anzio.roma.it/files/styles/medium/public/2026-12/021226_cardnatalepersito.jpeg?itok=GIlpuibc"
-   ],
-   "lat": 41.44979,
-   "lng": 12.63042,
-   "parking": [
-    {
-     "address": "Piazza 1° Maggio 1",
-     "lat": 41.44637,
-     "lng": 12.6275,
-     "name": "Parcheggio Piazza I Maggio",
-     "note": "Vicino a Villa Adele e al centro"
-    },
-    {
-     "address": "Via Aldo Moro 18",
-     "lat": 41.44579,
-     "lng": 12.6278,
-     "name": "Parcheggio in Via Aldo Moro",
-     "note": "Alternativa verso il porto"
-    }
-   ],
-   "price": null,
-   "region": "Lazio",
-   "scope": "roma",
-   "sourceName": "Comune di Anzio",
-   "sourceUrl": "https://www.comune.anzio.roma.it/novita/natale-ad-anzio-un-mare-di-emozioni",
-   "startDate": "2026-12-08",
-   "title": "Natale ad Anzio: Un mare di emozioni",
-   "venue": "Villa Adele, Piazza Garibaldi e centro città",
-   "zone": "Anzio"
-  },
-  {
-   "address": null,
-   "category": "mercatino",
-   "city": "Aosta",
-   "description": "Quarantotto chalet in piazza Chanoux propongono artigianato valdostano, decorazioni e specialità enogastronomiche. In programma dimostrazioni di antichi mestieri e attività per famiglie.",
-   "endDate": "2027-01-06",
-   "hours": "Tutti i giorni 10:00-20:00; 25 dicembre 15:00-20:00; 1 gennaio 11:00-20:00",
-   "id": 72,
-   "imageUrl": "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
-   "images": [
-    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
-    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-original.jpg",
-    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-medium.webp"
-   ],
-   "lat": 45.737431,
-   "lng": 7.320199,
-   "parking": [
-    {
-     "address": "Via 1° Maggio - Rue 1er Mai, Aosta",
-     "lat": 45.732819,
-     "lng": 7.322237,
-     "name": "Parcheggio De la Ville",
-     "note": "Circa 700 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Viale/Avenue Federico Chabod, Aosta",
-     "lat": 45.742271,
-     "lng": 7.32413,
-     "name": "Parcheggio Consolata",
-     "note": "Circa 800 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Viale Gran San Bernardo - Avenue du Grand-Saint-Bernard, Aosta",
-     "lat": 45.742376,
-     "lng": 7.31579,
-     "name": "Parcheggio Ospedale Parini",
-     "note": "Circa 850 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Valle d'Aosta",
-   "scope": "aosta",
-   "sourceName": "Valledaosta365",
-   "sourceUrl": "https://valledaosta365.it/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre/",
-   "startDate": "2026-11-21",
-   "title": "Marché Vert Noël",
-   "venue": "Piazza Émile Chanoux",
-   "zone": "Centro storico"
-  },
-  {
-   "address": null,
-   "category": "bambini",
-   "city": "Aosta",
-   "description": "All'Arco d'Augusto trovano spazio la Casa di Babbo Natale, l'Ufficio Postale del Polo Nord e la Fabbrica dei Giocattoli. Ci sono anche i Laboratori degli Elfi e l'arrivo della Befana all'Epifania.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 73,
-   "imageUrl": "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
-   "images": [
-    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp"
-   ],
-   "lat": 45.739229,
-   "lng": 7.327908,
-   "parking": [
-    {
-     "address": "Aosta",
-     "lat": 45.739564,
-     "lng": 7.327481,
-     "name": "Parcheggio Arco d'Augusto",
-     "note": "Circa 50 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via Mont-Gelé, 13-7, Aosta",
-     "lat": 45.740764,
-     "lng": 7.329815,
-     "name": "Parcheggio Via Mont-Gelé",
-     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via Giuseppe Mazzini, 1, Aosta",
-     "lat": 45.736453,
-     "lng": 7.327697,
-     "name": "Parcheggio Via Giuseppe Mazzini",
-     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Valle d'Aosta",
-   "scope": "aosta",
-   "sourceName": "Valledaosta365",
-   "sourceUrl": "https://valledaosta365.it/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre/",
-   "startDate": "2026-11-21",
-   "title": "Villaggio di Babbo Natale",
-   "venue": "Piazza Arco d'Augusto",
-   "zone": "Centro storico"
-  },
-  {
-   "address": "Via Xavier de Maistre",
-   "category": "mostra",
-   "city": "Aosta",
-   "description": "La saletta d'arte di via Xavier de Maistre ospita una mostra di presepi per le festività. L'iniziativa è realizzata con il Museo dell'Artigianato Valdostano.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 74,
-   "imageUrl": "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp",
-   "images": [
-    "https://valledaosta365.it/media/187/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre-large.webp"
-   ],
-   "lat": 45.737938,
-   "lng": 7.320759,
-   "parking": [
-    {
-     "address": "Aosta",
-     "lat": 45.737443,
-     "lng": 7.323457,
-     "name": "Parcheggio bici",
-     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Piazzale Plouves, Aosta",
-     "lat": 45.737094,
-     "lng": 7.323445,
-     "name": "Parcheggio Vicino Mercatini",
-     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Unnamed Road, 11100, Aosta",
-     "lat": 45.740093,
-     "lng": 7.32114,
-     "name": "Parcheggio Unnamed Road",
-     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Valle d'Aosta",
-   "scope": "aosta",
-   "sourceName": "Valledaosta365",
-   "sourceUrl": "https://valledaosta365.it/aosta-marche-vert-noel-2026-48-chalet-dal-21-novembre/",
-   "startDate": "2026-12-13",
-   "title": "Mostra di presepi",
-   "venue": "Saletta d'arte di via Xavier de Maistre",
-   "zone": "Centro storico"
-  },
-  {
-   "address": null,
-   "category": "mostra",
-   "city": "Aosta",
-   "description": "Al MegaMuseo una mostra racconta come si abitava, viveva e produceva dalla Preistoria al mondo romano. È tra le esposizioni segnalate per il periodo delle feste.",
-   "endDate": "2027-06-30",
-   "hours": null,
-   "id": 75,
-   "imageUrl": null,
-   "images": [
-    "https://archeologiavocidalpassato.com/wp-content/uploads/2026/12/aosta_megamuseo_mostra-e-la-casa-com-era_eta-del-rame_foto-megamuseo.jpg",
-    "https://archeologiavocidalpassato.com/wp-content/uploads/2026/12/aosta_megamuseo_mostra-e-la-casa-com-era_neolotico_foto-megamuseo.jpg"
-   ],
-   "lat": 45.738624,
-   "lng": 7.316098,
-   "parking": [
-    {
-     "address": "Avenue de la Paix - Viale della Pace, Aosta",
-     "lat": 45.740032,
-     "lng": 7.317539,
-     "name": "Parcheggio Avenue de la Paix - Viale della Pace",
-     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via San Giocondo / Rue Saint-Joconde, Aosta",
-     "lat": 45.739266,
-     "lng": 7.319569,
-     "name": "Parcheggio Via San Giocondo / Rue Saint-Joconde",
-     "note": "Circa 350 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Corso - Avenue Père-Laurent, Aosta",
-     "lat": 45.73988,
-     "lng": 7.319508,
-     "name": "Parcheggio Corso - Avenue Père-Laurent",
-     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Valle d'Aosta",
-   "scope": "aosta",
-   "sourceName": "Regione Autonoma Valle d'Aosta",
-   "sourceUrl": "https://appweb.regione.vda.it/dbweb/Comunicati.nsf/VediNewsi/F23D6B2CCAD4D07AC1258EBF0029E731?OpenDocument",
-   "startDate": "2026-12-16",
-   "title": "E la casa com'era? Abitare, vivere, produrre. Un viaggio dalla Preistoria al mondo romano",
-   "venue": "MegaMuseo – Museo Archeologico contemporaneo di Aosta",
-   "zone": "Centro storico"
-  },
-  {
-   "address": "Piazza Roma, Aprilia",
-   "category": "festa",
-   "city": "Aprilia",
-   "description": "Pista di pattinaggio sul ghiaccio allestita in Piazza Roma per tutto il periodo delle festività.",
-   "endDate": "2027-01-10",
-   "hours": "Vedi orari in piazza",
-   "id": 1375,
-   "imageUrl": "https://www.sferamagazine.it/blog/wp-content/uploads/2026/11/Locandina-generale--e1795552451606.jpeg",
-   "images": [
-    "https://www.sferamagazine.it/blog/wp-content/uploads/2026/11/Locandina-generale--e1795552451606.jpeg"
-   ],
-   "lat": 41.594,
-   "lng": 12.654,
-   "parking": [
-    {
-     "address": "Piazza Roma, Aprilia",
-     "lat": 41.5945,
-     "lng": 12.6545,
-     "name": "Parcheggio Piazza Roma",
-     "note": "Circa 70 m a piedi"
-    },
-    {
-     "address": "Via dei Lauri, Aprilia",
-     "lat": 41.596,
-     "lng": 12.651,
-     "name": "Parcheggio Via dei Lauri",
-     "note": "Circa 330 m a piedi"
-    }
-   ],
-   "price": "A pagamento",
-   "region": "Lazio",
-   "scope": "aprilia",
-   "sourceName": "Sfera Magazine / Cuore Comico APS",
-   "sourceUrl": "https://www.sferamagazine.it/aprilia/natale-apriliano-2026-presentato-il-programma-ufficiale/",
-   "startDate": "2026-12-08",
-   "title": "Pista di pattinaggio in Piazza Roma",
-   "venue": "Piazza Roma",
-   "zone": "Agro Pontino"
-  },
-  {
-   "address": "Piazza Roma, Aprilia",
-   "category": "festa",
-   "city": "Aprilia",
-   "description": "La Befana in Piazza Roma con esibizioni, caramelle per i bambini e mercatino natalizio, a chiusura del Natale Apriliano.",
-   "endDate": "2027-01-06",
-   "hours": "Dalle 11:00; mercatino 10:00-20:00",
-   "id": 1374,
-   "imageUrl": "https://cuorecomico.it/assets/web/natale-apriliano-2026.webp",
-   "images": [
-    "https://cuorecomico.it/assets/web/natale-apriliano-2026.webp"
-   ],
-   "lat": 41.594,
-   "lng": 12.654,
-   "parking": [
-    {
-     "address": "Piazza Roma, Aprilia",
-     "lat": 41.5945,
-     "lng": 12.6545,
-     "name": "Parcheggio Piazza Roma",
-     "note": "Circa 70 m a piedi"
-    },
-    {
-     "address": "Via dei Lauri, Aprilia",
-     "lat": 41.596,
-     "lng": 12.651,
-     "name": "Parcheggio Via dei Lauri",
-     "note": "Circa 330 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Lazio",
-   "scope": "aprilia",
-   "sourceName": "Cuore Comico APS / Comune di Aprilia",
-   "sourceUrl": "https://www.cuorecomico.it/",
-   "startDate": "2027-01-06",
-   "title": "Natale Apriliano - La Befana in Piazza",
-   "venue": "Piazza Roma",
-   "zone": "Agro Pontino"
-  },
-  {
-   "address": "Via Gian Battista Vico 50, Aprilia",
-   "category": "teatro",
-   "city": "Aprilia",
-   "description": "Nuovo spettacolo di Gianni Bernardo sulle contraddizioni di una società distratta e frenetica.",
-   "endDate": "2027-01-08",
-   "hours": "21:00",
-   "id": 1376,
-   "imageUrl": "https://i0.wp.com/www.spazio47.com/wp-content/uploads/2026/12/Gianni-Bernardo-1.jpg?w=1061&ssl=1",
-   "images": [
-    "https://i0.wp.com/www.spazio47.com/wp-content/uploads/2026/12/Gianni-Bernardo-1.jpg?w=1061&ssl=1"
-   ],
-   "lat": 41.592,
-   "lng": 12.657,
-   "parking": [
-    {
-     "address": "Piazza Roma, Aprilia",
-     "lat": 41.5945,
-     "lng": 12.6545,
-     "name": "Parcheggio Piazza Roma",
-     "note": "Circa 350 m a piedi"
-    },
-    {
-     "address": "Via dei Lauri, Aprilia",
-     "lat": 41.596,
-     "lng": 12.651,
-     "name": "Parcheggio Via dei Lauri",
-     "note": "Circa 670 m a piedi"
-    }
-   ],
-   "price": "A pagamento, vedi teatro",
-   "region": "Lazio",
-   "scope": "aprilia",
-   "sourceName": "Spazio47",
-   "sourceUrl": "https://www.spazio47.com/author/wp_4816975/",
-   "startDate": "2027-01-08",
-   "title": "Disperata Opera Comica di Gianni Bernardo",
-   "venue": "Spazio47",
-   "zone": "Agro Pontino"
-  },
-  {
-   "address": "Piazza 3 Novembre, Arco",
-   "category": "mercatino",
-   "city": "Arco",
-   "description": "Trentesima edizione del mercatino tra vie e piazze del centro, con artigianato, gastronomia e iniziative per famiglie.",
-   "endDate": "2027-01-06",
-   "hours": "10:00-19:00 (26 dicembre fino alle 20:00)",
-   "id": 1402,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.91935,
-   "lng": 10.88592,
-   "parking": [
-    {
-     "address": "Piazzale Giovanni Segantini, Arco",
-     "lat": 45.91859,
-     "lng": 10.88553,
-     "name": "Parcheggio Piazzale Segantini",
-     "note": "Circa 90 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "arco",
-   "sourceName": "Garda Trentino",
-   "sourceUrl": "https://partner.gardatrentino.it/Documenti/PRESS/2026/261112_COMUNICATO_Conferenza_Natale.pdf",
-   "startDate": "2026-11-13",
-   "title": "Mercatino di Natale di Arco",
-   "venue": "Centro storico di Arco",
-   "zone": "Centro storico"
-  },
-  {
-   "address": "Centro storico, Arco",
-   "category": "mostra",
-   "city": "Arco",
-   "description": "Percorso di presepi nel centro storico di Arco durante le festività.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 1403,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.91935,
-   "lng": 10.88592,
-   "parking": [
-    {
-     "address": "Piazzale Giovanni Segantini, Arco",
-     "lat": 45.91859,
-     "lng": 10.88553,
-     "name": "Parcheggio Piazzale Segantini",
-     "note": "Circa 90 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "arco",
-   "sourceName": "Garda Trentino",
-   "sourceUrl": "https://www.gardatrentino.it/en/events/musiche-per-il-natale-arco_12614",
-   "startDate": "2026-12-13",
-   "title": "Presepi di Stranfora",
-   "venue": "Centro storico di Arco",
-   "zone": "Centro storico"
   }
  ],
  "updatedAt": "2026-12-26"

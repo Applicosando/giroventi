@@ -1,0 +1,68 @@
+{
+ "count": 1502,
+ "events": [
+  {
+   "address": "Piazza dei Priori, Volterra",
+   "category": "musica",
+   "city": "Volterra",
+   "description": "Capodanno in Piazza dei Priori e Concerto di Capodanno il 1° gennaio al Teatro Persio Flacco.",
+   "endDate": "2027-01-01",
+   "hours": "31 dicembre sera; 1 gennaio concerto",
+   "id": 1461,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.40204,
+   "lng": 10.85944,
+   "parking": [
+    {
+     "address": "Viale Francesco Ferrucci, Volterra",
+     "lat": 43.40521,
+     "lng": 10.85601,
+     "name": "Parcheggio Viale Francesco Ferrucci",
+     "note": "Circa 450 m a piedi"
+    }
+   ],
+   "price": "vedi programma",
+   "region": "Toscana",
+   "scope": "volterra",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "https://buzzeventmap.com/eventi/siena/san-gimignano/gennaio",
+   "startDate": "2026-12-31",
+   "title": "Capodanno e Concerto di Capodanno a Volterra",
+   "venue": "Piazza dei Priori / Teatro Persio Flacco",
+   "zone": "Val di Cecina"
+  },
+  {
+   "address": "Piazza Umberto I, Zafferana Etnea",
+   "category": "mercatino",
+   "city": "Zafferana Etnea",
+   "description": "Diciassette giornate di mercatini natalizi al Belvedere di Piazza Umberto I, a cura di Katane ODV e dell'Associazione Impara l'arte con il Comune: 5, 6, 7, 8, 12, 13, 19, 20, 23, 24, 25, 26 e 27 dicembre 2026 e 1, 2, 3 e 6 gennaio 2027. Orari da confermare con gli organizzatori.",
+   "endDate": "2027-01-06",
+   "hours": "Orari sulla fonte",
+   "imageUrl": null,
+   "images": [],
+   "lat": 37.692206,
+   "lng": 15.106502,
+   "parking": [
+    {
+     "name": "Parcheggio Via Professor Gaetano Nicolosi",
+     "address": "Via Professor Gaetano Nicolosi, Zafferana Etnea",
+     "lat": 37.690741,
+     "lng": 15.106165,
+     "note": "circa 170 m in linea d'aria dal luogo dell'evento"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "zafferana-etnea",
+   "sourceName": "A Catania",
+   "sourceUrl": "https://www.acatania.it/mercatini-di-natale-zafferana-etnea-2026/",
+   "startDate": "2026-12-05",
+   "title": "Mercatini di Natale al Belvedere di Piazza Umberto I",
+   "venue": "Piazza Umberto I (Belvedere)",
+   "zone": "Etna orientale",
+   "id": 2162
+  }
+ ],
+ "updatedAt": "2026-12-26"
+}
