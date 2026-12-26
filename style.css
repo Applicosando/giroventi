@@ -411,3 +411,20 @@ html[data-theme="dark"] .bug-form textarea,html[data-theme="dark"] .bug-form sel
   background:#1e1e1e;color:var(--text);border-color:var(--border)}
 html[data-theme="dark"] .controls .report-row .bug-btn{color:#f2f2f2}
 @media(max-width:560px){.bug-grid{grid-template-columns:1fr}.controls .report-row{gap:8px 18px}}
+
+/* Mobile/APK 26/12/2026: niente righe duplicate sotto i km.
+   Aggiungi un evento resta nella barra inferiore; Segnala un bug diventa
+   pulsante icona compatto nell'header, accanto alla modalità scura. */
+.controls .report-row{display:none!important}
+.bug-btn-mobile{display:none}
+@media(max-width:820px){
+  .header-actions{gap:8px}
+  .bug-btn-mobile{display:inline-flex;align-items:center;justify-content:center;
+    width:44px;height:44px;border-radius:50%;border:1px solid var(--border);
+    background:#fff;color:var(--text);box-shadow:var(--shadow);
+    -webkit-tap-highlight-color:transparent}
+  .bug-btn-mobile svg{width:21px;height:21px;flex:0 0 auto}
+  .bug-btn-mobile:active{transform:scale(.97)}
+  .bug-btn-mobile:focus-visible{outline:3px solid #ffd8a8;outline-offset:2px}
+  html[data-theme="dark"] .bug-btn-mobile{background:#1e1e1e;color:#f2f2f2;border-color:var(--border)}
+}
