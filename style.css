@@ -346,3 +346,15 @@ html[data-theme="dark"] .pin-cluster{background:var(--green-2)}
 .leaflet-control-attribution a{color:#3f6b52}
 html[data-theme="dark"] .leaflet-control-attribution{background:rgba(18,18,18,.55)!important;color:#bbb}
 html[data-theme="dark"] .leaflet-control-attribution a{color:#9fd8b8}
+
+/* Zoom +/- in basso a destra sopra l'attribuzione, libero dalla barra
+   di ricerca: pulsanti tema G, comodi al pollice, mai sotto la barra
+   di navigazione (la mappa finisce sopra di essa). */
+.leaflet-bottom.leaflet-right .leaflet-control-zoom{margin:0 10px 8px 0;border:1px solid var(--border);
+  border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.leaflet-control-zoom a{width:38px;height:38px;line-height:38px;font-size:20px;
+  background:var(--card);color:var(--text,#1c2b21);border:0}
+.leaflet-control-zoom a:hover{background:var(--card);color:var(--green)}
+.leaflet-control-zoom-in{border-bottom:1px solid var(--border)!important}
+html[data-theme="dark"] .leaflet-control-zoom a{background:#1d1d1d;color:#eee}
+html[data-theme="dark"] .leaflet-control-zoom a:hover{background:#262626;color:#9fd8b8}

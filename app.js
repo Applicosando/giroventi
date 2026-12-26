@@ -330,9 +330,12 @@ function initMap() {
     return;
   }
   map = L.map("map", {
-    scrollWheelZoom: true, preferCanvas: true,
+    scrollWheelZoom: true, preferCanvas: true, zoomControl: false,
     fadeAnimation: false, markerZoomAnimation: false
   }).setView([41.9028, 12.4964], 11);
+  // Zoom in basso a destra, sopra l'attribuzione: in alto a sinistra
+  // restava coperto dalla barra di ricerca sovrapposta alla mappa.
+  L.control.zoom({ position: "bottomright" }).addTo(map);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     maxZoom: 19, keepBuffer: 4, updateWhenIdle: true, updateWhenZooming: false,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
