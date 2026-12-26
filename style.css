@@ -382,3 +382,7 @@ html[data-theme="dark"] .report-close{background:#242424;color:#f2f2f2;border-co
   .report-overlay{align-items:center;padding:24px}
   .report-sheet{border-radius:24px;max-height:calc(100dvh - 48px)}
 }
+/* Barra basso: etichetta completa "Aggiungi un evento" leggibile su due righe */
+@media(max-width:820px){
+  .bottom-nav button{font-size:.72rem;line-height:1.15;text-align:center;padding-left:4px;padding-right:4px}
+}

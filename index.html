@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=21">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -27,7 +27,7 @@
     </div>
     <div class="header-actions">
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
-      <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Segnala un evento mancante</a>
+      <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
     </div>
   </div>
   <p class="meta" id="metaLine">Caricamento eventi…</p>
@@ -54,7 +54,7 @@
     <div class="chip-group" id="radiusChips" role="group" aria-label="Raggio di ricerca"></div>
     <button id="clearPos" class="link-btn" type="button">Rimuovi posizione</button>
   </div>
-  <div class="report-row"><a href="#segnala" class="near-btn report-btn" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Segnala un evento mancante</a></div>
+  <div class="report-row"><a href="#segnala" class="near-btn report-btn" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a></div>
   <nav class="filters" aria-label="Filtri eventi">
     <div class="chip-group" id="dateChips"></div>
     <div class="chip-group" id="catChips"></div>
@@ -105,17 +105,17 @@
 <!-- Segnala: pagina dedicata a tutto schermo (richiesta Manuel 26/12/2026) -->
 <div id="reportOverlay" class="overlay report-overlay" hidden>
   <div class="sheet report-sheet" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
-    <button id="reportClose" class="sheet-close report-close" type="button" aria-label="Chiudi segnalazione">×</button>
+    <button id="reportClose" class="sheet-close report-close" type="button" aria-label="Chiudi aggiungi un evento">×</button>
 
-  <h2 id="reportTitle">Segnala un evento mancante</h2>
-  <p>Conosci un evento che non c'è in Giroventi? Segnalalo: lo verifichiamo da una fonte pubblica e, se è reale, lo aggiungiamo con mappa e parcheggi. Puoi usare il modulo qui sotto oppure scriverci a <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">info@giroventi.it</a> indicando nome evento, città, data, luogo e link alla fonte.</p>
+  <h2 id="reportTitle">Aggiungi un evento</h2>
+  <p>Conosci un evento che non c'è in Giroventi? Aggiungilo: lo verifichiamo da una fonte pubblica e, se è reale, lo aggiungiamo con mappa e parcheggi. Puoi usare il modulo qui sotto oppure scriverci a <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">info@giroventi.it</a> indicando nome evento, città, data, luogo e link alla fonte.</p>
   <div class="report-form">
     <input id="repTitle" type="text" placeholder="Nome dell'evento *" autocomplete="off">
     <input id="repCity" type="text" placeholder="Città *" autocomplete="off">
     <input id="repWhen" type="text" placeholder="Data e orario" autocomplete="off">
     <input id="repWhere" type="text" placeholder="Luogo / indirizzo" autocomplete="off">
     <input id="repLink" type="url" placeholder="Link alla fonte (sito, pagina social...)" autocomplete="off">
-    <button id="repSend" class="btn primary" type="button">Invia segnalazione</button>
+    <button id="repSend" class="btn primary" type="button">Invia l'evento</button>
     <p id="repMsg" class="report-msg" role="status"></p>
   </div>
   </div>
@@ -172,10 +172,10 @@
   <button type="button" data-nav="mappa" class="active"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg></span>Mappa</button>
   <button type="button" data-nav="eventi"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Eventi</button>
   <button type="button" data-nav="vicino"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span>Vicino a me</button>
-  <button type="button" data-nav="segnala"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>Segnala</button>
+  <button type="button" data-nav="segnala"><span class="nav-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>Aggiungi un evento</button>
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=20"></script>
+<script src="app.js?v=21"></script>
 </body>
 </html>

@@ -562,7 +562,7 @@ function render() {
         (state.cap.name ? " (" + state.cap.name + ")" : "")));
       els.emptyState.appendChild(el("p", null,
         "La mappa è centrata su quella zona, ma non abbiamo ancora eventi caricati lì. " +
-        "Puoi segnalarne uno con il pulsante \u201cSegnala un evento mancante\u201d."));
+        "Puoi segnalarne uno con il pulsante \u201cAggiungi un evento\u201d."));
     } else if (missing) {
       els.emptyState.appendChild(el("strong", null, "Eventi a " + missing + " non ancora caricati"));
       els.emptyState.appendChild(el("p", null,
@@ -936,7 +936,7 @@ async function load() {
     " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=24",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=25",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
@@ -992,7 +992,7 @@ document.addEventListener("DOMContentLoaded", load);
   if (location.hash === "#segnala") window.openReport(null);
 })();
 
-// Segnala un evento mancante: prepara una segnalazione precompilata.
+// Aggiungi un evento: prepara una segnalazione precompilata.
 document.getElementById("repSend")?.addEventListener("click", () => {
   const v = (id) => document.getElementById(id).value.trim();
   const title = v("repTitle"), city = v("repCity");
