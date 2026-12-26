@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=27">
+<link rel="stylesheet" href="style.css?v=28">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -111,7 +111,7 @@
   </nav>
   <nav>
     <a href="#bug" data-bug-open>Segnala un bug</a>
-    <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">info@giroventi.it</a>
+    <a href="mailto:crash-giroventi@muse.ai?cc=info@giroventi.it&subject=Segnalazione%20evento%20Giroventi">Segnala un evento via email</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="cookie.html">Cookie Policy</a>
     <a href="termini.html">Termini d'uso</a>
@@ -133,7 +133,7 @@
     <button id="reportClose" class="sheet-close report-close" type="button" aria-label="Chiudi aggiungi un evento">×</button>
 
   <h2 id="reportTitle">Aggiungi un evento</h2>
-  <p>Conosci un evento che non c'è in Giroventi? Aggiungilo: lo verifichiamo da una fonte pubblica e, se è reale, lo aggiungiamo con mappa e parcheggi. Puoi usare il modulo qui sotto oppure scriverci a <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">info@giroventi.it</a> indicando nome evento, città, data, luogo e link alla fonte.</p>
+  <p>Conosci un evento che non c'è in Giroventi? Aggiungilo: lo verifichiamo da una fonte pubblica e, se è reale, lo aggiungiamo con mappa e parcheggi. Puoi usare il modulo qui sotto oppure scriverci a <a href="mailto:crash-giroventi@muse.ai?cc=info@giroventi.it&subject=Segnalazione%20evento%20Giroventi">crash-giroventi@muse.ai</a> (in copia info@giroventi.it) indicando nome evento, città, data, luogo e link alla fonte.</p>
   <div class="report-form">
     <input id="repTitle" type="text" placeholder="Nome dell'evento *" autocomplete="off">
     <input id="repCity" type="text" placeholder="Città *" autocomplete="off">
@@ -187,7 +187,7 @@
         <button id="bugCopy" class="btn" type="button">Copia il testo</button>
       </div>
       <p id="bugMsg" class="report-msg" role="status" aria-live="polite"></p>
-      <p class="bug-note">“Invia via email” apre la tua app email con destinatario <strong>info@giroventi.it</strong> e testo già compilato: controllalo e premi Invia. Se non hai un'app email configurata, copia il testo e mandalo come preferisci.</p>
+      <p class="bug-note">“Invia via email” apre la tua app email con destinatario <strong>crash-giroventi@muse.ai</strong>, in copia <strong>info@giroventi.it</strong>, e testo già compilato: controllalo e premi Invia. Se non hai un'app email configurata, copia il testo e mandalo come preferisci.</p>
     </div>
   </div>
 </div>
@@ -247,6 +247,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=27"></script>
+<script src="app.js?v=28"></script>
 </body>
 </html>

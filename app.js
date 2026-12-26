@@ -1011,11 +1011,10 @@ document.getElementById("repSend")?.addEventListener("click", () => {
   const body = ["Evento: " + title, "Città: " + city,
     "Data/orario: " + (v("repWhen") || "-"), "Luogo: " + (v("repWhere") || "-"),
     "Fonte: " + (v("repLink") || "-"), "", "Segnalato da un utente Giroventi."].join("\n");
-  const url = "https://github.com/Applicosando/giroventi/issues/new?title=" +
-    encodeURIComponent("Segnalazione evento: " + title + " (" + city + ")") +
-    "&body=" + encodeURIComponent(body);
-  msg.textContent = "Grazie! Si apre la pagina di invio con la segnalazione già compilata: premi \"Submit new issue\" per mandarla. La verifichiamo e, se è reale, la aggiungiamo.";
-  window.open(url, "_blank", "noopener");
+  const subject = "Segnalazione evento Giroventi: " + title + " (" + city + ")";
+  msg.textContent = "Grazie! Si apre la tua app email: destinatario crash-giroventi@muse.ai, in copia info@giroventi.it. Controlla la segnalazione e premi Invia: la verifichiamo e, se è reale, la aggiungiamo.";
+  location.href = "mailto:crash-giroventi@muse.ai?cc=info@giroventi.it&subject=" +
+    encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
 });
 
 // Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
@@ -1172,8 +1171,8 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     refreshAutoInfo();
     var subject = "Bug Giroventi — " + value("bugSection") + " — " +
       value("bugSeverity").split(" — ")[0];
-    msg.textContent = "Grazie! Si apre la tua app email con la segnalazione già compilata per info@giroventi.it: controllala e premi Invia.";
-    location.href = "mailto:info@giroventi.it?subject=" +
+    msg.textContent = "Grazie! Si apre la tua app email: destinatario crash-giroventi@muse.ai, in copia info@giroventi.it. Controlla la segnalazione e premi Invia.";
+    location.href = "mailto:crash-giroventi@muse.ai?cc=info@giroventi.it&subject=" +
       encodeURIComponent(subject) + "&body=" + encodeURIComponent(reportText());
   });
 
@@ -1183,7 +1182,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     refreshAutoInfo();
     var text = reportText();
     function done() {
-      msg.textContent = "Testo copiato ✅ Incollalo in un'email a info@giroventi.it o dove preferisci. Grazie per la segnalazione!";
+      msg.textContent = "Testo copiato ✅ Incollalo in un'email a crash-giroventi@muse.ai, in copia a info@giroventi.it. Grazie per la segnalazione!";
     }
     function fallback() {
       var ta = document.createElement("textarea");
