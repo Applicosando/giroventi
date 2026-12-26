@@ -1260,13 +1260,20 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
       li.appendChild(rm); fileList.appendChild(li);
     });
   }
-  if (fileInput) fileInput.addEventListener("change", function () {
-    /* Snapshot prima del reset: il reset serve solo a poter riselezionare
-       lo stesso file; lo stato visibile lo gestiamo noi, cosi' il browser
-       non torna a dire "Nessun file selezionato" dopo una scelta valida. */
-    var chosen = Array.prototype.slice.call(fileInput.files || []);
+  if (fileInput) fileInput.addEventListener("click", function () {
+    /* Reset PRIMA di aprire il selettore: permette di riselezionare lo
+       stesso file senza invalidare i File gia' restituiti da Android. */
     fileInput.value = "";
-    if (!chosen.length) return;
+  });
+  if (fileInput) fileInput.addEventListener("change", function () {
+    var chosen = Array.prototype.slice.call(fileInput.files || []);
+    if (!chosen.length) {
+      if (!bugFiles.length && fileStatus) {
+        fileStatus.textContent = "⚠️ Nessun file ricevuto: riprova a scegliere foto o video";
+      }
+      setFileMsg("Nessun file ricevuto dal selettore. Se hai confermato in Google Foto, aggiorna l'app Giroventi e riprova.", false);
+      return;
+    }
     var added = [], errors = [];
     chosen.forEach(function (f) {
       if (!isMediaFile(f)) {
@@ -1287,6 +1294,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     } else if (added.length) {
       setFileMsg("Allegati pronti: " + added.length + ". Non aggiunti: " + errors.join("; ") + ".", false);
     } else {
+      if (fileStatus) fileStatus.textContent = "⚠️ Allegato non aggiunto: " + errors.join("; ");
       setFileMsg("Allegato non aggiunto: " + errors.join("; ") + ". Per i video registra pochi secondi.", false);
     }
   });
@@ -1329,7 +1337,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
       if (timer) clearTimeout(timer);
       bugFiles = []; renderFiles(); setFileMsg("", true);
       msg.className = "report-msg is-success";
-      msg.textContent = "Segnalazione con allegati inviata al servizio di consegna ✅ Se e' la prima con allegati, potrebbe servire la conferma di attivazione arrivata a info@giroventi.it prima che l'email venga recapitata.";
+      msg.textContent = "Segnalazione con allegati inviata ✅ Arriva a info@giroventi.it.";
       sendBtn.disabled = true; sendBtn.textContent = "Inviato ✓";
     }).catch(function () {
       if (timer) clearTimeout(timer);
