@@ -1,0 +1,2161 @@
+{
+ "count": 1086,
+ "events": [
+  {
+   "address": "Via Giuseppe Mazzini 28, Sassuolo",
+   "category": "teatro",
+   "city": "Sassuolo",
+   "description": "Spettacolo di Roberta Barra con Dancin' Perfect contro discriminazioni e violenza di genere, dal progetto RiEvoluzioni.",
+   "endDate": "2027-01-08",
+   "hours": "21:00",
+   "id": 1853,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.5408,
+   "lng": 10.7865,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Risorgimento",
+     "address": "Piazza Risorgimento, Sassuolo",
+     "lat": 44.5415,
+     "lng": 10.7835,
+     "note": "Circa 250 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito con prenotazione obbligatoria",
+   "region": "Emilia-Romagna",
+   "scope": "sassuolo",
+   "sourceName": "CGIL Modena",
+   "sourceUrl": "https://www.cgilmodena.it/vertigine-spettacolo-di-teatro-danza-e-musica-al-teatro-carani-di-sassuolo-venerdi-8-gennaio-per-una-cultra-del-rispetto-e-dellinclusione-contro-omofobia-razzi/",
+   "startDate": "2027-01-08",
+   "title": "Vertigine - teatro, danza e musica",
+   "venue": "Teatro Carani",
+   "zone": "Distretto ceramico"
+  },
+  {
+   "address": "Piazza Casimiro Turletti, Savigliano",
+   "category": "musica",
+   "city": "Savigliano",
+   "description": "Tradizionale concerto di Capodanno con l'ensemble femminile Le Muse diretto da Andrea Albertini, colonne sonore di Hollywood, a sostegno degli Amici dell'Ospedale.",
+   "endDate": "2027-01-01",
+   "hours": "17:00",
+   "id": 1829,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.6468,
+   "lng": 7.6592,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Turletti",
+     "address": "Piazza Casimiro Turletti, Savigliano",
+     "lat": 44.6465,
+     "lng": 7.6585,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": "Platea e palchi €30, galleria €25, loggione €20",
+   "region": "Piemonte",
+   "scope": "savigliano",
+   "sourceName": "Amici dell'Ospedale SS. Annunziata Savigliano",
+   "sourceUrl": "https://www.amiciospedalesavigliano.it/site/dettaglio.php?id_noticia=124",
+   "startDate": "2027-01-01",
+   "title": "Concerto del 1° dell'anno - Una notte a Hollywood",
+   "venue": "Teatro Civico Milanollo",
+   "zone": "Pianura cuneese"
+  },
+  {
+   "address": "Piazza Casimiro Turletti, Savigliano",
+   "category": "teatro",
+   "city": "Savigliano",
+   "description": "Musical del Corso Preaccademico di Nuove Direzioni negli appuntamenti natalizi cittadini.",
+   "endDate": "2027-01-03",
+   "hours": "15:30",
+   "id": 1830,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.6468,
+   "lng": 7.6592,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Turletti",
+     "address": "Piazza Casimiro Turletti, Savigliano",
+     "lat": 44.6465,
+     "lng": 7.6585,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Piemonte",
+   "scope": "savigliano",
+   "sourceName": "Fondazione Ente Manifestazioni Savigliano",
+   "sourceUrl": "https://www.facebook.com/EnteManifestazioniSavigliano/posts/pfbid0erTyUnRVM3qqcuvrsNcRgFzSpRJdPRPMuE6T5N8xRF74Z7GxJdCHJuVFyqEx6Vy5l",
+   "startDate": "2027-01-03",
+   "title": "Il vento dall'Est - musical",
+   "venue": "Teatro Civico Milanollo",
+   "zone": "Pianura cuneese"
+  },
+  {
+   "address": "Piazza Casimiro Turletti, Savigliano",
+   "category": "teatro",
+   "city": "Savigliano",
+   "description": "Testo di Luigi Pirandello, regia di Paolo Valerio, recupero della data annullata di novembre nella stagione comunale con Piemonte dal Vivo.",
+   "endDate": "2027-01-15",
+   "hours": "21:00",
+   "id": 1831,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.6468,
+   "lng": 7.6592,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Turletti",
+     "address": "Piazza Casimiro Turletti, Savigliano",
+     "lat": 44.6465,
+     "lng": 7.6585,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": "Ingresso a pagamento",
+   "region": "Piemonte",
+   "scope": "savigliano",
+   "sourceName": "Piazza in Festa Piemonte / Comune di Savigliano",
+   "sourceUrl": "https://piemonte.piazzainfesta.it/en/savigliano/non-si-sa-come-197684",
+   "startDate": "2027-01-15",
+   "title": "Non si sa come con Franco Branciaroli",
+   "venue": "Teatro Civico Milanollo",
+   "zone": "Pianura cuneese"
+  },
+  {
+   "address": null,
+   "category": "mostra",
+   "city": "Savona",
+   "description": "Itinerario diffuso di artigianato ceramico in oltre settanta vetrine cittadine, con voto della vetrina preferita.",
+   "endDate": "2027-01-07",
+   "hours": null,
+   "id": 275,
+   "imageUrl": "https://comune.savona.it/s3/0/media/images/municipium-image.png",
+   "images": [
+    "https://comune.savona.it/s3/0/media/images/municipium-image.png"
+   ],
+   "lat": 44.310527,
+   "lng": 8.481474,
+   "parking": [
+    {
+     "address": "Savona",
+     "lat": 44.307505,
+     "lng": 8.476471,
+     "name": "Piazza del Popolo",
+     "note": "Circa 700 m a piedi"
+    },
+    {
+     "address": "Via Agostino Chiodo, Savona",
+     "lat": 44.308746,
+     "lng": 8.48756,
+     "name": "Parkito - Savona Via Agostino Chiodo snc",
+     "note": "Circa 700 m a piedi"
+    },
+    {
+     "address": "Terminal Crociere Savona, Savona",
+     "lat": 44.309138,
+     "lng": 8.488206,
+     "name": "ParkingSavona",
+     "note": "Circa 700 m a piedi"
+    }
+   ],
+   "price": "ingresso libero",
+   "region": "Liguria",
+   "scope": "savona",
+   "sourceName": "Comune di Savona",
+   "sourceUrl": "https://comune.savona.it/it/eventi/735543",
+   "startDate": "2026-11-21",
+   "title": "Natale di Ceramica in Città",
+   "venue": "Vetrine di attività commerciali aderenti",
+   "zone": "centro"
+  },
+  {
+   "address": "Centro storico, 87029 Scalea CS",
+   "category": "festa",
+   "city": "Scalea",
+   "description": "Tre giorni di rievocazioni, cortei in costume, mercato medievale, videomapping su Palazzo Spinelli, musica, laboratori e degustazioni nel borgo antico.",
+   "endDate": "2026-12-28",
+   "hours": "Pomeriggio e sera; navetta gratuita 17:00-22:00",
+   "id": 1777,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.812,
+   "lng": 15.788,
+   "parking": [
+    {
+     "name": "Parcheggi Lungomare e Piazza Caloprese",
+     "address": "Piazza Caloprese, 87029 Scalea CS",
+     "lat": 39.809,
+     "lng": 15.7915,
+     "note": "Circa 450 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Calabria",
+   "scope": "scalea",
+   "sourceName": "TeleDiamante",
+   "sourceUrl": "https://www.telediamante.it/scaliafest-2026-tre-giorni-tra-storia-spettacoli-musica-e-sapori-nel-cuore-di-scalea/",
+   "startDate": "2026-12-26",
+   "title": "Scalia Fest 2026 – L'Epopea di Ruggiero di Lauria",
+   "venue": "Centro storico",
+   "zone": "Riviera dei Cedri"
+  },
+  {
+   "address": "Piazza Caloprese, 87029 Scalea CS",
+   "category": "festa",
+   "city": "Scalea",
+   "description": "Festeggiamenti di Capodanno in Piazza Caloprese con musica dal vivo.",
+   "endDate": "2027-01-01",
+   "hours": "Musica live dalle 23:30",
+   "id": 1778,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.8095,
+   "lng": 15.793,
+   "parking": [
+    {
+     "name": "Parcheggi Lungomare e Piazza Caloprese",
+     "address": "Piazza Caloprese, 87029 Scalea CS",
+     "lat": 39.809,
+     "lng": 15.7915,
+     "note": "Circa 140 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Calabria",
+   "scope": "scalea",
+   "sourceName": "Portale Eventi / Comune di Scalea",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-scalea",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza Caloprese",
+   "venue": "Piazza Caloprese",
+   "zone": "Riviera dei Cedri"
+  },
+  {
+   "address": "Palazzo Spinelli, 87029 Scalea CS",
+   "category": "bambini",
+   "city": "Scalea",
+   "description": "Appuntamento con la Befana a Palazzo Spinelli, a cura di Centro Donna e Amministrazione comunale.",
+   "endDate": "2027-01-06",
+   "hours": "18:00",
+   "id": 1779,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.8125,
+   "lng": 15.7875,
+   "parking": [
+    {
+     "name": "Parcheggi Lungomare e Piazza Caloprese",
+     "address": "Piazza Caloprese, 87029 Scalea CS",
+     "lat": 39.809,
+     "lng": 15.7915,
+     "note": "Circa 520 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Calabria",
+   "scope": "scalea",
+   "sourceName": "Portale Eventi / Comune di Scalea",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-scalea",
+   "startDate": "2027-01-06",
+   "title": "Befana in Piazza a Palazzo Spinelli",
+   "venue": "Palazzo Spinelli",
+   "zone": "Riviera dei Cedri"
+  },
+  {
+   "address": "Valcava, 38047 Segonzano TN",
+   "category": "musica",
+   "city": "Segonzano",
+   "description": "Il Coro La Valle chiude la giornata dei canti della Stella con un concerto natalizio itinerante a Valcava, frazione di Segonzano: canti tradizionali, Stella luminosa e percorso nelle vie del paese.",
+   "endDate": "2026-12-27",
+   "hours": "19:45 secondo il sito del coro; verificare orario e punto di partenza",
+   "id": 1315,
+   "imageUrl": null,
+   "images": [
+    "https://www.corolavalle.com/wp-content/uploads/2026/12/natale-coro-lanterne.jpg"
+   ],
+   "lat": 46.20622,
+   "lng": 11.31175,
+   "parking": [
+    {
+     "address": "Valcava, 38047 Segonzano TN",
+     "lat": 46.20622,
+     "lng": 11.31175,
+     "name": "Sosta lungo la strada principale di Valcava",
+     "note": "Circa 0 m a piedi; presso la chiesa, posti limitati"
+    },
+    {
+     "address": "Piazza Alpina 15, Montesover, 38048 Sover TN",
+     "lat": 46.21644,
+     "lng": 11.32732,
+     "name": "Area di parcheggio Piazza Alpina",
+     "note": "Circa 1,7 km a piedi; alternativa se a Valcava non si trova posto"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "segonzano",
+   "sourceName": "Coro La Valle",
+   "sourceUrl": "https://www.corolavalle.com/2026/12/27/concerto-natalizio-stella-valcava/",
+   "startDate": "2026-12-27",
+   "title": "Concerto natalizio e della Stella a Valcava",
+   "venue": "Chiesa degli Angeli Custodi di Valcava",
+   "zone": "Valcava"
+  },
+  {
+   "address": "Piazza Nives, Selva di Val Gardena",
+   "category": "mercatino",
+   "city": "Selva di Val Gardena",
+   "description": "Mercatino natalizio con cabine di funivia illuminate, musica e presepe vivente in Piazza Nives.",
+   "endDate": "2027-01-03",
+   "hours": "15:00–19:00 (stand gastronomici fino alle 20:00), tutti i giorni dal 18 dicembre",
+   "id": 1683,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.5562,
+   "lng": 11.7602,
+   "parking": [
+    {
+     "name": "Parcheggio centrale Selva / Ciampinoi",
+     "address": "Selva di Val Gardena",
+     "lat": 46.5548,
+     "lng": 11.7575,
+     "note": "Circa 260 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Trentino-Alto Adige",
+   "scope": "selva-di-val-gardena",
+   "sourceName": "Dolomiti.it – Val Gardena",
+   "sourceUrl": "https://www.dolomiti.it/it/val-gardena/news/val-gardena-eventi",
+   "startDate": "2026-11-29",
+   "title": "Mountain Christmas – mercatino di Selva",
+   "venue": "Piazza Nives",
+   "zone": "Val Gardena"
+  },
+  {
+   "address": "Chiesa parrocchiale, Selva di Val Gardena",
+   "category": "musica",
+   "city": "Selva di Val Gardena",
+   "description": "Concerto barocco natalizio nella chiesa parrocchiale.",
+   "endDate": "2026-12-28",
+   "hours": "20:30–22:00",
+   "id": 1684,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.5572,
+   "lng": 11.7618,
+   "parking": [
+    {
+     "name": "Parcheggio centrale Selva / Ciampinoi",
+     "address": "Selva di Val Gardena",
+     "lat": 46.5548,
+     "lng": 11.7575,
+     "note": "Circa 420 m a piedi"
+    }
+   ],
+   "price": "Non indicato",
+   "region": "Trentino-Alto Adige",
+   "scope": "selva-di-val-gardena",
+   "sourceName": "Comune di Selva di Val Gardena – calendario manifestazioni",
+   "sourceUrl": "https://servizi.comune.selvadivalgardena.bz.it/system/web/veranstaltung.aspx?detailonr=0&gnr_search=921&menuonr=219901613&page=2&vdatum=22.12.2026&sprache=3",
+   "startDate": "2026-12-28",
+   "title": "Natale Barocco – armonie barocche e poesie di Natale",
+   "venue": "Chiesa parrocchiale",
+   "zone": "Val Gardena"
+  },
+  {
+   "address": "Campo Frëina, Selva di Val Gardena",
+   "category": "sport",
+   "city": "Selva di Val Gardena",
+   "description": "Skishow della Scuola Sci Selva con spettacolo di droni per Capodanno.",
+   "endDate": "2027-01-01",
+   "hours": "21:00–22:45 (droni 21:45–22:00)",
+   "id": 1685,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.5502,
+   "lng": 11.7532,
+   "parking": [
+    {
+     "name": "Parcheggio Ciampinoi",
+     "address": "Selva di Val Gardena",
+     "lat": 46.551,
+     "lng": 11.7545,
+     "note": "Circa 130 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Trentino-Alto Adige",
+   "scope": "selva-di-val-gardena",
+   "sourceName": "Comune di Selva di Val Gardena – calendario manifestazioni",
+   "sourceUrl": "https://servizi.comune.selvadivalgardena.bz.it/system/web/veranstaltung.aspx?detailonr=0&gnr_search=921&menuonr=219901613&page=2&vdatum=22.12.2026&sprache=3",
+   "startDate": "2027-01-01",
+   "title": "Skishow di Capodanno e show di droni",
+   "venue": "Campo Frëina – Ciampinoi",
+   "zone": "Val Gardena"
+  },
+  {
+   "address": "Pra da Nives, Selva di Val Gardena",
+   "category": "mostra",
+   "city": "Selva di Val Gardena",
+   "description": "Scultori lavorano grandi blocchi di neve sul prato comunale Pra da Nives, trasformando il centro in galleria a cielo aperto.",
+   "endDate": "2027-01-31",
+   "hours": "Tutto il giorno",
+   "id": 1686,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.556,
+   "lng": 11.7592,
+   "parking": [
+    {
+     "name": "Parcheggio centrale Selva / Ciampinoi",
+     "address": "Selva di Val Gardena",
+     "lat": 46.5548,
+     "lng": 11.7575,
+     "note": "Circa 190 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Trentino-Alto Adige",
+   "scope": "selva-di-val-gardena",
+   "sourceName": "inside.bz.it (Associazione Turistica Selva)",
+   "sourceUrl": "https://www.inside.bz.it/it/eventi/others/69790-realizzazione-di-sculture-di-ghiaccio",
+   "startDate": "2027-01-28",
+   "title": "30° Concorso di sculture nella neve – Bella Italia",
+   "venue": "Pra da Nives",
+   "zone": "Val Gardena"
+  },
+  {
+   "address": "Piazza Saffi, Senigallia",
+   "category": "musica",
+   "city": "Senigallia",
+   "description": "Due serate di jazz diffuso tra Piazza Saffi, Piazza del Duca, Via Carducci e Foro Annonario, in Senigallia Magica.",
+   "endDate": "2026-12-27",
+   "hours": "dalle 18:00; 26 dic Swing de Niglo 18:30 Piazza Saffi, Xmas Jazz Quintet 18:45 Piazza del Duca",
+   "id": 1610,
+   "imageUrl": "https://i0.wp.com/www.quisenigallia.it/wp-content/uploads/2026/11/SENIGALLIA-feste-GI2026-11-28-7.jpg?fit=2040%2C1148&ssl=1",
+   "images": [
+    "https://i0.wp.com/www.quisenigallia.it/wp-content/uploads/2026/11/SENIGALLIA-feste-GI2026-11-28-7.jpg?fit=2040%2C1148&ssl=1"
+   ],
+   "lat": 43.7148,
+   "lng": 13.2188,
+   "parking": [
+    {
+     "name": "Parcheggio Foro Annonario",
+     "address": "Via Giosuè Carducci, Senigallia",
+     "lat": 43.7135,
+     "lng": 13.2195,
+     "note": "Circa 160 m a piedi"
+    },
+    {
+     "name": "Parcheggio Lungomare Dante Alighieri",
+     "address": "Lungomare Dante Alighieri, Senigallia",
+     "lat": 43.7155,
+     "lng": 13.2245,
+     "note": "Circa 460 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Marche",
+   "scope": "senigallia",
+   "sourceName": "QuiSenigallia / Comune di Senigallia",
+   "sourceUrl": "https://www.quisenigallia.it/2026/11/28/a-senigallia-e-gia-natale-accese-le-luminarie-foto-e-video/",
+   "startDate": "2026-12-26",
+   "title": "Sotto le stelle del Jazz - Christmas Edition",
+   "venue": "Piazze del centro storico",
+   "zone": "Costa adriatica"
+  },
+  {
+   "address": "Piazza Garibaldi, Senigallia",
+   "category": "festa",
+   "city": "Senigallia",
+   "description": "Dj Dario Micolani, coreografie, performer, countdown e dj set con Radio 105.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 23:00",
+   "id": 1611,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.7128,
+   "lng": 13.2208,
+   "parking": [
+    {
+     "name": "Parcheggio Foro Annonario",
+     "address": "Via Giosuè Carducci, Senigallia",
+     "lat": 43.7135,
+     "lng": 13.2195,
+     "note": "Circa 130 m a piedi"
+    },
+    {
+     "name": "Parcheggio Lungomare Dante Alighieri",
+     "address": "Lungomare Dante Alighieri, Senigallia",
+     "lat": 43.7155,
+     "lng": 13.2245,
+     "note": "Circa 420 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Marche",
+   "scope": "senigallia",
+   "sourceName": "Comune di Senigallia (poster ufficiale)",
+   "sourceUrl": "https://www.facebook.com/comune.senigallia/posts/pfbid03GqGJssSPtxhJr62rJWeLQCUeqe4LGqhyfcNFgKAN6zBG9KfpSYCkgZw5RufAg9ql",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza - Benvenuto 2027 con Radio 105",
+   "venue": "Piazza Garibaldi",
+   "zone": "Costa adriatica"
+  },
+  {
+   "address": "Via Cesare Battisti 30, Senigallia",
+   "category": "musica",
+   "city": "Senigallia",
+   "description": "Musiche di Beethoven, Rossini e Strauss Jr. dirette da Daniele Agiman.",
+   "endDate": "2027-01-01",
+   "hours": "11:00",
+   "id": 1612,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.7138,
+   "lng": 13.2168,
+   "parking": [
+    {
+     "name": "Parcheggio Foro Annonario",
+     "address": "Via Giosuè Carducci, Senigallia",
+     "lat": 43.7135,
+     "lng": 13.2195,
+     "note": "Circa 220 m a piedi"
+    },
+    {
+     "name": "Parcheggio Lungomare Dante Alighieri",
+     "address": "Lungomare Dante Alighieri, Senigallia",
+     "lat": 43.7155,
+     "lng": 13.2245,
+     "note": "Circa 650 m a piedi"
+    }
+   ],
+   "price": "20 euro, ridotto 15 euro (VivaTicket)",
+   "region": "Marche",
+   "scope": "senigallia",
+   "sourceName": "Comune di Senigallia (poster ufficiale)",
+   "sourceUrl": "https://www.facebook.com/comune.senigallia/posts/pfbid03GqGJssSPtxhJr62rJWeLQCUeqe4LGqhyfcNFgKAN6zBG9KfpSYCkgZw5RufAg9ql",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno dell'Orchestra Sinfonica G. Rossini",
+   "venue": "Teatro La Fenice",
+   "zone": "Costa adriatica"
+  },
+  {
+   "address": "Centro storico, Senigallia",
+   "category": "musica",
+   "city": "Senigallia",
+   "description": "Soft clubbing con musica, colazione e brunch in centro storico.",
+   "endDate": "2027-01-02",
+   "hours": "10:00-13:00",
+   "id": 1613,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.7148,
+   "lng": 13.2188,
+   "parking": [
+    {
+     "name": "Parcheggio Foro Annonario",
+     "address": "Via Giosuè Carducci, Senigallia",
+     "lat": 43.7135,
+     "lng": 13.2195,
+     "note": "Circa 160 m a piedi"
+    },
+    {
+     "name": "Parcheggio Lungomare Dante Alighieri",
+     "address": "Lungomare Dante Alighieri, Senigallia",
+     "lat": 43.7155,
+     "lng": 13.2245,
+     "note": "Circa 460 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Marche",
+   "scope": "senigallia",
+   "sourceName": "Comune di Senigallia (poster ufficiale)",
+   "sourceUrl": "https://www.facebook.com/comune.senigallia/posts/pfbid03GqGJssSPtxhJr62rJWeLQCUeqe4LGqhyfcNFgKAN6zBG9KfpSYCkgZw5RufAg9ql",
+   "startDate": "2027-01-02",
+   "title": "Senigallia Morning Club - Music City",
+   "venue": "Centro storico",
+   "zone": "Costa adriatica"
+  },
+  {
+   "address": "Viale Antonio Gramsci 194, Sesto San Giovanni",
+   "category": "mostra",
+   "city": "Sesto San Giovanni",
+   "description": "Mostra dedicata al pittore sestese Federico Faruffini, nell'ambito del progetto Le Ville di Sesto.",
+   "endDate": "2027-01-17",
+   "hours": "Giovedì-domenica 15:00-19:00",
+   "id": 1472,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.53984,
+   "lng": 9.23679,
+   "parking": [
+    {
+     "name": "Parcheggio Pace",
+     "address": "Via Mantova 1, Sesto San Giovanni",
+     "lat": 45.52764,
+     "lng": 9.24449,
+     "note": "Circa 1,5 km a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Lombardia",
+   "scope": "sesto-san-giovanni",
+   "sourceName": "Quindici News - Le Ville di Sesto",
+   "sourceUrl": "https://quindicinews.it/2026/12/09/le-ville-di-sesto-al-via-la-rete-culturale-tra-villa-mylius-visconti-daragona-e-gramsci/",
+   "startDate": "2026-12-09",
+   "title": "Faruffini. Il lato inquieto dell'800 italiano",
+   "venue": "Spazio InConTRI BCC Milano, Villa Liberty",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Via Maestri del Lavoro, Sesto San Giovanni",
+   "category": "bambini",
+   "city": "Sesto San Giovanni",
+   "description": "Festa dell'Epifania con distribuzione di dolciumi, chiusura del programma natalizio comunale.",
+   "endDate": "2027-01-06",
+   "hours": "15:00",
+   "id": 1470,
+   "imageUrl": "https://comune.sestosangiovanni.mi.it/it/attachments/file/view?hash=01879654ace5e2f8a55d8b8c804dacb359ea94d10eaf08f1c6ea44790127a612&canCache=0&inLine=1",
+   "images": [
+    "https://comune.sestosangiovanni.mi.it/it/attachments/file/view?hash=01879654ace5e2f8a55d8b8c804dacb359ea94d10eaf08f1c6ea44790127a612&canCache=0&inLine=1"
+   ],
+   "lat": 45.52998,
+   "lng": 9.23113,
+   "parking": [
+    {
+     "name": "Parcheggio Pace",
+     "address": "Via Mantova 1, Sesto San Giovanni",
+     "lat": 45.52764,
+     "lng": 9.24449,
+     "note": "Circa 1,1 km a piedi"
+    }
+   ],
+   "price": "Prezzo non indicato alla fonte",
+   "region": "Lombardia",
+   "scope": "sesto-san-giovanni",
+   "sourceName": "Comune di Sesto San Giovanni",
+   "sourceUrl": "https://comune.sestosangiovanni.mi.it/it/b/63504/sesto-san-giovanni-accende-la-magia-del-natale-un-programma-ricco-di-eventi-per-tutta-la-citt",
+   "startDate": "2027-01-06",
+   "title": "Festa della Befana a SpazioArte",
+   "venue": "SpazioArte",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Via Maestri del Lavoro, Sesto San Giovanni",
+   "category": "musica",
+   "city": "Sesto San Giovanni",
+   "description": "Concerto di inizio anno con la Filarmonica Paganelli e il Coro Città di Sesto San Giovanni.",
+   "endDate": "2027-01-09",
+   "hours": "16:00",
+   "id": 1471,
+   "imageUrl": "https://comune.sestosangiovanni.mi.it/it/attachments/file/view?hash=01879654ace5e2f8a55d8b8c804dacb359ea94d10eaf08f1c6ea44790127a612&canCache=0&inLine=1",
+   "images": [
+    "https://comune.sestosangiovanni.mi.it/it/attachments/file/view?hash=01879654ace5e2f8a55d8b8c804dacb359ea94d10eaf08f1c6ea44790127a612&canCache=0&inLine=1"
+   ],
+   "lat": 45.52998,
+   "lng": 9.23113,
+   "parking": [
+    {
+     "name": "Parcheggio Pace",
+     "address": "Via Mantova 1, Sesto San Giovanni",
+     "lat": 45.52764,
+     "lng": 9.24449,
+     "note": "Circa 1,1 km a piedi"
+    }
+   ],
+   "price": "Prezzo non indicato alla fonte",
+   "region": "Lombardia",
+   "scope": "sesto-san-giovanni",
+   "sourceName": "Comune di Sesto San Giovanni",
+   "sourceUrl": "https://comune.sestosangiovanni.mi.it/it/b/63504/sesto-san-giovanni-accende-la-magia-del-natale-un-programma-ricco-di-eventi-per-tutta-la-citt",
+   "startDate": "2027-01-09",
+   "title": "Concerto di Buon Anno - Filarmonica Paganelli",
+   "venue": "SpazioArte",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Via Dante 6, Sesto San Giovanni",
+   "category": "altro",
+   "city": "Sesto San Giovanni",
+   "description": "Racconto di viaggio dalla costa basca alla Bretagna con Marco Ondertoller e Adriana Mattei, a cura degli Amici della Biblioteca con le biblioteche cittadine.",
+   "endDate": "2027-01-16",
+   "hours": "16:00",
+   "id": 1473,
+   "imageUrl": "https://www.ojeventi.it/wp-content/uploads/2026/12/due-persone-camminano-sul-mappamondo.webp",
+   "images": [
+    "https://www.ojeventi.it/wp-content/uploads/2026/12/due-persone-camminano-sul-mappamondo.webp"
+   ],
+   "lat": 45.53472,
+   "lng": 9.23881,
+   "parking": [
+    {
+     "name": "Parcheggio Pace",
+     "address": "Via Mantova 1, Sesto San Giovanni",
+     "lat": 45.52764,
+     "lng": 9.24449,
+     "note": "Circa 900 m a piedi"
+    }
+   ],
+   "price": "Prezzo non indicato alla fonte",
+   "region": "Lombardia",
+   "scope": "sesto-san-giovanni",
+   "sourceName": "Comune di Sesto San Giovanni - eventi culturali / Oj Eventi",
+   "sourceUrl": "https://www.ojeventi.it/eventi/sabato-16-gennaio-2027-in-viaggio-con-gli-occhi-e-con-il-cuore-a-sesto-san-giovanni-mi/",
+   "startDate": "2027-01-16",
+   "title": "In viaggio con gli occhi e con il cuore: Francia, la costa atlantica",
+   "venue": "Spazio Contemporaneo Talamucci, Villa Visconti d'Aragona",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Piazza Matteotti, Via 25 Aprile, 16039 Sestri Levante GE",
+   "category": "festa",
+   "city": "Sestri Levante",
+   "description": "Capodanno in Piazza Matteotti con musica dal vivo, spettacolo comico di Enzo Paci e DJ set.",
+   "endDate": "2026-12-31",
+   "hours": "Dalle 21:30",
+   "id": 1744,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.27003,
+   "lng": 9.39311,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Aldo Moro",
+     "address": "Piazza Aldo Moro, 16039 Sestri Levante GE",
+     "lat": 44.27122,
+     "lng": 9.39697,
+     "note": "Circa 330 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Liguria",
+   "scope": "sestri-levante",
+   "sourceName": "Comune di Sestri Levante",
+   "sourceUrl": "https://www.comune.sestri-levante.ge.it/novita/natale-a-sestri-levante-60-appuntamenti-dal-2-dicembre-al-10-gennaio/",
+   "startDate": "2026-12-31",
+   "title": "Grande Capodanno in Piazza Matteotti con Enzo Paci",
+   "venue": "Piazza Matteotti",
+   "zone": "Tigullio / Baia del Silenzio"
+  },
+  {
+   "address": "Via Portobello 30, 16039 Sestri Levante GE",
+   "category": "musica",
+   "city": "Sestri Levante",
+   "description": "La Filarmonica di Sestri Levante apre l'anno con il concerto di Capodanno al Convento dell'Annunziata.",
+   "endDate": "2027-01-01",
+   "hours": "17:00",
+   "id": 1745,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.26811,
+   "lng": 9.39174,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Aldo Moro",
+     "address": "Piazza Aldo Moro, 16039 Sestri Levante GE",
+     "lat": 44.27122,
+     "lng": 9.39697,
+     "note": "Circa 540 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Liguria",
+   "scope": "sestri-levante",
+   "sourceName": "Comune di Sestri Levante - programma Natale 2026 (PDF)",
+   "sourceUrl": "https://www.comune.sestri-levante.ge.it/wp-content/uploads/2026/12/eventi_2026_Natale.pdf",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno della Filarmonica di Sestri Levante",
+   "venue": "Convento dell'Annunziata",
+   "zone": "Tigullio / Baia del Silenzio"
+  },
+  {
+   "address": "Piazza Matteotti, Via 25 Aprile, 16039 Sestri Levante GE",
+   "category": "festa",
+   "city": "Sestri Levante",
+   "description": "Motobefana del Tigullio Motor Club, nel programma natalizio comunale.",
+   "endDate": "2027-01-06",
+   "hours": "Dalle 14:00",
+   "id": 1746,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.27003,
+   "lng": 9.39311,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Aldo Moro",
+     "address": "Piazza Aldo Moro, 16039 Sestri Levante GE",
+     "lat": 44.27122,
+     "lng": 9.39697,
+     "note": "Circa 330 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Liguria",
+   "scope": "sestri-levante",
+   "sourceName": "Comune di Sestri Levante - programma Natale 2026 (PDF)",
+   "sourceUrl": "https://www.comune.sestri-levante.ge.it/wp-content/uploads/2026/12/eventi_2026_Natale.pdf",
+   "startDate": "2027-01-06",
+   "title": "Motobefana",
+   "venue": "Piazza Matteotti",
+   "zone": "Tigullio / centro"
+  },
+  {
+   "address": "Piazzale Kandahar, Sestriere",
+   "category": "sport",
+   "city": "Sestriere",
+   "description": "Discese in notturna sulla storica pista Kandahar durante le festività.",
+   "endDate": "2026-12-29",
+   "hours": "Sera",
+   "id": 1412,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.95738,
+   "lng": 6.88085,
+   "parking": [
+    {
+     "name": "Parcheggio Piazzale Kandahar",
+     "address": "Piazzale Kandahar, Sestriere",
+     "lat": 44.95795,
+     "lng": 6.8821,
+     "note": "Circa 120 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Piemonte",
+   "scope": "sestriere",
+   "sourceName": "ViaLattea//Bardo",
+   "sourceUrl": "https://www.turismoitalianews.it/ultime/26112-piemonte-vialattea-bardo-il-natale-oltre-la-tradizione-sci-sotto-le-stelle-pattini-sul-ghiaccio-e-nuove-esperienze-sulla-neve?tmpl=component&print=1&layout=default",
+   "startDate": "2026-12-26",
+   "title": "Sci in notturna sulla pista Kandahar",
+   "venue": "Pista Kandahar Giovanni Alberto Agnelli",
+   "zone": "Colle"
+  },
+  {
+   "address": "Piazzale Kandahar, Sestriere",
+   "category": "sport",
+   "city": "Sestriere",
+   "description": "Due slalom giganti femminili di Coppa Europa sulla Kandahar Giovanni Alberto Agnelli.",
+   "endDate": "2027-01-09",
+   "hours": null,
+   "id": 1413,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.95738,
+   "lng": 6.88085,
+   "parking": [
+    {
+     "name": "Parcheggio Piazzale Kandahar",
+     "address": "Piazzale Kandahar, Sestriere",
+     "lat": 44.95795,
+     "lng": 6.8821,
+     "note": "Circa 120 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Piemonte",
+   "scope": "sestriere",
+   "sourceName": "Vialattea",
+   "sourceUrl": "https://www.vialattea.it/en/european-cup/",
+   "startDate": "2027-01-08",
+   "title": "Coppa Europa di sci alpino femminile a Sestriere",
+   "venue": "Pista Kandahar Giovanni Alberto Agnelli",
+   "zone": "Colle"
+  },
+  {
+   "address": "Vicolo degli Umiliati 12",
+   "category": "bambini",
+   "city": "Siena",
+   "description": "Villaggio per famiglie a Villa Rubini Manenti con Casa di Babbo Natale, Casina delle Fiabe e Magiche Renne. Attività e laboratori per bambini durante le feste.",
+   "endDate": "2027-01-05",
+   "hours": "Lun-ven 16:00-19:30; sab-dom 10:30-13:00 e 16:00-19:30",
+   "id": 137,
+   "imageUrl": "https://www.comune.siena.it/sites/default/files/styles/webp/public/2026-12/mercatonelcampo.jpg.webp?itok=b4OvtYns",
+   "images": [
+    "https://www.comune.siena.it/sites/default/files/styles/webp/public/2026-12/mercatonelcampo.jpg.webp?itok=b4OvtYns"
+   ],
+   "lat": 43.324654,
+   "lng": 11.328446,
+   "parking": [
+    {
+     "address": "Viale della Vecchia, Siena",
+     "lat": 43.32213,
+     "lng": 11.324443,
+     "name": "Parcheggio Fortezza",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Martiri Caserma Lamarmora, Siena",
+     "lat": 43.326967,
+     "lng": 11.322879,
+     "name": "Parcheggio Le Fonti di Pescaia",
+     "note": "Circa 650 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Lorenzo Maitani, Siena",
+     "lat": 43.325939,
+     "lng": 11.334916,
+     "name": "Parcheggio Via Lorenzo Maitani",
+     "note": "Circa 700 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Toscana",
+   "scope": "siena",
+   "sourceName": "Comune di Siena",
+   "sourceUrl": "https://www.comune.siena.it/novita/siena-incanta-il-panforte-si-immerge-nellarte-e-arriva-semplicemente-natale-con-i-gruppi",
+   "startDate": null,
+   "title": "Family Park",
+   "venue": "Villa Rubini Manenti",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Siena",
+   "description": "Mercatini quotidiani tra piazza Matteotti, piazza Gramsci e viale XXV Aprile. Bancarelle natalizie aperte fino all'Epifania.",
+   "endDate": "2027-01-06",
+   "hours": "Tutti i giorni 10:00-20:00",
+   "id": 136,
+   "imageUrl": "https://www.comune.siena.it/sites/default/files/styles/webp/public/2026-12/mercatonelcampo.jpg.webp?itok=b4OvtYns",
+   "images": [
+    "https://www.comune.siena.it/sites/default/files/styles/webp/public/2026-12/mercatonelcampo.jpg.webp?itok=b4OvtYns"
+   ],
+   "lat": 43.321522,
+   "lng": 11.329105,
+   "parking": [
+    {
+     "address": "Viale Guglielmo Marconi, Siena",
+     "lat": 43.321604,
+     "lng": 11.324654,
+     "name": "Parcheggio Stadio",
+     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Viale Guglielmo Marconi, Siena",
+     "lat": 43.32213,
+     "lng": 11.324443,
+     "name": "Parcheggio Fortezza",
+     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Viale Armando Diaz, Siena",
+     "lat": 43.324478,
+     "lng": 11.325828,
+     "name": "Parcheggio del Tribunale",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Toscana",
+   "scope": "siena",
+   "sourceName": "Comune di Siena",
+   "sourceUrl": "https://www.comune.siena.it/novita/siena-incanta-il-panforte-si-immerge-nellarte-e-arriva-semplicemente-natale-con-i-gruppi",
+   "startDate": null,
+   "title": "Mercatini di Natale",
+   "venue": "Piazza Matteotti, Piazza Gramsci, Viale XXV Aprile",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "sport",
+   "city": "Siena",
+   "description": "Cittadella del divertimento ai giardini della Lizza con pista di pattinaggio sul ghiaccio. Attrazione invernale per famiglie e giovani.",
+   "endDate": "2027-01-07",
+   "hours": null,
+   "id": 138,
+   "imageUrl": "https://www.comune.siena.it/sites/default/files/altri_loghi_siena.png",
+   "images": [
+    "https://www.comune.siena.it/sites/default/files/altri_loghi_siena.png"
+   ],
+   "lat": 43.322342,
+   "lng": 11.328401,
+   "parking": [
+    {
+     "address": "Viale Guglielmo Marconi, Siena",
+     "lat": 43.321604,
+     "lng": 11.324654,
+     "name": "Parcheggio Stadio",
+     "note": "Circa 400 m a piedi"
+    },
+    {
+     "address": "Viale Armando Diaz, Siena",
+     "lat": 43.324478,
+     "lng": 11.325828,
+     "name": "Parcheggio del Tribunale",
+     "note": "Circa 400 m a piedi"
+    },
+    {
+     "address": "Viale Guglielmo Marconi, Siena",
+     "lat": 43.32213,
+     "lng": 11.324443,
+     "name": "Parcheggio Fortezza",
+     "note": "Circa 400 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Toscana",
+   "scope": "siena",
+   "sourceName": "Comune di Siena",
+   "sourceUrl": "https://www.comune.siena.it/novita/siena-incanta-il-panforte-si-immerge-nellarte-e-arriva-semplicemente-natale-con-i-gruppi",
+   "startDate": null,
+   "title": "Siena Christmas Ice",
+   "venue": "Giardini della Lizza",
+   "zone": "La Lizza"
+  },
+  {
+   "address": null,
+   "category": "mostra",
+   "city": "Siracusa",
+   "description": "Collettiva contemporanea solidale: il ricavato delle opere è devoluto a Save the Children per Gaza.",
+   "endDate": "2027-01-10",
+   "hours": "inaugurazione 19 dic ore 18:00; orari visita non indicati nella fonte",
+   "id": 436,
+   "imageUrl": "https://www.cosenostrenews.it/wp-content/uploads/2026/12/image.png",
+   "images": [
+    "https://www.cosenostrenews.it/wp-content/uploads/2026/12/image.png",
+    "https://www.cosenostrenews.it/wp-content/uploads/2026/12/Foto02.jpg",
+    "https://www.cosenostrenews.it/wp-content/uploads/2026/12/Foto01-2.jpg"
+   ],
+   "lat": 37.062984,
+   "lng": 15.290182,
+   "parking": [
+    {
+     "address": "Via Senatore Giuseppe Maielli, 5, Siracusa",
+     "lat": 37.065041,
+     "lng": 15.28891,
+     "name": "Parcheggio 4",
+     "note": "Circa 350 m a piedi"
+    },
+    {
+     "address": "Riva Sauro, 1, Siracusa",
+     "lat": 37.066347,
+     "lng": 15.292168,
+     "name": "Parcheggio Riva Sauro",
+     "note": "Circa 550 m a piedi"
+    },
+    {
+     "address": "Via Catania, 47, Siracusa",
+     "lat": 37.067954,
+     "lng": 15.284563,
+     "name": "Parcheggio Gelone",
+     "note": "Circa 950 m a piedi"
+    }
+   ],
+   "price": "opere disponibili a fronte di donazione a Save the Children",
+   "region": "Sicilia",
+   "scope": "siracusa",
+   "sourceName": "Cose Nostre News",
+   "sourceUrl": "https://www.cosenostrenews.it/handala-mostra-siracusa-artisti-mediterraneo-gaza-2026/",
+   "startDate": "2026-12-19",
+   "title": "Handala – 36 artisti del Mediterraneo per i bambini di Gaza",
+   "venue": "Labo Space",
+   "zone": null
+  },
+  {
+   "address": "Via XXV Aprile e centro storico, Sirmione",
+   "category": "festa",
+   "city": "Sirmione",
+   "description": "Itinerario di pietra e luce con installazioni luminose in piazze e vie del centro storico, nel calendario Natale a Sirmione 25 novembre–9 gennaio.",
+   "endDate": "2027-01-09",
+   "hours": "Tutto il giorno / sera",
+   "id": 1641,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.4935,
+   "lng": 10.6068,
+   "parking": [
+    {
+     "name": "Parcheggio Monte Baldo",
+     "address": "Via Monte Baldo, Sirmione",
+     "lat": 45.4926,
+     "lng": 10.608,
+     "note": "Circa 140 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Lombardia",
+   "scope": "sirmione",
+   "sourceName": "in-Lombardia – Turismo Regione Lombardia",
+   "sourceUrl": "https://www.in-lombardia.it/evento/sirmione-accende-lo-spirito-del-natale",
+   "startDate": "2026-11-28",
+   "title": "Light Happens – Natale a Sirmione",
+   "venue": "Centro storico",
+   "zone": "Lago di Garda"
+  },
+  {
+   "address": "Piazza Montemurro, Colombare, Sirmione",
+   "category": "sport",
+   "city": "Sirmione",
+   "description": "Pista di pattinaggio all'aperto a Colombare durante le feste.",
+   "endDate": "2027-01-10",
+   "hours": "Tutti i giorni (orari da verificare)",
+   "id": 1642,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.4722,
+   "lng": 10.6135,
+   "parking": [
+    {
+     "name": "Parcheggio Colombare",
+     "address": "Colombare, Sirmione",
+     "lat": 45.4715,
+     "lng": 10.6125,
+     "note": "Circa 110 m a piedi"
+    }
+   ],
+   "price": "5 €/ora solo pista, 10 €/ora con noleggio pattini",
+   "region": "Lombardia",
+   "scope": "sirmione",
+   "sourceName": "in-Lombardia – Turismo Regione Lombardia",
+   "sourceUrl": "https://www.in-lombardia.it/evento/sirmione-accende-lo-spirito-del-natale",
+   "startDate": "2026-12-05",
+   "title": "Pista di pattinaggio su ghiaccio",
+   "venue": "Piazza Montemurro, Colombare",
+   "zone": "Lago di Garda"
+  },
+  {
+   "address": "Palazzo Callas Exhibitions, Sirmione",
+   "category": "mostra",
+   "city": "Sirmione",
+   "description": "Collettiva degli artisti di Sirmione a Palazzo Callas Exhibitions.",
+   "endDate": "2027-03-07",
+   "hours": "Orari della mostra",
+   "id": 1644,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.493,
+   "lng": 10.6062,
+   "parking": [
+    {
+     "name": "Parcheggio Monte Baldo",
+     "address": "Via Monte Baldo, Sirmione",
+     "lat": 45.4926,
+     "lng": 10.608,
+     "note": "Circa 150 m a piedi"
+    }
+   ],
+   "price": "Non indicato",
+   "region": "Lombardia",
+   "scope": "sirmione",
+   "sourceName": "in-Lombardia – Turismo Regione Lombardia",
+   "sourceUrl": "https://www.in-lombardia.it/evento/sirmione-accende-lo-spirito-del-natale",
+   "startDate": "2026-12-05",
+   "title": "ÒRA | ORA – 19ª Mostra collettiva degli artisti sirmionesi",
+   "venue": "Palazzo Callas Exhibitions",
+   "zone": "Lago di Garda"
+  },
+  {
+   "address": "Spiaggia delle Muse, Sirmione",
+   "category": "musica",
+   "city": "Sirmione",
+   "description": "Voci gospel e luci di festa sotto l'albero sulla spiaggia al termine del centro storico.",
+   "endDate": "2026-12-26",
+   "hours": "14:30",
+   "id": 1643,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.4965,
+   "lng": 10.6065,
+   "parking": [
+    {
+     "name": "Parcheggio Monte Baldo",
+     "address": "Via Monte Baldo, Sirmione",
+     "lat": 45.4926,
+     "lng": 10.608,
+     "note": "Circa 450 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Lombardia",
+   "scope": "sirmione",
+   "sourceName": "in-Lombardia – Turismo Regione Lombardia",
+   "sourceUrl": "https://www.in-lombardia.it/evento/sirmione-accende-lo-spirito-del-natale",
+   "startDate": "2026-12-26",
+   "title": "Note di Natale – voci gospel sotto l'albero",
+   "venue": "Spiaggia delle Muse",
+   "zone": "Lago di Garda"
+  },
+  {
+   "address": null,
+   "category": "festa",
+   "city": "Sondrio",
+   "description": "Live band di Andrea Agresti per salutare il nuovo anno in piazza.",
+   "endDate": "2026-12-31",
+   "hours": "dalle 21:30 in poi",
+   "id": 323,
+   "imageUrl": "https://comune.sondrio.it/wp-content/uploads/sites/152/2026/11/Servizio-MUSEO-1920-x-1080-px-1.png",
+   "images": [
+    "https://comune.sondrio.it/wp-content/uploads/sites/152/2026/11/Servizio-MUSEO-1920-x-1080-px-1.png"
+   ],
+   "lat": 46.171208,
+   "lng": 9.871622,
+   "parking": [
+    {
+     "address": "Via Ragazzi del '99, 19, Sondrio",
+     "lat": 46.169576,
+     "lng": 9.869665,
+     "name": "Parcheggio Via Ragazzi del '99",
+     "note": "Circa 300 m a piedi"
+    },
+    {
+     "address": "Via Ezio Vanoni, 26, Sondrio",
+     "lat": 46.16659,
+     "lng": 9.86868,
+     "name": "Parcheggio Via Ezio Vanoni",
+     "note": "Circa 750 m a piedi"
+    },
+    {
+     "address": "Via Tonale, Sondrio",
+     "lat": 46.166061,
+     "lng": 9.874104,
+     "name": "Parcheggio Campus a pagamento",
+     "note": "Circa 800 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "sondrio",
+   "sourceName": "Comune di Sondrio",
+   "sourceUrl": "https://comune.sondrio.it/eventi/sondrio-natale-2026/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza",
+   "venue": "Palco di Piazza Garibaldi",
+   "zone": null
+  },
+  {
+   "address": null,
+   "category": "musica",
+   "city": "Sondrio",
+   "description": "Concerto del Coro CAI Sondrio nel giorno dell'Epifania.",
+   "endDate": "2027-01-06",
+   "hours": "ore 17:00 (calata delle befane ore 16:00)",
+   "id": 324,
+   "imageUrl": "https://comune.sondrio.it/wp-content/uploads/sites/152/2026/11/Servizio-MUSEO-1920-x-1080-px-1.png",
+   "images": [
+    "https://comune.sondrio.it/wp-content/uploads/sites/152/2026/11/Servizio-MUSEO-1920-x-1080-px-1.png"
+   ],
+   "lat": 46.171057,
+   "lng": 9.87194,
+   "parking": [
+    {
+     "address": "Via Ragazzi del '99, 19, Sondrio",
+     "lat": 46.169576,
+     "lng": 9.869665,
+     "name": "Parcheggio Via Ragazzi del '99",
+     "note": "Circa 300 m a piedi"
+    },
+    {
+     "address": "Via Ezio Vanoni, 26, Sondrio",
+     "lat": 46.16659,
+     "lng": 9.86868,
+     "name": "Parcheggio Via Ezio Vanoni",
+     "note": "Circa 700 m a piedi"
+    },
+    {
+     "address": "Via Tonale, Sondrio",
+     "lat": 46.166061,
+     "lng": 9.874104,
+     "name": "Parcheggio Campus a pagamento",
+     "note": "Circa 750 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "sondrio",
+   "sourceName": "Comune di Sondrio",
+   "sourceUrl": "https://comune.sondrio.it/eventi/sondrio-natale-2026/",
+   "startDate": "2027-01-06",
+   "title": "Concerto dell'Epifania",
+   "venue": "Piazza Campello",
+   "zone": null
+  },
+  {
+   "address": "Piazza Santa Restituta, Sora",
+   "category": "sport",
+   "city": "Sora",
+   "description": "Tappa inaugurale del circuito Di corsa sulla Terra di Lavoro: 10,5 km su circuito pianeggiante di 3,5 km da ripetere tre volte.",
+   "endDate": "2027-01-03",
+   "hours": "08:30 ritrovo, 10:00 partenza",
+   "id": 1438,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.7209,
+   "lng": 13.6145,
+   "parking": [
+    {
+     "name": "Area di parcheggio Via Abruzzi",
+     "address": "Via Abruzzi, Sora",
+     "lat": 41.715374,
+     "lng": 13.608975,
+     "note": "Circa 770 m a piedi"
+    }
+   ],
+   "price": "€12 competitiva/non competitiva con pacco gara",
+   "region": "Lazio",
+   "scope": "sora",
+   "sourceName": "Comune di Sora / FIDAL",
+   "sourceUrl": "https://www.fidal.it/calendario/Corso-Volsci-Caput-Anni-Run/REG45357",
+   "startDate": "2027-01-03",
+   "title": "Corso Volsci Caput Anni Run - 1ª edizione",
+   "venue": "Piazza Santa Restituta",
+   "zone": "Valle del Liri"
+  },
+  {
+   "address": "Via Santa Maria della Pietà, Sorrento",
+   "category": "festa",
+   "city": "Sorrento",
+   "description": "Rappresentazione con 27 scene e circa 250 figuranti, promossa da Officina Solidale e dalla parrocchia della Cattedrale.",
+   "endDate": "2027-01-05",
+   "hours": "28-30 dicembre e 1, 2, 3 e 5 gennaio, 17:30-20:30",
+   "id": 1568,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.6255,
+   "lng": 14.3735,
+   "parking": [
+    {
+     "name": "Parcheggio Correale",
+     "address": "Via Correale 25, Sorrento",
+     "lat": 40.6268,
+     "lng": 14.3745,
+     "note": "Circa 170 m a piedi"
+    },
+    {
+     "name": "Parcheggio Achille Lauro",
+     "address": "Via Correale, Sorrento",
+     "lat": 40.6275,
+     "lng": 14.3732,
+     "note": "Circa 220 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "sorrento",
+   "sourceName": "Napoli da Vivere / Comune di Sorrento",
+   "sourceUrl": "https://www.napolidavivere.it/2026/12/06/natale-sorrento-2026-programma/",
+   "startDate": "2026-12-28",
+   "title": "'O Presepio - presepe vivente con 250 figuranti",
+   "venue": "Cattedrale dei Santi Filippo e Giacomo",
+   "zone": "Penisola Sorrentina"
+  },
+  {
+   "address": "Via Santa Maria della Pieta, Sorrento",
+   "category": "festa",
+   "city": "Sorrento",
+   "description": "Rappresentazione con 27 scene e circa 250 figuranti tra Cattedrale e giardino arcivescovile.",
+   "endDate": "2027-01-05",
+   "hours": "17:30-20:30 nelle serate 28,29,30 dic e 1,2,3,5 gen",
+   "id": 1623,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.626,
+   "lng": 14.375,
+   "parking": [
+    {
+     "name": "Parcheggio Comunale Achille Lauro",
+     "address": "Via Correale 25, Sorrento",
+     "lat": 40.627621,
+     "lng": 14.378133,
+     "note": "Circa 320 m a piedi"
+    },
+    {
+     "name": "Fuorimura Parking",
+     "address": "Via Fuorimura 35, Sorrento",
+     "lat": 40.6265,
+     "lng": 14.3725,
+     "note": "Circa 220 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "sorrento",
+   "sourceName": "Comune di Sorrento",
+   "sourceUrl": "https://www.comune.sorrento.na.it/it/novita/page/citta-di-sorrento-programma-di-natale-2026",
+   "startDate": "2026-12-28",
+   "title": "'O Presepio - presepe vivente di Sorrento",
+   "venue": "Cattedrale dei Santi Filippo e Giacomo",
+   "zone": "Penisola Sorrentina"
+  },
+  {
+   "address": "Corso Italia 53, Sorrento",
+   "category": "bambini",
+   "city": "Sorrento",
+   "description": "Villaggio/Giardino di Natale per bambini a Villa Fiorentino nelle giornate indicate; nella villa fino al 10 gennaio anche la mostra I maestri del presepe.",
+   "endDate": "2027-01-06",
+   "hours": "28 e 30 dicembre, 5 e 6 gennaio (orari da programma comunale)",
+   "id": 1567,
+   "imageUrl": "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg",
+   "images": [
+    "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg"
+   ],
+   "lat": 40.6262,
+   "lng": 14.3768,
+   "parking": [
+    {
+     "name": "Parcheggio Correale",
+     "address": "Via Correale 25, Sorrento",
+     "lat": 40.6268,
+     "lng": 14.3745,
+     "note": "Circa 210 m a piedi"
+    },
+    {
+     "name": "Parcheggio Achille Lauro",
+     "address": "Via Correale, Sorrento",
+     "lat": 40.6275,
+     "lng": 14.3732,
+     "note": "Circa 340 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "sorrento",
+   "sourceName": "TrovaNapoli / Comune di Sorrento",
+   "sourceUrl": "https://www.trovanapoli.it/news/sorrento-natale-2026-programma-comune-friends-for-pino-chocoland-capodanno/",
+   "startDate": "2026-12-28",
+   "title": "Villaggio di Natale per bambini a Villa Fiorentino",
+   "venue": "Villa Fiorentino",
+   "zone": "Penisola Sorrentina"
+  },
+  {
+   "address": "Piazza Tasso, Sorrento",
+   "category": "festa",
+   "city": "Sorrento",
+   "description": "Tradizionale Ciuccio di Fuoco in Piazza Tasso, dj set dalle 23 e fuochi all'una di notte.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 18:30; dj set 23:00, fuochi 01:00",
+   "id": 1570,
+   "imageUrl": "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg",
+   "images": [
+    "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg"
+   ],
+   "lat": 40.6263,
+   "lng": 14.3757,
+   "parking": [
+    {
+     "name": "Parcheggio Correale",
+     "address": "Via Correale 25, Sorrento",
+     "lat": 40.6268,
+     "lng": 14.3745,
+     "note": "Circa 120 m a piedi"
+    },
+    {
+     "name": "Parcheggio Achille Lauro",
+     "address": "Via Correale, Sorrento",
+     "lat": 40.6275,
+     "lng": 14.3732,
+     "note": "Circa 250 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "sorrento",
+   "sourceName": "TrovaNapoli / Comune di Sorrento",
+   "sourceUrl": "https://www.trovanapoli.it/news/sorrento-natale-2026-programma-comune-friends-for-pino-chocoland-capodanno/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza Tasso: Ciuccio di Fuoco e dj set",
+   "venue": "Piazza Tasso",
+   "zone": "Penisola Sorrentina"
+  },
+  {
+   "address": "Piazza Tasso, Sorrento",
+   "category": "festa",
+   "city": "Sorrento",
+   "description": "Tradizionale Ciuccio di Fuoco in piazza Tasso, poi musica e fuochi di Capodanno.",
+   "endDate": "2026-12-31",
+   "hours": "Dalle 18:00; festa in piazza fino ai fuochi dell'1:00",
+   "id": 1624,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.6262,
+   "lng": 14.3757,
+   "parking": [
+    {
+     "name": "Parcheggio Comunale Achille Lauro",
+     "address": "Via Correale 25, Sorrento",
+     "lat": 40.627621,
+     "lng": 14.378133,
+     "note": "Circa 260 m a piedi"
+    },
+    {
+     "name": "Fuorimura Parking",
+     "address": "Via Fuorimura 35, Sorrento",
+     "lat": 40.6265,
+     "lng": 14.3725,
+     "note": "Circa 270 m a piedi"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Campania",
+   "scope": "sorrento",
+   "sourceName": "Comune di Sorrento",
+   "sourceUrl": "https://www.comune.sorrento.na.it/it/novita/page/citta-di-sorrento-programma-di-natale-2026",
+   "startDate": "2026-12-31",
+   "title": "Ciuccio di Fuoco di Capodanno",
+   "venue": "Piazza Tasso",
+   "zone": "Penisola Sorrentina"
+  },
+  {
+   "address": "Piazza Sant'Antonino 1, Sorrento",
+   "category": "musica",
+   "city": "Sorrento",
+   "description": "Musiche di Strauss con la Sorrento Sinfonietta al Teatro Tasso, la mattina di San Silvestro.",
+   "endDate": "2026-12-31",
+   "hours": "11:30",
+   "id": 1569,
+   "imageUrl": "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg",
+   "images": [
+    "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg"
+   ],
+   "lat": 40.627,
+   "lng": 14.372,
+   "parking": [
+    {
+     "name": "Parcheggio Correale",
+     "address": "Via Correale 25, Sorrento",
+     "lat": 40.6268,
+     "lng": 14.3745,
+     "note": "Circa 210 m a piedi"
+    },
+    {
+     "name": "Parcheggio Achille Lauro",
+     "address": "Via Correale, Sorrento",
+     "lat": 40.6275,
+     "lng": 14.3732,
+     "note": "Circa 120 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero fino a esaurimento posti",
+   "region": "Campania",
+   "scope": "sorrento",
+   "sourceName": "TrovaNapoli / Comune di Sorrento",
+   "sourceUrl": "https://www.trovanapoli.it/news/sorrento-natale-2026-programma-comune-friends-for-pino-chocoland-capodanno/",
+   "startDate": "2026-12-31",
+   "title": "Concerto di Fine Anno della Sorrento Sinfonietta",
+   "venue": "Teatro Tasso",
+   "zone": "Penisola Sorrentina"
+  },
+  {
+   "address": "Piazza Sant'Antonino 25, Sorrento",
+   "category": "altro",
+   "city": "Sorrento",
+   "description": "Rassegna cinema e cibo al Teatro Tasso dall'1 al 6 gennaio nel programma natalizio comunale.",
+   "endDate": "2027-01-06",
+   "hours": "Da programma festival",
+   "id": 1625,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.627,
+   "lng": 14.374,
+   "parking": [
+    {
+     "name": "Parcheggio Comunale Achille Lauro",
+     "address": "Via Correale 25, Sorrento",
+     "lat": 40.627621,
+     "lng": 14.378133,
+     "note": "Circa 360 m a piedi"
+    },
+    {
+     "name": "Fuorimura Parking",
+     "address": "Via Fuorimura 35, Sorrento",
+     "lat": 40.6265,
+     "lng": 14.3725,
+     "note": "Circa 140 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "sorrento",
+   "sourceName": "Comune di Sorrento",
+   "sourceUrl": "https://www.comune.sorrento.na.it/it/novita/page/citta-di-sorrento-programma-di-natale-2026",
+   "startDate": "2027-01-01",
+   "title": "Sorrento Film & Food Festival",
+   "venue": "Teatro Tasso",
+   "zone": "Penisola Sorrentina"
+  },
+  {
+   "address": "Piazza San Lorenzo, 38048 Sover TN",
+   "category": "musica",
+   "city": "Sover",
+   "description": "Grande concerto natalizio e della Stella con Coro La Valle, Minicoro La Valle e Orchestra FuoriTempo di Martignano. Prima, laboratorio Le Lanterne e la Stella per bambini; al termine rincaldo a cura del Gruppo Alpini di Sover.",
+   "endDate": "2026-12-27",
+   "hours": "17:30, con sfilata Voci delle Lanterne alle 17:25; laboratorio per bambini 4-12 anni alle 16:00 su iscrizione",
+   "id": 1313,
+   "imageUrl": null,
+   "images": [
+    "https://www.corolavalle.com/wp-content/uploads/2026/12/natale-coro-stella-luci.jpg"
+   ],
+   "lat": 46.22199,
+   "lng": 11.31525,
+   "parking": [
+    {
+     "address": "Piazza San Lorenzo 12, 38048 Sover TN",
+     "lat": 46.22118,
+     "lng": 11.31564,
+     "name": "Sosta Piazza San Lorenzo",
+     "note": "Circa 90 m a piedi; verificare segnaletica e disponibilità"
+    },
+    {
+     "address": "Montesover, 38048 Sover TN",
+     "lat": 46.221512,
+     "lng": 11.326063,
+     "name": "Parcheggio Autocorriere Montesover",
+     "note": "Circa 830 m a piedi"
+    },
+    {
+     "address": "Piazza Alpina 15, Montesover, 38048 Sover TN",
+     "lat": 46.21644,
+     "lng": 11.32732,
+     "name": "Area di parcheggio Piazza Alpina",
+     "note": "Circa 1,1 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "sover",
+   "sourceName": "Coro La Valle",
+   "sourceUrl": "https://www.corolavalle.com/2026/12/27/concerto-natalizio-stella-sover/",
+   "startDate": "2026-12-27",
+   "title": "Concerto natalizio e della Stella",
+   "venue": "Chiesa di San Lorenzo",
+   "zone": "Capoluogo"
+  },
+  {
+   "address": "Piscine, 38048 Sover TN",
+   "category": "festa",
+   "city": "Sover",
+   "description": "Il Minicoro La Valle porta nelle vie di Piscine di Sover la Canta itinerante della Stella, tradizione dell'Epifania con canti secolari tra case e portici, da seguire a piedi nel piccolo paese.",
+   "endDate": "2027-01-05",
+   "hours": "Dalle 15:00",
+   "id": 1314,
+   "imageUrl": null,
+   "images": [
+    "https://www.corolavalle.com/wp-content/uploads/2026/12/natale-stella-neve.jpg"
+   ],
+   "lat": 46.23709,
+   "lng": 11.32431,
+   "parking": [
+    {
+     "address": "Via dei Rossari 1, Piscine, 38048 Sover TN",
+     "lat": 46.239915,
+     "lng": 11.324794,
+     "name": "Parcheggio Via dei Rossari",
+     "note": "Circa 320 m a piedi; gratuito"
+    },
+    {
+     "address": "Montesover, 38048 Sover TN",
+     "lat": 46.221512,
+     "lng": 11.326063,
+     "name": "Parcheggio Autocorriere Montesover",
+     "note": "Circa 1,7 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "sover",
+   "sourceName": "Coro La Valle",
+   "sourceUrl": "https://www.corolavalle.com/2027/01/05/canta-della-stella-piscine-di-sover/",
+   "startDate": "2027-01-05",
+   "title": "Canta itinerante della Stella a Piscine di Sover",
+   "venue": "Vie, case e portici di Piscine",
+   "zone": "Piscine"
+  },
+  {
+   "address": "Via San Rocco 24, Sperlonga",
+   "category": "cibo",
+   "city": "Sperlonga",
+   "description": "Cena stellata con Gennaro Esposito e la brigata del Ristorante Gli Archi, anteprima di Cibum Est.",
+   "endDate": "2027-01-15",
+   "hours": "20:00",
+   "id": 1443,
+   "imageUrl": "https://i0.wp.com/www.raf103e5.it/wp-content/uploads/2026/12/image-181.png?fit=960%2C1200&ssl=1",
+   "images": [
+    "https://i0.wp.com/www.raf103e5.it/wp-content/uploads/2026/12/image-181.png?fit=960%2C1200&ssl=1"
+   ],
+   "lat": 41.25702,
+   "lng": 13.43443,
+   "parking": [
+    {
+     "name": "Parcheggio Via San Rocco",
+     "address": "Via San Rocco, Sperlonga",
+     "lat": 41.25792,
+     "lng": 13.4366,
+     "note": "Circa 210 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Itri",
+     "address": "Via Itri, Sperlonga",
+     "lat": 41.26005,
+     "lng": 13.43828,
+     "note": "Circa 470 m a piedi"
+    }
+   ],
+   "price": "a pagamento, prenotazione online",
+   "region": "Lazio",
+   "scope": "sperlonga",
+   "sourceName": "Cibum Est / Radio Antenna Fondi",
+   "sourceUrl": "https://www.raf103e5.it/2026/12/21/cibum-est-la-cucina-stellata-approda-nella-riviera-di-ulisse-quattro-chef-stellati-venti-appuntamenti-dal-28-al-31-gennaio-2027/",
+   "startDate": "2027-01-15",
+   "title": "Cibum Est: Gennaro Esposito a Sperlonga",
+   "venue": "Hotel Marconi - Ristorante Gli Archi",
+   "zone": "Riviera di Ulisse"
+  },
+  {
+   "address": "Via Vaita Sant'Andrea 20, Spoleto",
+   "category": "altro",
+   "city": "Spoleto",
+   "description": "Sesta edizione di TEDxSpoleto con dodici speaker e il primo TEDxSpoleto Salon Contaminazioni al mattino.",
+   "endDate": "2027-01-09",
+   "hours": "dalle 15:00; Salon 09:00-12:30",
+   "id": 1451,
+   "imageUrl": "https://www.comune.spoleto.pg.it/s3/720x960/s3/7047/media/dsc_4699.jpg",
+   "images": [
+    "https://www.comune.spoleto.pg.it/s3/720x960/s3/7047/media/dsc_4699.jpg"
+   ],
+   "lat": 42.73601,
+   "lng": 12.73516,
+   "parking": [
+    {
+     "name": "Parcheggio Via 17 Settembre",
+     "address": "Via 17 Settembre, Spoleto",
+     "lat": 42.74395,
+     "lng": 12.73819,
+     "note": "Circa 920 m a piedi"
+    }
+   ],
+   "price": "a pagamento, biglietti su Ticket Italia",
+   "region": "Umbria",
+   "scope": "spoleto",
+   "sourceName": "Comune di Spoleto",
+   "sourceUrl": "https://www.comune.spoleto.pg.it/it/news/2092037",
+   "startDate": "2027-01-09",
+   "title": "TEDxSpoleto 2027 - Ingenium",
+   "venue": "Teatro Nuovo Gian Carlo Menotti",
+   "zone": "Valnerina - Spoletino"
+  },
+  {
+   "address": "Spoleto",
+   "category": "festa",
+   "city": "Spoleto",
+   "description": "Spoleto festeggia il patrono San Ponziano il 14 gennaio, con la tradizionale fiera il 17 gennaio in Viale Trento e Trieste.",
+   "endDate": "2027-01-17",
+   "hours": "14 gennaio festa patronale; 17 gennaio fiera",
+   "id": 1452,
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.73601,
+   "lng": 12.73516,
+   "parking": [
+    {
+     "name": "Parcheggio Via 17 Settembre",
+     "address": "Via 17 Settembre, Spoleto",
+     "lat": 42.74395,
+     "lng": 12.73819,
+     "note": "Circa 920 m a piedi"
+    }
+   ],
+   "price": "ingresso libero",
+   "region": "Umbria",
+   "scope": "spoleto",
+   "sourceName": "The Italy Atlas / fonti ufficiali locali",
+   "sourceUrl": "https://theitalyatlas.com/it/spoleto/eventi/",
+   "startDate": "2027-01-14",
+   "title": "Festa e Fiera di San Ponziano a Spoleto",
+   "venue": "Duomo e Viale Trento e Trieste",
+   "zone": "Valnerina - Spoletino"
+  },
+  {
+   "address": "Lungolago, Stresa",
+   "category": "festa",
+   "city": "Stresa",
+   "description": "Installazioni e proiezioni luminose sulle isole Borromee e sul lungolago, visibili da Stresa fino al 10 gennaio.",
+   "endDate": "2027-01-10",
+   "hours": "Ogni sera dalle 17:00",
+   "id": 1639,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.8838,
+   "lng": 8.5385,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Marconi / Lungolago",
+     "address": "Piazza Marconi, Stresa",
+     "lat": 45.8846,
+     "lng": 8.5378,
+     "note": "Circa 100 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero (visione dal lungolago)",
+   "region": "Piemonte",
+   "scope": "stresa",
+   "sourceName": "Portale Eventi (programma Città di Stresa / Pro Loco)",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-stresa",
+   "startDate": "2026-12-04",
+   "title": "Isole di Luce",
+   "venue": "Lungolago e Isola Bella / Isola dei Pescatori",
+   "zone": "Lago Maggiore"
+  },
+  {
+   "address": "Lungolago, Stresa",
+   "category": "mercatino",
+   "city": "Stresa",
+   "description": "Casette in legno con artigianato, vintage, regali e specialità invernali sul lungolago, nel programma Natale a Stresa promosso da Città e Pro Loco.",
+   "endDate": "2027-01-06",
+   "hours": "Dalle 10:00; tutti i giorni dal 26 dicembre al 6 gennaio",
+   "id": 1638,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.8842,
+   "lng": 8.5375,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Marconi / Lungolago",
+     "address": "Piazza Marconi, Stresa",
+     "lat": 45.8846,
+     "lng": 8.5378,
+     "note": "Circa 50 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Piemonte",
+   "scope": "stresa",
+   "sourceName": "Portale Eventi (programma Città di Stresa / Pro Loco)",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-stresa",
+   "startDate": "2026-12-05",
+   "title": "Natale a Stresa – Mercatini sul lungolago",
+   "venue": "Lungolago di Stresa",
+   "zone": "Lago Maggiore"
+  },
+  {
+   "address": "Levo, Stresa",
+   "category": "musica",
+   "city": "Stresa",
+   "description": "Ultimo appuntamento della rassegna Levo in Musica nella chiesa parrocchiale della frazione collinare di Levo.",
+   "endDate": "2027-01-02",
+   "hours": "18:00",
+   "id": 1640,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.8935,
+   "lng": 8.5135,
+   "parking": [
+    {
+     "name": "Parcheggio di Levo",
+     "address": "Levo, Stresa",
+     "lat": 45.893,
+     "lng": 8.5142,
+     "note": "Circa 80 m a piedi"
+    }
+   ],
+   "price": "Non indicato",
+   "region": "Piemonte",
+   "scope": "stresa",
+   "sourceName": "Portale Eventi (programma Città di Stresa / Pro Loco)",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-stresa",
+   "startDate": "2027-01-02",
+   "title": "Levo in Musica – concerto di chiusura",
+   "venue": "Chiesa Parrocchiale di Levo",
+   "zone": "Lago Maggiore"
+  },
+  {
+   "address": "Piazza Benedetto Tozzi, Subiaco",
+   "category": "festa",
+   "city": "Subiaco",
+   "description": "Sotto il tendone riscaldato in piazza laboratori, giochi e merende per bambini, nell'ambito del Natale sublacense.",
+   "endDate": "2026-12-30",
+   "hours": "dal pomeriggio, vedi programma",
+   "id": 1434,
+   "imageUrl": "https://mycity.s3.sbg.io.cloud.ovh.net/5461535/Subiaco_Natale-2026.jpg",
+   "images": [
+    "https://mycity.s3.sbg.io.cloud.ovh.net/5461535/Subiaco_Natale-2026.jpg"
+   ],
+   "lat": 41.92526,
+   "lng": 13.09815,
+   "parking": [
+    {
+     "name": "Parcheggio Viale della Repubblica",
+     "address": "Viale della Repubblica, Subiaco",
+     "lat": 41.92547,
+     "lng": 13.09201,
+     "note": "Circa 510 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazza Paolo Borsellino",
+     "address": "Piazza Paolo Borsellino, Subiaco",
+     "lat": 41.92335,
+     "lng": 13.09378,
+     "note": "Circa 420 m a piedi"
+    }
+   ],
+   "price": "ingresso libero",
+   "region": "Lazio",
+   "scope": "subiaco",
+   "sourceName": "Città di Subiaco",
+   "sourceUrl": "https://comune.subiaco.rm.it/notizie/3692522",
+   "startDate": "2026-12-27",
+   "title": "Subiaco Accendiamo la Meraviglia: Tradizioni nel Borgo",
+   "venue": "Piazza Benedetto Tozzi",
+   "zone": "Valle dell'Aniene"
+  },
+  {
+   "address": "Piazza Benedetto Tozzi, Subiaco",
+   "category": "festa",
+   "city": "Subiaco",
+   "description": "Natale di Gusto in piazza dal 3 al 6 gennaio e, il 6 gennaio alle 18:00, discesa della Befana con i Vigili del Fuoco.",
+   "endDate": "2027-01-06",
+   "hours": "15:00-19:00; 6 gennaio Befana ore 18:00",
+   "id": 1435,
+   "imageUrl": "https://mycity.s3.sbg.io.cloud.ovh.net/5461535/Subiaco_Natale-2026.jpg",
+   "images": [
+    "https://mycity.s3.sbg.io.cloud.ovh.net/5461535/Subiaco_Natale-2026.jpg"
+   ],
+   "lat": 41.92526,
+   "lng": 13.09815,
+   "parking": [
+    {
+     "name": "Parcheggio Viale della Repubblica",
+     "address": "Viale della Repubblica, Subiaco",
+     "lat": 41.92547,
+     "lng": 13.09201,
+     "note": "Circa 510 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazza Paolo Borsellino",
+     "address": "Piazza Paolo Borsellino, Subiaco",
+     "lat": 41.92335,
+     "lng": 13.09378,
+     "note": "Circa 420 m a piedi"
+    }
+   ],
+   "price": "ingresso libero",
+   "region": "Lazio",
+   "scope": "subiaco",
+   "sourceName": "Città di Subiaco",
+   "sourceUrl": "https://comune.subiaco.rm.it/notizie/3692522",
+   "startDate": "2027-01-03",
+   "title": "Subiaco Accendiamo la Meraviglia: Natale di Gusto e Befana",
+   "venue": "Piazza Benedetto Tozzi",
+   "zone": "Valle dell'Aniene"
+  },
+  {
+   "address": "Piazza Giuseppe Garibaldi, 67039 Sulmona AQ",
+   "category": "festa",
+   "city": "Sulmona",
+   "description": "Capodanno nel Villaggio di Natale di Piazza Garibaldi, sotto l'acquedotto medievale, con DJ set di MÜSA.",
+   "endDate": "2027-01-01",
+   "hours": "23:30-3:00",
+   "id": 1723,
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.04811,
+   "lng": 13.92578,
+   "parking": [
+    {
+     "name": "Parcheggio coperto Santa Chiara",
+     "address": "Via Circonvallazione Orientale 43, 67039 Sulmona AQ",
+     "lat": 42.046448,
+     "lng": 13.927172,
+     "note": "Circa 220 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Abruzzo",
+   "scope": "sulmona",
+   "sourceName": "Slowdrive Abruzzo / cartellone Natale Città di Sulmona",
+   "sourceUrl": "https://www.slowdriveabruzzo.it/eventi/mercatini-di-natale-di-sulmona/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza Garibaldi con DJ MÜSA",
+   "venue": "Piazza Garibaldi",
+   "zone": "Valle Peligna / centro storico"
+  },
+  {
+   "address": "Via Antonio De Nino 30, 67039 Sulmona AQ",
+   "category": "musica",
+   "city": "Sulmona",
+   "description": "Concerto di Capodanno al Teatro Maria Caniglia per aprire il nuovo anno.",
+   "endDate": "2027-01-01",
+   "hours": "17:30",
+   "id": 1724,
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.04953,
+   "lng": 13.92492,
+   "parking": [
+    {
+     "name": "Parcheggio coperto Santa Chiara",
+     "address": "Via Circonvallazione Orientale 43, 67039 Sulmona AQ",
+     "lat": 42.046448,
+     "lng": 13.927172,
+     "note": "Circa 390 m a piedi"
+    }
+   ],
+   "price": "Biglietti da €4 a €32",
+   "region": "Abruzzo",
+   "scope": "sulmona",
+   "sourceName": "RDG Tourism Guide / cartellone Comune di Sulmona",
+   "sourceUrl": "https://tourism.robertodigioiagroup.it/e/feste-di-fine-anno-a-sulmona",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno al Teatro Maria Caniglia",
+   "venue": "Teatro Maria Caniglia",
+   "zone": "Valle Peligna / centro storico"
+  },
+  {
+   "address": "Piazza Giuseppe Garibaldi, 67039 Sulmona AQ",
+   "category": "festa",
+   "city": "Sulmona",
+   "description": "Chiusura delle feste con la Befana Alpina tra Palazzo San Francesco e Piazza Garibaldi (con maltempo al Palazzetto dello Sport).",
+   "endDate": "2027-01-06",
+   "hours": "18:00",
+   "id": 1725,
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.04811,
+   "lng": 13.92578,
+   "parking": [
+    {
+     "name": "Parcheggio coperto Santa Chiara",
+     "address": "Via Circonvallazione Orientale 43, 67039 Sulmona AQ",
+     "lat": 42.046448,
+     "lng": 13.927172,
+     "note": "Circa 220 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Abruzzo",
+   "scope": "sulmona",
+   "sourceName": "Slowdrive Abruzzo / cartellone Natale Città di Sulmona",
+   "sourceUrl": "https://www.slowdriveabruzzo.it/eventi/mercatini-di-natale-di-sulmona/",
+   "startDate": "2027-01-06",
+   "title": "Befana Alpina",
+   "venue": "Palazzo San Francesco - Piazza Garibaldi",
+   "zone": "Valle Peligna / centro storico"
+  },
+  {
+   "address": "Chiesa di Santa Venera, Trappitello, Taormina",
+   "category": "festa",
+   "city": "Taormina",
+   "description": "XXII edizione del presepe vivente nel giardino della chiesa di Santa Venera a Trappitello, nove rappresentazioni tra Santo Stefano ed Epifania.",
+   "endDate": "2027-01-06",
+   "hours": "26, 27, 29, 30 dicembre e 1, 2, 3, 5, 6 gennaio; orari variabili (26 dic 17:00, 1 gen 18:00)",
+   "id": 1578,
+   "imageUrl": "https://wearemessina.com/uploads/2026/12/cfab3cb992ced2b5f5d0-og.jpg",
+   "images": [
+    "https://wearemessina.com/uploads/2026/12/cfab3cb992ced2b5f5d0-og.jpg"
+   ],
+   "lat": 37.8645,
+   "lng": 15.2425,
+   "parking": [
+    {
+     "name": "Parcheggio Lumbi",
+     "address": "Via Mario e Nicola Garipoli, Taormina",
+     "lat": 37.8545,
+     "lng": 15.2895,
+     "note": "Circa 4,3 km a piedi"
+    },
+    {
+     "name": "Parcheggio Porta Catania",
+     "address": "Via Luigi Pirandello, Taormina",
+     "lat": 37.8488,
+     "lng": 15.2835,
+     "note": "Circa 4,0 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "taormina",
+   "sourceName": "WeAreMessina / Comune di Taormina",
+   "sourceUrl": "https://wearemessina.com/turismo/natale-taormina-2026-programma-eventi",
+   "startDate": "2026-12-26",
+   "title": "Presepe vivente di Trappitello",
+   "venue": "Giardino della Chiesa di Santa Venera, Trappitello",
+   "zone": "Costa ionica"
+  },
+  {
+   "address": "Piazza Vittorio Emanuele, Taormina",
+   "category": "teatro",
+   "city": "Taormina",
+   "description": "Spettacolo della Stagione Teatrale 2026/27 della Fondazione Taormina, diretti da Alexander Sunny.",
+   "endDate": "2026-12-28",
+   "hours": "21:00",
+   "id": 1579,
+   "imageUrl": "https://wearemessina.com/uploads/2026/12/cfab3cb992ced2b5f5d0-og.jpg",
+   "images": [
+    "https://wearemessina.com/uploads/2026/12/cfab3cb992ced2b5f5d0-og.jpg"
+   ],
+   "lat": 37.8525,
+   "lng": 15.2838,
+   "parking": [
+    {
+     "name": "Parcheggio Lumbi",
+     "address": "Via Mario e Nicola Garipoli, Taormina",
+     "lat": 37.8545,
+     "lng": 15.2895,
+     "note": "Circa 550 m a piedi"
+    },
+    {
+     "name": "Parcheggio Porta Catania",
+     "address": "Via Luigi Pirandello, Taormina",
+     "lat": 37.8488,
+     "lng": 15.2835,
+     "note": "Circa 410 m a piedi"
+    }
+   ],
+   "price": "A pagamento",
+   "region": "Sicilia",
+   "scope": "taormina",
+   "sourceName": "WeAreMessina / Fondazione Taormina",
+   "sourceUrl": "https://wearemessina.com/turismo/natale-taormina-2026-programma-eventi",
+   "startDate": "2026-12-28",
+   "title": "The Black Blues Brothers al Palazzo dei Congressi",
+   "venue": "Palazzo dei Congressi, Sala A",
+   "zone": "Costa ionica"
+  },
+  {
+   "address": "Piazza Duomo, Taormina",
+   "category": "festa",
+   "city": "Taormina",
+   "description": "Conto alla rovescia di Capodanno in Piazza Duomo, nel programma Il Natale con la vista più bella.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 22:00",
+   "id": 1580,
+   "imageUrl": "https://wearemessina.com/uploads/2026/12/cfab3cb992ced2b5f5d0-og.jpg",
+   "images": [
+    "https://wearemessina.com/uploads/2026/12/cfab3cb992ced2b5f5d0-og.jpg"
+   ],
+   "lat": 37.8518,
+   "lng": 15.2878,
+   "parking": [
+    {
+     "name": "Parcheggio Lumbi",
+     "address": "Via Mario e Nicola Garipoli, Taormina",
+     "lat": 37.8545,
+     "lng": 15.2895,
+     "note": "Circa 340 m a piedi"
+    },
+    {
+     "name": "Parcheggio Porta Catania",
+     "address": "Via Luigi Pirandello, Taormina",
+     "lat": 37.8488,
+     "lng": 15.2835,
+     "note": "Circa 500 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "taormina",
+   "sourceName": "WeAreMessina / Comune di Taormina",
+   "sourceUrl": "https://wearemessina.com/turismo/natale-taormina-2026-programma-eventi",
+   "startDate": "2026-12-31",
+   "title": "Countdown di Capodanno in Piazza Duomo",
+   "venue": "Piazza Duomo",
+   "zone": "Costa ionica"
+  }
+ ],
+ "updatedAt": "2026-12-26"
+}

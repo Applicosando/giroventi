@@ -1,2390 +1,2226 @@
 {
- "count": 854,
+ "count": 1086,
  "events": [
   {
    "address": null,
-   "category": "musica",
-   "city": "Enna",
-   "description": "Gala lirico di inizio anno inserito nel programma EnNatale 2026-2027.",
-   "endDate": "2027-01-02",
-   "hours": "ore 20:00",
-   "id": 428,
-   "imageUrl": null,
-   "images": [],
-   "lat": 37.568116,
-   "lng": 14.280453,
-   "parking": [
-    {
-     "address": "Viale Guglielmo Marconi,94100 Enna EN, Italia, Piazza della Repubblica,6, 94100 Enna EN, Italia, Enna",
-     "lat": 37.568118,
-     "lng": 14.278745,
-     "name": "Parcheggio MATEGI",
-     "note": "Circa 200 m a piedi"
-    },
-    {
-     "address": "Via Roma, 330, Enna",
-     "lat": 37.568623,
-     "lng": 14.27621,
-     "name": "Parking spaces",
-     "note": "Circa 500 m a piedi"
-    },
-    {
-     "address": "Enna",
-     "lat": 37.569162,
-     "lng": 14.274891,
-     "name": "Parcheggio Disabili",
-     "note": "Circa 650 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Sicilia",
-   "scope": "enna",
-   "sourceName": "AENNA – Calendario eventi a Enna",
-   "sourceUrl": "https://aenna.it/calendario-eventi-enna/",
-   "startDate": "2027-01-02",
-   "title": "Gran galà lirico di Capodanno",
-   "venue": "Teatro Francesco Paolo Neglia",
-   "zone": null
-  },
-  {
-   "address": "Centro di Ercolano",
-   "category": "festa",
-   "city": "Ercolano",
-   "description": "Parata musicale con majorette nel centro cittadino nel programma Storie di luce e di coraggio.",
-   "endDate": "2026-12-30",
-   "hours": "17:00-20:00",
-   "id": 1620,
-   "imageUrl": null,
-   "images": [],
-   "lat": 40.809,
-   "lng": 14.355,
-   "parking": [
-    {
-     "name": "Parcheggio Scavi Ercolano",
-     "address": "Via dei Papiri Ercolanesi, Ercolano",
-     "lat": 40.803304,
-     "lng": 14.348645,
-     "note": "Circa 830 m a piedi"
-    },
-    {
-     "name": "Garage Parking Scavi",
-     "address": "I Traversa IV Novembre 18, Ercolano",
-     "lat": 40.8065,
-     "lng": 14.351,
-     "note": "Circa 440 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Campania",
-   "scope": "ercolano",
-   "sourceName": "Pompei.it / Comune di Ercolano",
-   "sourceUrl": "https://www.pompei.it/eventi/Festivita-natale-capodanno-a-ercolano.htm",
-   "startDate": "2026-12-30",
-   "title": "Natale a Ercolano - Parata musicale con majorette",
-   "venue": "Centro cittadino",
-   "zone": "Vesuviano"
-  },
-  {
-   "address": "Piazza Carlo di Borbone, Ercolano",
-   "category": "bambini",
-   "city": "Ercolano",
-   "description": "Animazione per bambini e famiglie in piazza Carlo di Borbone a ridosso dell'Epifania.",
-   "endDate": "2027-01-05",
-   "hours": "16:00-18:30",
-   "id": 1621,
-   "imageUrl": null,
-   "images": [],
-   "lat": 40.8045,
-   "lng": 14.358,
-   "parking": [
-    {
-     "name": "Parcheggio Scavi Ercolano",
-     "address": "Via dei Papiri Ercolanesi, Ercolano",
-     "lat": 40.803304,
-     "lng": 14.348645,
-     "note": "Circa 800 m a piedi"
-    },
-    {
-     "name": "Garage Parking Scavi",
-     "address": "I Traversa IV Novembre 18, Ercolano",
-     "lat": 40.8065,
-     "lng": 14.351,
-     "note": "Circa 630 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Campania",
-   "scope": "ercolano",
-   "sourceName": "Napoli da Vivere / Comune di Ercolano",
-   "sourceUrl": "https://www.napolidavivere.it/2026/12/09/natale-a-ercolano-2026/",
-   "startDate": "2027-01-04",
-   "title": "Villaggio delle Meraviglie",
-   "venue": "Piazza Carlo di Borbone",
-   "zone": "Vesuviano"
-  },
-  {
-   "address": "Via Bordiga, Ercolano",
-   "category": "altro",
-   "city": "Ercolano",
-   "description": "Appuntamento sportivo dell'Epifania in via Bordiga, chiusura del programma natalizio.",
-   "endDate": "2027-01-06",
-   "hours": "10:00-13:00",
-   "id": 1622,
-   "imageUrl": null,
-   "images": [],
-   "lat": 40.807,
-   "lng": 14.362,
-   "parking": [
-    {
-     "name": "Parcheggio Scavi Ercolano",
-     "address": "Via dei Papiri Ercolanesi, Ercolano",
-     "lat": 40.803304,
-     "lng": 14.348645,
-     "note": "Circa 1,2 km a piedi"
-    },
-    {
-     "name": "Garage Parking Scavi",
-     "address": "I Traversa IV Novembre 18, Ercolano",
-     "lat": 40.8065,
-     "lng": 14.351,
-     "note": "Circa 930 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Campania",
-   "scope": "ercolano",
-   "sourceName": "Napoli da Vivere / Comune di Ercolano",
-   "sourceUrl": "https://www.napolidavivere.it/2026/12/09/natale-a-ercolano-2026/",
-   "startDate": "2027-01-06",
-   "title": "Befana dello Sport",
-   "venue": "Via Bordiga",
-   "zone": "Vesuviano"
-  },
-  {
-   "address": "Piazza del Popolo, Faenza",
-   "category": "mercatino",
-   "city": "Faenza",
-   "description": "Programma natalizio nel centro storico con pista di pattinaggio in Piazza Martiri della Libertà, Brucomela, giostra e Natale sotto l'albero.",
-   "endDate": "2027-01-17",
-   "hours": "Pista e attrazioni per tutto il periodo; giochi di luce 17:00-22:00",
-   "id": 1371,
-   "imageUrl": null,
-   "images": [],
-   "lat": 44.285,
-   "lng": 11.883,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Martiri della Libertà",
-     "address": "Piazza Martiri della Libertà, Faenza",
-     "lat": 44.2845,
-     "lng": 11.8845,
-     "note": "Circa 130 m a piedi"
-    },
-    {
-     "name": "Parcheggio Viale Baccarini",
-     "address": "Viale Alfredo Baccarini, Faenza",
-     "lat": 44.2875,
-     "lng": 11.879,
-     "note": "Circa 420 m a piedi"
-    }
-   ],
-   "price": "Accesso libero; attrazioni a pagamento",
-   "region": "Emilia-Romagna",
-   "scope": "faenza",
-   "sourceName": "Visit Romagna / Comune di Faenza",
-   "sourceUrl": "https://www.visitromagna.it/xp/eventi/12387",
-   "startDate": "2026-11-21",
-   "title": "A Natale si fa 2026 - Natale a Faenza",
-   "venue": "Centro storico",
-   "zone": "Romagna"
-  },
-  {
-   "address": "Piazza del Popolo, Faenza",
-   "category": "festa",
-   "city": "Faenza",
-   "description": "33ª edizione del Brindisi di Capodanno davanti alla Torre dell'Orologio, con musica e solidarietà.",
-   "endDate": "2027-01-01",
-   "hours": "Dal pomeriggio a mezzanotte",
-   "id": 1372,
-   "imageUrl": null,
-   "images": [],
-   "lat": 44.285,
-   "lng": 11.883,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Martiri della Libertà",
-     "address": "Piazza Martiri della Libertà, Faenza",
-     "lat": 44.2845,
-     "lng": 11.8845,
-     "note": "Circa 130 m a piedi"
-    },
-    {
-     "name": "Parcheggio Viale Baccarini",
-     "address": "Viale Alfredo Baccarini, Faenza",
-     "lat": 44.2875,
-     "lng": 11.879,
-     "note": "Circa 420 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Emilia-Romagna",
-   "scope": "faenza",
-   "sourceName": "ViviCesena",
-   "sourceUrl": "https://www.vivicesena.it/faenza",
-   "startDate": "2026-12-31",
-   "title": "Brindisi di Capodanno a Faenza",
-   "venue": "Piazza del Popolo",
-   "zone": "Romagna"
-  },
-  {
-   "address": "Piazza del Popolo, Faenza",
-   "category": "festa",
-   "city": "Faenza",
-   "description": "Festa della vigilia dell'Epifania con vin brulé (bisò) in piazza e rogo del fantoccio del Niballo a mezzanotte.",
-   "endDate": "2027-01-06",
-   "hours": "Sera della vigilia dell'Epifania; rogo a mezzanotte",
-   "id": 1373,
-   "imageUrl": null,
-   "images": [],
-   "lat": 44.285,
-   "lng": 11.883,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Martiri della Libertà",
-     "address": "Piazza Martiri della Libertà, Faenza",
-     "lat": 44.2845,
-     "lng": 11.8845,
-     "note": "Circa 130 m a piedi"
-    },
-    {
-     "name": "Parcheggio Viale Baccarini",
-     "address": "Viale Alfredo Baccarini, Faenza",
-     "lat": 44.2875,
-     "lng": 11.879,
-     "note": "Circa 420 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Emilia-Romagna",
-   "scope": "faenza",
-   "sourceName": "Palazzo Milzetti - Ministero della Cultura",
-   "sourceUrl": "https://palazzomilzetti.cultura.gov.it/events/categoria/mensile/",
-   "startDate": "2027-01-05",
-   "title": "Nott de' Bisò",
-   "venue": "Piazza del Popolo",
-   "zone": "Romagna"
-  },
-  {
-   "address": "Viale Gramsci, Fano",
-   "category": "festa",
-   "city": "Fano",
-   "description": "Prima delle tre sfilate dei carri allegorici con il tradizionale getto dei dolci e la maschera El Vulón.",
-   "endDate": "2027-01-31",
-   "hours": "Dalle 15:00",
-   "id": 1363,
-   "imageUrl": null,
-   "images": [],
-   "lat": 43.845,
-   "lng": 13.015,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Andrea Costa",
-     "address": "Piazza Andrea Costa, Fano",
-     "lat": 43.844,
-     "lng": 13.0175,
-     "note": "Circa 230 m a piedi"
-    },
-    {
-     "name": "Parcheggio Viale Buozzi",
-     "address": "Viale Bruno Buozzi, Fano",
-     "lat": 43.8415,
-     "lng": 13.012,
-     "note": "Circa 460 m a piedi"
-    }
-   ],
-   "price": "€10 online fino al 31 dicembre 2026; €14 dal 1° gennaio; €18 alle casse",
-   "region": "Marche",
-   "scope": "fano",
-   "sourceName": "Carnevale di Fano - Ente Carnevalesca",
-   "sourceUrl": "https://www.carnevaledifano.com/carnevale-di-fano-2027-svelato-il-nuovo-manifesto-biglietti-a-prezzi-speciali-per-chi-li-acquista-entro-il-31-dicembre/",
-   "startDate": "2027-01-31",
-   "title": "Carnevale di Fano 2027 - Prima sfilata",
-   "venue": "Viale Gramsci",
-   "zone": "Adriatico marchigiano"
-  },
-  {
-   "address": "Viale Gramsci, Fano",
-   "category": "festa",
-   "city": "Fano",
-   "description": "Terza e ultima sfilata dei carri allegorici del Carnevale di Fano, con getto dei dolci e luminaria serale.",
-   "endDate": "2027-02-14",
-   "hours": "Dalle 15:00",
-   "id": 1364,
-   "imageUrl": null,
-   "images": [],
-   "lat": 43.845,
-   "lng": 13.015,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Andrea Costa",
-     "address": "Piazza Andrea Costa, Fano",
-     "lat": 43.844,
-     "lng": 13.0175,
-     "note": "Circa 230 m a piedi"
-    },
-    {
-     "name": "Parcheggio Viale Buozzi",
-     "address": "Viale Bruno Buozzi, Fano",
-     "lat": 43.8415,
-     "lng": 13.012,
-     "note": "Circa 460 m a piedi"
-    }
-   ],
-   "price": "€10 online fino al 31 dicembre 2026; €14 dal 1° gennaio; €18 alle casse",
-   "region": "Marche",
-   "scope": "fano",
-   "sourceName": "Carnevale di Fano - Ente Carnevalesca",
-   "sourceUrl": "https://www.carnevaledifano.com/carnevale-di-fano-2027-svelato-il-nuovo-manifesto-biglietti-a-prezzi-speciali-per-chi-li-acquista-entro-il-31-dicembre/",
-   "startDate": "2027-02-14",
-   "title": "Carnevale di Fano 2027 - Terza sfilata",
-   "venue": "Viale Gramsci",
-   "zone": "Adriatico marchigiano"
-  },
-  {
-   "address": "Piazza del Popolo 5",
-   "category": "mostra",
-   "city": "Fermo",
-   "description": "Oltre 150 opere tra serigrafie iconiche, copertine di vinili, fotografie e materiali editoriali di Warhol.",
-   "endDate": "2027-05-02",
-   "hours": "martedì-venerdì 10:30-13:00 e 15:30-18:00; sabato e domenica 10:30-13:00 e 15:30-19:00; lunedì chiuso",
-   "id": 495,
-   "imageUrl": "https://www.fermomusei.it/wp-content/uploads/2026/12/Andy-Warhol_Rivista-Interview_Dicembre-1972.jpg",
+   "category": "teatro",
+   "city": "Cesena",
+   "description": "Balletto in due atti tra canzoni francesi e una nuova versione coreografica del Boléro di Ravel.",
+   "endDate": "2026-12-31",
+   "hours": "ore 21:00; brindisi in foyer circa 22:45",
+   "id": 288,
+   "imageUrl": "https://static-www.comune.cesena.fc.it/wp-content/uploads/2026/11/solo_mappa_natale26_ridotta.jpg",
    "images": [
-    "https://www.fermomusei.it/wp-content/uploads/2026/12/Andy-Warhol_Rivista-Interview_Dicembre-1972.jpg",
-    "https://www.fermomusei.it/wp-content/uploads/2026/12/Andy-Warhol_Rivista-Interview_Dicembre-1972-600x400.jpg",
-    "https://www.fermomusei.it/wp-content/uploads/2026/11/Andy-Warhol_copertina-per-The-Velvet-Undergound_1967_Verve-Records-MGM-Records-401x399.jpg"
+    "https://static-www.comune.cesena.fc.it/wp-content/uploads/2026/11/solo_mappa_natale26_ridotta.jpg"
    ],
-   "lat": 43.161845,
-   "lng": 13.718457,
+   "lat": 44.135742,
+   "lng": 12.248202,
    "parking": [
     {
-     "address": "Via della Rocca, 9, Fermo",
-     "lat": 43.16089,
-     "lng": 13.717584,
-     "name": "Parco giochi",
-     "note": "Circa 150 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+     "address": "Viale Jacopo Mazzoni, 26/27, Cesena",
+     "lat": 44.137432,
+     "lng": 12.239765,
+     "name": "Parcheggio Viale Jacopo Mazzoni",
+     "note": "Circa 900 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
     },
     {
-     "address": "Piazzale Pelagallo Cardinale, 2, Fermo",
-     "lat": 43.162897,
-     "lng": 13.716995,
-     "name": "Parcheggio Piazzale Carducci",
-     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+     "address": "Via Ponte Abbadesse, 150, Cesena",
+     "lat": 44.130529,
+     "lng": 12.242302,
+     "name": "Parcheggio Via Ponte Abbadesse",
+     "note": "Circa 950 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
     },
     {
-     "address": "Via Ognisanti, 4, Fermo",
-     "lat": 43.161148,
-     "lng": 13.714539,
-     "name": "Parco della Rimembranza",
-     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": "intero 10 euro; ridotto 8 euro; under 13 gratis",
-   "region": "Marche",
-   "scope": "fermo",
-   "sourceName": "Fermo Musei",
-   "sourceUrl": "https://www.fermomusei.it/andy-warhol-fermo/",
-   "startDate": "2026-12-06",
-   "title": "Andy Warhol. Da grafico a re della Pop Art",
-   "venue": "Palazzo dei Priori",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
-   "category": "mostra",
-   "city": "Fermo",
-   "description": "Rassegna presepiale di Fermo Città del Presepe allestita nelle Piccole Cisterne romane.",
-   "endDate": "2027-01-06",
-   "hours": "feriali 17:00-19:30; festivi e prefestivi 10:00-12:00 e 16:00-19:30",
-   "id": 494,
-   "imageUrl": "https://www.visitfermo.it/wp-content/uploads/2026/12/copertina-testata-fb.jpg",
-   "images": [
-    "https://www.visitfermo.it/wp-content/uploads/2026/12/copertina-testata-fb.jpg"
-   ],
-   "lat": 43.161845,
-   "lng": 13.718457,
-   "parking": [
-    {
-     "address": "Via della Rocca, 9, Fermo",
-     "lat": 43.16089,
-     "lng": 13.717584,
-     "name": "Parco giochi",
-     "note": "Circa 150 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Piazzale Pelagallo Cardinale, 2, Fermo",
-     "lat": 43.162897,
-     "lng": 13.716995,
-     "name": "Parcheggio Piazzale Carducci",
-     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via Ognisanti, 4, Fermo",
-     "lat": 43.161148,
-     "lng": 13.714539,
-     "name": "Parco della Rimembranza",
-     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Marche",
-   "scope": "fermo",
-   "sourceName": "Visit Fermo",
-   "sourceUrl": "https://www.visitfermo.it/it/eventi-da-non-perdere/fermo-magica/fermo-magica-e-la-tua-storia-di-natale-2026",
-   "startDate": "2026-12-06",
-   "title": "Mostra Nazionale dei Presepi",
-   "venue": "Piccole Cisterne romane",
-   "zone": "centro storico"
-  },
-  {
-   "address": "Piazza del Popolo 1",
-   "category": "mercatino",
-   "city": "Fermo",
-   "description": "Mercatini di artigianato e prodotti tipici nelle vie del centro e in Piazza del Popolo in più giornate festive.",
-   "endDate": "2027-01-10",
-   "hours": "giorni 20, 26, 27 dic e 3, 10 gen, 9:00-21:00",
-   "id": 493,
-   "imageUrl": null,
-   "images": [],
-   "lat": 43.161242,
-   "lng": 13.718326,
-   "parking": [
-    {
-     "address": "Via della Rocca, 9, Fermo",
-     "lat": 43.16089,
-     "lng": 13.717584,
-     "name": "Parco giochi",
-     "note": "Circa 100 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Piazzale Pelagallo Cardinale, 2, Fermo",
-     "lat": 43.162897,
-     "lng": 13.716995,
-     "name": "Parcheggio Piazzale Carducci",
-     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via Ognisanti, 4, Fermo",
-     "lat": 43.161148,
-     "lng": 13.714539,
-     "name": "Parco della Rimembranza",
-     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Marche",
-   "scope": "fermo",
-   "sourceName": "Visit Fermo",
-   "sourceUrl": "https://www.visitfermo.it/en/series/mercatini-di-natale",
-   "startDate": "2026-12-20",
-   "title": "Mercatini di Natale",
-   "venue": "Piazza del Popolo",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
-   "category": "mercatino",
-   "city": "Ferrara",
-   "description": "Villaggio di Natale degli artigiani e mercato Festa del Regalo tra alimenti tipici, manufatti e idee regalo.",
-   "endDate": "2027-01-06",
-   "hours": "tutti i giorni 10:00-19:00",
-   "id": 277,
-   "imageUrl": "https://d2fg1aan4gy9m1.cloudfront.net/ert/images/7568/Ferrara-natale-phPierluigi-Benini.jpg",
-   "images": [
-    "https://d2fg1aan4gy9m1.cloudfront.net/ert/images/7568/Ferrara-natale-phPierluigi-Benini.jpg"
-   ],
-   "lat": 44.834606,
-   "lng": 11.617954,
-   "parking": [
-    {
-     "address": "Piazza del Travaglio, 19a, Ferrara",
-     "lat": 44.832811,
-     "lng": 11.617264,
-     "name": "Parcheggio per biciclette",
-     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via Arianuova, 25, Ferrara",
-     "lat": 44.844739,
-     "lng": 11.620259,
-     "name": "Parcheggio Diamanti",
-     "note": "Circa 1,5 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Rampari S. Rocco, 19-25, Ferrara",
-     "lat": 44.834462,
-     "lng": 11.63474,
-     "name": "Parcheggio Rampari S. Rocco",
-     "note": "Circa 1,7 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Emilia-Romagna",
-   "scope": "ferrara",
-   "sourceName": "Visit Romagna",
-   "sourceUrl": "https://visitromagna.it/eventi/1933/ferrara-natale",
-   "startDate": "2026-11-21",
-   "title": "Mercatini Natalizi",
-   "venue": "Piazza Trento Trieste",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
-   "category": "bambini",
-   "city": "Ferrara",
-   "description": "Allestimento giocoso con Grinch ed elfo, giochi e attività per bambini.",
-   "endDate": "2026-12-30",
-   "hours": "date 5,6,7,8,12,13,19,20,23,26,27,30 dicembre, 15:00-19:00; 8,13,20 anche 10:30-12:30",
-   "id": 280,
-   "imageUrl": "https://d2fg1aan4gy9m1.cloudfront.net/ert/images/7568/Ferrara-natale-phPierluigi-Benini.jpg",
-   "images": [
-    "https://d2fg1aan4gy9m1.cloudfront.net/ert/images/7568/Ferrara-natale-phPierluigi-Benini.jpg"
-   ],
-   "lat": 44.834558,
-   "lng": 11.617607,
-   "parking": [
-    {
-     "address": "Piazza del Travaglio, 19a, Ferrara",
-     "lat": 44.832811,
-     "lng": 11.617264,
-     "name": "Parcheggio per biciclette",
-     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via Arianuova, 25, Ferrara",
-     "lat": 44.844739,
-     "lng": 11.620259,
-     "name": "Parcheggio Diamanti",
-     "note": "Circa 1,5 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Rampari S. Rocco, 19-25, Ferrara",
-     "lat": 44.834462,
-     "lng": 11.63474,
-     "name": "Parcheggio Rampari S. Rocco",
-     "note": "Circa 1,8 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Emilia-Romagna",
-   "scope": "ferrara",
-   "sourceName": "Visit Romagna",
-   "sourceUrl": "https://visitromagna.it/eventi/1933/ferrara-natale",
-   "startDate": "2026-12-05",
-   "title": "La Dimora del Grinch",
-   "venue": "Chiostro di San Paolo",
-   "zone": "centro storico"
-  },
-  {
-   "address": "Corso Martiri della Libertà",
-   "category": "altro",
-   "city": "Ferrara",
-   "description": "Proiezioni continue di luci e geometrie che trasformano lo spazio della Rotonda Foschini.",
-   "endDate": "2027-01-06",
-   "hours": "5-8, 11-13, 18-20, 24-30 dicembre e 1-6 gennaio 17:00-24:00; 31 dicembre 21:00-23:30",
-   "id": 278,
-   "imageUrl": "https://d2fg1aan4gy9m1.cloudfront.net/ert/images/7568/Ferrara-natale-phPierluigi-Benini.jpg",
-   "images": [
-    "https://d2fg1aan4gy9m1.cloudfront.net/ert/images/7568/Ferrara-natale-phPierluigi-Benini.jpg"
-   ],
-   "lat": 44.836714,
-   "lng": 11.619766,
-   "parking": [
-    {
-     "address": "Piazza del Travaglio, 19a, Ferrara",
-     "lat": 44.832811,
-     "lng": 11.617264,
-     "name": "Parcheggio per biciclette",
-     "note": "Circa 600 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via Arianuova, 25, Ferrara",
-     "lat": 44.844739,
-     "lng": 11.620259,
-     "name": "Parcheggio Diamanti",
+     "address": "Piazza Aldo Moro, 170, Cesena",
+     "lat": 44.143795,
+     "lng": 12.248628,
+     "name": "Parcheggio tondo",
      "note": "Circa 1,2 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Rampari S. Rocco, 19-25, Ferrara",
-     "lat": 44.834462,
-     "lng": 11.63474,
-     "name": "Parcheggio Rampari S. Rocco",
-     "note": "Circa 1,6 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
     }
    ],
    "price": null,
    "region": "Emilia-Romagna",
-   "scope": "ferrara",
-   "sourceName": "Visit Romagna",
-   "sourceUrl": "https://visitromagna.it/eventi/1933/ferrara-natale",
-   "startDate": "2026-12-05",
-   "title": "Mirabilia, la Rotonda infinita – videomapping immersivo",
-   "venue": "Rotonda Foschini, Teatro Comunale",
+   "scope": "cesena",
+   "sourceName": "Comune di Cesena",
+   "sourceUrl": "https://www.comune.cesena.fc.it/vivere-il-comune/eventi/natale-a-cesena-3/",
+   "startDate": "2026-12-31",
+   "title": "La vie en rose. Boléro – Balletto di Milano",
+   "venue": "Teatro Bonci",
    "zone": "centro storico"
   },
   {
-   "address": "San Felice, 38050 Fierozzo TN",
+   "address": "Porto Canale, Cesenatico",
    "category": "festa",
-   "city": "Fierozzo",
-   "description": "Anche a Fierozzo i cantori della Stella visitano i masi nelle serate di Capodanno ed Epifania con tre canti tradizionali, coprendo San Felice e San Francesco. Tradizione comunitaria da seguire con discrezione.",
-   "endDate": "2027-01-06",
-   "hours": "Solo due serate tradizionali: 1 e 6 gennaio, serale; il 6 gennaio partenze 16:30-17:00 dai masi, conclusione circa 22:00. Orari indicativi",
-   "id": 1320,
+   "city": "Cesenatico",
+   "description": "Unico presepe galleggiante al mondo su antiche imbarcazioni adriatiche, oltre 50 statue a grandezza naturale, per i 40 anni dell'allestimento.",
+   "endDate": "2027-01-10",
+   "hours": "Sempre visibile dalle banchine, suggestivo al calare della sera",
+   "id": 1858,
    "imageUrl": null,
    "images": [],
-   "lat": 46.11069,
-   "lng": 11.3187,
+   "lat": 44.2015,
+   "lng": 12.4018,
    "parking": [
     {
-     "address": "SP135, San Felice, 38050 Fierozzo TN",
-     "lat": 46.11846,
-     "lng": 11.33584,
-     "name": "Parcheggio Scuola Primaria SP135",
-     "note": "Circa 1,6 km a piedi"
-    },
-    {
-     "address": "SP135, 38050 Fierozzo TN",
-     "lat": 46.1026989,
-     "lng": 11.339052,
-     "name": "Area di sosta SP135 verso San Francesco",
-     "note": "Circa 1,8 km a piedi; area di sosta mappata OSM"
+     "name": "Parcheggio Largo San Giacomo",
+     "address": "Largo San Giacomo, Cesenatico",
+     "lat": 44.2008,
+     "lng": 12.4025,
+     "note": "Circa 100 m a piedi"
     }
    ],
-   "price": "Gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "fierozzo",
-   "sourceName": "VisitTrentino / Trentino Cultura",
-   "sourceUrl": "https://www.visittrentino.info/it/articoli/mocheni/canta-stella-tradizione-epifania",
-   "startDate": "2027-01-01",
-   "title": "Il Rito della Stella di Fierozzo",
-   "venue": "Itinerante di maso in maso",
-   "zone": "San Felice e San Francesco"
+   "price": "Ingresso gratuito",
+   "region": "Emilia-Romagna",
+   "scope": "cesenatico",
+   "sourceName": "Portale Eventi / Visit Cesenatico",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-cesenatico",
+   "startDate": "2026-11-29",
+   "title": "Presepe della Marineria - 40ª edizione",
+   "venue": "Porto Canale Leonardesco",
+   "zone": "Riviera romagnola"
   },
   {
-   "address": null,
-   "category": "bambini",
-   "city": "Firenze",
-   "description": "Nel giardino della Fortezza da Basso: ruota panoramica alta 55 metri, pista di pattinaggio sul ghiaccio e villaggio di Natale.",
-   "endDate": "2027-01-11",
-   "hours": null,
-   "id": 60,
-   "imageUrl": "https://a.storyblok.com/f/296088496847706/3000x2000/781a448053/186966aa46f3a241a0d5a3d1969a2cfe.jpg/m/1200x630/filters:format(jpeg):quality(80)",
-   "images": [
-    "https://a.storyblok.com/f/296088496847706/3000x2000/781a448053/186966aa46f3a241a0d5a3d1969a2cfe.jpg/m/1200x630/filters:format(jpeg):quality(80)"
-   ],
-   "lat": 43.78174563,
-   "lng": 11.24867051,
-   "parking": [
-    {
-     "address": "Piazzale Caduti nei Lager, Firenze",
-     "lat": 43.78275,
-     "lng": 11.24618,
-     "name": "Parcheggio Stazione Fortezza Fiera",
-     "note": "Proprio accanto alla Fortezza, circa 300 m a piedi: l'opzione più comoda."
-    },
-    {
-     "address": "Viale Giovanni Milton, 103, Firenze",
-     "lat": 43.78364,
-     "lng": 11.25259,
-     "name": "Parcheggio Viale Milton",
-     "note": "Circa 500 m a piedi, lato viali di circonvallazione."
-    },
-    {
-     "address": "Piazza della Stazione, 13, Firenze",
-     "lat": 43.77577,
-     "lng": 11.24925,
-     "name": "Parcheggio Stazione Santa Maria Novella",
-     "note": "Circa 850 m a piedi dalla Fortezza, utile se il parcheggio Fiera è pieno."
-    }
-   ],
-   "price": null,
-   "region": "Toscana",
-   "scope": "firenze",
-   "sourceName": "Casale La Gora",
-   "sourceUrl": "https://www.casalelagora.it/journal/dicembre-a-firenze/",
-   "startDate": "2026-12-04",
-   "title": "Natale in Fortezza: Florence Eye e Florence on Ice",
-   "venue": "Fortezza da Basso",
-   "zone": "Fortezza / stazione"
-  },
-  {
-   "address": null,
-   "category": "festa",
-   "city": "Firenze",
-   "description": "Il festival delle luci Onde di luce illumina la città la sera, con videomapping su Ponte Vecchio, Palazzo Vecchio e San Paolino e illuminazioni in centro.",
-   "endDate": "2027-01-06",
-   "hours": "La sera",
-   "id": 59,
-   "imageUrl": "https://a.storyblok.com/f/296088496847706/3000x2000/781a448053/186966aa46f3a241a0d5a3d1969a2cfe.jpg/m/1200x630/filters:format(jpeg):quality(80)",
-   "images": [
-    "https://a.storyblok.com/f/296088496847706/3000x2000/781a448053/186966aa46f3a241a0d5a3d1969a2cfe.jpg/m/1200x630/filters:format(jpeg):quality(80)"
-   ],
-   "lat": 43.767925,
-   "lng": 11.2531435,
-   "parking": [
-    {
-     "address": "Piazza della Stazione, 13, Firenze",
-     "lat": 43.77577,
-     "lng": 11.24925,
-     "name": "Parcheggio Stazione Santa Maria Novella",
-     "note": "Circa 1,2 km a piedi da Ponte Vecchio passeggiando tra le luci; fuori dalla ZTL."
-    },
-    {
-     "address": "Piazza del Mercato Centrale, 1, Firenze",
-     "lat": 43.77645,
-     "lng": 11.25388,
-     "name": "Parcheggio San Lorenzo – Mercato Centrale",
-     "note": "Circa 1,2 km a piedi, comodo per iniziare il giro da San Lorenzo."
-    },
-    {
-     "address": "Piazza della Calza, 1, Firenze",
-     "lat": 43.76101,
-     "lng": 11.2417,
-     "name": "Parcheggio Oltrarno",
-     "note": "Lato Santo Spirito/Porta Romana, circa 1,5 km a piedi; tranquillo la sera."
-    }
-   ],
-   "price": null,
-   "region": "Toscana",
-   "scope": "firenze",
-   "sourceName": "Casale La Gora",
-   "sourceUrl": "https://www.casalelagora.it/journal/dicembre-a-firenze/",
-   "startDate": "2026-12-06",
-   "title": "Florence Lights Up",
-   "venue": "Ponte Vecchio e monumenti del centro",
-   "zone": "Centro storico"
-  },
-  {
-   "address": null,
-   "category": "mercatino",
-   "city": "Firenze",
-   "description": "Artigianato artistico Ars Manualis e regali fatti a mano davanti alla basilica di Santa Maria Novella, a due passi dalla stazione.",
-   "endDate": "2026-12-27",
-   "hours": "Tutti i giorni 10:00-20:00, vigilia fino alle 18:00, chiuso a Natale",
-   "id": 62,
-   "imageUrl": "https://a.storyblok.com/f/296088496847706/3000x2000/781a448053/186966aa46f3a241a0d5a3d1969a2cfe.jpg/m/1200x630/filters:format(jpeg):quality(80)",
-   "images": [
-    "https://a.storyblok.com/f/296088496847706/3000x2000/781a448053/186966aa46f3a241a0d5a3d1969a2cfe.jpg/m/1200x630/filters:format(jpeg):quality(80)"
-   ],
-   "lat": 43.77364996,
-   "lng": 11.24943372,
-   "parking": [
-    {
-     "address": "Piazza della Stazione, 13, Firenze",
-     "lat": 43.77577,
-     "lng": 11.24925,
-     "name": "Parcheggio Stazione Santa Maria Novella",
-     "note": "Circa 300 m a piedi dalla piazza, fuori dalla ZTL."
-    },
-    {
-     "address": "Borgo Ognissanti, 130, Firenze",
-     "lat": 43.77404,
-     "lng": 11.24395,
-     "name": "Parcheggio Borgo Ognissanti",
-     "note": "Circa 550 m a piedi, lato Lungarno."
-    },
-    {
-     "address": "Piazza del Mercato Centrale, 1, Firenze",
-     "lat": 43.77645,
-     "lng": 11.25388,
-     "name": "Parcheggio San Lorenzo – Mercato Centrale",
-     "note": "Circa 600 m a piedi, comodo se abbini il Mercato Centrale."
-    }
-   ],
-   "price": null,
-   "region": "Toscana",
-   "scope": "firenze",
-   "sourceName": "Casale La Gora",
-   "sourceUrl": "https://www.casalelagora.it/journal/mercatini-di-natale-a-firenze/",
-   "startDate": "2026-12-09",
-   "title": "CHRISTMArs in Piazza Santa Maria Novella",
-   "venue": "Piazza Santa Maria Novella",
-   "zone": "Centro / stazione"
-  },
-  {
-   "address": "Piazza Trento e Trieste, Fiuggi",
-   "category": "musica",
-   "city": "Fiuggi",
-   "description": "Spettacolo sulla canzone napoletana classica organizzato da Città di Fiuggi e PROMEDIA.",
-   "endDate": "2027-01-05",
-   "hours": "21:00",
-   "id": 1436,
+   "address": "Via Carlo Armellini 18, Cesenatico",
+   "category": "mostra",
+   "city": "Cesenatico",
+   "description": "Mostra fotografica su quattro decenni di presepe galleggiante, volti e dietro le quinte.",
+   "endDate": "2027-01-10",
+   "hours": "Sabato, domenica e festivi 10:00-12:00 e 15:00-19:00; dal 24 dicembre al 6 gennaio tutti i giorni",
+   "id": 1859,
    "imageUrl": null,
    "images": [],
-   "lat": 41.80399,
-   "lng": 13.22179,
+   "lat": 44.2002,
+   "lng": 12.4038,
    "parking": [
     {
-     "name": "Parcheggio Piazza Monsignor Terrinoni",
-     "address": "Via Ernesta Besso 25, Fiuggi",
-     "lat": 41.803606,
-     "lng": 13.222044,
-     "note": "Circa 50 m a piedi"
-    },
+     "name": "Parcheggio Largo San Giacomo",
+     "address": "Largo San Giacomo, Cesenatico",
+     "lat": 44.2008,
+     "lng": 12.4025,
+     "note": "Circa 120 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Emilia-Romagna",
+   "scope": "cesenatico",
+   "sourceName": "Portale Eventi / Museo della Marineria",
+   "sourceUrl": "https://portaleventi.it/evento/tour-tra-i-presepi-a-cesenatico",
+   "startDate": "2026-12-05",
+   "title": "Luci sul Canale - 40 anni di Presepe della Marineria",
+   "venue": "Museo della Marineria",
+   "zone": "Riviera romagnola"
+  },
+  {
+   "address": "Piazza Ciceruacchio, Cesenatico",
+   "category": "festa",
+   "city": "Cesenatico",
+   "description": "Grande festa di San Silvestro sul Porto Canale con Margò 80 e Radio Studio Delta.",
+   "endDate": "2027-01-01",
+   "hours": "Dalle 22:30",
+   "id": 1860,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.2018,
+   "lng": 12.4008,
+   "parking": [
     {
-     "name": "Parcheggio Via Casavetere",
-     "address": "Via Casavetere 5, Fiuggi",
-     "lat": 41.804,
-     "lng": 13.224,
+     "name": "Parcheggio Largo San Giacomo",
+     "address": "Largo San Giacomo, Cesenatico",
+     "lat": 44.2008,
+     "lng": 12.4025,
      "note": "Circa 180 m a piedi"
     }
    ],
-   "price": "ingresso libero",
-   "region": "Lazio",
-   "scope": "fiuggi",
-   "sourceName": "Giornale Fiuggi / Città di Fiuggi",
-   "sourceUrl": "https://www.facebook.com/giornalefiuggi/posts/pfbid0RbCBvJpvU9PkXcZ4uf9P2eynhrnJGjsKrtwCgsSeMp4By9fjyhdUAueMHZAMfKDQl",
-   "startDate": "2027-01-05",
-   "title": "Te voglio bene assaje - Emozioni e tradizioni nella Napoli del '900",
-   "venue": "Teatro Comunale di Fiuggi",
-   "zone": "Ciociaria"
-  },
-  {
-   "address": "Piazza Spada, Fiuggi",
-   "category": "sport",
-   "city": "Fiuggi",
-   "description": "Gara podistica regionale di 9 km tra boschi e fontane di Fiuggi, con camminata non competitiva sullo stesso percorso.",
-   "endDate": "2027-01-24",
-   "hours": "10:00",
-   "id": 1437,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.79231,
-   "lng": 13.22047,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Monsignor Terrinoni",
-     "address": "Via Ernesta Besso 25, Fiuggi",
-     "lat": 41.803606,
-     "lng": 13.222044,
-     "note": "Circa 1,3 km a piedi"
-    },
-    {
-     "name": "Parcheggio Via Casavetere",
-     "address": "Via Casavetere 5, Fiuggi",
-     "lat": 41.804,
-     "lng": 13.224,
-     "note": "Circa 1,3 km a piedi"
-    }
-   ],
-   "price": "a pagamento, iscrizione obbligatoria",
-   "region": "Lazio",
-   "scope": "fiuggi",
-   "sourceName": "FIDAL",
-   "sourceUrl": "https://www.fidal.it/calendario/SCORRENDO-TRA-LE-FONTI/REG45911",
-   "startDate": "2027-01-24",
-   "title": "Corri a Fiuggi - Scorrendo tra le Fonti, 9ª edizione",
-   "venue": "Piazza Spada",
-   "zone": "Ciociaria"
-  },
-  {
-   "address": "Via Geminiano Montanari, Fiumicino",
-   "category": "bambini",
-   "city": "Fiumicino",
-   "description": "Pista di ghiaccio all'aperto, Fabbrica dei Desideri con giochi a tempo e spettacoli gratuiti per famiglie. Il 23 dicembre arriva il Truck Santa Claus, il 27 Peppa Pig & George e il 2 gennaio Willy Wonka.",
-   "endDate": "2027-01-10",
-   "hours": null,
-   "id": 612,
-   "imageUrl": "https://i0.wp.com/theparallelvision.com/wp-content/uploads/2026/11/natale-al-da-vinci-2026.jpg?fit=2194%2C1375&ssl=1",
-   "images": [
-    "https://i0.wp.com/theparallelvision.com/wp-content/uploads/2026/11/natale-al-da-vinci-2026.jpg?fit=2194%2C1375&ssl=1",
-    "https://i0.wp.com/theparallelvision.com/wp-content/uploads/2026/11/natale-al-da-vinci-2026.jpg?resize=2000%2C1200&ssl=1",
-    "https://i0.wp.com/theparallelvision.com/wp-content/uploads/2026/11/natale-al-da-vinci-2026-la-fabbrica-dei-desideri.jpg?w=595&ssl=1"
-   ],
-   "lat": 41.81959,
-   "lng": 12.29509,
-   "parking": [
-    {
-     "address": "Via Luigi Galvani, Fiumicino",
-     "lat": 41.80839,
-     "lng": 12.29951,
-     "name": "Parcheggio Da Vinci",
-     "note": "Parcheggio del parco commerciale"
-    }
-   ],
-   "price": "Ingresso gratuito, eccetto noleggio pattini",
-   "region": "Lazio",
-   "scope": "roma",
-   "sourceName": "The Parallel Vision",
-   "sourceUrl": "https://theparallelvision.com/2026/11/21/natale-al-da-vinci-2026/",
-   "startDate": "2026-11-27",
-   "title": "Natale al Da Vinci 2026",
-   "venue": "Parco Commerciale Da Vinci",
-   "zone": "Piana del Sole"
-  },
-  {
-   "address": "Piazza G. B. Grassi, Fiumicino",
-   "category": "bambini",
-   "city": "Fiumicino",
-   "description": "Quattro artisti itineranti animano le località del comune con musica, magia, giocoleria e trampoli. Quattordici appuntamenti pomeridiani tra Focene, Fregene, Maccarese, Passoscuro, Isola Sacra e Aranova. La tappa finale della Rotta del Porto è in Piazza G. B. Grassi.",
-   "endDate": "2026-12-27",
-   "hours": "spettacoli dalle 14:00 alle 19:00 nelle diverse località",
-   "id": 1151,
-   "imageUrl": null,
-   "images": [
-    "https://www.comune.fiumicino.rm.it/s3/2808/media/81ea2801-101a-4eea-b353-6d1cc5747ed5.png"
-   ],
-   "lat": 41.77187,
-   "lng": 12.22894,
-   "parking": [
-    {
-     "address": "Via Portuense, 2411, Fiumicino",
-     "lat": 41.77317,
-     "lng": 12.24396,
-     "name": "Parcheggio Fiumicino",
-     "note": "A circa 1,2 km da Piazza Grassi, comodo per uscire verso Roma"
-    }
-   ],
    "price": null,
-   "region": "Lazio",
-   "scope": "roma",
-   "sourceName": "Comune di Fiumicino",
-   "sourceUrl": "https://www.comune.fiumicino.rm.it/it/news/2100943",
-   "startDate": "2026-12-27",
-   "title": "Artisti di strada a Fiumicino: 14 spettacoli per bambini e famiglie",
-   "venue": "Piazza G. B. Grassi e località del Comune di Fiumicino",
-   "zone": "Fiumicino"
+   "region": "Emilia-Romagna",
+   "scope": "cesenatico",
+   "sourceName": "La Voce di Cesenatico",
+   "sourceUrl": "https://lavocedicesenatico.it/cesenatico-il-natale-entra-nel-vivo-presepi-spettacoli-e-grande-festa-di-capodanno/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno sul Porto Canale",
+   "venue": "Piazza Ciceruacchio, Porto Canale",
+   "zone": "Riviera romagnola"
   },
   {
-   "address": null,
+   "address": "Piazza Ciceruacchio, Cesenatico",
    "category": "festa",
-   "city": "Foggia",
-   "description": "Programma natalizio a Borgo Incoronata con mercatino, mostra di presepi e mostra fotografica, laboratori, area giochi per famiglie, videomapping, concerti ed enogastronomia. Appuntamenti il 22, 23 e 24 dicembre, brindisi e concerto il 30 dicembre e «La Befana arriva al Borgo» il 6 gennaio.",
+   "city": "Cesenatico",
+   "description": "Tradizionali canti dei Pasquaroli con musica folk romagnola per l'Epifania.",
    "endDate": "2027-01-06",
-   "hours": "22 dic dalle 18:00; 23 dic dalle 10:30; 24 dic dalle 11:00 (gospel 12:30); 30 dic ore 19:00; 6 gen ore 18:00",
-   "id": 217,
+   "hours": "Orario nel programma Natale a Cesenatico",
+   "id": 1861,
    "imageUrl": null,
    "images": [],
-   "lat": 41.391571,
-   "lng": 15.661729,
+   "lat": 44.2018,
+   "lng": 12.4008,
    "parking": [
     {
-     "address": "Viale Don Luigi Orione, Foggia",
-     "lat": 41.388909,
-     "lng": 15.649036,
-     "name": "Sosta Ingresso Nord-Est Bosco Incoronata",
-     "note": "Area di sosta del Bosco Incoronata, circa 1,4 km dal borgo: arriva presto nelle giornate di festa"
-    },
-    {
-     "address": "Via Don Orione, Foggia",
-     "lat": 41.384781,
-     "lng": 15.643521,
-     "name": "Area Picnic Ovest Bosco Incoronata",
-     "note": "Circa 2,2 km dal borgo, alternativa tranquilla se il borgo è pieno"
-    },
-    {
-     "address": "Via Don Orione, Foggia",
-     "lat": 41.383966,
-     "lng": 15.643941,
-     "name": "Area Picnic Sud Bosco Incoronata",
-     "note": "Circa 2,2 km dal borgo, alternativa tranquilla se il borgo è pieno"
+     "name": "Parcheggio Largo San Giacomo",
+     "address": "Largo San Giacomo, Cesenatico",
+     "lat": 44.2008,
+     "lng": 12.4025,
+     "note": "Circa 180 m a piedi"
     }
    ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "foggia",
-   "sourceName": "Comune di Foggia",
-   "sourceUrl": "https://www.comune.foggia.it/it/news/natale-al-borgo-torna-lappuntamento-a-incoronata-allinsegna-degli-eventi-della-tradizione-e-della-partecipazione",
-   "startDate": "2026-12-22",
-   "title": "Natale al Borgo",
-   "venue": "Borgo Incoronata",
-   "zone": "Borgo Incoronata"
+   "price": "Ingresso libero",
+   "region": "Emilia-Romagna",
+   "scope": "cesenatico",
+   "sourceName": "La Voce di Cesenatico",
+   "sourceUrl": "https://lavocedicesenatico.it/cesenatico-il-natale-entra-nel-vivo-presepi-spettacoli-e-grande-festa-di-capodanno/",
+   "startDate": "2027-01-06",
+   "title": "La Pasquella sul Porto Canale",
+   "venue": "Piazza Ciceruacchio, Porto Canale",
+   "zone": "Riviera romagnola"
   },
   {
-   "address": "Piazza Cesare Battisti, Foggia",
-   "category": "teatro",
-   "city": "Foggia",
-   "description": "Spettacolo fuori abbonamento della stagione 2026/27 del Teatro Umberto Giordano, di e con Pinuccio (Alessio Giannone): un viaggio satirico in una moderna Divina Commedia popolata da politici, influencer e burocrati, per raccontare le contraddizioni del presente.",
-   "endDate": "2026-12-27",
-   "hours": "Porte 17:30, sipario 18:00",
-   "id": 218,
-   "imageUrl": "https://www.pugliaculture.it/wp-content/uploads/2026/10/Banner-FOGGIA-26-27.jpg",
-   "images": [
-    "https://www.pugliaculture.it/wp-content/uploads/2026/10/Banner-FOGGIA-26-27.jpg",
-    "https://www.pugliaculture.it/wp-content/uploads/2026/10/infernoitalia-1-scaled-e1790949101922.jpg"
-   ],
-   "lat": 41.464261,
-   "lng": 15.546374,
-   "parking": [
-    {
-     "address": "Via F. Saverio Altamura, Foggia",
-     "lat": 41.464266,
-     "lng": 15.547266,
-     "name": "Parcheggio La Maddalena",
-     "note": "A pochi passi dal teatro; attenzione alla ZTL del centro"
-    },
-    {
-     "address": "Via Diomede, 11, Foggia",
-     "lat": 41.462434,
-     "lng": 15.548836,
-     "name": "Parcheggio Ginnetto",
-     "note": "Circa 400 m a piedi dal teatro"
-    },
-    {
-     "address": "Via Arpi, Foggia",
-     "lat": 41.463659,
-     "lng": 15.542678,
-     "name": "Parcheggio Via Arpi",
-     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro storico"
-    }
-   ],
-   "price": "Da €10 a €20",
-   "region": "Puglia",
-   "scope": "foggia",
-   "sourceName": "Puglia Culture",
-   "sourceUrl": "https://www.pugliaculture.it/rassegna/foggia-stagione-teatrale-2026-27/",
-   "startDate": "2026-12-27",
-   "title": "InfernoItalia",
-   "venue": "Teatro Umberto Giordano",
-   "zone": "Centro"
-  },
-  {
-   "address": "Piazza Camillo Benso Conte di Cavour, Foggia",
+   "address": "Viale Dante 4a, Chianciano Terme",
    "category": "musica",
-   "city": "Foggia",
-   "description": "Il tradizionale concerto di fine anno del cartellone «Natale a Foggia 2026» in Piazza Cavour ha come protagonista Salmo, rapper e cantautore, con dj set prima e dopo l'esibizione.",
-   "endDate": "2026-12-30",
-   "hours": "Dalle 22:00, dj set prima e dopo il concerto",
-   "id": 219,
+   "city": "Chianciano Terme",
+   "description": "Orchestra da Camera di Perugia per il primo appuntamento musicale del nuovo anno, organizzato dal Comune di Chianciano Terme.",
+   "endDate": "2027-01-01",
+   "hours": "17:30-20:00 circa",
+   "id": 1464,
    "imageUrl": null,
    "images": [],
-   "lat": 41.462003,
-   "lng": 15.55263,
+   "lat": 43.05806,
+   "lng": 11.82661,
    "parking": [
     {
-     "address": "Via Diomede, 11, Foggia",
-     "lat": 41.462434,
-     "lng": 15.548836,
-     "name": "Parcheggio Ginnetto",
-     "note": "Circa 400 m a piedi dalla piazza"
+     "name": "Parcheggio Via Abetone",
+     "address": "Via Abetone, Chianciano Terme",
+     "lat": 43.05607,
+     "lng": 11.82433,
+     "note": "Circa 290 m a piedi"
     },
     {
-     "address": "Via Monte Grappa, 81B, Foggia",
-     "lat": 41.464895,
-     "lng": 15.552844,
-     "name": "Pit Stop di Durante Antonio",
-     "note": "Circa 400 m a piedi, fuori dal caos della serata"
-    },
-    {
-     "address": "Piazza Vittorio Veneto, Foggia",
-     "lat": 41.464827,
-     "lng": 15.555492,
-     "name": "Parcheggio Piazza Vittorio Veneto",
-     "note": "Circa 500 m a piedi, comodo per uscire a fine concerto"
+     "name": "Parcheggio Viale della Libertà",
+     "address": "Viale della Libertà, Chianciano Terme",
+     "lat": 43.04791,
+     "lng": 11.81938,
+     "note": "Circa 1,3 km a piedi"
     }
    ],
-   "price": "Ingresso gratuito",
-   "region": "Puglia",
-   "scope": "foggia",
-   "sourceName": "Comune di Foggia",
-   "sourceUrl": "https://comune.foggia.it/it/news/natale-a-foggia-il-cartellone-natalizio-allestito-dallamministrazione-comunale-per-le-festivita",
-   "startDate": "2026-12-30",
-   "title": "Concerto di fine anno con Salmo",
-   "venue": "Piazza Cavour",
-   "zone": "Centro"
+   "price": "ingresso libero",
+   "region": "Toscana",
+   "scope": "chianciano-terme",
+   "sourceName": "Toscana Dove / Comune di Chianciano Terme",
+   "sourceUrl": "https://www.toscanadove.it/concerto-di-capodanno-2027-a-chianciano-terme/",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno 2027 a Chianciano Terme",
+   "venue": "Teatro Caos",
+   "zone": "Valdichiana senese"
   },
   {
-   "address": "Piazza Pericle Felici, Foggia",
-   "category": "altro",
-   "city": "Foggia",
-   "description": "Videoproiezioni su sette facciate del centro storico — Cattedrale, chiese di San Giovanni Battista, Santa Chiara, Addolorata, Sant'Agostino e San Giovanni di Dio, e Teatro Giordano — come un polittico urbano sul mistero dell'Incarnazione. Da vedere passeggiando la sera tra le facciate illuminate.",
-   "endDate": "2026-12-27",
-   "hours": "Ogni sera dalle 20:00, fino al 27 dicembre",
-   "id": 220,
+   "address": "Chianciano Terme",
+   "category": "bambini",
+   "city": "Chianciano Terme",
+   "description": "Attività per famiglie alla scoperta dei reperti etruschi del museo civico archeologico.",
+   "endDate": "2027-01-03",
+   "hours": "vedi programma",
+   "id": 1465,
    "imageUrl": null,
    "images": [],
-   "lat": 41.463517,
-   "lng": 15.54372,
+   "lat": 43.05806,
+   "lng": 11.82661,
    "parking": [
     {
-     "address": "Via Arpi, Foggia",
-     "lat": 41.463659,
-     "lng": 15.542678,
-     "name": "Parcheggio Via Arpi",
-     "note": "A pochi passi dalla Cattedrale; attenzione alla ZTL del centro storico"
+     "name": "Parcheggio Via Abetone",
+     "address": "Via Abetone, Chianciano Terme",
+     "lat": 43.05607,
+     "lng": 11.82433,
+     "note": "Circa 290 m a piedi"
     },
     {
-     "address": "Via F. Saverio Altamura, Foggia",
-     "lat": 41.464266,
-     "lng": 15.547266,
-     "name": "Parcheggio La Maddalena",
-     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro storico"
-    },
+     "name": "Parcheggio Viale della Libertà",
+     "address": "Viale della Libertà, Chianciano Terme",
+     "lat": 43.04791,
+     "lng": 11.81938,
+     "note": "Circa 1,3 km a piedi"
+    }
+   ],
+   "price": "vedi programma",
+   "region": "Toscana",
+   "scope": "chianciano-terme",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "http://buzzeventmap.com/eventi/siena/montepulciano/gennaio",
+   "startDate": "2027-01-03",
+   "title": "Caccia al tesoro etrusco al Museo Civico Archeologico di Chianciano",
+   "venue": "Museo Civico Archeologico",
+   "zone": "Valdichiana senese"
+  },
+  {
+   "address": "Piazza Cavour, Chieri",
+   "category": "festa",
+   "city": "Chieri",
+   "description": "Manifestazione natalizia comunale con installazioni luminose, Christmas Parade, presepi, concerti nelle chiese e attività per famiglie.",
+   "endDate": "2027-01-06",
+   "hours": "Luci, parate, concerti e mercati secondo programma comunale",
+   "id": 1832,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.0115,
+   "lng": 7.8235,
+   "parking": [
     {
-     "address": "Via Diomede, 11, Foggia",
-     "lat": 41.462434,
-     "lng": 15.548836,
-     "name": "Parcheggio Ginnetto",
-     "note": "Circa 600 m a piedi, fuori dalle vie più strette del centro"
+     "name": "Parcheggio Piazza Cavour",
+     "address": "Piazza Cavour, Chieri",
+     "lat": 45.0115,
+     "lng": 7.8235,
+     "note": "Circa 0 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Piemonte",
+   "scope": "chieri",
+   "sourceName": "Comune di Chieri",
+   "sourceUrl": "https://www.comune.chieri.to.it/it/news/2090459",
+   "startDate": "2026-11-28",
+   "title": "Che Natale! ...a Chieri 2026",
+   "venue": "Centro storico, Via Vittorio Emanuele II e Piazza Cavour",
+   "zone": "Collina torinese"
+  },
+  {
+   "address": "Piazza Cavour, Chieri",
+   "category": "altro",
+   "city": "Chieri",
+   "description": "Pista di ghiaccio in Piazza Cavour aperta per tutto il periodo festivo fino a fine gennaio.",
+   "endDate": "2027-01-31",
+   "hours": "Orari e costi al 3473096282 secondo Comune",
+   "id": 1833,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.0115,
+   "lng": 7.8235,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Cavour",
+     "address": "Piazza Cavour, Chieri",
+     "lat": 45.0115,
+     "lng": 7.8235,
+     "note": "Circa 0 m a piedi"
     }
    ],
    "price": null,
-   "region": "Puglia",
-   "scope": "foggia",
-   "sourceName": "Comune di Foggia",
-   "sourceUrl": "https://comune.foggia.it/it/news/natale-a-foggia-il-cartellone-natalizio-allestito-dallamministrazione-comunale-per-le-festivita",
-   "startDate": null,
-   "title": "Lumina Mystica",
-   "venue": "Cattedrale e facciate del centro storico",
-   "zone": "Centro storico"
+   "region": "Piemonte",
+   "scope": "chieri",
+   "sourceName": "Comune di Chieri",
+   "sourceUrl": "https://www.comune.chieri.to.it/it/news/2090459",
+   "startDate": "2026-11-29",
+   "title": "Pista di pattinaggio sul ghiaccio in Piazza Cavour",
+   "venue": "Piazza Cavour",
+   "zone": "Collina torinese"
   },
   {
-   "address": "Piazza della Repubblica, Foligno",
+   "address": "Via Vittorio Emanuele II, Chieri",
    "category": "festa",
-   "city": "Foligno",
-   "description": "Concerto della cover band The Wedders e DJ set The Golden Age per il Capodanno a Foligno.",
-   "endDate": "2027-01-01",
-   "hours": "Notte di San Silvestro",
-   "id": 1360,
+   "city": "Chieri",
+   "description": "Parata natalizia itinerante con performance artistiche per l'Epifania, chiusura della Christmas Parade.",
+   "endDate": "2027-01-06",
+   "hours": "Dalle 16:00",
+   "id": 1834,
    "imageUrl": null,
    "images": [],
-   "lat": 42.9565,
-   "lng": 12.7025,
+   "lat": 45.0125,
+   "lng": 7.8245,
    "parking": [
     {
-     "name": "Parcheggio Piazza San Domenico",
-     "address": "Piazza San Domenico, Foligno",
-     "lat": 42.9585,
-     "lng": 12.7045,
-     "note": "Circa 280 m a piedi"
+     "name": "Parcheggio Piazza Cavour",
+     "address": "Piazza Cavour, Chieri",
+     "lat": 45.0115,
+     "lng": 7.8235,
+     "note": "Circa 140 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Piemonte",
+   "scope": "chieri",
+   "sourceName": "Comune di Chieri",
+   "sourceUrl": "https://www.comune.chieri.to.it/it/news/2090459",
+   "startDate": "2027-01-06",
+   "title": "La grande parata dell'Epifania - Christmas Parade",
+   "venue": "Vie e piazze del centro cittadino",
+   "zone": "Collina torinese"
+  },
+  {
+   "address": "Corso Marrucino",
+   "category": "mercatino",
+   "city": "Chieti",
+   "description": "Casette in legno in stile trentino con artigianato e tipicità enogastronomiche.",
+   "endDate": "2027-01-06",
+   "hours": "ogni giorno",
+   "id": 365,
+   "imageUrl": null,
+   "images": [
+    "https://abruzzoabc.it/wp-content/uploads/2026/11/natale-a-chieti-2026.webp"
+   ],
+   "lat": 42.349106,
+   "lng": 14.166562,
+   "parking": [
+    {
+     "address": "Via Papa Giovanni XXIII, Chieti",
+     "lat": 42.350154,
+     "lng": 14.170332,
+     "name": "Parcheggio Comunale Multipiano",
+     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
     },
     {
-     "name": "Parcheggio Via Bolletta",
-     "address": "Via Bolletta, Foligno",
-     "lat": 42.955,
-     "lng": 12.7,
-     "note": "Circa 260 m a piedi"
+     "address": "Piazza Garibaldi, Chieti",
+     "lat": 42.352308,
+     "lng": 14.172695,
+     "name": "Parcheggio piazza Garibaldi",
+     "note": "Circa 800 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Via Silvino Olivieri, 91, Chieti",
+     "lat": 42.354814,
+     "lng": 14.166934,
+     "name": "Parcheggio Pierantoni",
+     "note": "Circa 850 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": "ingresso libero",
+   "region": "Abruzzo",
+   "scope": "chieti",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-chieti",
+   "startDate": "2026-12-08",
+   "title": "Mercatini di Natale in Corso Marrucino",
+   "venue": "Corso Marrucino",
+   "zone": "centro storico"
+  },
+  {
+   "address": "Corso Marrucino",
+   "category": "mostra",
+   "city": "Chieti",
+   "description": "Esposizione di presepi artistici nel museo lungo il corso principale.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 366,
+   "imageUrl": null,
+   "images": [
+    "https://www.eventipescara.it/wp-content/uploads/2026/11/presepe-di-iorio-borgo-chieti.jpg"
+   ],
+   "lat": 42.349106,
+   "lng": 14.166562,
+   "parking": [
+    {
+     "address": "Via Papa Giovanni XXIII, Chieti",
+     "lat": 42.350154,
+     "lng": 14.170332,
+     "name": "Parcheggio Comunale Multipiano",
+     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Piazza Garibaldi, Chieti",
+     "lat": 42.352308,
+     "lng": 14.172695,
+     "name": "Parcheggio piazza Garibaldi",
+     "note": "Circa 800 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Via Silvino Olivieri, 91, Chieti",
+     "lat": 42.354814,
+     "lng": 14.166934,
+     "name": "Parcheggio Pierantoni",
+     "note": "Circa 850 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Abruzzo",
+   "scope": "chieti",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-chieti",
+   "startDate": "2026-12-09",
+   "title": "40ª Mostra personale di presepi artistici",
+   "venue": "Museo Civico G. B. Vico",
+   "zone": "centro storico"
+  },
+  {
+   "address": "Piazza Granaio, Chioggia",
+   "category": "bambini",
+   "city": "Chioggia",
+   "description": "Animazioni in Piazza Granaio e spettacolo per bambini all'Auditorium nel giorno di Santo Stefano.",
+   "endDate": "2026-12-26",
+   "hours": "Animazioni 16:30, spettacolo 17:00",
+   "id": 1680,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.2182,
+   "lng": 12.2792,
+   "parking": [
+    {
+     "name": "Parcheggio Isola dell'Unione",
+     "address": "Isola dell'Unione, Chioggia",
+     "lat": 45.2142,
+     "lng": 12.2732,
+     "note": "Circa 650 m a piedi"
+    }
+   ],
+   "price": "Non indicato",
+   "region": "Veneto",
+   "scope": "chioggia",
+   "sourceName": "Chioggia Live (programma Natale a Chioggia)",
+   "sourceUrl": "https://www.chioggialive.it/eventi/natale-chioggia-tutti-gli-eventi",
+   "startDate": "2026-12-26",
+   "title": "Nuova Barberia Carloni",
+   "venue": "Piazza Granaio / Auditorium",
+   "zone": "Laguna di Venezia"
+  },
+  {
+   "address": "Piazza Vigo, Chioggia",
+   "category": "festa",
+   "city": "Chioggia",
+   "description": "Musica dal vivo e DJ di Radio Company e Radio 80, brindisi di mezzanotte e spettacolo pirotecnico dalla laguna.",
+   "endDate": "2026-12-31",
+   "hours": "Dalle 22:30",
+   "id": 1681,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.2188,
+   "lng": 12.2802,
+   "parking": [
+    {
+     "name": "Parcheggio Isola dell'Unione",
+     "address": "Isola dell'Unione, Chioggia",
+     "lat": 45.2142,
+     "lng": 12.2732,
+     "note": "Circa 750 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Veneto",
+   "scope": "chioggia",
+   "sourceName": "Chioggia Live (programma Natale a Chioggia)",
+   "sourceUrl": "https://www.chioggialive.it/eventi/natale-chioggia-tutti-gli-eventi",
+   "startDate": "2026-12-31",
+   "title": "Wonder Company: Tutti in Piazza! – Capodanno",
+   "venue": "Piazza Granaio e Piazza Vigo",
+   "zone": "Laguna di Venezia"
+  },
+  {
+   "address": "Auditorium San Nicolò, Chioggia",
+   "category": "musica",
+   "city": "Chioggia",
+   "description": "Gran concerto di Capodanno con coro lirico patavino Verdi e orchestra Zarlino diretti da Pietro Perini.",
+   "endDate": "2027-01-01",
+   "hours": "18:00",
+   "id": 1682,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.2202,
+   "lng": 12.2812,
+   "parking": [
+    {
+     "name": "Parcheggio Isola dell'Unione",
+     "address": "Isola dell'Unione, Chioggia",
+     "lat": 45.2142,
+     "lng": 12.2732,
+     "note": "Circa 920 m a piedi"
+    }
+   ],
+   "price": "Ingresso a pagamento",
+   "region": "Veneto",
+   "scope": "chioggia",
+   "sourceName": "Chioggia Live (programma Natale a Chioggia)",
+   "sourceUrl": "https://www.chioggialive.it/eventi/natale-chioggia-tutti-gli-eventi",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno",
+   "venue": "Auditorium San Nicolò",
+   "zone": "Laguna di Venezia"
+  },
+  {
+   "address": "Piazza della Pace / Via IV Novembre, Ciampino",
+   "category": "festa",
+   "city": "Ciampino",
+   "description": "Calendario natalizio comunale con mercatini, luminarie, concerti ed eventi culturali per famiglie in Piazza della Pace e Via IV Novembre.",
+   "endDate": "2027-01-06",
+   "hours": "Orari vari secondo programma comunale",
+   "id": 636,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.80017,
+   "lng": 12.59984,
+   "parking": [
+    {
+     "address": "Via IV Novembre 55, Ciampino",
+     "lat": 41.803,
+     "lng": 12.6003,
+     "name": "Autorimessa Cirulli - Centro Ciampino",
+     "note": "Circa 350 m a piedi; possibili pedonalizzazioni temporanee durante gli eventi"
+    },
+    {
+     "address": "Via IV Novembre 79, Ciampino",
+     "lat": 41.8033,
+     "lng": 12.6001,
+     "name": "Garage Terminus",
+     "note": "Circa 400 m a piedi; parcheggio interrato"
+    },
+    {
+     "address": "Piazza Luigi Rizzo, Ciampino",
+     "lat": 41.803975,
+     "lng": 12.598929,
+     "name": "Parcheggio Piazza Luigi Rizzo",
+     "note": "Circa 500 m a piedi; sosta a pagamento"
+    }
+   ],
+   "price": "Iniziative pubbliche in gran parte gratuite",
+   "region": "Lazio",
+   "scope": "ciampino",
+   "sourceName": "Comune di Ciampino",
+   "sourceUrl": "https://www.comune.ciampino.roma.it/it/news/133228/ciampino-dove-insieme-e-natale",
+   "startDate": "2026-12-06",
+   "title": "Ciampino, dove insieme è Natale",
+   "venue": "Piazza della Pace e Via IV Novembre",
+   "zone": "Centro"
+  },
+  {
+   "address": "Via Morosina 48, Ciampino",
+   "category": "bambini",
+   "city": "Ciampino",
+   "description": "Fiaba natalizia per bambini e famiglie a chiusura della stagione del Piccolo Teatro Domenico Micali.",
+   "endDate": "2026-12-27",
+   "hours": "19, 20 e 27 dicembre, ore 17:00 (verificare in prenotazione)",
+   "id": 638,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.803173,
+   "lng": 12.615008,
+   "parking": [
+    {
+     "address": "Via Morosina 48, Ciampino",
+     "lat": 41.803173,
+     "lng": 12.615008,
+     "name": "Parcheggio privato del Piccolo Teatro Domenico Micali",
+     "note": "Sul posto, ampio parcheggio gratuito del teatro"
+    },
+    {
+     "address": "Via Morosina, Ciampino",
+     "lat": 41.803,
+     "lng": 12.6145,
+     "name": "Sosta su Via Morosina",
+     "note": "In strada presso il teatro, rispettando la segnaletica"
+    }
+   ],
+   "price": "Ingresso riservato ai soci, prenotazione obbligatoria",
+   "region": "Lazio",
+   "scope": "ciampino",
+   "sourceName": "Comune di Ciampino (rassegna stampa)",
+   "sourceUrl": "https://www.halleyweb.com/c058118/zf/index.php/servizi-aggiuntivi/index/index/idtesto/1066",
+   "startDate": "2026-12-19",
+   "title": "L'erede di Babbo Natale",
+   "venue": "Piccolo Teatro Domenico Micali",
+   "zone": "Acqua Acetosa"
+  },
+  {
+   "address": "Via Palermo 11",
+   "category": "bambini",
+   "city": "Ciampino",
+   "description": "Centro ludico gratuito per residenti dai 3 ai 14 anni, con laboratori artistici, espressivi e scientifici, giochi di socializzazione e spazio compiti durante la pausa natalizia.",
+   "endDate": "2027-01-04",
+   "hours": "23, 28, 29 dicembre e 4 gennaio 8:00-16:00; 24 e 31 dicembre 8:00-13:00",
+   "id": 895,
+   "imageUrl": null,
+   "images": [
+    "https://api.oraromanews.com/media/2e008bbd-acf6-4cb7-94e7-057767b8d08e.webp",
+    "https://api.oraromanews.com/media/b0e18e57-9989-4a95-bef4-7086bfe9a670.webp",
+    "https://api.oraromanews.com/media/6f4f592a-1867-4497-82bd-8e17bf1e0d53.webp"
+   ],
+   "lat": 41.79648,
+   "lng": 12.60968,
+   "parking": [
+    {
+     "address": "Via Mura dei Francesi, Ciampino",
+     "lat": 41.795754,
+     "lng": 12.604758,
+     "name": "Area parcheggio gratuita Parco Aldo Moro",
+     "note": "Circa 420 m a piedi"
+    },
+    {
+     "address": "Via Mura dei Francesi, Ciampino",
+     "lat": 41.7962,
+     "lng": 12.604,
+     "name": "Sosta su Via Mura dei Francesi",
+     "note": "Circa 470 m a piedi"
+    },
+    {
+     "address": "Via Morosina, Ciampino",
+     "lat": 41.803,
+     "lng": 12.6145,
+     "name": "Sosta su Via Morosina",
+     "note": "Circa 830 m a piedi"
     }
    ],
    "price": "Gratuito",
-   "region": "Umbria",
-   "scope": "foligno",
-   "sourceName": "Comune di Foligno",
-   "sourceUrl": "https://comune.foligno.pg.it/tipi_evento/manifestazione-musicale/",
-   "startDate": "2026-12-31",
-   "title": "Capodanno al Centro del Mondo",
-   "venue": "Centro storico",
-   "zone": "Valle Umbra"
-  },
-  {
-   "address": "Via Aurelio Saffi 18, Foligno",
-   "category": "musica",
-   "city": "Foligno",
-   "description": "Omaggio a Fabrizio De André di Andrea Fiorentini nella stagione musicale del Teatro San Carlo.",
-   "endDate": "2027-01-16",
-   "hours": "21:00",
-   "id": 1361,
-   "imageUrl": null,
-   "images": [],
-   "lat": 42.957,
-   "lng": 12.701,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza San Domenico",
-     "address": "Piazza San Domenico, Foligno",
-     "lat": 42.9585,
-     "lng": 12.7045,
-     "note": "Circa 330 m a piedi"
-    },
-    {
-     "name": "Parcheggio Via Bolletta",
-     "address": "Via Bolletta, Foligno",
-     "lat": 42.955,
-     "lng": 12.7,
-     "note": "Circa 240 m a piedi"
-    }
-   ],
-   "price": "A pagamento, vedi teatro",
-   "region": "Umbria",
-   "scope": "foligno",
-   "sourceName": "Comune di Foligno / Teatro San Carlo",
-   "sourceUrl": "https://comune.foligno.pg.it/argomento/eventi/",
-   "startDate": "2027-01-16",
-   "title": "André-a, omaggio a Fabrizio De André",
-   "venue": "Teatro San Carlo",
-   "zone": "Valle Umbra"
-  },
-  {
-   "address": "Via Aurelio Saffi 18, Foligno",
-   "category": "teatro",
-   "city": "Foligno",
-   "description": "Giallo e vaudeville musicale di Kellen Blair: un pianoforte, due attori, tredici sospettati.",
-   "endDate": "2027-01-31",
-   "hours": "21:00 (vedi repliche)",
-   "id": 1362,
-   "imageUrl": null,
-   "images": [],
-   "lat": 42.957,
-   "lng": 12.701,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza San Domenico",
-     "address": "Piazza San Domenico, Foligno",
-     "lat": 42.9585,
-     "lng": 12.7045,
-     "note": "Circa 330 m a piedi"
-    },
-    {
-     "name": "Parcheggio Via Bolletta",
-     "address": "Via Bolletta, Foligno",
-     "lat": 42.955,
-     "lng": 12.7,
-     "note": "Circa 240 m a piedi"
-    }
-   ],
-   "price": "A pagamento, vedi teatro",
-   "region": "Umbria",
-   "scope": "foligno",
-   "sourceName": "Comune di Foligno / Teatro San Carlo",
-   "sourceUrl": "https://comune.foligno.pg.it/argomento/eventi/",
-   "startDate": "2027-01-29",
-   "title": "Assassinio per Due",
-   "venue": "Teatro San Carlo",
-   "zone": "Valle Umbra"
-  },
-  {
-   "address": "Piazzale della Vittoria",
-   "category": "altro",
-   "city": "Forlì",
-   "description": "Percorso luminoso tra alberi di luce, animali luminosi e scenografie da fiaba.",
-   "endDate": "2027-01-06",
-   "hours": "tutti i giorni 17:30-22:30",
-   "id": 281,
-   "imageUrl": "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/torre-civica-green-house.webp",
-   "images": [
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/torre-civica-green-house.webp"
-   ],
-   "lat": 44.218497,
-   "lng": 12.049752,
-   "parking": [
-    {
-     "address": "Piazzale Sante Solieri, 2, Forlì",
-     "lat": 44.219149,
-     "lng": 12.042407,
-     "name": "Parcheggio Piazza Solieri",
-     "note": "Circa 750 m a piedi"
-    },
-    {
-     "address": "P.za del Lavoro, Forlì",
-     "lat": 44.225459,
-     "lng": 12.046362,
-     "name": "Parcheggio P.za del Lavoro",
-     "note": "Circa 1,1 km a piedi"
-    },
-    {
-     "address": "Via Romeo Galli, Forlì",
-     "lat": 44.215393,
-     "lng": 12.038773,
-     "name": "Parcheggio Pubblico",
-     "note": "Circa 1,2 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Emilia-Romagna",
-   "scope": "forli",
-   "sourceName": "Forlì che Brilla official",
-   "sourceUrl": "https://forlichebrillaofficial.it/",
-   "startDate": "2026-11-28",
-   "title": "Giardini di Luce – L'Arca delle Meraviglie",
-   "venue": "Giardini Pubblici",
-   "zone": null
-  },
-  {
-   "address": null,
-   "category": "bambini",
-   "city": "Forlì",
-   "description": "Ambientazione natalizia con laboratori e attività programmate per bambini e famiglie nella Green House.",
-   "endDate": "2027-01-10",
-   "hours": "feriali 15:30-18:00; weekend e vacanze scolastiche 10:00-12:30 e 15:30-18:00; 31 dicembre 16:00-22:00 (orari indicativi)",
-   "id": 284,
-   "imageUrl": "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/torre-civica-green-house.webp",
-   "images": [
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/torre-civica-green-house.webp",
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/green-house-illuminata.webp",
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/spettacolo-bambini-green-house.webp"
-   ],
-   "lat": 44.223189,
-   "lng": 12.039684,
-   "parking": [
-    {
-     "address": "Via dei Mille, 26, Forlì",
-     "lat": 44.226518,
-     "lng": 12.038042,
-     "name": "Parcheggio Via dei Mille",
-     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Piazzale Sante Solieri, 2, Forlì",
-     "lat": 44.219149,
-     "lng": 12.042407,
-     "name": "Parcheggio Piazza Solieri",
-     "note": "Circa 650 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "P.za del Lavoro, Forlì",
-     "lat": 44.225459,
-     "lng": 12.046362,
-     "name": "Parcheggio P.za del Lavoro",
-     "note": "Circa 750 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Emilia-Romagna",
-   "scope": "forli",
-   "sourceName": "Forlì che Brilla official",
-   "sourceUrl": "https://forlichebrillaofficial.it/",
-   "startDate": "2026-12-08",
-   "title": "Magico Borgo – Green House",
-   "venue": "Piazzetta della Misura",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
-   "category": "mostra",
-   "city": "Forlì",
-   "description": "Presepi tradizionali, diorami e rappresentazioni artistiche e animate a cura degli Amici del Presepio.",
-   "endDate": "2027-01-06",
-   "hours": "feriali 15:00-18:30; festivi 15:00-19:30",
-   "id": 283,
-   "imageUrl": "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/torre-civica-green-house.webp",
-   "images": [
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/torre-civica-green-house.webp"
-   ],
-   "lat": 44.222191,
-   "lng": 12.040466,
-   "parking": [
-    {
-     "address": "Piazzale Sante Solieri, 2, Forlì",
-     "lat": 44.219149,
-     "lng": 12.042407,
-     "name": "Parcheggio Piazza Solieri",
-     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via dei Mille, 26, Forlì",
-     "lat": 44.226518,
-     "lng": 12.038042,
-     "name": "Parcheggio Via dei Mille",
-     "note": "Circa 650 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "P.za del Lavoro, Forlì",
-     "lat": 44.225459,
-     "lng": 12.046362,
-     "name": "Parcheggio P.za del Lavoro",
-     "note": "Circa 750 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Emilia-Romagna",
-   "scope": "forli",
-   "sourceName": "Forlì che Brilla official",
-   "sourceUrl": "https://forlichebrillaofficial.it/",
-   "startDate": "2026-12-11",
-   "title": "Mostra della tradizione del presepe",
-   "venue": "Chiostro di San Mercuriale, Sala Mostre",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
-   "category": "mercatino",
-   "city": "Forlì",
-   "description": "Casette del mercatino in piazza per passeggiare e scegliere i regali delle feste; data di inizio del solo mercatino non esplicitata nella pagina aperta.",
-   "endDate": "2027-01-10",
-   "hours": null,
-   "id": 282,
-   "imageUrl": "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/pista-pattinaggio-piazza-saffi.webp",
-   "images": [
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/pista-pattinaggio-piazza-saffi.webp",
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/giostrina-natalizia-piazza-saffi.webp",
-    "https://forlichebrillaofficial.it/wp-content/uploads/2026/11/albero-di-natale-piazza-saffi.webp"
-   ],
-   "lat": 44.222191,
-   "lng": 12.040466,
-   "parking": [
-    {
-     "address": "Piazzale Sante Solieri, 2, Forlì",
-     "lat": 44.219149,
-     "lng": 12.042407,
-     "name": "Parcheggio Piazza Solieri",
-     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via dei Mille, 26, Forlì",
-     "lat": 44.226518,
-     "lng": 12.038042,
-     "name": "Parcheggio Via dei Mille",
-     "note": "Circa 650 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "P.za del Lavoro, Forlì",
-     "lat": 44.225459,
-     "lng": 12.046362,
-     "name": "Parcheggio P.za del Lavoro",
-     "note": "Circa 750 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Emilia-Romagna",
-   "scope": "forli",
-   "sourceName": "Forlì che Brilla official",
-   "sourceUrl": "https://forlichebrillaofficial.it/",
-   "startDate": null,
-   "title": "Mercatino di Natale in Piazza Saffi",
-   "venue": "Piazza Saffi",
-   "zone": "centro storico"
-  },
-  {
-   "address": "Largo Domenico Paone, Formia",
-   "category": "festa",
-   "city": "Formia",
-   "description": "Festa di Capodanno in Largo Paone, nel programma natalizio cittadino con presepe vivente fino al 6 gennaio.",
-   "endDate": "2027-01-01",
-   "hours": "sera di San Silvestro",
-   "id": 1441,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.25819,
-   "lng": 13.61085,
-   "parking": [
-    {
-     "name": "Parcheggio Largo Domenico Paone",
-     "address": "Largo Domenico Paone 16, Formia",
-     "lat": 41.25851,
-     "lng": 13.61158,
-     "note": "Circa 70 m a piedi"
-    }
-   ],
-   "price": "ingresso libero",
-   "region": "Lazio",
-   "scope": "formia",
-   "sourceName": "Buzz Event Map",
-   "sourceUrl": "https://buzzeventmap.com/eventi/latina/sperlonga/gennaio",
-   "startDate": "2026-12-31",
-   "title": "Capodanno a Formia 2027",
-   "venue": "Largo Paone",
-   "zone": "Riviera di Ulisse"
-  },
-  {
-   "address": "Formia",
-   "category": "cibo",
-   "city": "Formia",
-   "description": "Due appuntamenti stellati di Cibum Est a Formia: cena con Andrea Pasqualucci il 30 gennaio e pranzo con Francesco Apreda il 31 gennaio.",
-   "endDate": "2027-01-31",
-   "hours": "30 gennaio 20:00; 31 gennaio 13:00",
-   "id": 1442,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.25819,
-   "lng": 13.61085,
-   "parking": [
-    {
-     "name": "Parcheggio Largo Domenico Paone",
-     "address": "Largo Domenico Paone 16, Formia",
-     "lat": 41.25851,
-     "lng": 13.61158,
-     "note": "Circa 70 m a piedi"
-    }
-   ],
-   "price": "a pagamento, prenotazione online",
-   "region": "Lazio",
-   "scope": "formia",
-   "sourceName": "Cibum Est / Radio Antenna Fondi",
-   "sourceUrl": "https://www.raf103e5.it/2026/12/21/cibum-est-la-cucina-stellata-approda-nella-riviera-di-ulisse-quattro-chef-stellati-venti-appuntamenti-dal-28-al-31-gennaio-2027/",
-   "startDate": "2027-01-30",
-   "title": "Cibum Est: Andrea Pasqualucci e Francesco Apreda a Formia",
-   "venue": "Vistamare / Villa Maria Teresa",
-   "zone": "Riviera di Ulisse"
-  },
-  {
-   "address": "Piazza Castello 1, 38040 Fornace TN",
-   "category": "bambini",
-   "city": "Fornace",
-   "description": "Spettacolo di teatro ragazzi del Teatro del Buratto, consigliato dai 3 anni: una giraffa sola e un pinguino inventore si scrivono lettere e decidono di incontrarsi a metà strada, oltre le differenze.",
-   "endDate": "2027-02-07",
-   "hours": "16:30, durata 45 minuti",
-   "id": 1316,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.11742,
-   "lng": 11.20639,
-   "parking": [
-    {
-     "address": "Via dei Mori, 38040 Fornace TN",
-     "lat": 46.11728,
-     "lng": 11.20546,
-     "name": "Parcheggio Via dei Mori",
-     "note": "Circa 70 m a piedi"
-    },
-    {
-     "address": "Piazza Castello, 38040 Fornace TN",
-     "lat": 46.11738,
-     "lng": 11.20571,
-     "name": "Sosta Piazza Castello",
-     "note": "Circa 50 m a piedi; verificare segnaletica e disponibilità"
-    },
-    {
-     "address": "38040 Fornace TN",
-     "lat": 46.11956,
-     "lng": 11.21272,
-     "name": "Parcheggio Fornace",
-     "note": "Circa 540 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "fornace",
-   "sourceName": "Trentino Spettacoli",
-   "sourceUrl": "https://www.trentinospettacoli.it/eventi/a-meta-strada-storia-di-giraffa-e-pinguino-2/",
-   "startDate": "2027-02-07",
-   "title": "A metà strada. Storia di Giraffa e Pinguino",
-   "venue": "Teatro comunale di Fornace",
-   "zone": "Capoluogo"
-  },
-  {
-   "address": "Piazza del Mercato, Frascati",
-   "category": "mercatino",
-   "city": "Frascati",
-   "description": "Nel centro storico di Frascati torna il mercatino natalizio con casette di legno, idee regalo e prodotti artigianali. Tra gli stand specialità regionali, dolci, cioccolata calda e vin brulé.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 1243,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.80886,
-   "lng": 12.68132,
-   "parking": [
-    {
-     "address": "Via Angelo Celli 1, Frascati",
-     "lat": 41.80857,
-     "lng": 12.68499,
-     "name": "Parcheggio Frascati",
-     "note": "Parcheggio ai margini del centro storico"
-    }
-   ],
-   "price": null,
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "Ipermondo",
-   "sourceUrl": "https://www.ipermondo.it/territorio/natale-castelli-romani-2026-mercatini-borghi/",
-   "startDate": "2026-12-08",
-   "title": "Magico Natale a Frascati",
-   "venue": "Centro storico di Frascati",
-   "zone": "Frascati"
+   "sourceName": "Ora Roma News",
+   "sourceUrl": "https://oraromanews.com/articolo/officine-invernali-a-ciampino-centro-ludico-gratuito-3-14-anni",
+   "startDate": "2026-12-23",
+   "title": "Officine Invernali – Menti in Gioco a Ciampino",
+   "venue": "Istituto comprensivo Bachelet, plesso Volpicelli",
+   "zone": "Ciampino"
   },
   {
-   "address": "Viale Vittorio Veneto, Frascati",
-   "category": "mercatino",
-   "city": "Frascati",
-   "description": "La passeggiata di viale Vittorio Veneto accoglie una trentina di casette in legno con idee regalo e specialità delle feste. Accanto al mercatino ci sono luminarie, giostra tradizionale e pista di pattinaggio.",
-   "endDate": "2027-01-10",
-   "hours": "Mercatini 9:00-22:00; pista lun-ven 15:00-24:00, sab, dom e festivi 10:00-13:00 e 14:30-00:30",
-   "id": 623,
-   "imageUrl": "https://www.meetoo.it/ws-custom/contents/meetoo/it_IT/categories/natale/media/natale.jpg?v=1797016657",
-   "images": [
-    "https://www.meetoo.it/ws-custom/contents/meetoo/it_IT/categories/natale/media/natale.jpg?v=1797016657",
-    "https://www.meetoo.it/ws-custom/contents/meetoo/it_IT/categories/natale/media/natale.jpg"
-   ],
-   "lat": 41.80631,
-   "lng": 12.67943,
+   "address": "Via Quattro Novembre 91, Ciampino",
+   "category": "musica",
+   "city": "Ciampino",
+   "description": "Concerto natalizio dell'Associazione Europa InCanto nella sala consiliare Pietro Nenni. Il direttore dialoga con il pubblico introducendo i brani e il loro contesto. Appuntamento gratuito aperto a tutta la cittadinanza.",
+   "endDate": "2026-12-27",
+   "hours": "16:00-18:00",
+   "id": 1156,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.80346,
+   "lng": 12.60047,
    "parking": [
     {
-     "address": "Via Angelo Celli 1, Frascati",
-     "lat": 41.80857,
-     "lng": 12.68499,
-     "name": "Parcheggio Frascati",
-     "note": "Parcheggio in centro a Frascati, a piedi verso la passeggiata"
+     "address": null,
+     "lat": 41.80273,
+     "lng": 12.60224,
+     "name": "Parcheggio Ciampino centro",
+     "note": "A circa 200 m dalla sala consiliare"
+    },
+    {
+     "address": "Via IV Novembre 79, Ciampino",
+     "lat": 41.8033,
+     "lng": 12.6001,
+     "name": "Garage Terminus",
+     "note": "Circa 40 m a piedi"
+    },
+    {
+     "address": "Via IV Novembre 55, Ciampino",
+     "lat": 41.803,
+     "lng": 12.6003,
+     "name": "Autorimessa Cirulli - Centro Ciampino",
+     "note": "Circa 50 m a piedi"
     }
    ],
    "price": "Ingresso gratuito",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "Meetoo",
-   "sourceUrl": "https://www.meetoo.it/lazio/natale?tutti=raccolta%3A4%3Aeventi",
-   "startDate": null,
-   "title": "Frascati Christmas Village 2026/27",
-   "venue": "Viale Vittorio Veneto",
-   "zone": "Frascati"
+   "sourceName": "Ora Roma News",
+   "sourceUrl": "https://oraromanews.com/articolo/i-classici-di-natale-a-ciampino-concerto-il-27-dicembre",
+   "startDate": "2026-12-27",
+   "title": "I Classici di Natale – concerto a Ciampino",
+   "venue": "Sala consiliare Pietro Nenni",
+   "zone": "Ciampino"
+  },
+  {
+   "address": "Viale John Fitzgerald Kennedy 52, Ciampino",
+   "category": "festa",
+   "city": "Ciampino",
+   "description": "Serata Teen Age Dream all'Orion Live Club di Ciampino, inizio alle 22:00.",
+   "endDate": "2027-01-23",
+   "hours": "22:00",
+   "id": 641,
+   "imageUrl": "https://dice-media.imgix.net/attachments/2026-10-03/7e9d1ae0-398a-45d8-a8d5-36ad69b8c3a2.jpg",
+   "images": [
+    "https://dice-media.imgix.net/attachments/2026-10-03/7e9d1ae0-398a-45d8-a8d5-36ad69b8c3a2.jpg"
+   ],
+   "lat": 41.809824,
+   "lng": 12.598661,
+   "parking": [
+    {
+     "address": "Viale J. F. Kennedy 52, Ciampino",
+     "lat": 41.809824,
+     "lng": 12.598661,
+     "name": "Parcheggio interno Orion Live Club",
+     "note": "Sul posto; in passato a pagamento"
+    },
+    {
+     "address": "Viale J. F. Kennedy, Ciampino",
+     "lat": 41.8095,
+     "lng": 12.5987,
+     "name": "Sosta su Viale J. F. Kennedy",
+     "note": "A qualche centinaio di metri nelle serate affollate"
+    }
+   ],
+   "price": "Biglietti online su Dice",
+   "region": "Lazio",
+   "scope": "ciampino",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/181035",
+   "startDate": "2027-01-23",
+   "title": "Teen Age Dream",
+   "venue": "Orion Live Club",
+   "zone": "Zona industriale Kennedy"
+  },
+  {
+   "address": "Piazza Antonio Gramsci, Cinisello Balsamo",
+   "category": "bambini",
+   "city": "Cinisello Balsamo",
+   "description": "Pista di pattinaggio su ghiaccio nel villaggio natalizio di Piazza Gramsci, con Casetta di Babbo Natale dal 5 dicembre.",
+   "endDate": "2027-01-06",
+   "hours": "Vedi programma comunale",
+   "id": 1475,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.55581,
+   "lng": 9.21403,
+   "parking": [
+    {
+     "name": "Parcheggio Via Dante Alighieri",
+     "address": "Via Dante Alighieri 39, Cinisello Balsamo",
+     "lat": 45.55344,
+     "lng": 9.21239,
+     "note": "Circa 290 m a piedi"
+    }
+   ],
+   "price": "Prezzo non indicato alla fonte",
+   "region": "Lombardia",
+   "scope": "cinisello-balsamo",
+   "sourceName": "Comune di Cinisello Balsamo",
+   "sourceUrl": "https://www.comune.cinisello-balsamo.mi.it/spip.php?article40527",
+   "startDate": "2026-11-28",
+   "title": "Pista di pattinaggio in Piazza Gramsci",
+   "venue": "Piazza Gramsci",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Piazza Soncino 5, Cinisello Balsamo",
+   "category": "mostra",
+   "city": "Cinisello Balsamo",
+   "description": "Circa 40 presepi per i 25 anni della sede locale dell'Associazione Nazionale Amici del Presepio.",
+   "endDate": "2027-01-10",
+   "hours": "Mar-ven 15:00-18:30; sab, dom e festivi 10:00-12:30 e 14:30-18:30; chiuso 1 gennaio",
+   "id": 1474,
+   "imageUrl": "https://www.comune.cinisello-balsamo.mi.it/IMG/logo/logo_mostra_presepi-2.jpg?1791973239",
+   "images": [
+    "https://www.comune.cinisello-balsamo.mi.it/IMG/logo/logo_mostra_presepi-2.jpg?1791973239"
+   ],
+   "lat": 45.55433,
+   "lng": 9.22303,
+   "parking": [
+    {
+     "name": "Parcheggio Via Dante Alighieri",
+     "address": "Via Dante Alighieri 39, Cinisello Balsamo",
+     "lat": 45.55344,
+     "lng": 9.21239,
+     "note": "Circa 830 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero e gratuito",
+   "region": "Lombardia",
+   "scope": "cinisello-balsamo",
+   "sourceName": "Comune di Cinisello Balsamo",
+   "sourceUrl": "https://www.comune.cinisello-balsamo.mi.it/spip.php?article40522",
+   "startDate": "2026-12-06",
+   "title": "XXV Mostra Presepi",
+   "venue": "Villa Casati Stampa",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Piazza Antonio Gramsci, Cinisello Balsamo",
+   "category": "bambini",
+   "city": "Cinisello Balsamo",
+   "description": "Tradizionale Motobefana benefica dell'Epifania con partenza da Piazza Gramsci.",
+   "endDate": "2027-01-06",
+   "hours": "Dalle 09:00",
+   "id": 1476,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.55581,
+   "lng": 9.21403,
+   "parking": [
+    {
+     "name": "Parcheggio Via Dante Alighieri",
+     "address": "Via Dante Alighieri 39, Cinisello Balsamo",
+     "lat": 45.55344,
+     "lng": 9.21239,
+     "note": "Circa 290 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero salvo diversa indicazione comunale",
+   "region": "Lombardia",
+   "scope": "cinisello-balsamo",
+   "sourceName": "Comune di Cinisello Balsamo",
+   "sourceUrl": "https://www.comune.cinisello-balsamo.mi.it/spip.php?article40527",
+   "startDate": "2027-01-06",
+   "title": "Motobefana benefica",
+   "venue": "Piazza Gramsci e vie cittadine",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Piazza Natale Confalonieri 8, Cinisello Balsamo",
+   "category": "altro",
+   "city": "Cinisello Balsamo",
+   "description": "Il documentarista Adriano Zecca racconta mezzo secolo di volti e luoghi, in dialogo con Vittorio Clemente.",
+   "endDate": "2027-01-17",
+   "hours": "16:00",
+   "id": 1477,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.55927,
+   "lng": 9.21368,
+   "parking": [
+    {
+     "name": "Parcheggio Via Dante Alighieri",
+     "address": "Via Dante Alighieri 39, Cinisello Balsamo",
+     "lat": 45.55344,
+     "lng": 9.21239,
+     "note": "Circa 660 m a piedi"
+    }
+   ],
+   "price": "Partecipazione libera e gratuita",
+   "region": "Lombardia",
+   "scope": "cinisello-balsamo",
+   "sourceName": "Comune di Cinisello Balsamo - Il Pertini",
+   "sourceUrl": "https://www.comune.cinisello-balsamo.mi.it/spip.php?article41802",
+   "startDate": "2027-01-17",
+   "title": "Cinquant'anni di mondo - incontro con Adriano Zecca",
+   "venue": "Centro culturale Il Pertini",
+   "zone": "Nord Milano"
+  },
+  {
+   "address": "Piazza Gabriotti, 06012 Città di Castello PG",
+   "category": "mostra",
+   "city": "Città di Castello",
+   "description": "Oltre 160 presepi di maestri artisti e artigiani nella cripta della cattedrale, con sezione internazionale.",
+   "endDate": "2027-01-10",
+   "hours": "Da mercoledì a domenica, festivi e prefestivi 9:00-12:30 e 15:00-19:30",
+   "id": 1719,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.45737,
+   "lng": 12.24,
+   "parking": [
+    {
+     "name": "Parcheggio Ansa del Tevere",
+     "address": "Piazzale E. Ferri, 06012 Città di Castello PG",
+     "lat": 43.45892,
+     "lng": 12.23465,
+     "note": "Circa 460 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Umbria",
+   "scope": "citta-di-castello",
+   "sourceName": "Comune di Città di Castello",
+   "sourceUrl": "https://www.comune.cittadicastello.pg.it/area_letturaNotizia/639929/pagsistema.html/",
+   "startDate": "2026-11-28",
+   "title": "XXV Mostra Internazionale di Arte Presepiale",
+   "venue": "Cripta della Basilica Cattedrale",
+   "zone": "Alta Valle del Tevere / centro storico"
+  },
+  {
+   "address": "Via dei Fucci 14, 06012 Città di Castello PG",
+   "category": "teatro",
+   "city": "Città di Castello",
+   "description": "Giornata speciale per i 360 anni del Teatro comunale degli Illuminati, con visite guidate gratuite, spettacoli e letture.",
+   "endDate": "2026-12-27",
+   "hours": "Visite guidate gratuite alle 15:00 e alle 18:00; spettacoli e letture",
+   "id": 1717,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.45853,
+   "lng": 12.23779,
+   "parking": [
+    {
+     "name": "Parcheggio Ansa del Tevere",
+     "address": "Piazzale E. Ferri, 06012 Città di Castello PG",
+     "lat": 43.45892,
+     "lng": 12.23465,
+     "note": "Circa 260 m a piedi"
+    }
+   ],
+   "price": "Visite guidate gratuite",
+   "region": "Umbria",
+   "scope": "citta-di-castello",
+   "sourceName": "EventiOK / Comune di Città di Castello",
+   "sourceUrl": "https://eventiok.it/eventi/natale-in-citta-citta-di-castello/",
+   "startDate": "2026-12-27",
+   "title": "Festa del Teatro per i 360 anni degli Illuminati",
+   "venue": "Teatro degli Illuminati",
+   "zone": "Alta Valle del Tevere / centro storico"
+  },
+  {
+   "address": "Piazza Giacomo Matteotti, 06012 Città di Castello PG",
+   "category": "festa",
+   "city": "Città di Castello",
+   "description": "Festa di Capodanno in Piazza Matteotti con l'orchestra L'Alternativa, nel cartellone Natale in Città.",
+   "endDate": "2026-12-31",
+   "hours": "Sera (orario sul programma ufficiale)",
+   "id": 1718,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.45737,
+   "lng": 12.24,
+   "parking": [
+    {
+     "name": "Parcheggio Ansa del Tevere",
+     "address": "Piazzale E. Ferri, 06012 Città di Castello PG",
+     "lat": 43.45892,
+     "lng": 12.23465,
+     "note": "Circa 460 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Umbria",
+   "scope": "citta-di-castello",
+   "sourceName": "Portale Eventi / Comune di Città di Castello",
+   "sourceUrl": "https://portaleventi.it/evento/natale-in-citta-a-citta-di-castello",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza Matteotti con l'Alternativa",
+   "venue": "Piazza Matteotti",
+   "zone": "Alta Valle del Tevere / centro storico"
+  },
+  {
+   "address": "Via Murialdo 30, 38045 Civezzano TN",
+   "category": "teatro",
+   "city": "Civezzano",
+   "description": "Spettacolo di teatrodanza del Collettivo Clochart, regia di Michele Comite: un rito poetico che celebra la gratitudine come atto capace di riconnettere le persone. Rassegna Cura il Futuro.",
+   "endDate": "2026-12-28",
+   "hours": "20:30, durata 55 minuti; cassa da 1 ora prima",
+   "id": 1306,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.09315,
+   "lng": 11.17947,
+   "parking": [
+    {
+     "address": "Via Murialdo 30, 38045 Civezzano TN",
+     "lat": 46.09315,
+     "lng": 11.17947,
+     "name": "Parcheggio Teatro Comunale Luigi Pirandello",
+     "note": "Circa 0 m a piedi; ampio parcheggio del teatro"
+    },
+    {
+     "address": "Piazza S. Maria 11, 38045 Civezzano TN",
+     "lat": 46.090169,
+     "lng": 11.182357,
+     "name": "Parcheggio Piazza Santa Maria",
+     "note": "Circa 400 m a piedi; gratuito"
+    },
+    {
+     "address": "Via Covelo 6, 38045 Civezzano TN",
+     "lat": 46.088142,
+     "lng": 11.178788,
+     "name": "Parcheggio Via Covelo",
+     "note": "Circa 560 m a piedi"
+    }
+   ],
+   "price": "Intero 6 €, ridotto under 18 4 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "civezzano",
+   "sourceName": "Centro Servizi Culturali Santa Chiara",
+   "sourceUrl": "https://www.centrosantachiara.it/spettacoli/calendariospettacoli/grazie-del-collettivo-clochart-2026",
+   "startDate": "2026-12-28",
+   "title": "GRAZIE - Collettivo Clochart",
+   "venue": "Teatro Comunale Luigi Pirandello",
+   "zone": "Centro"
+  },
+  {
+   "address": "Via Murialdo 30, 38045 Civezzano TN",
+   "category": "bambini",
+   "city": "Civezzano",
+   "description": "Spettacolo per famiglie di Teatro Blu dal racconto di Dickens, di e con Roberto Gerboles e Arianna Orlandi: appuntamento della vigilia dell'Epifania nella rassegna Cura il Futuro.",
+   "endDate": "2027-01-05",
+   "hours": "16:00; cassa da 1 ora prima",
+   "id": 1307,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.09315,
+   "lng": 11.17947,
+   "parking": [
+    {
+     "address": "Via Murialdo 30, 38045 Civezzano TN",
+     "lat": 46.09315,
+     "lng": 11.17947,
+     "name": "Parcheggio Teatro Comunale Luigi Pirandello",
+     "note": "Circa 0 m a piedi; ampio parcheggio del teatro"
+    },
+    {
+     "address": "Piazza S. Maria 11, 38045 Civezzano TN",
+     "lat": 46.090169,
+     "lng": 11.182357,
+     "name": "Parcheggio Piazza Santa Maria",
+     "note": "Circa 400 m a piedi; gratuito"
+    },
+    {
+     "address": "Via Covelo 6, 38045 Civezzano TN",
+     "lat": 46.088142,
+     "lng": 11.178788,
+     "name": "Parcheggio Via Covelo",
+     "note": "Circa 560 m a piedi"
+    }
+   ],
+   "price": "Intero 6 €, ridotto under 18 4 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "civezzano",
+   "sourceName": "Collettivo Clochart",
+   "sourceUrl": "https://www.collettivoclochart.it/evento/cura-il-futuro-2026-civezzano-canto-di-natale/",
+   "startDate": "2027-01-05",
+   "title": "Canto di Natale - Teatro Blu",
+   "venue": "Teatro Comunale Luigi Pirandello",
+   "zone": "Centro"
+  },
+  {
+   "address": "Via Murialdo 30, 38045 Civezzano TN",
+   "category": "teatro",
+   "city": "Civezzano",
+   "description": "Commedia in dialetto della Filodrammatica Toblino di Sarche per la 21ª Rassegna Teatrale Bruno Palaoro al Teatro Luigi Pirandello.",
+   "endDate": "2027-01-16",
+   "hours": "20:45-22:45; cassa 20:00, no prenotazioni",
+   "id": 1308,
+   "imageUrl": null,
+   "images": [
+    "https://www.filocivezzano.it/wp-content/uploads/2026/11/Palaoro_Locandina-scaled.jpg"
+   ],
+   "lat": 46.09315,
+   "lng": 11.17947,
+   "parking": [
+    {
+     "address": "Via Murialdo 30, 38045 Civezzano TN",
+     "lat": 46.09315,
+     "lng": 11.17947,
+     "name": "Parcheggio Teatro Comunale Luigi Pirandello",
+     "note": "Circa 0 m a piedi; ampio parcheggio del teatro"
+    },
+    {
+     "address": "Piazza S. Maria 11, 38045 Civezzano TN",
+     "lat": 46.090169,
+     "lng": 11.182357,
+     "name": "Parcheggio Piazza Santa Maria",
+     "note": "Circa 400 m a piedi; gratuito"
+    },
+    {
+     "address": "Via Covelo 6, 38045 Civezzano TN",
+     "lat": 46.088142,
+     "lng": 11.178788,
+     "name": "Parcheggio Via Covelo",
+     "note": "Circa 560 m a piedi"
+    }
+   ],
+   "price": "Intero 7 €, ridotto fino a 12 anni 5 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "civezzano",
+   "sourceName": "Compagnia Filodrammatica Civezzano",
+   "sourceUrl": "https://www.filocivezzano.it/rassegna-palaoro-2026-27/",
+   "startDate": "2027-01-16",
+   "title": "Le bosie le g'ha le gambe corte - Filodrammatica Toblino",
+   "venue": "Teatro Comunale Luigi Pirandello",
+   "zone": "Centro"
+  },
+  {
+   "address": "Via Murialdo 30, 38045 Civezzano TN",
+   "category": "mostra",
+   "city": "Civezzano",
+   "description": "Serata di cinema di montagna promossa dalla SAT di Civezzano con corti e documentari su alpinismo, avventura, natura e tutela degli ecosistemi montani. Aperta a tutti.",
+   "endDate": "2027-01-29",
+   "hours": "20:00",
+   "id": 1309,
+   "imageUrl": null,
+   "images": [
+    "https://oltrelavetta.it/assets/images/2027/locandina-2027.jpg"
+   ],
+   "lat": 46.09315,
+   "lng": 11.17947,
+   "parking": [
+    {
+     "address": "Via Murialdo 30, 38045 Civezzano TN",
+     "lat": 46.09315,
+     "lng": 11.17947,
+     "name": "Parcheggio Teatro Comunale Luigi Pirandello",
+     "note": "Circa 0 m a piedi; ampio parcheggio del teatro"
+    },
+    {
+     "address": "Piazza S. Maria 11, 38045 Civezzano TN",
+     "lat": 46.090169,
+     "lng": 11.182357,
+     "name": "Parcheggio Piazza Santa Maria",
+     "note": "Circa 400 m a piedi; gratuito"
+    },
+    {
+     "address": "Via Covelo 6, 38045 Civezzano TN",
+     "lat": 46.088142,
+     "lng": 11.178788,
+     "name": "Parcheggio Via Covelo",
+     "note": "Circa 560 m a piedi"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Trentino-Alto Adige",
+   "scope": "civezzano",
+   "sourceName": "SAT Civezzano / Oltre la Vetta",
+   "sourceUrl": "https://oltrelavetta.it/",
+   "startDate": "2027-01-29",
+   "title": "Oltre la Vetta - cinema di montagna",
+   "venue": "Teatro Comunale Luigi Pirandello",
+   "zone": "Centro"
+  },
+  {
+   "address": "Via Murialdo 30, 38045 Civezzano TN",
+   "category": "teatro",
+   "city": "Civezzano",
+   "description": "Commedia della Compagnia Teatrale G.A.D. Città di Trento per la Rassegna Bruno Palaoro 2026/27: teatro amatoriale del sabato sera.",
+   "endDate": "2027-01-30",
+   "hours": "20:45-22:45; cassa 20:00",
+   "id": 1310,
+   "imageUrl": null,
+   "images": [
+    "https://www.filocivezzano.it/wp-content/uploads/2026/11/Palaoro_Locandina-scaled.jpg"
+   ],
+   "lat": 46.09315,
+   "lng": 11.17947,
+   "parking": [
+    {
+     "address": "Via Murialdo 30, 38045 Civezzano TN",
+     "lat": 46.09315,
+     "lng": 11.17947,
+     "name": "Parcheggio Teatro Comunale Luigi Pirandello",
+     "note": "Circa 0 m a piedi; ampio parcheggio del teatro"
+    },
+    {
+     "address": "Piazza S. Maria 11, 38045 Civezzano TN",
+     "lat": 46.090169,
+     "lng": 11.182357,
+     "name": "Parcheggio Piazza Santa Maria",
+     "note": "Circa 400 m a piedi; gratuito"
+    },
+    {
+     "address": "Via Covelo 6, 38045 Civezzano TN",
+     "lat": 46.088142,
+     "lng": 11.178788,
+     "name": "Parcheggio Via Covelo",
+     "note": "Circa 560 m a piedi"
+    }
+   ],
+   "price": "Intero 7 €, ridotto 5 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "civezzano",
+   "sourceName": "Compagnia Filodrammatica Civezzano",
+   "sourceUrl": "https://www.filocivezzano.it/rassegna-palaoro-2026-27/",
+   "startDate": "2027-01-30",
+   "title": "Sior Todero Brontolon - Compagnia G.A.D. Trento",
+   "venue": "Teatro Comunale Luigi Pirandello",
+   "zone": "Centro"
+  },
+  {
+   "address": "Via Murialdo 30, 38045 Civezzano TN",
+   "category": "teatro",
+   "city": "Civezzano",
+   "description": "Commedia in dialetto di FiloLevico APS per la Rassegna Bruno Palaoro al Teatro Luigi Pirandello di Civezzano.",
+   "endDate": "2027-02-13",
+   "hours": "20:45-22:45; cassa 20:00",
+   "id": 1311,
+   "imageUrl": null,
+   "images": [
+    "https://www.filocivezzano.it/wp-content/uploads/2026/11/Palaoro_Locandina-scaled.jpg"
+   ],
+   "lat": 46.09315,
+   "lng": 11.17947,
+   "parking": [
+    {
+     "address": "Via Murialdo 30, 38045 Civezzano TN",
+     "lat": 46.09315,
+     "lng": 11.17947,
+     "name": "Parcheggio Teatro Comunale Luigi Pirandello",
+     "note": "Circa 0 m a piedi; ampio parcheggio del teatro"
+    },
+    {
+     "address": "Piazza S. Maria 11, 38045 Civezzano TN",
+     "lat": 46.090169,
+     "lng": 11.182357,
+     "name": "Parcheggio Piazza Santa Maria",
+     "note": "Circa 400 m a piedi; gratuito"
+    },
+    {
+     "address": "Via Covelo 6, 38045 Civezzano TN",
+     "lat": 46.088142,
+     "lng": 11.178788,
+     "name": "Parcheggio Via Covelo",
+     "note": "Circa 560 m a piedi"
+    }
+   ],
+   "price": "Intero 7 €, ridotto 5 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "civezzano",
+   "sourceName": "Compagnia Filodrammatica Civezzano",
+   "sourceUrl": "https://www.filocivezzano.it/rassegna-palaoro-2026-27/",
+   "startDate": "2027-02-13",
+   "title": "Se pol far senza! - FiloLevico",
+   "venue": "Teatro Comunale Luigi Pirandello",
+   "zone": "Centro"
+  },
+  {
+   "address": "Via Murialdo 30, 38045 Civezzano TN",
+   "category": "teatro",
+   "city": "Civezzano",
+   "description": "Commedia della Compagnia di Viarago APS, ultimo appuntamento di febbraio della Rassegna Bruno Palaoro 2026/27.",
+   "endDate": "2027-02-27",
+   "hours": "20:45; cassa 20:00",
+   "id": 1312,
+   "imageUrl": null,
+   "images": [
+    "https://www.filocivezzano.it/wp-content/uploads/2026/11/Palaoro_Locandina-scaled.jpg"
+   ],
+   "lat": 46.09315,
+   "lng": 11.17947,
+   "parking": [
+    {
+     "address": "Via Murialdo 30, 38045 Civezzano TN",
+     "lat": 46.09315,
+     "lng": 11.17947,
+     "name": "Parcheggio Teatro Comunale Luigi Pirandello",
+     "note": "Circa 0 m a piedi; ampio parcheggio del teatro"
+    },
+    {
+     "address": "Piazza S. Maria 11, 38045 Civezzano TN",
+     "lat": 46.090169,
+     "lng": 11.182357,
+     "name": "Parcheggio Piazza Santa Maria",
+     "note": "Circa 400 m a piedi; gratuito"
+    },
+    {
+     "address": "Via Covelo 6, 38045 Civezzano TN",
+     "lat": 46.088142,
+     "lng": 11.178788,
+     "name": "Parcheggio Via Covelo",
+     "note": "Circa 560 m a piedi"
+    }
+   ],
+   "price": "Intero 7 €, ridotto 5 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "civezzano",
+   "sourceName": "Compagnia Filodrammatica Civezzano",
+   "sourceUrl": "https://www.filocivezzano.it/rassegna-palaoro-2026-27/",
+   "startDate": "2027-02-27",
+   "title": "Come narala a finir? - Compagnia di Viarago",
+   "venue": "Teatro Comunale Luigi Pirandello",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza della Libertà, Civitanova Alta, 62012 Civitanova Marche MC",
+   "category": "festa",
+   "city": "Civitanova Marche",
+   "description": "Zampognari itineranti nel borgo di Civitanova Alta, nel programma della Città dei Presepi.",
+   "endDate": "2026-12-26",
+   "hours": "16:00",
+   "id": 1705,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.31616,
+   "lng": 13.68089,
+   "parking": [
+    {
+     "name": "Parcheggio Lavatoio",
+     "address": "Viale della Repubblica 71, 62012 Civitanova Alta, Civitanova Marche MC",
+     "lat": 43.3149,
+     "lng": 13.6832,
+     "note": "Circa 230 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Marche",
+   "scope": "civitanova-marche",
+   "sourceName": "Dubbing Marche / programma Natale Civitanova",
+   "sourceUrl": "https://www.dubbingmarche.it/comuni/civitanova-marche",
+   "startDate": "2026-12-26",
+   "title": "Zampognari itineranti a Civitanova Alta",
+   "venue": "Centro storico di Civitanova Alta",
+   "zone": "Civitanova Alta"
+  },
+  {
+   "address": "Piazza XX Settembre, 62012 Civitanova Marche MC",
+   "category": "festa",
+   "city": "Civitanova Marche",
+   "description": "Festa di San Silvestro in Piazza XX Settembre con Mario Fargetta e il format 1 Hour Party, con artisti dance e del territorio.",
+   "endDate": "2026-12-31",
+   "hours": "Dalle 19:00",
+   "id": 1706,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.30682,
+   "lng": 13.72939,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza XX Settembre",
+     "address": "Piazza XX Settembre, 62012 Civitanova Marche MC",
+     "lat": 43.30695,
+     "lng": 13.72864,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Marche",
+   "scope": "civitanova-marche",
+   "sourceName": "Dubbing Marche / programma Natale Civitanova",
+   "sourceUrl": "https://www.dubbingmarche.it/comuni/civitanova-marche",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in piazza con DJ Fargetta - 1 Hour Party",
+   "venue": "Piazza XX Settembre",
+   "zone": "Centro / mare"
+  },
+  {
+   "address": "Piazza XX Settembre, 62012 Civitanova Marche MC",
+   "category": "bambini",
+   "city": "Civitanova Marche",
+   "description": "Chiusura delle feste con la discesa della Befana e Karlotta in Piazza XX Settembre.",
+   "endDate": "2027-01-06",
+   "hours": "15:00",
+   "id": 1707,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.30682,
+   "lng": 13.72939,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza XX Settembre",
+     "address": "Piazza XX Settembre, 62012 Civitanova Marche MC",
+     "lat": 43.30695,
+     "lng": 13.72864,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Marche",
+   "scope": "civitanova-marche",
+   "sourceName": "EventiOK / Comune di Civitanova Marche",
+   "sourceUrl": "https://eventiok.it/eventi/natale-a-civitanova-marche/",
+   "startDate": "2027-01-06",
+   "title": "La Magica Befana",
+   "venue": "Piazza XX Settembre",
+   "zone": "Centro / mare"
+  },
+  {
+   "address": "Corso Centocelle, Civitavecchia",
+   "category": "mercatino",
+   "city": "Civitavecchia",
+   "description": "Mercatino di Babbo Natale in Corso Centocelle con filodiffusione e nevicate artificiali, nella rassegna Natale a Civitavecchia 2026.",
+   "endDate": "2027-01-06",
+   "hours": "09:00-22:00 (orari di apertura/chiusura rassegna)",
+   "id": 1358,
+   "imageUrl": "https://www.comune.civitavecchia.rm.it/s3/2166/media/177470.jpg",
+   "images": [
+    "https://www.comune.civitavecchia.rm.it/s3/2166/media/177470.jpg"
+   ],
+   "lat": 42.095,
+   "lng": 11.796,
+   "parking": [
+    {
+     "name": "Parcheggio Bramante",
+     "address": "Via Bramante, Civitavecchia",
+     "lat": 42.092,
+     "lng": 11.795,
+     "note": "Circa 340 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazza Fratti",
+     "address": "Piazza Fratti, Civitavecchia",
+     "lat": 42.0945,
+     "lng": 11.7985,
+     "note": "Circa 210 m a piedi"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Lazio",
+   "scope": "civitavecchia",
+   "sourceName": "Comune di Civitavecchia",
+   "sourceUrl": "https://www.comune.civitavecchia.rm.it/it/eventi/736706",
+   "startDate": "2026-11-28",
+   "title": "Natale a Civitavecchia - Mercatino di Babbo Natale",
+   "venue": "Corso Centocelle",
+   "zone": "Lazio costiero"
+  },
+  {
+   "address": "Piazza Fratti, Civitavecchia",
+   "category": "festa",
+   "city": "Civitavecchia",
+   "description": "Festeggiamenti di San Silvestro in piazza Fratti con iniziative per famiglie, spettacoli e fuochi a basso impatto sonoro fino alle due del mattino.",
+   "endDate": "2027-01-01",
+   "hours": "Fino alle 02:00",
+   "id": 1359,
+   "imageUrl": "https://www.comune.civitavecchia.rm.it/s3/2166/media/177470.jpg",
+   "images": [
+    "https://www.comune.civitavecchia.rm.it/s3/2166/media/177470.jpg"
+   ],
+   "lat": 42.0945,
+   "lng": 11.7985,
+   "parking": [
+    {
+     "name": "Parcheggio Bramante",
+     "address": "Via Bramante, Civitavecchia",
+     "lat": 42.092,
+     "lng": 11.795,
+     "note": "Circa 400 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazza Fratti",
+     "address": "Piazza Fratti, Civitavecchia",
+     "lat": 42.0945,
+     "lng": 11.7985,
+     "note": "Circa 0 m a piedi"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Lazio",
+   "scope": "civitavecchia",
+   "sourceName": "Quotidiano La Voce / Comune di Civitavecchia",
+   "sourceUrl": "https://www.quotidianolavoce.it/2026/11/25/civitavecchia-si-accende-per-natale-mercatini-nevicate-artificiali-la-casa-di-babbo-natale-e-capodanno-in-piazza-fino-alle-2/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza Fratti a Civitavecchia",
+   "venue": "Piazza Fratti",
+   "zone": "Lazio costiero"
+  },
+  {
+   "address": "Lillaz, Cogne",
+   "category": "festa",
+   "city": "Cogne",
+   "description": "Cottura e degustazione del mécoulin al forno del villaggio, fiaccolata aperta a tutti e fuochi artificiali.",
+   "endDate": "2026-12-31",
+   "hours": "Pomeriggio/sera; fiaccolata 18:30",
+   "id": 1410,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.59539,
+   "lng": 7.39065,
+   "parking": [
+    {
+     "name": "Parcheggio Lillaz",
+     "address": "Lillaz, Cogne",
+     "lat": 45.595579,
+     "lng": 7.389992,
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Valle d'Aosta",
+   "scope": "cogne",
+   "sourceName": "Visit Cogne / calendario invernale",
+   "sourceUrl": "https://www.facebook.com/VisitCogne/posts/pfbid0wn9XgLDoMMUXiCn7i4z2GRjnWbsYjqZXkAZiVPQtVRxym8efysVWBb3xjYLCC2Kxl",
+   "startDate": "2026-12-31",
+   "title": "Fiaccolata di fine anno di Lillaz",
+   "venue": "Piazzale di Lillaz e forno consortile",
+   "zone": "Lillaz"
+  },
+  {
+   "address": "Prato di Sant'Orso, Cogne",
+   "category": "sport",
+   "city": "Cogne",
+   "description": "Gran fondo di sci di fondo a tecnica classica nel Parco del Gran Paradiso, con versione giovanile MiniMarcia.",
+   "endDate": "2027-02-07",
+   "hours": "Partenze dal mattino",
+   "id": 1411,
+   "imageUrl": "https://balteus.lovevda.it/immagini/DisplayImage/1736?width=600&height=315",
+   "images": [
+    "https://balteus.lovevda.it/immagini/DisplayImage/1736?width=600&height=315"
+   ],
+   "lat": 45.61004,
+   "lng": 7.35212,
+   "parking": [
+    {
+     "name": "Parcheggio pubblico di Cogne",
+     "address": "Centro di Cogne",
+     "lat": 45.6091,
+     "lng": 7.35696,
+     "note": "Circa 390 m a piedi"
+    }
+   ],
+   "price": "MiniMarcia 11-20 €",
+   "region": "Valle d'Aosta",
+   "scope": "cogne",
+   "sourceName": "Valle d'Aosta Turismo (LoveVDA)",
+   "sourceUrl": "https://balteus.lovevda.it/en/database/2/sport/cogne/minimarciagranparadiso/20764",
+   "startDate": "2027-02-06",
+   "title": "MiniMarciagranparadiso e Marciagranparadiso",
+   "venue": "Prato di Sant'Orso",
+   "zone": "Centro"
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Como",
+   "description": "A Porta Torre la giostra dei cavallini ricrea atmosfere d'altri tempi. È un'attrazione da fiaba per grandi e piccini.",
+   "endDate": "2027-01-06",
+   "hours": "Lunedì-venerdì 10:30-12:30 e 15:00-19:30; sabato, domenica e festivi 10:00-20:00",
+   "id": 86,
+   "imageUrl": "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp",
+   "images": [
+    "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp"
+   ],
+   "lat": 45.806736,
+   "lng": 9.085254,
+   "parking": [
+    {
+     "address": "Via Natta, 16, Como",
+     "lat": 45.808759,
+     "lng": 9.082935,
+     "name": "Parcheggio Via Natta",
+     "note": "Circa 350 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Salvadonica, 8, Como",
+     "lat": 45.804843,
+     "lng": 9.089655,
+     "name": "Parcheggio Via Salvadonica",
+     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Viale Lecco, 11, Como",
+     "lat": 45.810278,
+     "lng": 9.086569,
+     "name": "Parcheggio Viale Lecco",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": "3 € a corsa",
+   "region": "Lombardia",
+   "scope": "como",
+   "sourceName": "Natale a Como – Comune di Como",
+   "sourceUrl": "https://www.nataleacomo.it/attrazioni/index.html",
+   "startDate": "2026-11-21",
+   "title": "Giostra dei cavallini",
+   "venue": "Porta Torre",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Como",
+   "description": "Le casette in piazza Perretta formano un piccolo villaggio con produttori locali e filiera corta. Nei weekend ci sono show cooking e appuntamenti con Babbo Natale.",
+   "endDate": "2027-01-06",
+   "hours": "Venerdì e sabato 9:30-21:30; domenica-giovedì 9:30-20:30; 25 dicembre e 1 gennaio 14:30-20:00",
+   "id": 84,
+   "imageUrl": "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp",
+   "images": [
+    "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp"
+   ],
+   "lat": 45.812008,
+   "lng": 9.081434,
+   "parking": [
+    {
+     "address": "Via Natta, 16, Como",
+     "lat": 45.808759,
+     "lng": 9.082935,
+     "name": "Parcheggio Via Natta",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Viale Lecco, 11, Como",
+     "lat": 45.810278,
+     "lng": 9.086569,
+     "name": "Parcheggio Viale Lecco",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Vincenzo Bellini, 21, Como",
+     "lat": 45.810939,
+     "lng": 9.085153,
+     "name": "Parcheggio Arena del Teatro Sociale",
+     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "como",
+   "sourceName": "Natale a Como – Comune di Como",
+   "sourceUrl": "https://www.nataleacomo.it/mercatini/index.html",
+   "startDate": "2026-11-21",
+   "title": "Mercatini di Natale in piazza Perretta",
+   "venue": "Piazza Perretta",
+   "zone": "Centro storico"
   },
   {
    "address": null,
    "category": "sport",
-   "city": "Frosinone",
-   "description": "Pista all'aperto attiva per tutte le feste, fino alla chiusura del cartellone il 10 gennaio.",
-   "endDate": "2027-01-10",
-   "hours": "10:00-24:00 continuato",
-   "id": 349,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.640664,
-   "lng": 13.344494,
-   "parking": [
-    {
-     "address": "Frosinone",
-     "lat": 41.643477,
-     "lng": 13.343837,
-     "name": "Parcheggio Sacro Cuore",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "V. Aldo Moro, 1 bis, Frosinone",
-     "lat": 41.643277,
-     "lng": 13.346773,
-     "name": "Area di parcheggio",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Via Alessandro Ciamarra, 28, Frosinone",
-     "lat": 41.636814,
-     "lng": 13.35106,
-     "name": "Parcheggio Multipiano",
-     "note": "Circa 900 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Lazio",
-   "scope": "frosinone",
-   "sourceName": "Portale Eventi",
-   "sourceUrl": "https://portaleventi.it/evento/un-natale-da-capoluogo-a-frosinone",
-   "startDate": "2026-12-08",
-   "title": "Pista di pattinaggio su ghiaccio naturale",
-   "venue": "Piazzale Vittorio Veneto",
-   "zone": null
-  },
-  {
-   "address": null,
-   "category": "festa",
-   "city": "Frosinone",
-   "description": "Coreografia luminosa con flotte di droni nel pomeriggio di Santo Stefano.",
-   "endDate": "2026-12-26",
-   "hours": "ore 17:30",
-   "id": 351,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.637972,
-   "lng": 13.343061,
-   "parking": [
-    {
-     "address": "Frosinone",
-     "lat": 41.643477,
-     "lng": 13.343837,
-     "name": "Parcheggio Sacro Cuore",
-     "note": "Circa 800 m a piedi"
-    },
-    {
-     "address": "Viale Austria, Frosinone",
-     "lat": 41.635761,
-     "lng": 13.336075,
-     "name": "Area di parcheggio",
-     "note": "Circa 800 m a piedi"
-    },
-    {
-     "address": "V. Aldo Moro, 1 bis, Frosinone",
-     "lat": 41.643277,
-     "lng": 13.346773,
-     "name": "Area di parcheggio",
-     "note": "Circa 850 m a piedi"
-    }
-   ],
-   "price": "gratuito",
-   "region": "Lazio",
-   "scope": "frosinone",
-   "sourceName": "Portale Eventi",
-   "sourceUrl": "https://portaleventi.it/evento/un-natale-da-capoluogo-a-frosinone",
-   "startDate": "2026-12-26",
-   "title": "Christmas Sky – spettacolo con droni",
-   "venue": "Parco Matusa",
-   "zone": null
-  },
-  {
-   "address": null,
-   "category": "cibo",
-   "city": "Frosinone",
-   "description": "Stand gastronomici serali lungo l'asse centrale per chiudere le feste.",
-   "endDate": "2027-01-10",
-   "hours": "17:00-22:00 ogni giorno",
-   "id": 352,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.640664,
-   "lng": 13.344494,
-   "parking": [
-    {
-     "address": "Frosinone",
-     "lat": 41.643477,
-     "lng": 13.343837,
-     "name": "Parcheggio Sacro Cuore",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "V. Aldo Moro, 1 bis, Frosinone",
-     "lat": 41.643277,
-     "lng": 13.346773,
-     "name": "Area di parcheggio",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Via Alessandro Ciamarra, 28, Frosinone",
-     "lat": 41.636814,
-     "lng": 13.35106,
-     "name": "Parcheggio Multipiano",
-     "note": "Circa 900 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Lazio",
-   "scope": "frosinone",
-   "sourceName": "Portale Eventi",
-   "sourceUrl": "https://portaleventi.it/evento/un-natale-da-capoluogo-a-frosinone",
-   "startDate": "2027-01-06",
-   "title": "Street food in centro",
-   "venue": "Piazza Norberto Turriziani, Largo Amendola, Corso Repubblica",
-   "zone": "Frosinone Alta/centro"
-  },
-  {
-   "address": "Piazza 19 Maggio, Gaeta",
-   "category": "festa",
-   "city": "Gaeta",
-   "description": "Installazioni luminose natalizie nel centro di Gaeta, con Casa di Babbo Natale fino al 6 gennaio.",
-   "endDate": "2027-01-10",
-   "hours": "vedi programma",
-   "id": 1439,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.21339,
-   "lng": 13.57205,
-   "parking": [
-    {
-     "name": "Parcheggio Quick Gaeta",
-     "address": "Gaeta",
-     "lat": 41.21429,
-     "lng": 13.56622,
-     "note": "Circa 500 m a piedi"
-    }
-   ],
-   "price": "ingresso libero",
-   "region": "Lazio",
-   "scope": "gaeta",
-   "sourceName": "Buzz Event Map",
-   "sourceUrl": "https://buzzeventmap.com/eventi/latina/sperlonga/gennaio",
-   "startDate": "2026-11-07",
-   "title": "Favole di Luce 2026 a Gaeta",
-   "venue": "Piazza XIX Maggio",
-   "zone": "Riviera di Ulisse"
-  },
-  {
-   "address": "Gaeta",
-   "category": "cibo",
-   "city": "Gaeta",
-   "description": "Cena stellata con lo chef Roy Caceres nell'ambito di Cibum Est, rassegna gastronomica tra Formia, Gaeta, Itri e Sperlonga.",
-   "endDate": "2027-01-29",
-   "hours": "20:00",
-   "id": 1440,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.21339,
-   "lng": 13.57205,
-   "parking": [
-    {
-     "name": "Parcheggio Quick Gaeta",
-     "address": "Gaeta",
-     "lat": 41.21429,
-     "lng": 13.56622,
-     "note": "Circa 500 m a piedi"
-    }
-   ],
-   "price": "a pagamento, prenotazione online",
-   "region": "Lazio",
-   "scope": "gaeta",
-   "sourceName": "Cibum Est / Radio Antenna Fondi",
-   "sourceUrl": "https://www.raf103e5.it/2026/12/21/cibum-est-la-cucina-stellata-approda-nella-riviera-di-ulisse-quattro-chef-stellati-venti-appuntamenti-dal-28-al-31-gennaio-2027/",
-   "startDate": "2027-01-29",
-   "title": "Cibum Est: Roy Caceres a Gaeta",
-   "venue": "Waves",
-   "zone": "Riviera di Ulisse"
-  },
-  {
-   "address": "Via Teatro 5, Gallarate",
-   "category": "bambini",
-   "city": "Gallarate",
-   "description": "Spettacolo per famiglie dai 4 anni che apre il nuovo anno del Teatro Condominio.",
+   "city": "Como",
+   "description": "La pista sul ghiaccio in piazza Cavour è il cuore del divertimento natalizio per grandi e piccini. Dal 22 dicembre è aperta tutti i giorni con orario continuato.",
    "endDate": "2027-01-06",
-   "hours": "16:00",
-   "id": 1482,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.66269,
-   "lng": 8.79328,
+   "hours": "Fino al 21 dicembre lunedì-giovedì 14:30-21:00, venerdì-domenica e festivi 10:30-23:00; dal 22 dicembre tutti i giorni 10:30-23:00",
+   "id": 85,
+   "imageUrl": "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp",
+   "images": [
+    "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp",
+    "https://www.nataleacomo.it/img/pista-ghiaccio-26.png"
+   ],
+   "lat": 45.813228,
+   "lng": 9.080829,
    "parking": [
     {
-     "name": "Parcheggio coperto Piazzale Europa",
-     "address": "Piazzale Europa, Gallarate",
-     "lat": 45.66208,
-     "lng": 8.79453,
-     "note": "Circa 120 m a piedi"
+     "address": "Via Gianfranco Caniggia, Como",
+     "lat": 45.813993,
+     "lng": 9.085391,
+     "name": "Parcheggio Via Gianfranco Caniggia",
+     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Vincenzo Bellini, 21, Como",
+     "lat": 45.810939,
+     "lng": 9.085153,
+     "name": "Parcheggio Arena del Teatro Sociale",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Como - Popolo (Via Dante), Viale Lecco, Como",
+     "lat": 45.811228,
+     "lng": 9.085751,
+     "name": "Parcheggio a pagamento",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
     }
    ],
-   "price": "A pagamento, vedi biglietteria del teatro",
+   "price": "7 €/ora 0-11 anni; 10 €/ora 12-17 anni; 15 €/ora dai 18 anni",
    "region": "Lombardia",
-   "scope": "gallarate",
-   "sourceName": "Teatro Condominio Vittorio Gassman - stagione 2026/2027",
-   "sourceUrl": "https://www.connesse.it/al-via-la-stagione-del-teatro-condominio-vittorio-gassman-di-gallarate?action=genpdf&id=4511",
-   "startDate": "2027-01-06",
-   "title": "Il mago di Oz",
-   "venue": "Teatro Condominio Vittorio Gassman",
-   "zone": "Varesotto"
+   "scope": "como",
+   "sourceName": "Natale a Como – Comune di Como",
+   "sourceUrl": "https://www.nataleacomo.it/pattinaggio/index.html",
+   "startDate": "2026-11-21",
+   "title": "Pista di pattinaggio in piazza Cavour",
+   "venue": "Piazza Cavour",
+   "zone": "Centro storico"
   },
   {
-   "address": "Via Teatro 5, Gallarate",
+   "address": null,
+   "category": "festa",
+   "city": "Como",
+   "description": "Un grande albero decora piazza Duomo dal 28 novembre. Le proiezioni artistiche sul Broletto e sulla facciata del Duomo trasformano il centro in uno spettacolo di luce.",
+   "endDate": null,
+   "hours": null,
+   "id": 87,
+   "imageUrl": "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp",
+   "images": [
+    "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp"
+   ],
+   "lat": 45.811717,
+   "lng": 9.082969,
+   "parking": [
+    {
+     "address": "Via Vincenzo Bellini, 21, Como",
+     "lat": 45.810939,
+     "lng": 9.085153,
+     "name": "Parcheggio Arena del Teatro Sociale",
+     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Como - Popolo (Via Dante), Viale Lecco, Como",
+     "lat": 45.811228,
+     "lng": 9.085751,
+     "name": "Parcheggio a pagamento",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Gianfranco Caniggia, Como",
+     "lat": 45.813993,
+     "lng": 9.085391,
+     "name": "Parcheggio Via Gianfranco Caniggia",
+     "note": "Circa 400 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "como",
+   "sourceName": "Natale a Como – Comune di Como",
+   "sourceUrl": "https://www.nataleacomo.it/attrazioni/index.html",
+   "startDate": "2026-11-28",
+   "title": "Albero di Natale e proiezioni artistiche in piazza Duomo",
+   "venue": "Piazza Duomo",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Via XX Settembre 132, Conegliano",
+   "category": "mostra",
+   "city": "Conegliano",
+   "description": "Mostra d'arte a Palazzo Sarcinelli dedicata al ritratto femminile tra Hayez, Boldini e Carrà.",
+   "endDate": "2027-04-04",
+   "hours": "Orari della mostra",
+   "id": 1692,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.8882,
+   "lng": 12.2992,
+   "parking": [
+    {
+     "name": "Parcheggio centro Conegliano",
+     "address": "Conegliano",
+     "lat": 45.8852,
+     "lng": 12.2978,
+     "note": "Circa 350 m a piedi"
+    }
+   ],
+   "price": "Non indicato",
+   "region": "Veneto",
+   "scope": "conegliano",
+   "sourceName": "ANDIAMO Eventi (calendario Conegliano)",
+   "sourceUrl": "https://andiamoeventi.it/eventi/conegliano",
+   "startDate": "2026-10-21",
+   "title": "Ritratti di donna tra Hayez, Boldini e Carrà",
+   "venue": "Palazzo Sarcinelli",
+   "zone": "Colline del Prosecco"
+  },
+  {
+   "address": "Piazza Cima, Conegliano",
+   "category": "mercatino",
+   "city": "Conegliano",
+   "description": "Villaggio di Natale con pista di pattinaggio e slitta virtuale in Piazza Cima, casette, ruota panoramica in Viale Carducci e casa di Babbo Natale in Corte delle Rose.",
+   "endDate": "2027-01-03",
+   "hours": "Orari del villaggio",
+   "id": 1691,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.8872,
+   "lng": 12.2952,
+   "parking": [
+    {
+     "name": "Parcheggio centro Conegliano",
+     "address": "Conegliano",
+     "lat": 45.8852,
+     "lng": 12.2978,
+     "note": "Circa 300 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero (attrazioni a pagamento)",
+   "region": "Veneto",
+   "scope": "conegliano",
+   "sourceName": "Conegliano Valdobbiadene Città Italiana del Vino 2026-2027",
+   "sourceUrl": "https://coneglianovaldobbiadenecittadelvino.it/",
+   "startDate": "2026-12-05",
+   "title": "La Magia del Natale – 9ª edizione",
+   "venue": "Piazza Cima e centro storico",
+   "zone": "Colline del Prosecco"
+  },
+  {
+   "address": "Piazza Cima, Conegliano",
    "category": "teatro",
-   "city": "Gallarate",
-   "description": "Giovanni Storti e il botanico Stefano Mancuso insieme in uno spettacolo sul mondo degli alberi.",
-   "endDate": "2027-01-14",
-   "hours": "20:30",
-   "id": 1483,
+   "city": "Conegliano",
+   "description": "Balletto Lo Schiaccianoci al Teatro Accademia.",
+   "endDate": "2026-12-27",
+   "hours": "18:00",
+   "id": 1693,
    "imageUrl": null,
    "images": [],
-   "lat": 45.66269,
-   "lng": 8.79328,
+   "lat": 45.887,
+   "lng": 12.2962,
    "parking": [
     {
-     "name": "Parcheggio coperto Piazzale Europa",
-     "address": "Piazzale Europa, Gallarate",
-     "lat": 45.66208,
-     "lng": 8.79453,
-     "note": "Circa 120 m a piedi"
+     "name": "Parcheggio centro Conegliano",
+     "address": "Conegliano",
+     "lat": 45.8852,
+     "lng": 12.2978,
+     "note": "Circa 240 m a piedi"
     }
    ],
-   "price": "A pagamento, vedi biglietteria del teatro",
-   "region": "Lombardia",
-   "scope": "gallarate",
-   "sourceName": "Teatro Condominio Vittorio Gassman - stagione 2026/2027",
-   "sourceUrl": "https://www.connesse.it/al-via-la-stagione-del-teatro-condominio-vittorio-gassman-di-gallarate?action=genpdf&id=4511",
-   "startDate": "2027-01-14",
-   "title": "Lunga vita agli alberi - Giovanni Storti e Stefano Mancuso",
-   "venue": "Teatro Condominio Vittorio Gassman",
-   "zone": "Varesotto"
+   "price": "Non indicato",
+   "region": "Veneto",
+   "scope": "conegliano",
+   "sourceName": "ANDIAMO Eventi (calendario Conegliano)",
+   "sourceUrl": "https://andiamoeventi.it/eventi/conegliano",
+   "startDate": "2026-12-27",
+   "title": "Lo Schiaccianoci – Balletto di Siena",
+   "venue": "Teatro Accademia",
+   "zone": "Colline del Prosecco"
   },
   {
-   "address": "Via Teatro 5, Gallarate",
-   "category": "bambini",
-   "city": "Gallarate",
-   "description": "Appuntamento della rassegna per famiglie Condominio Kids dedicato a Pinocchio.",
-   "endDate": "2027-01-31",
-   "hours": "16:00",
-   "id": 1484,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.66269,
-   "lng": 8.79328,
-   "parking": [
-    {
-     "name": "Parcheggio coperto Piazzale Europa",
-     "address": "Piazzale Europa, Gallarate",
-     "lat": 45.66208,
-     "lng": 8.79453,
-     "note": "Circa 120 m a piedi"
-    }
-   ],
-   "price": "A pagamento, vedi biglietteria del teatro",
-   "region": "Lombardia",
-   "scope": "gallarate",
-   "sourceName": "Teatro Condominio Vittorio Gassman - stagione 2026/2027",
-   "sourceUrl": "https://www.connesse.it/al-via-la-stagione-del-teatro-condominio-vittorio-gassman-di-gallarate?action=genpdf&id=4511",
-   "startDate": "2027-01-31",
-   "title": "Condominio Kids: Pinocchio",
-   "venue": "Teatro Condominio Vittorio Gassman",
-   "zone": "Varesotto"
-  },
-  {
-   "address": "Via Teatro 5, Gallarate",
-   "category": "musica",
-   "city": "Gallarate",
-   "description": "Tributo live ai Queen nella stagione musicale del Teatro Condominio.",
-   "endDate": "2027-02-06",
-   "hours": "20:30",
-   "id": 1485,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.66269,
-   "lng": 8.79328,
-   "parking": [
-    {
-     "name": "Parcheggio coperto Piazzale Europa",
-     "address": "Piazzale Europa, Gallarate",
-     "lat": 45.66208,
-     "lng": 8.79453,
-     "note": "Circa 120 m a piedi"
-    }
-   ],
-   "price": "A pagamento, vedi biglietteria del teatro",
-   "region": "Lombardia",
-   "scope": "gallarate",
-   "sourceName": "Teatro Condominio Vittorio Gassman - stagione 2026/2027",
-   "sourceUrl": "https://www.connesse.it/al-via-la-stagione-del-teatro-condominio-vittorio-gassman-di-gallarate?action=genpdf&id=4511",
-   "startDate": "2027-02-06",
-   "title": "Queen Mania",
-   "venue": "Teatro Condominio Vittorio Gassman",
-   "zone": "Varesotto"
-  },
-  {
-   "address": "Riviera Cristoforo Colombo, Gallipoli",
+   "address": "Scalinata degli Alpini, Conegliano",
    "category": "festa",
-   "city": "Gallipoli",
-   "description": "Natività tra le mura del Castello affacciato sul mare, con antichi mestieri e figuranti in costume, nel cartellone Gallipoli Incanta.",
-   "endDate": "2027-01-06",
-   "hours": "26, 27 dicembre e 2, 3, 6 gennaio (orari da canali comunali)",
-   "id": 1590,
+   "city": "Conegliano",
+   "description": "Conegliano saluta il nuovo anno con il tradizionale Concerto di Capodanno lungo la Scalinata degli Alpini.",
+   "endDate": "2026-12-31",
+   "hours": "Serata",
+   "id": 1694,
    "imageUrl": null,
    "images": [],
-   "lat": 40.0558,
-   "lng": 17.9858,
+   "lat": 45.8892,
+   "lng": 12.2942,
    "parking": [
     {
-     "name": "Parcheggio Lungomare Galilei",
-     "address": "Lungomare Galileo Galilei, Gallipoli",
-     "lat": 40.0555,
-     "lng": 17.9895,
-     "note": "Circa 320 m a piedi"
-    },
-    {
-     "name": "Parcheggio Corso Roma",
-     "address": "Corso Roma, Gallipoli",
-     "lat": 40.0585,
-     "lng": 17.9945,
-     "note": "Circa 800 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "gallipoli",
-   "sourceName": "Portale Eventi / Comune di Gallipoli",
-   "sourceUrl": "https://portaleventi.it/evento/gallipoli-incanta-a-gallipoli",
-   "startDate": "2026-12-26",
-   "title": "Presepe vivente al Castello di Gallipoli",
-   "venue": "Castello di Gallipoli",
-   "zone": "Salento ionico"
-  },
-  {
-   "address": "Via Antonietta De Pace, Gallipoli",
-   "category": "musica",
-   "city": "Gallipoli",
-   "description": "Viaggio musicale tra le colonne sonore da Morricone a Williams con Anxa Quartet e Dino Scalabrin.",
-   "endDate": "2026-12-29",
-   "hours": "20:00",
-   "id": 1591,
-   "imageUrl": null,
-   "images": [],
-   "lat": 40.0548,
-   "lng": 17.9908,
-   "parking": [
-    {
-     "name": "Parcheggio Lungomare Galilei",
-     "address": "Lungomare Galileo Galilei, Gallipoli",
-     "lat": 40.0555,
-     "lng": 17.9895,
-     "note": "Circa 140 m a piedi"
-    },
-    {
-     "name": "Parcheggio Corso Roma",
-     "address": "Corso Roma, Gallipoli",
-     "lat": 40.0585,
-     "lng": 17.9945,
+     "name": "Parcheggio centro Conegliano",
+     "address": "Conegliano",
+     "lat": 45.8852,
+     "lng": 12.2978,
      "note": "Circa 520 m a piedi"
     }
    ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "gallipoli",
-   "sourceName": "Corriere Salentino / Comune di Gallipoli",
-   "sourceUrl": "https://www.corrieresalentino.it/2026/12/gallipoli-incanta-candle-harmony-concert-sinfonie-del-natale-nel-castello/",
-   "startDate": "2026-12-29",
-   "title": "Once Upon A Time... Cinema al Teatro Garibaldi",
-   "venue": "Teatro Garibaldi",
-   "zone": "Salento ionico"
-  },
-  {
-   "address": "Piazza Aldo Moro, Gallipoli",
-   "category": "festa",
-   "city": "Gallipoli",
-   "description": "Musica anni Ottanta, Novanta e Duemila, tradizionali pupi di Capodanno nei quartieri e spettacolo di droni luminosi sul mare.",
-   "endDate": "2027-01-01",
-   "hours": "dalle 22:30; pupi a mezzanotte, drone light show 00:45",
-   "id": 1592,
-   "imageUrl": null,
-   "images": [],
-   "lat": 40.0568,
-   "lng": 17.9958,
-   "parking": [
-    {
-     "name": "Parcheggio Lungomare Galilei",
-     "address": "Lungomare Galileo Galilei, Gallipoli",
-     "lat": 40.0555,
-     "lng": 17.9895,
-     "note": "Circa 560 m a piedi"
-    },
-    {
-     "name": "Parcheggio Corso Roma",
-     "address": "Corso Roma, Gallipoli",
-     "lat": 40.0585,
-     "lng": 17.9945,
-     "note": "Circa 220 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "gallipoli",
-   "sourceName": "Salento da Scoprire / Comune di Gallipoli",
-   "sourceUrl": "https://www.salentodascoprireblog.it/gallipoli-incanta-2026-natale-luminarie-presepe-vivente-castello/",
+   "price": "Ingresso libero",
+   "region": "Veneto",
+   "scope": "conegliano",
+   "sourceName": "Conegliano Valdobbiadene Città Italiana del Vino 2026-2027",
+   "sourceUrl": "https://coneglianovaldobbiadenecittadelvino.it/",
    "startDate": "2026-12-31",
-   "title": "Capodanno in Piazza Aldo Moro con Miranda e Gazebo",
-   "venue": "Piazza Aldo Moro",
-   "zone": "Salento ionico"
+   "title": "Capodanno in Piazza – Concerto di Capodanno",
+   "venue": "Scalinata degli Alpini",
+   "zone": "Colline del Prosecco"
   },
   {
-   "address": "Corso Roma, Gallipoli",
+   "address": "Piazza Papa Giovanni Paolo II, Corigliano-Rossano (Schiavonea)",
    "category": "musica",
-   "city": "Gallipoli",
-   "description": "Gran Galà della Città di Gallipoli con Orchestra Terra del Sole, musica d'autore, lirica, pop-jazz e comicità.",
-   "endDate": "2027-01-02",
-   "hours": "20:00",
-   "id": 1593,
-   "imageUrl": null,
-   "images": [],
-   "lat": 40.0588,
-   "lng": 17.9948,
-   "parking": [
-    {
-     "name": "Parcheggio Lungomare Galilei",
-     "address": "Lungomare Galileo Galilei, Gallipoli",
-     "lat": 40.0555,
-     "lng": 17.9895,
-     "note": "Circa 580 m a piedi"
-    },
-    {
-     "name": "Parcheggio Corso Roma",
-     "address": "Corso Roma, Gallipoli",
-     "lat": 40.0585,
-     "lng": 17.9945,
-     "note": "Circa 40 m a piedi"
-    }
+   "city": "Corigliano-Rossano",
+   "description": "Festa del Mare 2026 con Premio del Mare, seguita dal concerto dei '100% Pooh', nel cartellone Natale in Co.Ro. 2026/2027.",
+   "endDate": "2026-12-26",
+   "hours": "18:30 Festa del Mare; 20:30 concerto",
+   "id": 1508,
+   "imageUrl": "https://i0.wp.com/www.gazzettinoionico.it/wp-content/uploads/2026/12/NATALE-.webp",
+   "images": [
+    "https://i0.wp.com/www.gazzettinoionico.it/wp-content/uploads/2026/12/NATALE-.webp"
    ],
-   "price": "Ingresso gratuito con prenotazione al botteghino",
-   "region": "Puglia",
-   "scope": "gallipoli",
-   "sourceName": "Corriere Salentino / Comune di Gallipoli",
-   "sourceUrl": "https://www.corrieresalentino.it/2026/12/gallipoli-incanta-candle-harmony-concert-sinfonie-del-natale-nel-castello/",
-   "startDate": "2027-01-02",
-   "title": "Gran Galà di Capodanno al Teatro Italia",
-   "venue": "Teatro Italia",
-   "zone": "Salento ionico"
-  },
-  {
-   "address": "Piazza Santa Madre Teresa di Calcutta, Gela",
-   "category": "festa",
-   "city": "Gela",
-   "description": "Dieci serate di presepe vivente all'interno dell'area parrocchiale, con albero e Natività in piazza.",
-   "endDate": "2027-01-05",
-   "hours": "19:00-22:00 (27-30 dicembre e 2-5 gennaio)",
-   "id": 1517,
-   "imageUrl": null,
-   "images": [],
-   "lat": 37.07625,
-   "lng": 14.24018,
+   "lat": 39.58824,
+   "lng": 16.66975,
    "parking": [
     {
-     "name": "Sosta pubblica in centro – Piazza Umberto I",
-     "address": "Piazza Umberto I, 93012 Gela CL",
-     "lat": 37.06745,
-     "lng": 14.25138,
-     "note": "Circa 1,4 km a piedi"
+     "name": "Sosta pubblica in centro – Piazza Bernardo Le Fosse",
+     "address": "Piazza Bernardo Le Fosse, 87064 Corigliano-Rossano CS",
+     "lat": 39.59944,
+     "lng": 16.64095,
+     "note": "Circa 2,8 km a piedi"
     }
    ],
    "price": null,
-   "region": "Sicilia",
-   "scope": "gela",
-   "sourceName": "EDA Communication",
-   "sourceUrl": "https://www.edacommunication.it/torna-a-gela-la-magia-del-presepe-vivente-dieci-serate-con-natale-a-betlemme-e-tante-novita/",
-   "startDate": "2026-12-22",
-   "title": "Natale a Betlemme – Presepe Vivente",
-   "venue": "Parrocchia Santa Maria di Betlemme",
-   "zone": "Centro storico"
+   "region": "Calabria",
+   "scope": "corigliano-rossano",
+   "sourceName": "Gazzettino Ionico",
+   "sourceUrl": "https://www.gazzettinoionico.it/corigliano-rossano-presentato-natale-in-co-ro-2026-2027/",
+   "startDate": "2026-12-26",
+   "title": "Festa del Mare e concerto 100% Pooh",
+   "venue": "Piazza Papa Giovanni Paolo II",
+   "zone": "Rossano Scalo"
   },
   {
-   "address": "Piazza Umberto I, Gela",
-   "category": "festa",
-   "city": "Gela",
-   "description": "Chiusura del programma comunale Gela è Natale con spettacoli itineranti, Befane trampoliere e concerto de I Rockanimati.",
-   "endDate": "2027-01-06",
-   "hours": "Dalle 19:00 circa",
-   "id": 1518,
-   "imageUrl": null,
-   "images": [],
-   "lat": 37.06625,
-   "lng": 14.25018,
+   "address": "Via Nazionale, Corigliano Scalo, Corigliano-Rossano",
+   "category": "mercatino",
+   "city": "Corigliano-Rossano",
+   "description": "Mercatini, animazione e degustazioni nell'area pedonale di Via Nazionale, ogni sabato pomeriggio fino al 2 gennaio; accesso libero.",
+   "endDate": "2027-01-02",
+   "hours": "Sabati 17:00-21:00 (26 dicembre e 2 gennaio)",
+   "id": 1510,
+   "imageUrl": "https://portaleventi.it/uploads/2026/12/natale-in-strada-a-corigliano-rossano/large.webp",
+   "images": [
+    "https://portaleventi.it/uploads/2026/12/natale-in-strada-a-corigliano-rossano/large.webp"
+   ],
+   "lat": 39.61824,
+   "lng": 16.51975,
    "parking": [
     {
-     "name": "Sosta pubblica in centro – Piazza Umberto I",
-     "address": "Piazza Umberto I, 93012 Gela CL",
-     "lat": 37.06745,
-     "lng": 14.25138,
-     "note": "Circa 170 m a piedi"
+     "name": "Sosta pubblica in centro – Piazza Bernardo Le Fosse",
+     "address": "Piazza Bernardo Le Fosse, 87064 Corigliano-Rossano CS",
+     "lat": 39.59944,
+     "lng": 16.64095,
+     "note": "Circa 10,6 km a piedi"
     }
    ],
    "price": "Ingresso gratuito",
-   "region": "Sicilia",
-   "scope": "gela",
-   "sourceName": "Comune di Gela (Instagram)",
-   "sourceUrl": "https://www.instagram.com/p/DgIBNtSxabO/",
-   "startDate": "2027-01-06",
-   "title": "Gela è Natale – gran finale dell'Epifania",
-   "venue": "Centro storico, Piazza Umberto I e Corso Vittorio Emanuele",
-   "zone": "Centro storico"
+   "region": "Calabria",
+   "scope": "corigliano-rossano",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/natale-in-strada-a-corigliano-rossano",
+   "startDate": "2026-12-26",
+   "title": "Natale in Strada a Corigliano Scalo",
+   "venue": "Via Nazionale, area pedonale e dello shopping",
+   "zone": "Rossano Scalo"
   },
   {
-   "address": "Teatro Antidoto, Gela",
-   "category": "teatro",
-   "city": "Gela",
-   "description": "Spettacolo teatrale di Gino Astorina in cartellone a Gela a gennaio.",
-   "endDate": "2027-01-19",
-   "hours": "Orario da confermare",
-   "id": 1519,
-   "imageUrl": null,
-   "images": [],
-   "lat": 37.06925,
-   "lng": 14.25318,
+   "address": "Piazza Bernardino Le Fosse, Corigliano-Rossano",
+   "category": "musica",
+   "city": "Corigliano-Rossano",
+   "description": "Grande notte di Capodanno in piazza con Gazzelle e Fabri Fibra, momento clou di Natale in Co.Ro.",
+   "endDate": "2027-01-01",
+   "hours": "Notte del 31 dicembre",
+   "id": 1509,
+   "imageUrl": "https://i0.wp.com/www.gazzettinoionico.it/wp-content/uploads/2026/12/NATALE-.webp",
+   "images": [
+    "https://i0.wp.com/www.gazzettinoionico.it/wp-content/uploads/2026/12/NATALE-.webp"
+   ],
+   "lat": 39.59824,
+   "lng": 16.63975,
    "parking": [
     {
-     "name": "Sosta pubblica in centro – Piazza Umberto I",
-     "address": "Piazza Umberto I, 93012 Gela CL",
-     "lat": 37.06745,
-     "lng": 14.25138,
-     "note": "Circa 260 m a piedi"
+     "name": "Sosta pubblica in centro – Piazza Bernardo Le Fosse",
+     "address": "Piazza Bernardo Le Fosse, 87064 Corigliano-Rossano CS",
+     "lat": 39.59944,
+     "lng": 16.64095,
+     "note": "Circa 170 m a piedi"
     }
    ],
    "price": null,
-   "region": "Sicilia",
-   "scope": "gela",
+   "region": "Calabria",
+   "scope": "corigliano-rossano",
+   "sourceName": "Gazzettino Ionico",
+   "sourceUrl": "https://www.gazzettinoionico.it/corigliano-rossano-presentato-natale-in-co-ro-2026-2027/",
+   "startDate": "2026-12-31",
+   "title": "Concerto di Capodanno con Gazzelle e Fabri Fibra",
+   "venue": "Piazza Bernardino Le Fosse",
+   "zone": "Rossano Scalo"
+  },
+  {
+   "address": "Largo delle Poste, Cortina d'Ampezzo",
+   "category": "sport",
+   "city": "Cortina d'Ampezzo",
+   "description": "Pista di pattinaggio all'aperto nel centro di Cortina durante le festività.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 1389,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.53834,
+   "lng": 12.13716,
+   "parking": [
+    {
+     "name": "Parcheggio Apollonio",
+     "address": "Via dei Campi 8, Cortina d'Ampezzo",
+     "lat": 46.53462,
+     "lng": 12.1371,
+     "note": "Circa 410 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "cortina-d-ampezzo",
+   "sourceName": "Cortina for Us",
+   "sourceUrl": "https://www.cortinaforus.it/natale/",
+   "startDate": "2026-12-04",
+   "title": "Pista di pattinaggio di Largo Poste",
+   "venue": "Largo Poste",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Angelo Dibona, Cortina d'Ampezzo",
+   "category": "mercatino",
+   "city": "Cortina d'Ampezzo",
+   "description": "Villaggio natalizio con spettacoli, musica, letture e appuntamenti per famiglie alla Conchiglia di Piazza Angelo Dibona.",
+   "endDate": "2027-01-05",
+   "hours": "17:00-19:00 (31 dicembre chiusura 18:00)",
+   "id": 1388,
+   "imageUrl": "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/cortina/storage/images/media/images/natale-a-cortina/57953-1-ita-IT/Natale-a-Cortina_large.jpg",
+   "images": [
+    "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/cortina/storage/images/media/images/natale-a-cortina/57953-1-ita-IT/Natale-a-Cortina_large.jpg"
+   ],
+   "lat": 46.5378,
+   "lng": 12.13601,
+   "parking": [
+    {
+     "name": "Parcheggio Apollonio",
+     "address": "Via dei Campi 8, Cortina d'Ampezzo",
+     "lat": 46.53462,
+     "lng": 12.1371,
+     "note": "Circa 360 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "cortina-d-ampezzo",
+   "sourceName": "Comune di Cortina d'Ampezzo",
+   "sourceUrl": "https://www.comune.cortinadampezzo.bl.it/Novita/Comunicati/NATALE-A-CORTINA-UN-CALENDARIO-DI-EVENTI-TRA-SPETTACOLI-MUSICA-CULTURA-E-TRADIZIONE",
+   "startDate": "2026-12-19",
+   "title": "Villaggio di Natale di Cortina",
+   "venue": "Piazza Angelo Dibona",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza della Repubblica, Cortona",
+   "category": "festa",
+   "city": "Cortona",
+   "description": "Proiezioni sulla Natività in Piazza della Repubblica e sulla chiesa di San Domenico, mercatini e percorso interattivo per bambini a Palazzo Ferretti.",
+   "endDate": "2027-01-06",
+   "hours": "proiezioni ogni sera; mercatini nei fine settimana",
+   "id": 1462,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.27505,
+   "lng": 11.9854,
+   "parking": [
+    {
+     "name": "Parcheggio Spirito Santo",
+     "address": "Spirito Santo, Cortona",
+     "lat": 43.27315,
+     "lng": 11.9871,
+     "note": "Circa 250 m a piedi"
+    }
+   ],
+   "price": "luci gratuite; Viaggio Magico €8 intero",
+   "region": "Toscana",
+   "scope": "cortona",
+   "sourceName": "Italia.it",
+   "sourceUrl": "https://www.italia.it/it/toscana/cosa-fare/7-borghi-da-visitare-a-natale-in-toscana",
+   "startDate": "2026-11-29",
+   "title": "Natale a Cortona - luci, presepi e Viaggio Magico di Babbo Natale",
+   "venue": "Piazza della Repubblica, San Domenico e Palazzo Ferretti",
+   "zone": "Valdichiana aretina"
+  },
+  {
+   "address": "Cortona",
+   "category": "altro",
+   "city": "Cortona",
+   "description": "Borsa scambio dedicata al modellismo ferroviario al Centro Convegni Sant'Agostino.",
+   "endDate": "2027-01-03",
+   "hours": "vedi programma",
+   "id": 1463,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.27505,
+   "lng": 11.9854,
+   "parking": [
+    {
+     "name": "Parcheggio Spirito Santo",
+     "address": "Spirito Santo, Cortona",
+     "lat": 43.27315,
+     "lng": 11.9871,
+     "note": "Circa 250 m a piedi"
+    }
+   ],
+   "price": "vedi programma",
+   "region": "Toscana",
+   "scope": "cortona",
    "sourceName": "Buzz Event Map",
-   "sourceUrl": "https://buzzeventmap.com/eventi/caltanissetta/gela",
-   "startDate": "2027-01-19",
-   "title": "Non è vero ma ci credo – Gino Astorina",
-   "venue": "Teatro Antidoto",
-   "zone": "Centro storico"
+   "sourceUrl": "http://buzzeventmap.com/eventi/siena/montepulciano/gennaio",
+   "startDate": "2027-01-03",
+   "title": "Borsa scambio di modellismo ferroviario a Cortona",
+   "venue": "Centro Convegni Sant'Agostino",
+   "zone": "Valdichiana aretina"
   },
   {
    "address": null,
-   "category": "altro",
-   "city": "Genova",
-   "description": "Al Porto Antico il presepe galleggiante di Drina A12 è su una piattaforma visibile da Calata Mandraccio. Affianca luminarie e grande albero di Natale.",
-   "endDate": "2027-01-10",
-   "hours": null,
-   "id": 90,
-   "imageUrl": "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg",
-   "images": [
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg",
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg?v=1795878107"
-   ],
-   "lat": 44.40845,
-   "lng": 8.923135,
-   "parking": [
-    {
-     "address": "Ponte Spinola, 16, Genova",
-     "lat": 44.410344,
-     "lng": 8.927868,
-     "name": "Parcheggio Acquario di Genova",
-     "note": "Circa 550 m a piedi"
-    },
-    {
-     "address": "Via delle Grazie, 13/4, Genova",
-     "lat": 44.406634,
-     "lng": 8.928492,
-     "name": "parcheggio stazione piazza principe",
-     "note": "Circa 600 m a piedi"
-    },
-    {
-     "address": "Ponte Andrea Doria, 4, Genova",
-     "lat": 44.412996,
-     "lng": 8.914875,
-     "name": "Parcheggio imbarco MSC",
-     "note": "Circa 1,1 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Liguria",
-   "scope": "genova",
-   "sourceName": "Mentelocale Genova",
-   "sourceUrl": "https://www.mentelocale.it/genova/148960-natale-2026-a-genova-programma-di-eventi-mercatini-presepi-e-luci.htm",
-   "startDate": "2026-12-05",
-   "title": "Presepe galleggiante",
-   "venue": "Porto Antico, Calata Mandraccio",
-   "zone": "Porto Antico"
-  },
-  {
-   "address": "Calata Ansaldo De Mari",
-   "category": "festa",
-   "city": "Genova",
-   "description": "A Ponte Parodi il luna park affacciato sul mare porta oltre 100 attrazioni per grandi e piccini. L'accesso all'area è dalla Darsena, in calata Ansaldo De Mari.",
-   "endDate": "2027-01-17",
-   "hours": "Feriali 15:00-24:00; festivi 10:30-24:00; dal 23 dicembre al 6 gennaio orario festivo",
-   "id": 91,
-   "imageUrl": "https://www.mentelocale.it/repository/contenuti/horizontal/148992.jpg?v=1796032502",
-   "images": [
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148992.jpg?v=1796032502",
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg",
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg?v=1795878107"
-   ],
-   "lat": 44.413356,
-   "lng": 8.922274,
-   "parking": [
-    {
-     "address": "Piazzale dei Silos, Genova",
-     "lat": 44.413356,
-     "lng": 8.922274,
-     "name": "Parcheggio Ponte Parodi",
-     "note": "Circa 50 m a piedi"
-    },
-    {
-     "address": "Piazza Repubblica di Genova, Genova",
-     "lat": 44.411339,
-     "lng": 8.927293,
-     "name": "Parcheggio NH Hotel",
-     "note": "Circa 600 m a piedi"
-    },
-    {
-     "address": "Largo Caduti sul Lavoro, Genova",
-     "lat": 44.414677,
-     "lng": 8.915493,
-     "name": "Dinegro 2",
-     "note": "Circa 750 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Liguria",
-   "scope": "genova",
-   "sourceName": "Mentelocale Genova",
-   "sourceUrl": "https://www.mentelocale.it/genova/148960-natale-2026-a-genova-programma-di-eventi-mercatini-presepi-e-luci.htm",
-   "startDate": "2026-12-05",
-   "title": "Winter Park Genova",
-   "venue": "Ponte Parodi",
-   "zone": "Darsena"
-  },
-  {
-   "address": "Corso Don Minzoni 2, Genzano di Roma",
-   "category": "festa",
-   "city": "Genzano di Roma",
-   "description": "Natività composta con petali, foglie e materiali naturali, realizzata da parrocchia e associazione culturale MOMO.",
+   "category": "mercatino",
+   "city": "Cosenza",
+   "description": "Villaggio natalizio tra gli alberi della Villa Nuova con casette di artigianato e specialità gastronomiche. Sono previste attività per bambini e momenti di intrattenimento.",
    "endDate": "2027-01-06",
-   "hours": "08:00-12:00 e 16:00-18:30",
-   "id": 1431,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.70666,
-   "lng": 12.68958,
+   "hours": null,
+   "id": 191,
+   "imageUrl": "https://cdn.newsroom24.it/wp-content/uploads/2026/12/mercatini-di-natale-in-calabria-tutte-le-date-1200x630.jpg",
+   "images": [
+    "https://cdn.newsroom24.it/wp-content/uploads/2026/12/mercatini-di-natale-in-calabria-tutte-le-date-1200x630.jpg",
+    "https://cdn.newsroom24.it/wp-content/uploads/2026/12/mercatini-di-natale-in-calabria-tutte-le-date.jpg"
+   ],
+   "lat": 39.2935,
+   "lng": 16.253338,
    "parking": [
     {
-     "name": "Parcheggio Via Italo Belardi",
-     "address": "Via Italo Belardi 13, Genzano di Roma",
-     "lat": 41.70712,
-     "lng": 12.68946,
-     "note": "Circa 50 m a piedi"
+     "address": "Via San Martino, Cosenza",
+     "lat": 39.29271,
+     "lng": 16.254661,
+     "name": "Parcheggio Via San Martino",
+     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
     },
     {
-     "name": "Parcheggio Via C. A. dalla Chiesa",
-     "address": "Via C. A. dalla Chiesa, Genzano di Roma",
-     "lat": 41.710242,
-     "lng": 12.684926,
-     "note": "Circa 550 m a piedi"
-    }
-   ],
-   "price": "ingresso libero",
-   "region": "Lazio",
-   "scope": "genzano-di-roma",
-   "sourceName": "Ipermondo",
-   "sourceUrl": "https://www.ipermondo.it/eventi-territorio/presepe-infiorato-a-genzano-di-roma/",
-   "startDate": "2026-12-24",
-   "title": "Presepe infiorato di Genzano - 19ª edizione",
-   "venue": "Chiesa della Santissima Trinità",
-   "zone": "Castelli Romani"
-  },
-  {
-   "address": "Via degli Scaloni, Genzano di Roma",
-   "category": "mostra",
-   "city": "Genzano di Roma",
-   "description": "Apertura del Palazzo Ducale con collezione Hager-Sportelli, percorso Symposium e terrazza con vista sul lago di Nemi.",
-   "endDate": "2027-01-31",
-   "hours": "10:00-13:00 e 15:30-18:30",
-   "id": 1432,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.70666,
-   "lng": 12.68958,
-   "parking": [
-    {
-     "name": "Parcheggio Via Italo Belardi",
-     "address": "Via Italo Belardi 13, Genzano di Roma",
-     "lat": 41.70712,
-     "lng": 12.68946,
-     "note": "Circa 50 m a piedi"
+     "address": "Via Cesare Baccelli, Cosenza",
+     "lat": 39.294575,
+     "lng": 16.25752,
+     "name": "Parcheggio Via Cesare Baccelli",
+     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
     },
     {
-     "name": "Parcheggio Via C. A. dalla Chiesa",
-     "address": "Via C. A. dalla Chiesa, Genzano di Roma",
-     "lat": 41.710242,
-     "lng": 12.684926,
-     "note": "Circa 550 m a piedi"
+     "address": "Corso Bernardino Telesio, Cosenza",
+     "lat": 39.28975,
+     "lng": 16.259703,
+     "name": "Parcheggio Corso Bernardino Telesio",
+     "note": "Circa 900 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
     }
    ],
-   "price": "€5 intero, €3 ridotto",
-   "region": "Lazio",
-   "scope": "genzano-di-roma",
-   "sourceName": "Ipermondo / Comune di Genzano di Roma",
-   "sourceUrl": "https://www.ipermondo.it/eventi-territorio/palazzo-ducale-di-genzano-visite-e-terrazza-sul-lago-di-nemi/",
-   "startDate": "2027-01-30",
-   "title": "Palazzo Ducale di Genzano: visite e terrazza sul lago di Nemi",
-   "venue": "Palazzo Sforza Cesarini",
-   "zone": "Castelli Romani"
-  },
-  {
-   "address": "Piazza Matteotti, Giugliano in Campania",
-   "category": "musica",
-   "city": "Giugliano in Campania",
-   "description": "Concerto gospel nel cartellone gratuito 'Natale a Giugliano 2026 – La città si ritrova' (8 dicembre-6 gennaio), tra centro e fascia costiera; sede e ora da confermare sul programma ufficiale.",
-   "endDate": "2026-12-27",
-   "hours": "Orario nel programma comunale",
-   "id": 1502,
-   "imageUrl": null,
-   "images": [],
-   "lat": 40.92839,
-   "lng": 14.2038,
-   "parking": [
-    {
-     "name": "Sosta pubblica in centro – Piazza Matteotti",
-     "address": "Piazza Matteotti, 80014 Giugliano in Campania NA",
-     "lat": 40.92959,
-     "lng": 14.205,
-     "note": "Circa 170 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Campania",
-   "scope": "giugliano-in-campania",
-   "sourceName": "Comune di Giugliano in Campania (programma via Instagram)",
-   "sourceUrl": "https://www.instagram.com/p/DgqGF0oDdvc/",
-   "startDate": "2026-12-27",
-   "title": "Christmas Gospel – Natale a Giugliano",
-   "venue": "Luoghi del programma Natale a Giugliano",
+   "price": null,
+   "region": "Calabria",
+   "scope": "cosenza",
+   "sourceName": "Newsroom24",
+   "sourceUrl": "https://newsroom24.it/notizia/2026/12/09/mercatini-di-natale-2026-in-calabria-i-piu-belli-da-visitare-date-e-orari",
+   "startDate": "2026-11-14",
+   "title": "Giardino del Natale",
+   "venue": "Villa Nuova, piazza della Vittoria",
    "zone": "Centro"
+  },
+  {
+   "address": null,
+   "category": "musica",
+   "city": "Cosenza",
+   "description": "Omaggio sinfonico alle canzoni di Vasco Rossi per iniziare il nuovo anno. Sono previste due repliche nella stessa giornata.",
+   "endDate": "2027-01-01",
+   "hours": "18:00 e 21:00",
+   "id": 194,
+   "imageUrl": "https://www.studio54network.it/54news/foto.php?k=3d0fc50fc07ca302ee7c971adf1794a7b459731e58cc1a27&mini=1",
+   "images": [
+    "https://www.studio54network.it/54news/foto.php?k=3d0fc50fc07ca302ee7c971adf1794a7b459731e58cc1a27&mini=1",
+    "https://www.studio54network.it/54news/foto-articolo.php?k=3d0fc50fc07ca302ee7c971adf1794a7b459731e58cc1a27"
+   ],
+   "lat": 39.286206,
+   "lng": 16.261402,
+   "parking": [
+    {
+     "address": "Via Donato Bendicenti, Cosenza",
+     "lat": 39.288345,
+     "lng": 16.264177,
+     "name": "Parcheggio Via Donato Bendicenti",
+     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Corso Bernardino Telesio, Cosenza",
+     "lat": 39.28975,
+     "lng": 16.259703,
+     "name": "Parcheggio Corso Bernardino Telesio",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Gian Vincenzo Gravina, Cosenza",
+     "lat": 39.29051,
+     "lng": 16.262578,
+     "name": "Parcheggio Via Gian Vincenzo Gravina",
+     "note": "Circa 650 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Calabria",
+   "scope": "cosenza",
+   "sourceName": "Studio 54 Network",
+   "sourceUrl": "https://www.studio54network.it/54news/articolo.php?id=e682a2a7da7554ef7651d1b1",
+   "startDate": "2027-01-01",
+   "title": "Vasco Symphony",
+   "venue": "Teatro Rendano",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza Petigax, Courmayeur",
+   "category": "bambini",
+   "city": "Courmayeur",
+   "description": "Foto ricordo con Rhémy de Noël al suo villaggio in Piazza Petigax.",
+   "endDate": "2026-12-28",
+   "hours": "16:00-16:30",
+   "id": 1404,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.78929,
+   "lng": 6.97334,
+   "parking": [
+    {
+     "name": "Parcheggio Piazzale Monte Bianco",
+     "address": "Piazzale Monte Bianco, Courmayeur",
+     "lat": 45.79078,
+     "lng": 6.9703,
+     "note": "Circa 290 m a piedi"
+    }
+   ],
+   "price": "10 €",
+   "region": "Valle d'Aosta",
+   "scope": "courmayeur",
+   "sourceName": "Courmayeur Mont Blanc",
+   "sourceUrl": "https://eventi.courmayeurmontblanc.it/it/event/310/rhemydenoelfotografiaricordo",
+   "startDate": "2026-12-28",
+   "title": "Rhémy de Noël – Fotografia ricordo",
+   "venue": "Piazza Petigax",
+   "zone": "Centro"
+  },
+  {
+   "address": "Dolonne, Courmayeur",
+   "category": "festa",
+   "city": "Courmayeur",
+   "description": "Discesa con le fiaccole dei maestri di sci dal Col Chécrouit fino a Dolonne.",
+   "endDate": "2026-12-30",
+   "hours": "Sera",
+   "id": 1405,
+   "imageUrl": null,
+   "images": [],
+   "lat": 45.79033,
+   "lng": 6.96563,
+   "parking": [
+    {
+     "name": "Parcheggio Piazzale Monte Bianco",
+     "address": "Piazzale Monte Bianco, Courmayeur",
+     "lat": 45.79078,
+     "lng": 6.9703,
+     "note": "Circa 370 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Valle d'Aosta",
+   "scope": "courmayeur",
+   "sourceName": "Dove Sciare (calendario Valle d'Aosta)",
+   "sourceUrl": "https://www.dovesciare.it/node/11185",
+   "startDate": "2026-12-30",
+   "title": "Fiaccolata dei maestri di sci di Courmayeur",
+   "venue": "Pista Dolonne",
+   "zone": "Dolonne"
   }
  ],
  "updatedAt": "2026-12-26"

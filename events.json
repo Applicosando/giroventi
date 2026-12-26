@@ -1,5 +1,5 @@
 {
- "count": 854,
+ "count": 1086,
  "events": [
   {
    "address": "Piazza Fulvio Renella, centro storico, Acerra",
@@ -169,6 +169,130 @@
    "title": "Carnevale di Acireale 2027 - Sfilata di chiusura",
    "venue": "Centro storico",
    "zone": "Sicilia orientale"
+  },
+  {
+   "address": "Piazza Italia, Acqui Terme",
+   "category": "sport",
+   "city": "Acqui Terme",
+   "description": "Pista di pattinaggio nel cuore del Dolce Natale di Acqui Terme.",
+   "endDate": "2027-01-10",
+   "hours": "Festività 11:00–22:00 (sabato fino alle 23:00)",
+   "id": 1687,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.6772,
+   "lng": 8.4688,
+   "parking": [
+    {
+     "name": "Parcheggio Foro Boario",
+     "address": "Acqui Terme",
+     "lat": 44.6742,
+     "lng": 8.4662,
+     "note": "Circa 390 m a piedi"
+    }
+   ],
+   "price": "Non indicato",
+   "region": "Piemonte",
+   "scope": "acqui-terme",
+   "sourceName": "Visit Acqui Terme – Comune di Acqui Terme",
+   "sourceUrl": "https://turismo.comuneacqui.it/event/",
+   "startDate": "2026-11-21",
+   "title": "Pista di pattinaggio su ghiaccio in Piazza Italia",
+   "venue": "Piazza Italia",
+   "zone": "Monferrato"
+  },
+  {
+   "address": "Piazza Giovanni Paolo II, Acqui Terme",
+   "category": "festa",
+   "city": "Acqui Terme",
+   "description": "Mostra internazionale del presepio a cura della Pro Loco di Acqui Terme.",
+   "endDate": "2027-01-06",
+   "hours": "Dal 24 dicembre al 6 gennaio tutti i giorni: feriali 16:00–18:00, festivi 15:30–19:00",
+   "id": 1688,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.6722,
+   "lng": 8.4758,
+   "parking": [
+    {
+     "name": "Parcheggio Movicentro / stazione",
+     "address": "Piazza Giovanni Paolo II, Acqui Terme",
+     "lat": 44.6715,
+     "lng": 8.477,
+     "note": "Circa 120 m a piedi"
+    }
+   ],
+   "price": "Entrata libera",
+   "region": "Piemonte",
+   "scope": "acqui-terme",
+   "sourceName": "Visit Acqui Terme – Comune di Acqui Terme",
+   "sourceUrl": "https://turismo.comuneacqui.it/event/",
+   "startDate": "2026-12-12",
+   "title": "37ª Mostra Internazionale del Presepio",
+   "venue": "Movicentro",
+   "zone": "Monferrato"
+  },
+  {
+   "address": "Corso Bagni, Acqui Terme",
+   "category": "mercatino",
+   "city": "Acqui Terme",
+   "description": "Tradizionale mercatino dell'antiquariato, artigianato e cose vecchie e usate.",
+   "endDate": "2026-12-27",
+   "hours": "9:00–19:00",
+   "id": 1689,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.6775,
+   "lng": 8.4722,
+   "parking": [
+    {
+     "name": "Parcheggio Foro Boario",
+     "address": "Acqui Terme",
+     "lat": 44.6742,
+     "lng": 8.4662,
+     "note": "Circa 600 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Piemonte",
+   "scope": "acqui-terme",
+   "sourceName": "Visit Acqui Terme – Comune di Acqui Terme",
+   "sourceUrl": "https://turismo.comuneacqui.it/event/",
+   "startDate": "2026-12-27",
+   "title": "Mercatino degli Sgaientò",
+   "venue": "Corso Bagni",
+   "zone": "Monferrato"
+  },
+  {
+   "address": "Piazza Duomo, Acqui Terme",
+   "category": "musica",
+   "city": "Acqui Terme",
+   "description": "Concerto dell'Epifania della Corale Santa Cecilia a chiusura del Dolce Natale.",
+   "endDate": "2027-01-06",
+   "hours": "16:00",
+   "id": 1690,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.6768,
+   "lng": 8.4708,
+   "parking": [
+    {
+     "name": "Parcheggio Foro Boario",
+     "address": "Acqui Terme",
+     "lat": 44.6742,
+     "lng": 8.4662,
+     "note": "Circa 460 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Piemonte",
+   "scope": "acqui-terme",
+   "sourceName": "Settimanale L'Ancora (programma Comune)",
+   "sourceUrl": "https://www.settimanalelancora.it/2026/12/21/tutti-gli-appuntamenti-natalizi-dal-23-dicembre-al-6-gennaio-ad-acqui-terme/",
+   "startDate": "2027-01-06",
+   "title": "Concerto dell'Epifania – Corale Santa Cecilia",
+   "venue": "Cattedrale di Nostra Signora Assunta",
+   "zone": "Monferrato"
   },
   {
    "address": "Piazzale Unicef, Rione Salicelle, Afragola",
@@ -912,8 +1036,10 @@
    "endDate": "2026-12-30",
    "hours": "20:30",
    "id": 1514,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://comune.altamura.ba.it/s3/720x960/s3/182/media/eventi/web2026.png",
+   "images": [
+    "https://comune.altamura.ba.it/s3/720x960/s3/182/media/eventi/web2026.png"
+   ],
    "lat": 40.82947,
    "lng": 16.55126,
    "parking": [
@@ -943,8 +1069,10 @@
    "endDate": "2027-01-03",
    "hours": "20:30",
    "id": 1515,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://comune.altamura.ba.it/s3/720x960/s3/182/media/eventi/web2026.png",
+   "images": [
+    "https://comune.altamura.ba.it/s3/720x960/s3/182/media/eventi/web2026.png"
+   ],
    "lat": 40.82247,
    "lng": 16.55626,
    "parking": [
@@ -974,8 +1102,10 @@
    "endDate": "2027-01-05",
    "hours": "Dalle 17:00 circa; spettacoli dalle 20:00",
    "id": 1516,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://altamuralive.it/wp-content/uploads/sites/9/2026/12/Presepio-napoletano.jpg",
+   "images": [
+    "https://altamuralive.it/wp-content/uploads/sites/9/2026/12/Presepio-napoletano.jpg"
+   ],
    "lat": 40.83747,
    "lng": 16.56326,
    "parking": [
@@ -1005,8 +1135,10 @@
    "endDate": "2027-01-06",
    "hours": "orari da programma comunale",
    "id": 1562,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
+   "images": [
+    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
+   ],
    "lat": 40.6345,
    "lng": 14.6028,
    "parking": [
@@ -1043,8 +1175,10 @@
    "endDate": "2026-12-28",
    "hours": "19:00",
    "id": 1559,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
+   "images": [
+    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
+   ],
    "lat": 40.6336,
    "lng": 14.6018,
    "parking": [
@@ -1081,8 +1215,10 @@
    "endDate": "2027-01-01",
    "hours": "dalle 15:00; festa in Piazza Flavio Gioia dalle 23:00, fuochi a mezzanotte",
    "id": 1560,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
+   "images": [
+    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
+   ],
    "lat": 40.6342,
    "lng": 14.6025,
    "parking": [
@@ -1119,8 +1255,10 @@
    "endDate": "2027-01-01",
    "hours": "12:00",
    "id": 1561,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
+   "images": [
+    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
+   ],
    "lat": 40.6336,
    "lng": 14.6018,
    "parking": [
@@ -1661,8 +1799,10 @@
    "endDate": "2027-01-10",
    "hours": "Vedi orari in piazza",
    "id": 1375,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.sferamagazine.it/blog/wp-content/uploads/2026/11/Locandina-generale--e1795552451606.jpeg",
+   "images": [
+    "https://www.sferamagazine.it/blog/wp-content/uploads/2026/11/Locandina-generale--e1795552451606.jpeg"
+   ],
    "lat": 41.594,
    "lng": 12.654,
    "parking": [
@@ -2137,8 +2277,10 @@
    "endDate": "2027-01-17",
    "hours": "11:00-12:40",
    "id": 1430,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198831962%252F214540343000%252F1%252Foriginal.20261128-171005%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D18b11d5364007a93d72b22206c190a73&w=940&q=75",
+   "images": [
+    "https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1198831962%252F214540343000%252F1%252Foriginal.20261128-171005%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D18b11d5364007a93d72b22206c190a73&w=940&q=75"
+   ],
    "lat": 41.72102,
    "lng": 12.67205,
    "parking": [
@@ -2161,207 +2303,35 @@
    "zone": "Castelli Romani"
   },
   {
-   "address": null,
-   "category": "mercatino",
-   "city": "Ascoli Piceno",
-   "description": "Casette in legno con prodotti artigianali e idee regalo lungo le vie del centro storico.",
-   "endDate": "2027-01-10",
-   "hours": null,
-   "id": 489,
-   "imageUrl": "https://letsmarche.it/documents/20121/0/natale-ad-ascoli-piceno-b5140bf4-entourance.jpg/7750ac3a-bc92-c045-20d2-6720cdc6a60f",
-   "images": [
-    "https://letsmarche.it/documents/20121/0/natale-ad-ascoli-piceno-b5140bf4-entourance.jpg/7750ac3a-bc92-c045-20d2-6720cdc6a60f"
-   ],
-   "lat": 42.854174,
-   "lng": 13.578784,
-   "parking": [
-    {
-     "address": "Piazza della Viola, Ascoli Piceno",
-     "lat": 42.854498,
-     "lng": 13.578289,
-     "name": "Parcheggio Piazza della Viola",
-     "note": "Circa 50 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Viale Sinibaldo Vellei, Ascoli Piceno",
-     "lat": 42.859319,
-     "lng": 13.579027,
-     "name": "Parcheggi del Classico",
-     "note": "Circa 750 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Ex Gil, Viale Marcello Federici, Ascoli Piceno",
-     "lat": 42.860484,
-     "lng": 13.577292,
-     "name": "Saba",
-     "note": "Circa 950 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Marche",
-   "scope": "ascoli-piceno",
-   "sourceName": "Turismo Marche - Let's Marche",
-   "sourceUrl": "https://letsmarche.it/en/-/natale-ad-ascoli-piceno",
-   "startDate": "2026-11-28",
-   "title": "Villaggio di Natale",
-   "venue": "Via Cairoli e Via del Trivio",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
+   "address": "Piazza San Graziano, Arona",
    "category": "mostra",
-   "city": "Ascoli Piceno",
-   "description": "Esposizione fotografica sui lavori di restauro della Basilica della Natività di Betlemme.",
-   "endDate": "2027-01-08",
-   "hours": null,
-   "id": 491,
-   "imageUrl": "https://ascolipicenonetweek.it/media/2026/09/media_6aa933e6c3c730.70491832_foto-generica-eventi-008-1200x675.jpg",
-   "images": [
-    "https://ascolipicenonetweek.it/media/2026/09/media_6aa933e6c3c730.70491832_foto-generica-eventi-008-1200x675.jpg"
-   ],
-   "lat": 42.852744,
-   "lng": 13.583069,
-   "parking": [
-    {
-     "address": "Piazza della Viola, Ascoli Piceno",
-     "lat": 42.854498,
-     "lng": 13.578289,
-     "name": "Parcheggio Piazza della Viola",
-     "note": "Circa 550 m a piedi"
-    },
-    {
-     "address": "Viale Sinibaldo Vellei, Ascoli Piceno",
-     "lat": 42.859319,
-     "lng": 13.579027,
-     "name": "Parcheggi del Classico",
-     "note": "Circa 1,0 km a piedi"
-    },
-    {
-     "address": "Ex Gil, Viale Marcello Federici, Ascoli Piceno",
-     "lat": 42.860484,
-     "lng": 13.577292,
-     "name": "Saba",
-     "note": "Circa 1,3 km a piedi"
-    }
-   ],
-   "price": "ingresso gratuito",
-   "region": "Marche",
-   "scope": "ascoli-piceno",
-   "sourceName": "Ascoli Piceno Netweek",
-   "sourceUrl": "https://ascolipicenonetweek.it/ascoli-piceno/natale-ad-ascoli-tra-eventi-musica-e-la-mostra-su-betlemme/",
-   "startDate": null,
-   "title": "Bethlehem Reborn",
-   "venue": "Chiesa di San Vittore",
-   "zone": null
-  },
-  {
-   "address": "Viale Gabriele D'Annunzio, Santa Maria degli Angeli, Assisi",
-   "category": "teatro",
-   "city": "Assisi",
-   "description": "Spettacolo internazionale che fonde teatro, acrobazia, danza e illusionismo, apertura del nuovo anno della stagione Lyrick.",
-   "endDate": "2027-01-05",
-   "hours": "21:15",
-   "id": 1453,
+   "city": "Arona",
+   "description": "Quindicesima mostra di presepi del Gruppo Presepistico I Re Magi nella chiesa di San Graziano.",
+   "endDate": "2027-01-17",
+   "hours": "Sabato, domenica e festivi 15:00-18:30",
+   "id": 1842,
    "imageUrl": null,
    "images": [],
-   "lat": 43.05597,
-   "lng": 12.58944,
+   "lat": 45.7628,
+   "lng": 8.5605,
    "parking": [
     {
-     "name": "Parcheggio Via Martiri delle Foibe",
-     "address": "Via Martiri delle Foibe, Santa Maria degli Angeli, Assisi",
-     "lat": 43.05864,
-     "lng": 12.56902,
-     "note": "Circa 1,7 km a piedi"
+     "name": "Parcheggio Lungolago Nassiriya",
+     "address": "Lungolago Nassiriya, Arona",
+     "lat": 45.7635,
+     "lng": 8.5585,
+     "note": "Circa 170 m a piedi"
     }
    ],
-   "price": "biglietti da €34,50",
-   "region": "Umbria",
-   "scope": "assisi",
-   "sourceName": "Visit Assisi",
-   "sourceUrl": "https://www.visit-assisi.it/notizie/cultura-e-tempo-libero/teatro-lyrick-assisi-stagione-teatrale-2026-2027/",
-   "startDate": "2027-01-05",
-   "title": "Titizé - A Venetian Dream, Compagnia Finzi Pasca",
-   "venue": "Teatro Lyrick",
-   "zone": "Valle Umbra"
-  },
-  {
-   "address": "Viale Gabriele D'Annunzio, Santa Maria degli Angeli, Assisi",
-   "category": "teatro",
-   "city": "Assisi",
-   "description": "Prima assoluta italiana del musical costruito sulle canzoni di Umberto Tozzi, con direzione musicale dell'artista.",
-   "endDate": "2027-01-30",
-   "hours": "21:15",
-   "id": 1454,
-   "imageUrl": null,
-   "images": [],
-   "lat": 43.05597,
-   "lng": 12.58944,
-   "parking": [
-    {
-     "name": "Parcheggio Via Martiri delle Foibe",
-     "address": "Via Martiri delle Foibe, Santa Maria degli Angeli, Assisi",
-     "lat": 43.05864,
-     "lng": 12.56902,
-     "note": "Circa 1,7 km a piedi"
-    }
-   ],
-   "price": "biglietti da €40",
-   "region": "Umbria",
-   "scope": "assisi",
-   "sourceName": "Visit Assisi",
-   "sourceUrl": "https://www.visit-assisi.it/notizie/cultura-e-tempo-libero/teatro-lyrick-assisi-stagione-teatrale-2026-2027/",
-   "startDate": "2027-01-29",
-   "title": "Gloria - Il Musical (canzoni di Umberto Tozzi)",
-   "venue": "Teatro Lyrick",
-   "zone": "Valle Umbra"
-  },
-  {
-   "address": "Corso Vittorio Alfieri 357",
-   "category": "mostra",
-   "city": "Asti",
-   "description": "Oltre 110 opere dal Mucha Museum di Praga tra manifesti, dipinti, disegni e fotografie dell'Art Nouveau.",
-   "endDate": "2027-05-02",
-   "hours": null,
-   "id": 386,
-   "imageUrl": "https://www.visitpiemonte.com/core/storage/images/15223/ee38d312-11c0-4126-9989-b2028b7432e7.png",
-   "images": [
-    "https://www.visitpiemonte.com/core/storage/images/15223/ee38d312-11c0-4126-9989-b2028b7432e7.png"
-   ],
-   "lat": 44.899561,
-   "lng": 8.200782,
-   "parking": [
-    {
-     "address": "Piazza S. Rocco, Asti",
-     "lat": 44.896104,
-     "lng": 8.19952,
-     "name": "Parcheggio | Piazza San Rocco",
-     "note": "Circa 500 m a piedi"
-    },
-    {
-     "address": "Piazza Vittorio Alfieri, Asti",
-     "lat": 44.900017,
-     "lng": 8.20727,
-     "name": "Parcheggio | Piazza Vittorio Alfieri",
-     "note": "Circa 650 m a piedi"
-    },
-    {
-     "address": "Corso Giacomo Matteotti, 2, Asti",
-     "lat": 44.895838,
-     "lng": 8.206839,
-     "name": "Parcheggio Corso Giacomo Matteotti",
-     "note": "Circa 800 m a piedi"
-    }
-   ],
-   "price": "intero 14,00 €; ridotto 10,00 €",
+   "price": "Ingresso libero",
    "region": "Piemonte",
-   "scope": "asti",
-   "sourceName": "Visit Piemonte",
-   "sourceUrl": "https://www.visitpiemonte.com/eventi/alphonse-mucha",
-   "startDate": "2026-11-11",
-   "title": "Alphonse Mucha",
-   "venue": "Museo Civico di Palazzo Mazzetti",
-   "zone": "centro"
+   "scope": "arona",
+   "sourceName": "Comune di Arona - newsletter eventi",
+   "sourceUrl": "https://comune.arona.no.it/newsletter/newsletter-51-2026-del-23-dicembre-2026/",
+   "startDate": "2026-12-08",
+   "title": "Presepi in Mostra a San Graziano",
+   "venue": "Chiesa di San Graziano",
+   "zone": "Lago Maggiore"
   }
  ],
  "updatedAt": "2026-12-26"

@@ -1,0 +1,192 @@
+{
+ "count": 1086,
+ "events": [
+  {
+   "address": "Via Garibaldi, Voghera",
+   "category": "teatro",
+   "city": "Voghera",
+   "description": "Tradizionale commedia dialettale natalizia Gelindo, espressione della cultura popolare dell'Oltrepò.",
+   "endDate": "2026-12-26",
+   "hours": "21:00 (replica 5 gennaio 20:45)",
+   "id": 1821,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.9955,
+   "lng": 9.0085,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Duomo",
+     "address": "Piazza Duomo, Voghera",
+     "lat": 44.9935,
+     "lng": 9.0125,
+     "note": "Circa 390 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "voghera",
+   "sourceName": "Focus Oltrepò - Natale a teatro",
+   "sourceUrl": "https://www.focusoltrepo.it/territorio/natale-capodanno-teatro-oltrepo-pavese-2026-2027/",
+   "startDate": "2026-12-26",
+   "title": "Gelindo - commedia dialettale",
+   "venue": "Teatro dei Padri Barnabiti",
+   "zone": "Oltrepò Pavese"
+  },
+  {
+   "address": "Via Emilia 75, Voghera",
+   "category": "musica",
+   "city": "Voghera",
+   "description": "Opera di Verdi, regia di Andrea Bernard, direttore Jacopo Brusa, nella stagione del Teatro Valentino Garavani.",
+   "endDate": "2026-12-30",
+   "hours": "20:30",
+   "id": 1822,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.9915,
+   "lng": 9.0155,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Duomo",
+     "address": "Piazza Duomo, Voghera",
+     "lat": 44.9935,
+     "lng": 9.0125,
+     "note": "Circa 320 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "voghera",
+   "sourceName": "Teatro Valentino Garavani",
+   "sourceUrl": "https://www.teatrovalentinogaravani.it/eventi/",
+   "startDate": "2026-12-30",
+   "title": "La Traviata di Giuseppe Verdi",
+   "venue": "Teatro Valentino Garavani",
+   "zone": "Oltrepò Pavese"
+  },
+  {
+   "address": "Via Emilia 75, Voghera",
+   "category": "musica",
+   "city": "Voghera",
+   "description": "Concerto gospel con Gospel Soul Choir, vocalist Sara Zaccarelli, direzione Grazia Gamberini.",
+   "endDate": "2027-01-06",
+   "hours": "21:00",
+   "id": 1824,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.9915,
+   "lng": 9.0155,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Duomo",
+     "address": "Piazza Duomo, Voghera",
+     "lat": 44.9935,
+     "lng": 9.0125,
+     "note": "Circa 320 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero secondo programma Natale in musica",
+   "region": "Lombardia",
+   "scope": "voghera",
+   "sourceName": "CAV Voghera - programma Natale in musica",
+   "sourceUrl": "https://www.cav-voghera.it/category/eventi-a-voghera/page/2/",
+   "startDate": "2027-01-06",
+   "title": "Concerto Gospel Soul Choir per l'Epifania",
+   "venue": "Teatro Valentino Garavani",
+   "zone": "Oltrepò Pavese"
+  },
+  {
+   "address": "Via Emilia 75, Voghera",
+   "category": "teatro",
+   "city": "Voghera",
+   "description": "Commedia napoletana di Eduardo Scarpetta con Gianfelice Imparato, regia di Leo Muscato.",
+   "endDate": "2027-01-16",
+   "hours": "20:30",
+   "id": 1823,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.9915,
+   "lng": 9.0155,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Duomo",
+     "address": "Piazza Duomo, Voghera",
+     "lat": 44.9935,
+     "lng": 9.0125,
+     "note": "Circa 320 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "voghera",
+   "sourceName": "Teatro Valentino Garavani",
+   "sourceUrl": "https://www.teatrovalentinogaravani.it/eventi/",
+   "startDate": "2027-01-16",
+   "title": "Il medico dei pazzi con Gianfelice Imparato",
+   "venue": "Teatro Valentino Garavani",
+   "zone": "Oltrepò Pavese"
+  },
+  {
+   "address": "Piazza dei Priori, Volterra",
+   "category": "mostra",
+   "city": "Volterra",
+   "description": "Appuntamento dedicato all'alabastro volterrano in Piazza dei Priori, nel periodo natalizio.",
+   "endDate": "2027-01-15",
+   "hours": "vedi programma",
+   "id": 1460,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.40204,
+   "lng": 10.85944,
+   "parking": [
+    {
+     "name": "Parcheggio Viale Francesco Ferrucci",
+     "address": "Viale Francesco Ferrucci, Volterra",
+     "lat": 43.40521,
+     "lng": 10.85601,
+     "note": "Circa 450 m a piedi"
+    }
+   ],
+   "price": "vedi programma",
+   "region": "Toscana",
+   "scope": "volterra",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "http://buzzeventmap.com/eventi/pisa/volterra/gennaio",
+   "startDate": "2026-11-30",
+   "title": "Infinito Alabastro a Volterra",
+   "venue": "Piazza dei Priori",
+   "zone": "Val di Cecina"
+  },
+  {
+   "address": "Piazza dei Priori, Volterra",
+   "category": "musica",
+   "city": "Volterra",
+   "description": "Capodanno in Piazza dei Priori e Concerto di Capodanno il 1° gennaio al Teatro Persio Flacco.",
+   "endDate": "2027-01-01",
+   "hours": "31 dicembre sera; 1 gennaio concerto",
+   "id": 1461,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.40204,
+   "lng": 10.85944,
+   "parking": [
+    {
+     "name": "Parcheggio Viale Francesco Ferrucci",
+     "address": "Viale Francesco Ferrucci, Volterra",
+     "lat": 43.40521,
+     "lng": 10.85601,
+     "note": "Circa 450 m a piedi"
+    }
+   ],
+   "price": "vedi programma",
+   "region": "Toscana",
+   "scope": "volterra",
+   "sourceName": "Buzz Event Map",
+   "sourceUrl": "https://buzzeventmap.com/eventi/siena/san-gimignano/gennaio",
+   "startDate": "2026-12-31",
+   "title": "Capodanno e Concerto di Capodanno a Volterra",
+   "venue": "Piazza dei Priori / Teatro Persio Flacco",
+   "zone": "Val di Cecina"
+  }
+ ],
+ "updatedAt": "2026-12-26"
+}
