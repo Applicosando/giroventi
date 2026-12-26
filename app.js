@@ -955,7 +955,7 @@ async function load() {
     " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=31",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=40",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
@@ -1011,19 +1011,79 @@ document.addEventListener("DOMContentLoaded", load);
   if (location.hash === "#segnala") window.openReport(null);
 })();
 
+
+/* Invio diretto moduli via Web3Forms: chiave pubblica del sito, consegna
+   a info@giroventi.it senza aprire l'app email dell'utente. */
+var GIROVENTI_WEB3FORMS_KEY = "73cffe3b-88f3-40f6-bbcb-47301739cbff";
+function giroventiDirectSend(opts) {
+  var btn = opts.button, msg = opts.msg;
+  var honeypot = opts.honeypotId ? document.getElementById(opts.honeypotId) : null;
+  if (honeypot && honeypot.value) { // bot: finto successo, niente invio
+    msg.className = "report-msg is-success"; msg.textContent = opts.success; return Promise.resolve(true);
+  }
+  var original = btn.textContent;
+  btn.disabled = true; btn.textContent = "Invio in corso…";
+  msg.className = "report-msg"; msg.textContent = "Invio in corso…";
+  var payload = Object.assign({
+    access_key: GIROVENTI_WEB3FORMS_KEY,
+    subject: opts.subject,
+    from_name: "Giroventi",
+    botcheck: false
+  }, opts.fields || {});
+  return fetch("https://api.web3forms.com/submit", {
+    method: "POST",
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify(payload)
+  }).then(function (r) { return r.json().catch(function(){ return {}; }).then(function(j){ return {ok:r.ok,json:j}; }); })
+  .then(function (res) {
+    if (!res.ok || res.json.success !== true) throw new Error("send failed");
+    msg.className = "report-msg is-success"; msg.textContent = opts.success;
+    btn.textContent = "Inviato ✓";
+    return true;
+  }).catch(function () {
+    msg.className = "report-msg is-error";
+    msg.textContent = "Invio non riuscito. Riprova, oppure usa copia testo / email qui sotto.";
+    (opts.fallbackIds || []).forEach(function(id){ var n=document.getElementById(id); if(n) n.hidden=false; });
+    btn.disabled = false; btn.textContent = original;
+    return false;
+  });
+}
+function giroventiCopyText(text, msg, doneText) {
+  function done(){ msg.className="report-msg is-success"; msg.textContent=doneText; }
+  function fallback(){
+    var ta=document.createElement("textarea"); ta.value=text; ta.setAttribute("readonly","");
+    ta.style.position="fixed"; ta.style.opacity="0"; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); done(); }catch(e){ msg.className="report-msg is-error"; msg.textContent="Copia non riuscita."; }
+    ta.remove();
+  }
+  if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(fallback); else fallback();
+}
+
 // Aggiungi un evento: prepara una segnalazione precompilata.
 document.getElementById("repSend")?.addEventListener("click", () => {
   const v = (id) => document.getElementById(id).value.trim();
   const title = v("repTitle"), city = v("repCity");
   const msg = document.getElementById("repMsg");
-  if (!title || !city) { msg.textContent = "Scrivi almeno nome dell'evento e città."; return; }
-  const body = ["Evento: " + title, "Città: " + city,
+  if (!title || !city) { msg.className="report-msg is-error"; msg.textContent = "Scrivi almeno nome dell'evento e città."; return; }
+  const body = ["Segnalazione evento Giroventi", "", "Evento: " + title, "Città: " + city,
     "Data/orario: " + (v("repWhen") || "-"), "Luogo: " + (v("repWhere") || "-"),
     "Fonte: " + (v("repLink") || "-"), "", "Segnalato da un utente Giroventi."].join("\n");
-  const subject = "Segnalazione evento Giroventi: " + title + " (" + city + ")";
-  msg.textContent = "Grazie! Si apre la tua app email: destinatario info@giroventi.it. Controlla la segnalazione e premi Invia: la verifichiamo e, se è reale, la aggiungiamo.";
-  location.href = "mailto:info@giroventi.it?subject=" +
-    encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  giroventiDirectSend({
+    button: document.getElementById("repSend"), msg: msg, honeypotId: "repBotcheck",
+    subject: "Segnalazione evento Giroventi",
+    fields: { message: body, evento: title, citta: city, data_orario: v("repWhen"), luogo: v("repWhere"), fonte: v("repLink") },
+    success: "Grazie! Evento inviato ✅ Lo verifichiamo e, se è reale, lo aggiungiamo.",
+    fallbackIds: ["repCopy", "repEmail"]
+  });
+});
+document.getElementById("repCopy")?.addEventListener("click", () => {
+  const v=(id)=>document.getElementById(id).value.trim();
+  giroventiCopyText(["Segnalazione evento Giroventi","","Evento: "+v("repTitle"),"Città: "+v("repCity"),"Data/orario: "+(v("repWhen")||"-"),"Luogo: "+(v("repWhere")||"-"),"Fonte: "+(v("repLink")||"-")].join("\n"), document.getElementById("repMsg"), "Testo copiato ✅ Incollalo in un'email a info@giroventi.it.");
+});
+document.getElementById("repEmail")?.addEventListener("click", () => {
+  const v=(id)=>document.getElementById(id).value.trim();
+  const body=["Evento: "+v("repTitle"),"Città: "+v("repCity"),"Data/orario: "+(v("repWhen")||"-"),"Luogo: "+(v("repWhere")||"-"),"Fonte: "+(v("repLink")||"-")].join("\n");
+  location.href="mailto:info@giroventi.it?subject="+encodeURIComponent("Segnalazione evento Giroventi")+"&body="+encodeURIComponent(body);
 });
 
 // Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
@@ -1178,11 +1238,15 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
   if (send) send.addEventListener("click", function () {
     if (!valid()) return;
     refreshAutoInfo();
-    var subject = "Bug Giroventi — " + value("bugSection") + " — " +
-      value("bugSeverity").split(" — ")[0];
-    msg.textContent = "Grazie! Si apre la tua app email: destinatario info@giroventi.it. Controlla la segnalazione e premi Invia.";
-    location.href = "mailto:info@giroventi.it?subject=" +
-      encodeURIComponent(subject) + "&body=" + encodeURIComponent(reportText());
+    giroventiDirectSend({
+      button: send, msg: msg, honeypotId: "bugBotcheck",
+      subject: "Segnalazione bug Giroventi",
+      fields: { message: reportText(), cosa_succede: value("bugWhat"), passi: value("bugSteps"),
+        sezione: value("bugSection"), gravita: value("bugSeverity"), contatto: value("bugContact"),
+        info_tecniche: technicalLines().join("\n") },
+      success: "Grazie! Segnalazione inviata ✅ La leggiamo e sistemiamo il problema.",
+      fallbackIds: ["bugCopy", "bugEmail"]
+    });
   });
 
   var copy = document.getElementById("bugCopy");
@@ -1199,7 +1263,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
       ta.style.position = "fixed"; ta.style.opacity = "0";
       document.body.appendChild(ta); ta.select();
       try { document.execCommand("copy"); done(); }
-      catch (e) { msg.textContent = "Copia non riuscita: usa “Invia via email”."; }
+      catch (e) { msg.textContent = "Copia non riuscita: usa “Invia via email” qui sotto."; }
       ta.remove();
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1207,6 +1271,11 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     } else fallback();
   });
 
+  var email = document.getElementById("bugEmail");
+  if (email) email.addEventListener("click", function(){
+    if (!valid()) return; refreshAutoInfo();
+    location.href = "mailto:info@giroventi.it?subject=" + encodeURIComponent("Segnalazione bug Giroventi") + "&body=" + encodeURIComponent(reportText());
+  });
   if (location.hash === "#bug") window.openBugReport(null);
 })();
 
@@ -1279,8 +1348,15 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
   var send = document.getElementById("feedbackSend");
   if (send) send.addEventListener("click", function () {
     if (!valid()) return; refreshAutoInfo();
-    msg.textContent = "Grazie! Si apre la tua app email: destinatario info@giroventi.it, oggetto Feedback Giroventi. Controlla e premi Invia.";
-    location.href = "mailto:info@giroventi.it?subject=" + encodeURIComponent("Feedback Giroventi") + "&body=" + encodeURIComponent(feedbackText());
+    giroventiDirectSend({
+      button: send, msg: msg, honeypotId: "fbBotcheck",
+      subject: "Feedback Giroventi",
+      fields: { message: feedbackText(), utilita: radio("fbRating"), cosa_piace: value("fbLike"),
+        cosa_manca: value("fbMissing"), weekend: radio("fbWeekend"), contatto: value("fbContact"),
+        info_tecniche: technicalLines().join("\n") },
+      success: "Grazie! Feedback inviato ✅ Ci aiuta a migliorare Giroventi.",
+      fallbackIds: ["feedbackCopy", "feedbackEmail"]
+    });
   });
   var copy = document.getElementById("feedbackCopy");
   if (copy) copy.addEventListener("click", function () {
@@ -1290,10 +1366,15 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     function fallback() {
       var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", "");
       ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
-      try { document.execCommand("copy"); done(); } catch (e) { msg.textContent = "Copia non riuscita: usa “Invia via email”."; }
+      try { document.execCommand("copy"); done(); } catch (e) { msg.textContent = "Copia non riuscita: usa “Invia via email” qui sotto."; }
       ta.remove();
     }
     if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(fallback); else fallback();
+  });
+  var email = document.getElementById("feedbackEmail");
+  if (email) email.addEventListener("click", function(){
+    if (!valid()) return; refreshAutoInfo();
+    location.href = "mailto:info@giroventi.it?subject=" + encodeURIComponent("Feedback Giroventi") + "&body=" + encodeURIComponent(feedbackText());
   });
   if (location.hash === "#feedback") window.openFeedback(null);
 })();

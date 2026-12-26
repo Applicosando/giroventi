@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=34">
+<link rel="stylesheet" href="style.css?v=35">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -144,15 +144,19 @@
     <button id="reportClose" class="sheet-close report-close" type="button" aria-label="Chiudi aggiungi un evento">×</button>
 
   <h2 id="reportTitle">Aggiungi un evento</h2>
-  <p>Conosci un evento che non c'è in Giroventi? Aggiungilo: lo verifichiamo da una fonte pubblica e, se è reale, lo aggiungiamo con mappa e parcheggi. Puoi usare il modulo qui sotto oppure scriverci a <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">info@giroventi.it</a> indicando nome evento, città, data, luogo e link alla fonte.</p>
+  <p>Conosci un evento che non c'è in Giroventi? Aggiungilo: lo verifichiamo da una fonte pubblica e, se è reale, lo aggiungiamo con mappa e parcheggi. Usa il modulo qui sotto: arriva direttamente a <strong>info@giroventi.it</strong>, senza aprire la tua app email.</p>
   <div class="report-form">
     <input id="repTitle" type="text" placeholder="Nome dell'evento *" autocomplete="off">
     <input id="repCity" type="text" placeholder="Città *" autocomplete="off">
     <input id="repWhen" type="text" placeholder="Data e orario" autocomplete="off">
     <input id="repWhere" type="text" placeholder="Luogo / indirizzo" autocomplete="off">
     <input id="repLink" type="url" placeholder="Link alla fonte (sito, pagina social...)" autocomplete="off">
-    <button id="repSend" class="btn primary" type="button">Invia l'evento</button>
-    <p id="repMsg" class="report-msg" role="status"></p>
+    <input id="repBotcheck" class="form-honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="bug-actions"><button id="repSend" class="btn primary" type="button">Invia l'evento</button>
+    <button id="repCopy" class="btn form-fallback" type="button" hidden>Copia il testo</button>
+    <button id="repEmail" class="btn form-fallback" type="button" hidden>Invia via email</button></div>
+    <p id="repMsg" class="report-msg" role="status" aria-live="polite"></p>
+    <p class="bug-note">Premendo Invia, la segnalazione arriva direttamente a <strong>info@giroventi.it</strong>. Nessun account necessario.</p>
   </div>
   </div>
 </div>
@@ -162,7 +166,7 @@
   <div class="sheet report-sheet bug-sheet" role="dialog" aria-modal="true" aria-labelledby="bugTitle">
     <button id="bugClose" class="sheet-close report-close" type="button" aria-label="Chiudi segnala un bug">×</button>
     <h2 id="bugTitle">Segnala un bug</h2>
-    <p>Hai trovato un problema provando Giroventi? Raccontalo qui: prepariamo una segnalazione completa da inviare via email, senza account. Per un evento mancante usa invece “Aggiungi un evento”.</p>
+    <p>Hai trovato un problema provando Giroventi? Raccontalo qui: la segnalazione arriva direttamente a info@giroventi.it, senza account e senza aprire la tua app email. Per un evento mancante usa invece “Aggiungi un evento”.</p>
     <div class="report-form bug-form">
       <label for="bugWhat">Cosa succede? *</label>
       <textarea id="bugWhat" rows="4" placeholder="Es. Toccando un pin la scheda resta bianca…" autocomplete="off"></textarea>
@@ -194,11 +198,13 @@
         <span id="bugAutoInfo">Versione, dispositivo/browser e data vengono preparati al momento dell'invio. Nessuna posizione e nessun dato personale.</span>
       </details>
       <div class="bug-actions">
-        <button id="bugSend" class="btn primary" type="button">Invia via email</button>
-        <button id="bugCopy" class="btn" type="button">Copia il testo</button>
+        <input id="bugBotcheck" class="form-honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button id="bugSend" class="btn primary" type="button">Invia segnalazione</button>
+        <button id="bugCopy" class="btn form-fallback" type="button" hidden>Copia il testo</button>
+        <button id="bugEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
       </div>
       <p id="bugMsg" class="report-msg" role="status" aria-live="polite"></p>
-      <p class="bug-note">“Invia via email” apre la tua app email con destinatario <strong>info@giroventi.it</strong>, e testo già compilato: controllalo e premi Invia. Se non hai un'app email configurata, copia il testo e mandalo come preferisci.</p>
+      <p class="bug-note">Premendo Invia, la segnalazione arriva direttamente a <strong>info@giroventi.it</strong>.</p>
     </div>
   </div>
 </div>
@@ -208,7 +214,7 @@
   <div class="sheet report-sheet feedback-sheet" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
     <button id="feedbackClose" class="sheet-close report-close" type="button" aria-label="Chiudi lascia un feedback">×</button>
     <h2 id="feedbackTitle">Lascia un feedback</h2>
-    <p>Giroventi è ancora in anteprima, non su Google Play. Dicci in un minuto se ti è utile e cosa migliorare: niente account, invio via email.</p>
+    <p>Giroventi è ancora in anteprima, non su Google Play. Dicci in un minuto se ti è utile e cosa migliorare: niente account, arriva direttamente a info@giroventi.it.</p>
     <div class="report-form feedback-form">
       <fieldset class="feedback-rating">
         <legend>Quanto ti è utile Giroventi? *</legend>
@@ -239,11 +245,13 @@
         <span id="feedbackAutoInfo">Versione, dispositivo/browser e data vengono preparati al momento dell'invio. Nessuna posizione e nessun dato personale.</span>
       </details>
       <div class="bug-actions">
-        <button id="feedbackSend" class="btn primary" type="button">Invia via email</button>
-        <button id="feedbackCopy" class="btn" type="button">Copia il testo</button>
+        <input id="fbBotcheck" class="form-honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <button id="feedbackSend" class="btn primary" type="button">Invia feedback</button>
+        <button id="feedbackCopy" class="btn form-fallback" type="button" hidden>Copia il testo</button>
+        <button id="feedbackEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
       </div>
       <p id="feedbackMsg" class="report-msg" role="status" aria-live="polite"></p>
-      <p class="bug-note">“Invia via email” apre la tua app email con destinatario <strong>info@giroventi.it</strong> e oggetto <strong>Feedback Giroventi</strong>: controlla il testo e premi Invia. Per un problema tecnico usa invece “Segnala un bug”, per un evento mancante “Aggiungi un evento”.</p>
+      <p class="bug-note">Premendo Invia, il feedback arriva direttamente a <strong>info@giroventi.it</strong>. Per un problema tecnico usa invece “Segnala un bug”, per un evento mancante “Aggiungi un evento”.</p>
     </div>
   </div>
 </div>
@@ -303,6 +311,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=32"></script>
+<script src="app.js?v=33"></script>
 </body>
 </html>
