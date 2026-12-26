@@ -806,8 +806,6 @@ function syncChips() {
       () => { state.view = "tutti"; state.dateFilter = "oggi"; render(); }),
     chip("Weekend", state.view === "tutti" && state.dateFilter === "weekend",
       () => { state.view = "tutti"; state.dateFilter = "weekend"; render(); }),
-    chip("❤️ Preferiti" + (favCount ? " (" + favCount + ")" : ""),
-      state.view === "preferiti", () => { state.view = "preferiti"; render(); }),
     chip("⏳ In chiusura" + (closingCount ? " (" + closingCount + ")" : ""),
       state.view === "chiusura", () => { state.view = "chiusura"; render(); }),
     chip("🅿️ Parcheggio gratis", state.freeParking,
@@ -1229,6 +1227,11 @@ document.getElementById("repEmail")?.addEventListener("click", () => {
   const v=(id)=>document.getElementById(id).value.trim();
   const body=["Evento: "+v("repTitle"),"Città: "+v("repCity"),"Data/orario: "+(v("repWhen")||"-"),"Luogo: "+(v("repWhere")||"-"),"Fonte: "+(v("repLink")||"-")].join("\n");
   location.href="mailto:info@giroventi.it?subject="+encodeURIComponent("Segnalazione evento Giroventi")+"&body="+encodeURIComponent(body);
+});
+
+document.querySelector("[data-fav-open]")?.addEventListener("click", () => {
+  state.view = "preferiti"; render();
+  document.querySelector(".list-wrap")?.scrollIntoView({ behavior: "smooth" });
 });
 
 // Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
