@@ -1,1 +1,2533 @@
-{"count":1279,"events":[{"address":"Centro paese, Ortisei","category":"mostra","city":"Ortisei","description":"Artisti e scultori locali realizzano sculture di ghiaccio nel centro; tema 2027: 130 anni di slittino in Val Gardena.","endDate":"2027-01-31","hours":"Durante la giornata","id":1654,"imageUrl":null,"images":[],"lat":46.5753,"lng":11.672,"parking":[{"address":"Strada Rezia, Ortisei","lat":46.5742,"lng":11.6705,"name":"Parcheggio centrale Ortisei","note":"Circa 170 m a piedi"}],"price":"Ingresso libero","region":"Trentino-Alto Adige","scope":"ortisei","sourceName":"inside.bz.it (Associazione Turistica Ortisei)","sourceUrl":"https://www.inside.bz.it/it/eventi/others/69790-realizzazione-di-sculture-di-ghiaccio","startDate":"2027-01-25","title":"Realizzazione di sculture di ghiaccio","venue":"Centro di Ortisei","zone":"Val Gardena"},{"address":"Piazza della Repubblica, Orvieto","category":"mercatino","city":"Orvieto","description":"Decima edizione del programma natalizio comunale: mercatino con 40 espositori tra Piazza della Repubblica e Piazza Duomo, pista di ghiaccio e luminarie.","endDate":"2027-01-10","hours":"mercatino 09:30-19:30","id":1449,"imageUrl":null,"images":[],"lat":42.71845,"lng":12.10813,"parking":[{"address":"Parcheggio Foro Boario, Orvieto","lat":42.71677,"lng":12.10456,"name":"Parcheggio Foro Boario","note":"Circa 350 m a piedi"}],"price":"ingresso libero","region":"Umbria","scope":"orvieto","sourceName":"Comune di Orvieto","sourceUrl":"https://www.comune.orvieto.tr.it/it/events/a-natale-regalati-orvieto-2026","startDate":"2026-11-27","title":"A Natale regalati Orvieto #10 - mercatini e pista di ghiaccio","venue":"Piazza della Repubblica e Piazza Duomo","zone":"Orvietano"},{"address":"Orvieto","category":"festa","city":"Orvieto","description":"37ª edizione del presepe allestito negli ambienti sotterranei del Pozzo della Cava, tema Il braccio destro.","endDate":"2027-01-10","hours":"10:00-20:00","id":1450,"imageUrl":null,"images":[],"lat":42.71845,"lng":12.10813,"parking":[{"address":"Parcheggio Foro Boario, Orvieto","lat":42.71677,"lng":12.10456,"name":"Parcheggio Foro Boario","note":"Circa 350 m a piedi"}],"price":"a pagamento, vedi sito","region":"Umbria","scope":"orvieto","sourceName":"Comune di Orvieto","sourceUrl":"https://www.comune.orvieto.tr.it/it/news/2074870","startDate":"2026-12-23","title":"Presepe nel Pozzo della Cava a Orvieto","venue":"Pozzo della Cava","zone":"Orvietano"},{"address":"Piazza Boccolino, Osimo","category":"altro","city":"Osimo","description":"Pista di pattinaggio nel centro storico nel cartellone Natale 2026 Città di Osimo.","endDate":"2027-01-10","hours":"Orari nel programma Natale 2026 Osimo","id":1869,"imageUrl":null,"images":[],"lat":43.4868,"lng":13.4818,"parking":[{"address":"Piazza Boccolino, Osimo","lat":43.4868,"lng":13.4818,"name":"Parcheggio Piazza Boccolino / centro storico","note":"Circa 0 m a piedi"}],"price":null,"region":"Marche","scope":"osimo","sourceName":"Turismo Marche - Natale 2026 Osimo","sourceUrl":"https://letsmarche.it/-/natale-2026","startDate":"2026-12-05","title":"Pista di ghiaccio in Piazza Boccolino","venue":"Piazza Boccolino","zone":"Colline anconetane"},{"address":"Via Pompeiana 4, Osimo","category":"altro","city":"Osimo","description":"Cinque film per le festività: Bentornati al Sud, Salute!, Cambiare l'acqua ai fiori, Rocky sono io e Un talento per il crimine.","endDate":"2027-01-10","hours":"Proiezioni pomeridiane e serali secondo programma comunale","id":1866,"imageUrl":"https://www.comune.osimo.an.it/wp-content/uploads/2026/12/cinema-sotto-le-feste-1.jpg","images":["https://www.comune.osimo.an.it/wp-content/uploads/2026/12/cinema-sotto-le-feste-1.jpg"],"lat":43.4875,"lng":13.4835,"parking":[{"address":"Piazza Boccolino, Osimo","lat":43.4868,"lng":13.4818,"name":"Parcheggio Piazza Boccolino / centro storico","note":"Circa 160 m a piedi"}],"price":"Intero €7, ridotto €5","region":"Marche","scope":"osimo","sourceName":"Comune di Osimo","sourceUrl":"https://www.comune.osimo.an.it/cinema-sotto-le-feste-25-dicembre-10-gennaio/","startDate":"2026-12-25","title":"Cinema Sotto le Feste al Teatrino Campana","venue":"Teatrino Campana","zone":"Colline anconetane"},{"address":"Piazza del Teatro, Osimo","category":"musica","city":"Osimo","description":"Concerto di Capodanno della Fisorchestra Marchigiana diretta da Daiana Dionisi.","endDate":"2027-01-01","hours":"17:30","id":1867,"imageUrl":"https://www.comune.osimo.an.it/wp-content/uploads/2026/12/banner-capodanno-2027.jpg","images":["https://www.comune.osimo.an.it/wp-content/uploads/2026/12/banner-capodanno-2027.jpg"],"lat":43.4862,"lng":13.4808,"parking":[{"address":"Piazza Boccolino, Osimo","lat":43.4868,"lng":13.4818,"name":"Parcheggio Piazza Boccolino / centro storico","note":"Circa 100 m a piedi"}],"price":"Posto numerato €12, bambini fino a 12 anni €10","region":"Marche","scope":"osimo","sourceName":"Comune di Osimo","sourceUrl":"https://www.comune.osimo.an.it/fisorchestra-marchigiana-osimo-concerto-di-capodanno-2027/","startDate":"2027-01-01","title":"Concerto di Capodanno Fisorchestra Marchigiana","venue":"Teatro La Nuova Fenice","zone":"Colline anconetane"},{"address":"Piazza del Teatro, Osimo","category":"musica","city":"Osimo","description":"FORM diretta da Mario Lamberto con soprano Kateryna Cebotova e tenore Marco Mancuso, musiche di Rossini, Gounod, Puccini, Verdi e Strauss.","endDate":"2027-01-03","hours":"17:00","id":1868,"imageUrl":null,"images":[],"lat":43.4862,"lng":13.4808,"parking":[{"address":"Piazza Boccolino, Osimo","lat":43.4868,"lng":13.4818,"name":"Parcheggio Piazza Boccolino / centro storico","note":"Circa 100 m a piedi"}],"price":"Intero €15, ridotto €12","region":"Marche","scope":"osimo","sourceName":"Comune di Osimo","sourceUrl":"https://www.comune.osimo.an.it/concerto-per-il-nuovo-anno-al-teatro-la-nuova-fenice/","startDate":"2027-01-03","title":"Concerto per il Nuovo Anno - Orchestra Filarmonica Marchigiana","venue":"Teatro La Nuova Fenice","zone":"Colline anconetane"},{"address":"Piazza della Libertà, 72017 Ostuni BR","category":"musica","city":"Ostuni","description":"Concerto gospel in Piazza della Libertà nel cartellone Natale a Ostuni 2026.","endDate":"2026-12-27","hours":"20:00","id":1750,"imageUrl":null,"images":[],"lat":40.7306,"lng":17.5783,"parking":[{"address":"Via Peppino Orlando 1, 72017 Ostuni BR","lat":40.7355,"lng":17.5751,"name":"Parcheggio Foro Boario","note":"Circa 610 m a piedi"}],"price":null,"region":"Puglia","scope":"ostuni","sourceName":"VivaLaPuglia / Comune di Ostuni","sourceUrl":"https://www.vivalapuglia.it/eventi/natale-a-ostuni/","startDate":"2026-12-27","title":"The Golden Voices of Gospel","venue":"Piazza della Libertà","zone":"Valle d'Itria"},{"address":"Piazza della Libertà, 72017 Ostuni BR","category":"festa","city":"Ostuni","description":"Notte di Capodanno in piazza con Italian Style Band e dj set.","endDate":"2027-01-01","hours":"dalle 23:30","id":1751,"imageUrl":null,"images":[],"lat":40.7306,"lng":17.5783,"parking":[{"address":"Via Peppino Orlando 1, 72017 Ostuni BR","lat":40.7355,"lng":17.5751,"name":"Parcheggio Foro Boario","note":"Circa 610 m a piedi"}],"price":null,"region":"Puglia","scope":"ostuni","sourceName":"VivaLaPuglia / Comune di Ostuni","sourceUrl":"https://www.vivalapuglia.it/eventi/natale-a-ostuni/","startDate":"2026-12-31","title":"Capodanno in Piazza della Libertà","venue":"Piazza della Libertà","zone":"Valle d'Itria"},{"address":"Centro storico, 72017 Ostuni BR","category":"festa","city":"Ostuni","description":"Presepe biblico vivente nel centro storico della Città Bianca, il 2 e 3 gennaio.","endDate":"2027-01-03","hours":"17:00-20:00","id":1752,"imageUrl":null,"images":[],"lat":40.7306,"lng":17.5783,"parking":[{"address":"Via Peppino Orlando 1, 72017 Ostuni BR","lat":40.7355,"lng":17.5751,"name":"Parcheggio Foro Boario","note":"Circa 610 m a piedi"}],"price":null,"region":"Puglia","scope":"ostuni","sourceName":"VivaLaPuglia / Comune di Ostuni","sourceUrl":"https://www.vivalapuglia.it/eventi/natale-a-ostuni/","startDate":"2027-01-02","title":"Presepe biblico vivente","venue":"Centro storico","zone":"Valle d'Itria"},{"address":"Castello Aragonese, 73028 Otranto LE","category":"musica","city":"Otranto","description":"Apertura della XXVIII edizione di Alba dei Popoli con concerto audiovisivo e live electronics al Castello Aragonese.","endDate":"2026-12-26","hours":"18:30","id":1762,"imageUrl":null,"images":[],"lat":40.1485,"lng":18.4925,"parking":[{"address":"Via Papa Giovanni Paolo II 21, 73028 Otranto LE","lat":40.1445,"lng":18.486,"name":"Parcheggio Sant'Antonio","note":"Circa 710 m a piedi"}],"price":null,"region":"Puglia","scope":"otranto","sourceName":"Puglia.com / Alba dei Popoli","sourceUrl":"https://www.puglia.com/alba-dei-popoli-otranto-nicola-piovani/","startDate":"2026-12-26","title":"Alba dei Popoli: Metamorfosi // Classico digitale","venue":"Castello Aragonese","zone":"Salento"},{"address":"Piazza Basilica, 73028 Otranto LE","category":"musica","city":"Otranto","description":"Itinerario musicale tra canti devozionali del Sud, Cantigas, laudi e inni orientali, con ensemble del Conservatorio Tito Schipa diretto da Fabrizio Piepoli.","endDate":"2026-12-28","hours":"19:30","id":1763,"imageUrl":"https://www.diocesiotranto.it/wp-content/uploads/sites/4/2026/12/926501217_122094836253568924_6821600021130390899_n.jpg","images":["https://www.diocesiotranto.it/wp-content/uploads/sites/4/2026/12/926501217_122094836253568924_6821600021130390899_n.jpg"],"lat":40.1455,"lng":18.4905,"parking":[{"address":"Via Papa Giovanni Paolo II 21, 73028 Otranto LE","lat":40.1445,"lng":18.486,"name":"Parcheggio Sant'Antonio","note":"Circa 400 m a piedi"}],"price":null,"region":"Puglia","scope":"otranto","sourceName":"Arcidiocesi di Otranto","sourceUrl":"https://www.diocesiotranto.it/alba-dei-popoli-2026-2027-luce-prima/","startDate":"2026-12-28","title":"Alba dei Popoli: Le vie del Sacro","venue":"Cattedrale di Otranto","zone":"Salento"},{"address":"Lungomare degli Eroi, 73028 Otranto LE","category":"musica","city":"Otranto","description":"Prima alba del 2027 davanti al mare con Nicola Piovani e il racconto musicale Note a margine.","endDate":"2027-01-01","hours":"06:30","id":1764,"imageUrl":null,"images":[],"lat":40.1435,"lng":18.4935,"parking":[{"address":"Via Papa Giovanni Paolo II 21, 73028 Otranto LE","lat":40.1445,"lng":18.486,"name":"Parcheggio Sant'Antonio","note":"Circa 650 m a piedi"}],"price":null,"region":"Puglia","scope":"otranto","sourceName":"Puglia.com / Alba dei Popoli","sourceUrl":"https://www.puglia.com/alba-dei-popoli-otranto-nicola-piovani/","startDate":"2027-01-01","title":"Sunrise Coffee – Wake up in Otranto con Nicola Piovani","venue":"Spiaggia dei Gradoni e Lungomare degli Eroi","zone":"Salento"},{"address":null,"category":"sport","city":"Padova","description":"Grande pista di pattinaggio allestita in Prato della Valle. Aperta ogni giorno con prolungamenti serali in diverse date festive.","endDate":"2027-01-24","hours":"Tutti i giorni 9:30-21:00; prolungamento fino alle 23:00 in date selezionate","id":110,"imageUrl":"https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w","images":["https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"],"lat":45.398526,"lng":11.876368,"parking":[{"address":"Via Marghera, 48, Padova","lat":45.39359,"lng":11.875882,"name":"Parcheggio Via Marghera","note":"Circa 700 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Cernaia, 27, Padova","lat":45.402289,"lng":11.863756,"name":"Parcheggio Via Cernaia","note":"Circa 1,4 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Gattamelata, 5687, Padova","lat":45.402024,"lng":11.891146,"name":"Parcheggio Via Gattamelata","note":"Circa 1,6 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":null,"region":"Veneto","scope":"padova","sourceName":"Padova Cultura - Comune di Padova","sourceUrl":"https://padovacultura.padovanet.it/en/node/10211","startDate":"2026-11-27","title":"Natale sul Ghiaccio","venue":"Prato della Valle","zone":"Centro storico"},{"address":null,"category":"mercatino","city":"Padova","description":"Villaggio natalizio con casa di Babbo Natale e due giostre barocche. Le casette propongono specialità culinarie e oggettistica natalizia.","endDate":"2027-01-06","hours":null,"id":108,"imageUrl":"https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w","images":["https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"],"lat":45.410226,"lng":11.879274,"parking":[{"address":"Piazza Eremitani, 17, Padova","lat":45.410635,"lng":11.878811,"name":"Parcheggio Piazza Eremitari","note":"Circa 100 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Trieste, Padova","lat":45.412083,"lng":11.883872,"name":"Parcheggio Via Trieste","note":"Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Enrico degli Scrovegni, 4, Padova","lat":45.413238,"lng":11.883823,"name":"Parcheggio Via Enrico degli Scrovegni","note":"Circa 650 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":null,"region":"Veneto","scope":"padova","sourceName":"Padova Cultura - Comune di Padova","sourceUrl":"https://padovacultura.padovanet.it/en/node/10211","startDate":"2026-11-27","title":"Villaggio Eremitani","venue":"Piazza Eremitani","zone":"Centro storico"},{"address":null,"category":"bambini","city":"Padova","description":"Trenino natalizio in partenza da Piazza Cavour per le vie del centro storico. Servizio sospeso il 25 dicembre.","endDate":"2027-01-06","hours":"Lun-ven 16:30-18:30; sab, dom e date festive selezionate 11:00-12:30 e 15:30-19:30","id":111,"imageUrl":"https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w","images":["https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"],"lat":45.408111,"lng":11.877913,"parking":[{"address":"Via Trieste, Padova","lat":45.412083,"lng":11.883872,"name":"Parcheggio Via Trieste","note":"Circa 850 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Enrico degli Scrovegni, 4, Padova","lat":45.413238,"lng":11.883823,"name":"Parcheggio Via Enrico degli Scrovegni","note":"Circa 950 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Ugo Foscolo, 10, Padova","lat":45.414949,"lng":11.880314,"name":"Parcheggio Via Ugo Foscolo","note":"Circa 1,0 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":"5 euro","region":"Veneto","scope":"padova","sourceName":"Padova Cultura - Comune di Padova","sourceUrl":"https://padovacultura.padovanet.it/en/node/10211","startDate":"2026-11-28","title":"Il trenino del Natale","venue":"Piazza Cavour","zone":"Centro storico"},{"address":null,"category":"mercatino","city":"Padova","description":"Bancarelle tradizionali diffuse tra le principali piazze e vie del centro. Un percorso per idee regalo e prodotti delle feste.","endDate":"2027-01-06","hours":null,"id":109,"imageUrl":"https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w","images":["https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"],"lat":45.406847,"lng":11.875197,"parking":[{"address":"Via Niccolò Orsini, Padova","lat":45.410042,"lng":11.865352,"name":"Parcheggio Prandina","note":"Circa 1,1 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Trieste, Padova","lat":45.412083,"lng":11.883872,"name":"Parcheggio Via Trieste","note":"Circa 1,1 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via E. Vendramini, Padova","lat":45.415325,"lng":11.872073,"name":"Parcheggio Via E. Vendramini","note":"Circa 1,2 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":null,"region":"Veneto","scope":"padova","sourceName":"Padova Cultura - Comune di Padova","sourceUrl":"https://padovacultura.padovanet.it/en/node/10211","startDate":"2026-12-05","title":"Fiera di Natale nelle piazze e vie del centro storico","venue":"Piazza Duomo, Piazza della Frutta, Piazza delle Erbe, Piazza dei Signori","zone":"Centro storico"},{"address":"Piazza due Palme, Palau","category":"Spettacolo","city":"Palau","description":"Spettacolo Il Vecchio Circo per famiglie nel cartellone comunale Natale in Festa 2026 in Piazza due Palme.","endDate":"2026-12-27","hours":"15:00-20:00 (fascia del programma in piazza)","id":2050,"imageUrl":null,"images":[],"lat":41.1795,"lng":9.3845,"parking":[{"address":"Via Fonte Vecchia, Palau","lat":41.1789,"lng":9.3836,"name":"Parcheggio di Via Fonte Vecchia","note":"Circa 100 m a piedi"}],"price":"Ingresso libero","region":"Sardegna","scope":"palau","sourceName":"Comune di Palau – Natale in Festa 2026","sourceUrl":"https://comune.palau.ss.it/eventi/3692620/natale-festa-2026-senso-percorso-condiviso","startDate":"2026-12-27","title":"Natale in Festa – Il Vecchio Circo","venue":"Piazza due Palme","zone":"Gallura"},{"address":"Piazza due Palme, Palau","category":"musica","city":"Palau","description":"Serata musicale con il duo Lucky Sax & Mirko nel cartellone comunale Natale in Festa 2026.","endDate":"2026-12-30","hours":"15:00-20:00 (fascia del programma in piazza)","id":2051,"imageUrl":null,"images":[],"lat":41.1795,"lng":9.3845,"parking":[{"address":"Via Fonte Vecchia, Palau","lat":41.1789,"lng":9.3836,"name":"Parcheggio di Via Fonte Vecchia","note":"Circa 100 m a piedi"}],"price":"Ingresso libero","region":"Sardegna","scope":"palau","sourceName":"Comune di Palau – Natale in Festa 2026","sourceUrl":"https://comune.palau.ss.it/eventi/3692620/natale-festa-2026-senso-percorso-condiviso","startDate":"2026-12-30","title":"Natale in Festa – Lucky Sax & Mirko","venue":"Piazza due Palme","zone":"Gallura"},{"address":"Piazza due Palme, Palau","category":"festa","city":"Palau","description":"Appuntamento dell'Epifania con gonfiabili, animazione e sorprese per bambini e famiglie, a chiusura di Natale in Festa 2026.","endDate":"2027-01-06","hours":"Orario da verificare sul programma comunale","id":2052,"imageUrl":null,"images":[],"lat":41.1795,"lng":9.3845,"parking":[{"address":"Via Fonte Vecchia, Palau","lat":41.1789,"lng":9.3836,"name":"Parcheggio di Via Fonte Vecchia","note":"Circa 100 m a piedi"}],"price":"Ingresso libero","region":"Sardegna","scope":"palau","sourceName":"Comune di Palau – Natale in Festa 2026","sourceUrl":"https://comune.palau.ss.it/eventi/3692620/natale-festa-2026-senso-percorso-condiviso","startDate":"2027-01-06","title":"Regno della Befana","venue":"Piazza due Palme","zone":"Gallura"},{"address":null,"category":"bambini","city":"Palermo","description":"Grande villaggio natalizio con pista di pattinaggio coperta, foresta ghiacciata, casa di Babbo Natale e mercatino gastronomico. Novità 2026 è Lumina, mercatino all'aperto con casette e luci.","endDate":"2027-01-10","hours":"Tutti i giorni dalle 10:00; lun-gio fino a mezzanotte, ven-dom fino all'1:00; 24 e 31 dicembre chiusura alle 19:00, 25 dicembre e 1 gennaio apertura dalle 15:00","id":195,"imageUrl":"https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg","images":["https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg","https://tourismi.it/wp-content/uploads/2026/12/Natale-a-Palermo.jpg","https://tourismi.it/wp-content/uploads/2026/12/Mercatini-di-Natale-Palermo.jpg"],"lat":38.144504,"lng":13.356549,"parking":[{"address":"Via Autonomia Siciliana, Palermo","lat":38.142273,"lng":13.355227,"name":"Parcheggio Carsharing","note":"Circa 350 m a piedi"},{"address":"Via Ammiraglio Luigi Rizzo, Palermo","lat":38.143764,"lng":13.361989,"name":"Parcheggio Carsharing Ammiraglio Rizzo","note":"Circa 650 m a piedi"},{"address":"Piazza Antonino Caponnetto, Palermo","lat":38.135456,"lng":13.358255,"name":"Parcheggio carsharing Giachery","note":"Circa 1,3 km a piedi"}],"price":null,"region":"Sicilia","scope":"palermo","sourceName":"Tourismi.it","sourceUrl":"https://tourismi.it/natale-2026-palermo-mercatini-concerto-capodanno/","startDate":"2026-12-05","title":"Christmas Village Palermo","venue":"Fiera del Mediterraneo, padiglioni 16 e 20","zone":"Fiera del Mediterraneo"},{"address":null,"category":"mercatino","city":"Palermo","description":"Mostra-mercato dedicata soprattutto ad artigianato e idee regalo. È uno dei mercatini a ingresso gratuito del centro città.","endDate":"2026-12-28","hours":"Tutti i giorni 10:00-20:00, sabato fino a mezzanotte","id":197,"imageUrl":"https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg","images":["https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg"],"lat":38.121911,"lng":13.356148,"parking":[{"address":"Via della Libertà, Palermo","lat":38.125336,"lng":13.355386,"name":"Parcheggio carsharing","note":"Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Filippo Turati, Palermo","lat":38.125462,"lng":13.356646,"name":"Parcheggio \"SmartPark\"","note":"Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"accesso parking sotterraneo, Palermo","lat":38.119432,"lng":13.352505,"name":"Parcheggio Orlando","note":"Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":"Ingresso gratuito","region":"Sicilia","scope":"palermo","sourceName":"Tourismi.it","sourceUrl":"https://tourismi.it/natale-2026-palermo-mercatini-concerto-capodanno/","startDate":"2026-12-05","title":"Cittadella del Natale","venue":"Piazzale Ungheria","zone":"Centro"},{"address":"Piazza San Francesco di Paola","category":"bambini","city":"Palermo","description":"Parco natalizio in centro con casa di Babbo Natale, pista di ghiaccio, luna park e planetario. Completano l'offerta un market creativo e un'area food.","endDate":"2027-01-07","hours":null,"id":196,"imageUrl":"https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg","images":["https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg"],"lat":38.120653,"lng":13.352809,"parking":[{"address":"accesso parking sotterraneo, Palermo","lat":38.119432,"lng":13.352505,"name":"Parcheggio Orlando","note":"Circa 200 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Cortile Gucciardi, Palermo","lat":38.123112,"lng":13.349761,"name":"Parcheggio Lavaggio Rapido","note":"Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via della Libertà, Palermo","lat":38.125336,"lng":13.355386,"name":"Parcheggio carsharing","note":"Circa 750 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":null,"region":"Sicilia","scope":"palermo","sourceName":"Tourismi.it","sourceUrl":"https://tourismi.it/natale-2026-palermo-mercatini-concerto-capodanno/","startDate":"2026-12-06","title":"Natalelandia","venue":"Villa Filippina","zone":"Centro storico"},{"address":"Piazza del Carmine","category":"festa","city":"Palestrina","description":"Oltre settanta figuranti animano le Scalette di via San Biagio in un percorso narrativo legato all'VIII centenario della morte di San Francesco. La visita può essere seguita in cuffia con narrazione audio, con partenze in gruppi ogni venti minuti. L'accesso è dal Convento di Sant'Antonio Abate in Piazza del Carmine.","endDate":"2026-12-28","hours":"17:00-20:00","id":1121,"imageUrl":null,"images":["https://i0.wp.com/montiprenestini.info/wp-content/uploads/2026/12/935729067_1692026626289781_7414301881201058083_n.png.jpeg?fit=1638%2C2048&ssl=1"],"lat":41.8398,"lng":12.89049,"parking":[{"address":"Piazzale della Pace","lat":41.83932,"lng":12.8879,"name":"Parcheggio Piazzale della Pace","note":"Ai piedi del centro storico"},{"address":"Piazzale Italia","lat":41.83523,"lng":12.88872,"name":"Parcheggio Piazzale Italia","note":"Alternativa verso la stazione"}],"price":"Ingresso gratuito","region":"Lazio","scope":"roma","sourceName":"Monti Prenestini","sourceUrl":"https://montiprenestini.info/palestrina-il-presepe-vivente-torna-alle-scalette-di-san-biagio-oltre-70-figuranti-per-un-viaggio-nella-storia-e-nella-spiritualita-francescana/","startDate":"2026-12-27","title":"Presepe Vivente Noi, che fummo con lui","venue":"Scalette di via San Biagio","zone":"Palestrina"},{"address":"Palù del Fersina, 38050 TN","category":"festa","city":"Palù del Fersina","description":"Antica tradizione mòchena: cantori e coscritti portano di casa in casa una grande stella luminosa intonando sette canti tradizionali. Rito intimo e identitario, non uno spettacolo per turisti: da seguire con rispetto, da fuori.","endDate":"2027-01-06","hours":"Solo tre serate tradizionali: 31 dicembre, 1 e 6 gennaio, al calar della sera; il 6 gennaio partenza ore 16:00 dal maso Frotten, conclusione circa 22:00. Orari indicativi","id":1319,"imageUrl":null,"images":["https://www.visittrentino.info/assets-basic/events/visitvalsugana-it/il-rito-della-stella-di-pal-c3-b9-del-fersina_125920636/7749974/image-thumb__7749974__detailGallery/il-rito-della-stella-di-pal-c3-b9-del-fersina_125920636_1.2f2a276a.webp"],"lat":46.12971,"lng":11.35245,"parking":[{"address":"Località Frotten 106, 38050 Palù del Fersina TN","lat":46.12997,"lng":11.368953,"name":"Parcheggio Frotten","note":"Circa 1,3 km a piedi; a pagamento 1 €/ora 7:00-20:00"},{"address":"SP135, 38050 Palù del Fersina TN","lat":46.1355814,"lng":11.3233208,"name":"Area di sosta sulla SP135 a valle del paese","note":"Circa 2,3 km a piedi; area di sosta mappata OSM"}],"price":"Gratuito","region":"Trentino-Alto Adige","scope":"palu-del-fersina","sourceName":"VisitTrentino / Trentino Cultura","sourceUrl":"https://www.visittrentino.info/it/guida/cosa-fare/eventi/il-rito-della-stella-di-palu-del-fersina_e_125920636","startDate":"2026-12-31","title":"Il Rito della Stella di Palù del Fersina","venue":"Itinerante di maso in maso","zone":"Masi del paese"},{"address":"Corso Roma, Paola","category":"mercatino","city":"Paola","description":"Casette natalizie lungo Corso Roma nel cartellone Natale a Paola.","endDate":"2026-12-30","hours":"Orari da verificare","id":1999,"imageUrl":null,"images":[],"lat":39.36,"lng":16.041,"parking":[{"address":"Paola (CS)","lat":39.3714,"lng":16.0284,"name":"Parcheggio Centro Commerciale","note":"Circa 1,7 km a piedi"}],"price":"Ingresso libero","region":"Calabria","scope":"paola","sourceName":"Calabria Straordinaria (Regione Calabria)","sourceUrl":"https://calabriastraordinaria.it/eventi/natale-a-paola","startDate":"2026-11-28","title":"Mercatini di Natale in Corso Roma","venue":"Corso Roma","zone":"Costa tirrenica cosentina"},{"address":"Piazza IV Novembre, Paola","category":"Festival","city":"Paola","description":"Ciclovisita, trekking urbano e concerto finale gratuito con Joe T Vannelli.","endDate":"2026-12-30","hours":"Finale 30 dicembre dalle 21:00 in Piazza IV Novembre","id":2000,"imageUrl":null,"images":[],"lat":39.36,"lng":16.041,"parking":[{"address":"Paola (CS)","lat":39.3714,"lng":16.0284,"name":"Parcheggio Centro Commerciale","note":"Circa 1,7 km a piedi"}],"price":"Attività gratuite","region":"Calabria","scope":"paola","sourceName":"Marea Festival / Calabria Straordinaria","sourceUrl":"https://www.odnako.org/paola-the-marea-festival-returns-in-winter-guise-grand-finale-with-joe-t-vannelli/","startDate":"2026-12-28","title":"Marea Festival – Winter Edition","venue":"Piazza IV Novembre e centro","zone":"Costa tirrenica cosentina"},{"address":"Paola","category":"festa","city":"Paola","description":"Tradizionale processione dell'Epifania a chiusura del Natale a Paola.","endDate":"2027-01-06","hours":"Orario da verificare","id":2001,"imageUrl":null,"images":[],"lat":39.36,"lng":16.041,"parking":[{"address":"Paola (CS)","lat":39.3714,"lng":16.0284,"name":"Parcheggio Centro Commerciale","note":"Circa 1,7 km a piedi"}],"price":"Ingresso libero","region":"Calabria","scope":"paola","sourceName":"Calabria Straordinaria (Regione Calabria)","sourceUrl":"https://calabriastraordinaria.it/eventi/natale-a-paola","startDate":"2027-01-06","title":"Processione di Gesù Bambino","venue":"Centro cittadino","zone":"Costa tirrenica cosentina"},{"address":null,"category":"sport","city":"Parma","description":"Pista sul ghiaccio accanto al Monumento a Verdi, aperta ogni giorno. Previsti spettacoli sul ghiaccio l'8 e il 20 dicembre alle 16:00.","endDate":"2027-01-31","hours":"Tutti i giorni 10:00-20:00; sabati di dicembre 10:00-22:00","id":122,"imageUrl":"https://visit.parma.it/wp-content/uploads/2026/12/natale_centro_oltretorrente_16_9-10-768x432.jpg","images":["https://visit.parma.it/wp-content/uploads/2026/12/natale_centro_oltretorrente_16_9-10-768x432.jpg","https://visit.parma.it/wp-content/uploads/2026/12/natale_centro_oltretorrente_16_9-10.jpg"],"lat":44.804308,"lng":10.327369,"parking":[{"address":"Viale San Michele, Parma","lat":44.797636,"lng":10.336922,"name":"Parcheggio Viale San Michele","note":"Circa 1,4 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Bologna, Parma","lat":44.811889,"lng":10.33719,"name":"Parcheggio Via Bologna","note":"Circa 1,5 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Pescara, Parma","lat":44.811089,"lng":10.338655,"name":"Parcheggio Via Pescara","note":"Circa 1,5 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":null,"region":"Emilia-Romagna","scope":"parma","sourceName":"VisitParma","sourceUrl":"https://visit.parma.it/evento/pista-di-pattinaggio-su-ghiaccio-in-piazzale-della-pace/","startDate":"2026-12-05","title":"Pista di pattinaggio su ghiaccio in Piazzale della Pace","venue":"Piazzale della Pace","zone":"Centro storico"},{"address":"Viale Duca Alessandro 45, 43121 Parma","category":"teatro","city":"Parma","description":"Festival di circo contemporaneo e magie nouvelle con compagnie italiane, francesi e belghe. Il cuore della rassegna sono gli chapiteaux nel Parco della Cittadella.","endDate":"2027-01-06","hours":null,"id":123,"imageUrl":"https://visit.parma.it/wp-content/uploads/2026/12/tutti_matti_sottozero_2026-1.jpg","images":["https://visit.parma.it/wp-content/uploads/2026/12/tutti_matti_sottozero_2026-1.jpg","https://visit.parma.it/wp-content/uploads/2026/12/tutti_matti_sottozero_2026-1-768x445.jpg"],"lat":44.792038,"lng":10.332265,"parking":[{"address":"Via Goito, Parma","lat":44.796475,"lng":10.325404,"name":"Parcheggio Interrato Goito","note":"Circa 950 m a piedi"},{"address":"Via Giaime Pintor, Parma","lat":44.796236,"lng":10.319313,"name":"Parcheggio Dipendenti USL","note":"Circa 1,4 km a piedi"},{"address":"Viale 4 Novembre, Parma","lat":44.806031,"lng":10.325593,"name":"Parcheggio Interrato Toschi","note":"Circa 2,1 km a piedi"}],"price":null,"region":"Emilia-Romagna","scope":"parma","sourceName":"VisitParma","sourceUrl":"https://visit.parma.it/evento/tutti-matti-sotto-zero-xii-edizione-dal-5-dicembre-2026-al-6-gennaio-2027/","startDate":"2026-12-05","title":"Tutti Matti Sotto Zero","venue":"Parco della Cittadella","zone":"Cittadella"},{"address":null,"category":"mercatino","city":"Pavia","description":"Mercatino con giostra e giochi per bambini nella piazza centrale.","endDate":"2027-01-06","hours":null,"id":317,"imageUrl":"https://chebello.info/wp-content/uploads/2026/12/Screenshot-2026-12-03-alle-13.02.24-dimensioni-medie.jpeg","images":["https://chebello.info/wp-content/uploads/2026/12/Screenshot-2026-12-03-alle-13.02.24-dimensioni-medie.jpeg"],"lat":45.185546,"lng":9.154451,"parking":[{"address":"Viale Trieste, 19, Pavia","lat":45.188973,"lng":9.146417,"name":"Parcheggio Viale Trieste","note":"Circa 950 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"},{"address":"PAVIA XI Febbraio (Porta Milano, Pavia","lat":45.192383,"lng":9.156675,"name":"ParcheggioPv","note":"Circa 1,0 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"},{"address":"Piazzale Caduti del Lavoro, Pavia","lat":45.179694,"lng":9.167185,"name":"Parcheggio Piazzale Caduti del Lavoro","note":"Circa 1,5 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"}],"price":"gratuito (programma Natale a Pavia)","region":"Lombardia","scope":"pavia","sourceName":"Che bello (programma Comune di Pavia)","sourceUrl":"https://chebello.info/natale-a-pavia-dal-mercatino-in-piazza-al-corteo-delle-barche-della-vigilia/","startDate":"2026-12-05","title":"Mercatino di Natale, giostra a cavalli e giochi per bambini","venue":"Piazza della Vittoria","zone":"centro storico"},{"address":null,"category":"bambini","city":"Pavia","description":"Spettacolo di burattini per bambini seguito da laboratorio creativo.","endDate":"2027-01-06","hours":"16.00-18.00","id":320,"imageUrl":"https://www.visitpavia.com/sites/default/files/evento/images/98003/17417/natale_a_pavia_2026.jpg","images":["https://www.visitpavia.com/sites/default/files/evento/images/98003/17417/natale_a_pavia_2026.jpg","https://www.visitpavia.com/sites/default/files/styles/card_bg_h/public/luogo/images/99519/11684/cupola_arnaboldi_cciaa.jpg?itok=7AqEEbgn"],"lat":45.184882,"lng":9.155413,"parking":[{"address":"Viale Trieste, 19, Pavia","lat":45.188973,"lng":9.146417,"name":"Parcheggio Viale Trieste","note":"Circa 1,1 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"},{"address":"PAVIA XI Febbraio (Porta Milano, Pavia","lat":45.192383,"lng":9.156675,"name":"ParcheggioPv","note":"Circa 1,1 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"},{"address":"Piazzale Caduti del Lavoro, Pavia","lat":45.179694,"lng":9.167185,"name":"Parcheggio Piazzale Caduti del Lavoro","note":"Circa 1,4 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"}],"price":null,"region":"Lombardia","scope":"pavia","sourceName":"VisitPavia","sourceUrl":"https://www.visitpavia.com/it/evento/natale-pavia-2026","startDate":"2027-01-06","title":"È arrivata la Befana","venue":"Cupola Arnaboldi","zone":"centro storico"},{"address":"Piazza Fruet, 38057 Pergine Valsugana TN","category":"mercatino","city":"Pergine Valsugana","description":"Mercatino e festival natalizio nel centro storico con casette di artigianato e sapori, laboratori per famiglie, concerti e spettacoli gratuiti. Il 26 dicembre show cooking sui pani storici e concerto Fare Jazz; il 27 laboratorio e concerto swing/gospel Bolla Sisters.","endDate":"2026-12-27","hours":"Ultime aperture 26 e 27 dicembre 10:00-19:00; Piazzetta dei Gusti e dei Sapori in Piazza Fruet 10:00-21:30","id":1276,"imageUrl":null,"images":["https://www.visittrentino.info/assets-basic/events/visitvalsugana-it/natale-a-pergine---mercatino-di-natale-di-pergine-valsugana-2026_54400143/7877811/image-thumb__7877811__ogimages/natale-a-pergine---mercatino-di-natale-di-pergine-valsugana-2026_54400143_1.155a18bd.jpg"],"lat":46.06068,"lng":11.24082,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 230 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 280 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 260 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Ingresso gratuito","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Trentino.com / APT Valsugana","sourceUrl":"https://www.trentino.com/it/calendario/dettagli/mercatino-di-natale-di-pergine-valsugana-villaggio-delle-meraviglie/","startDate":"2026-11-14","title":"Natale a Pergine - Armonie d'Inverno, mercatino di Natale","venue":"Centro storico, da Piazza Gavazzi a Piazza Fruet","zone":"Centro storico"},{"address":"Via al Castello 10, 38057 Pergine Valsugana TN","category":"mostra","city":"Pergine Valsugana","description":"Mostra natalizia nelle stanze del Castello allestite con costumi e atmosfere del Cinquecento, tavola imbandita e la storia di Dorothea Perl: percorso immersivo tra vita rinascimentale, abiti d'epoca e carte d'archivio.","endDate":"2027-01-10","hours":"Visite accompagnate ogni domenica 10:00-16:00 senza prenotazione; altri giorni prenotazione obbligatoria al 320 3368440","id":1279,"imageUrl":null,"images":["https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fcastel-pergine-inverno%2F207370-1-ita-IT%2FCastel-Pergine-inverno_reference.jpg"],"lat":46.05952,"lng":11.24939,"parking":[{"address":"Via al Castello, 38057 Pergine Valsugana TN","lat":46.05779,"lng":11.2471,"name":"Parcheggio libero P1 Pra de la Panizza","note":"Circa 260 m a piedi"},{"address":"Via al Castello, 38057 Pergine Valsugana TN","lat":46.0597,"lng":11.2484,"name":"Parcheggio libero P2","note":"Circa 80 m a piedi; solo auto"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 510 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Comune di Pergine Valsugana / Fondazione CastelPergine","sourceUrl":"https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Christmas-Secrets-Segreti-di-Natale","startDate":"2026-12-04","title":"Christmas Secrets - Segreti di Natale al Castello di Pergine","venue":"Castello di Pergine","zone":"Castello"},{"address":"Via al Ponte 1, Costa di Vigalzano, 38057 Pergine Valsugana TN","category":"sport","city":"Pergine Valsugana","description":"Pattinaggio libero serale a ritmo di musica e luci colorate allo stadio del ghiaccio, appuntamento del sabato per giovani e famiglie. La struttura offre anche pattinaggio pubblico pomeridiano in stagione invernale.","endDate":"2027-02-27","hours":"Tutti i sabati sera 21:00-24:00; pattinaggio pubblico anche pomeridiano secondo orari stagionali","id":1280,"imageUrl":"https://www.visitvalsugana.it/images/Cosa_Fare/pattinaggio/centro-sportivo-pergine-pattinaggio-artistico2000.JPG","images":["https://www.visitvalsugana.it/images/Cosa_Fare/pattinaggio/centro-sportivo-pergine-pattinaggio-artistico2000.JPG"],"lat":46.07139,"lng":11.23458,"parking":[{"address":"Via al Ponte 1, Costa di Vigalzano, 38057 Pergine Valsugana TN","lat":46.07139,"lng":11.23458,"name":"Parcheggio Palapergine","note":"Circa 0 m a piedi"},{"address":"Via Dossetti 10, 38057 Pergine Valsugana TN","lat":46.05726,"lng":11.23775,"name":"Parcheggio Dossetti","note":"Circa 1,6 km a piedi; gratuito"},{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 1,1 km a piedi; a pagamento, prima ora gratis"}],"price":"Ingresso 4,50 € fino a 16 anni, 7 € oltre, universitari 5 €; noleggio pattini 4 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"APT Valsugana / Palaghiaccio Pergine","sourceUrl":"https://www.visitvalsugana.it/it/scopri-la-valsugana/sport/inverno/pattinaggio-su-ghiaccio/","startDate":"2026-12-26","title":"Disco Ice al Palaghiaccio di Pergine","venue":"Stadio del Ghiaccio di Pergine","zone":"Costa di Vigalzano"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"musica","city":"Pergine Valsugana","description":"Il foyer del teatro diventa un jazz club per la Sextet Quartet Dixie Band con special guest Michael Supnick: repertorio jazz tradizionale e dixieland in atmosfera da club.","endDate":"2026-12-28","hours":"21:00","id":1277,"imageUrl":null,"images":["https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsextet-quartet-dixie-band%2F208912-1-ita-IT%2FSextet-Quartet-Dixie-Band_reference.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Gratuito, posti limitati; prenotazione consigliata al Cafè Teatro","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Comune di Pergine Valsugana","sourceUrl":"https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Sextet-Quartet-Dixie-Band-Michael-Supnick-in-concerto","startDate":"2026-12-28","title":"Sextet Quartet Dixie Band e Michael Supnick in concerto","venue":"Teatro Comunale di Pergine - foyer Bepi Roner","zone":"Centro"},{"address":"Piazza Fruet, 38057 Pergine Valsugana TN","category":"festa","city":"Pergine Valsugana","description":"Festa di San Silvestro in Piazza Fruet con Supersonicband dal vivo e disco anni '70 e '80 da ballare. Casette gastronomiche con canederli e specialità calde, brindisi di mezzanotte al 2027.","endDate":"2027-01-01","hours":"22:00-01:00","id":1278,"imageUrl":null,"images":["https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsupersonicband%2F209567-1-ita-IT%2FSupersonicband_reference.jpg"],"lat":46.06068,"lng":11.24082,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 230 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 280 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 260 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Ingresso gratuito","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Comune di Pergine Valsugana","sourceUrl":"https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Capodanno-in-piazza","startDate":"2026-12-31","title":"Capodanno in piazza a Pergine","venue":"Piazza Fruet","zone":"Centro storico"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"musica","city":"Pergine Valsugana","description":"Concerto di inizio anno dell'Orchestra Aurona diretta dal maestro Claudio Vadagnini.","endDate":"2027-01-04","hours":"20:30-22:30","id":1281,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/concertodicapodanno2.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Intero 13 €, ridotto 11 €, Giovani a Teatro 3 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Comune di Pergine Valsugana","sourceUrl":"https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Concerto-di-Capodanno","startDate":"2027-01-04","title":"Concerto di Capodanno - Orchestra Aurona","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Spettacolo di danza e black-light theatre su pianeti, stelle e galassie, direzione artistica di Anthony Heinl e Nadessja Casavecchia, con effetti laser e visivi.","endDate":"2027-01-05","hours":"20:30-22:10","id":1282,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Danza/cosmos1.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Intero 17 €, ridotto 16/15 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Comune di Pergine Valsugana / Teatro di Pergine","sourceUrl":"https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Cosmos","startDate":"2027-01-05","title":"Cosmos - eVolution dance theater","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Spettacolo di e con Mario Perrotta su Domenico Modugno, Premio UBU 2025 per il progetto sonoro: racconto intimo dell'artista che insegnò al mondo a volare, con musiche dal vivo.","endDate":"2027-01-07","hours":"20:30","id":1283,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/nelblu1.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Intero 17 €, ridotto 16/15 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Teatro di Pergine","sourceUrl":"https://www.teatrodipergine.it/component/blog_calendar/2027/01","startDate":"2027-01-07","title":"Nel blu. Avere tra le braccia tanta felicità","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"musica","city":"Pergine Valsugana","description":"Concerto in foyer prima del cinema del venerdì, nella rassegna Generi Misti del Teatro di Pergine: formato breve e gratuito.","endDate":"2027-01-08","hours":"18:30, foyer del teatro","id":1284,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/eliasnardi.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Ingresso gratuito","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Teatro di Pergine","sourceUrl":"https://www.teatrodipergine.it/component/blog_calendar/2027/01","startDate":"2027-01-08","title":"Elias Nardi Project - Generi Misti","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Commedia drammatica di Patrick Marber con Paolo Kessisoglu, Roberta Caronia, Alessandro Averone e Yeva Sai, regia di Fabrizio Coniglio: relazioni, desiderio e incomunicabilità.","endDate":"2027-01-13","hours":"20:30-22:00","id":1285,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/closer1.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Intero 17 €, ridotto 16/15 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Comune di Pergine Valsugana / Teatro di Pergine","sourceUrl":"https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Closer","startDate":"2027-01-13","title":"Closer","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"musica","city":"Pergine Valsugana","description":"Concerto tango con Roberto Caberlotto e Gilberto Meneghin alle fisarmoniche nel Ridotto del Teatro Comunale: serata intima dedicata al repertorio del tango.","endDate":"2027-01-14","hours":"20:30, Teatro Ridotto","id":1286,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/fragranciadetango2.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Biglietti su LiveTicket, circa 12-14 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"LiveTicket / Ariateatro","sourceUrl":"https://www.liveticket.it/evento.aspx?Id=701816&InstantBuy=1","startDate":"2027-01-14","title":"Fragrancia de Tango - Duo dissonAnce","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"bambini","city":"Pergine Valsugana","description":"Spettacolo di Compagnia TTM per bambini dai 6 anni, drammaturgia di Martina Lazzari: appuntamento pomeridiano della rassegna Teatro Ragazzi.","endDate":"2027-01-17","hours":"16:00; laboratorio gratuito in foyer alle 15:00 su prenotazione","id":1287,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/TeatroRagazzi/tempomatto1.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Teatro di Pergine","sourceUrl":"https://www.teatrodipergine.it/component/blog_calendar/2027/01","startDate":"2027-01-17","title":"Tempo matto - Teatro Ragazzi","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Testo di Stephen Belber, produzione Teatro Filodrammatici di Milano: in una stanza di motel due ex compagni di liceo si confrontano su memoria, verità e una registrazione.","endDate":"2027-01-21","hours":"20 e 21 gennaio ore 20:30","id":1288,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/tape2.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Biglietti su LiveTicket, circa 16-19 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"LiveTicket / Ariateatro","sourceUrl":"https://liveticket.it/teatrodipergine","startDate":"2027-01-20","title":"Tape. La registrazione","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"musica","city":"Pergine Valsugana","description":"Concerto tribute a Vasco Rossi al Teatro Comunale, per rivivere i grandi successi del Blasco.","endDate":"2027-01-23","hours":"21:00","id":1289,"imageUrl":null,"images":["https://www.rockstarvascotributeband.com/wp-content/uploads/2026/10/IMG_1914-MOD-scaled.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Da 28,75 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Trentino Cultura","sourceUrl":"https://www.cultura.trentino.it/Rassegne/Teatro-comunale-di-Pergine-Stagione-2026-2027/Altri-eventi-2026-2027-Teatro-comunale-di-Pergine","startDate":"2027-01-23","title":"Rockstar - Vasco Tribute Band","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Marco Baliani porta in scena Kohlhaas, storia di sopruso, ribellione e giustizia portata all'estremo: teatro di narrazione nella stagione 2026/27.","endDate":"2027-01-30","hours":"20:30","id":1290,"imageUrl":null,"images":["https://spettacolo.periodicodaily.com/wp-content/uploads/2026/11/Kohlhaas2_phLuca-Deravignone-09800-vert.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"LiveTicket / Teatro di Pergine","sourceUrl":"https://liveticket.it/teatrodipergine","startDate":"2027-01-30","title":"Kohlhaas - Marco Baliani","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"bambini","city":"Pergine Valsugana","description":"Spettacolo per ragazzi con Gaia Amico e Giulio Macrì nella rassegna Teatro Ragazzi, con laboratorio gratuito in foyer prima dello spettacolo su prenotazione.","endDate":"2027-01-31","hours":"16:00","id":1291,"imageUrl":null,"images":[],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"LiveTicket / Teatro di Pergine","sourceUrl":"https://liveticket.it/teatrodipergine","startDate":"2027-01-31","title":"Gli ultimi orsi polari - Teatro Ragazzi","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Produzione Ariateatro ispirata alla Leggenda del Santo Bevitore di Joseph Roth, regia di Giuseppe Amato: gli ultimi giorni di Andreas, senzatetto ai margini della società.","endDate":"2027-02-04","hours":"3 e 4 febbraio ore 20:30, Teatro Ridotto","id":1292,"imageUrl":null,"images":["https://www.teatrodimeano.it/wp-content/uploads/2025/11/Stagione-professionale-Il-santo-bevitore_Foto-Elisa-Vettori-per-Pergine-Festival-scaled.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Biglietti su LiveTicket, circa 12-14 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"LiveTicket / Ariateatro","sourceUrl":"https://www.liveticket.it/evento.aspx?Id=701818&","startDate":"2027-02-03","title":"Il santo bevitore","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Nuovo spettacolo di Carrozzeria Orfeo con Elsa Bossi, Marina Occhionero e Chiara Stoppa: racconto intimo su perdersi, ritrovarsi e su ciò che ci definisce.","endDate":"2027-02-11","hours":"20:30","id":1293,"imageUrl":null,"images":["https://eorateatro.com/wp-content/uploads/2026/01/misurare-il-salto-delle-rane_carrozzeriaorfeo_ph.-s.infantino.jpg?w=1024"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Teatro di Pergine / Trentino Cultura","sourceUrl":"https://www.teatrodipergine.it/teatro?start=5","startDate":"2027-02-11","title":"Misurare il salto delle rane - Carrozzeria Orfeo","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"bambini","city":"Pergine Valsugana","description":"Spettacolo poetico per i più piccoli con Susanna Cro e Labros Mangheras: due bambini in attesa di nascere immaginano un mondo di piccole magie, colori e musica.","endDate":"2027-02-14","hours":"16:00","id":1294,"imageUrl":null,"images":["https://www.iltrentinodeibambini.it/wp-content/uploads/2025/09/c-era-due-volte-cuore-teatro-pergine.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"LiveTicket / Teatro di Pergine","sourceUrl":"https://liveticket.it/teatrodipergine","startDate":"2027-02-14","title":"C'era due volte un cuore - Teatro Ragazzi","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Danza contemporanea, circo di creazione e alpinismo, creazione di Piergiorgio Milano: omaggio agli alpinisti e al white out, perdita totale di visibilità in montagna.","endDate":"2027-02-17","hours":"20:30","id":1295,"imageUrl":null,"images":["https://teatroverdipordenone.it/wp-content/uploads/2026/06/whiteout_2-1024x1024.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Biglietti su LiveTicket, circa 10-15 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"LiveTicket / Centro Santa Chiara","sourceUrl":"https://lb.liveticket.it/evento.aspx?Id=703815&","startDate":"2027-02-17","title":"White Out. La conquista dell'inutile","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"musica","city":"Pergine Valsugana","description":"Concerto della Banda Sociale di Roncone nella tredicesima stagione di musica per banda al Teatro Comunale.","endDate":"2027-02-20","hours":"20:30","id":1296,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/bandaroncone1.jpeg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Intero 5 €, ridotto under 30 e over 65 4 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Trentino Cultura","sourceUrl":"https://www.cultura.trentino.it/Rassegne/Teatro-comunale-di-Pergine-Stagione-2026-2027/Altri-eventi-2026-2027-Teatro-comunale-di-Pergine","startDate":"2027-02-20","title":"Banda Sociale di Roncone in concerto","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"teatro","city":"Pergine Valsugana","description":"Monologo del Teatro Stabile di Bolzano, testo di Massimo Sgorbani, sulla storia incredibile di Giò di Panico: libertà, autodeterminazione e ironia.","endDate":"2027-02-24","hours":"20:30","id":1297,"imageUrl":null,"images":["https://www.liveticket.it/dati_flexa/Productions/00306979.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Teatro di Pergine / Trentino Cultura","sourceUrl":"https://www.teatrodipergine.it/teatro?start=5","startDate":"2027-02-24","title":"Beata oscenità","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"musica","city":"Pergine Valsugana","description":"Viaggio in musica in Argentina con Paola Scoppa alla voce e Fernando Mazza alla chitarra, tra folklore, tango e brani di Ariel Ramírez e Carlos Gardel.","endDate":"2027-02-25","hours":"20:30","id":1298,"imageUrl":null,"images":["https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/paesaggioargentino1.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":"Intero 13 €, ridotto 11 €","region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Teatro di Pergine","sourceUrl":"https://liveticket.it/teatrodipergine","startDate":"2027-02-25","title":"Paesaggio argentino","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":"Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN","category":"bambini","city":"Pergine Valsugana","description":"Spettacolo per bambini 0-5 anni con Camilla da Vico e Giacomo Anderle: teatro, musica, canto e figure animate tra uccellini, nuvole e stelline.","endDate":"2027-02-28","hours":"11:00 e 16:30, sul palco, massimo 60 spettatori","id":1299,"imageUrl":null,"images":["https://www.cultura.trentino.it/var/001/storage/images/media/images/la-bottega/25156549-1-ita-IT/la-bottega_imagefullwide.jpg"],"lat":46.06196,"lng":11.23858,"parking":[{"address":"Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN","lat":46.06225,"lng":11.23891,"name":"Parcheggio Garibaldi","note":"Circa 40 m a piedi; a pagamento, prima ora gratis"},{"address":"Via Garibaldi, 38057 Pergine Valsugana TN","lat":46.06318,"lng":11.24007,"name":"Parcheggio Canopi","note":"Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"},{"address":"Via San Pietro 1, 38057 Pergine Valsugana TN","lat":46.06186,"lng":11.24374,"name":"Parcheggio San Pietro-Tegazzo","note":"Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"}],"price":null,"region":"Trentino-Alto Adige","scope":"pergine-valsugana","sourceName":"Teatro di Pergine / LiveTicket","sourceUrl":"https://liveticket.it/teatrodipergine","startDate":"2027-02-28","title":"La bottega dell'aria - Teatro Ragazzi","venue":"Teatro Comunale di Pergine","zone":"Centro"},{"address":null,"category":"mercatino","city":"Perugia","description":"Mercatini natalizi tra Piazza Italia e Piazza Matteotti, nel cuore dell'acropoli. Parte del programma Perugia accende il Natale con luci e giardini natalizi.","endDate":null,"hours":null,"id":144,"imageUrl":"https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg","images":["https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg"],"lat":43.109084,"lng":12.388503,"parking":[{"address":"Viale Sant'Antonio, Perugia","lat":43.114626,"lng":12.391338,"name":"Parcheggio Sant'Antonio","note":"Circa 850 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Elce di Sotto, Perugia","lat":43.115619,"lng":12.385023,"name":"Parcheggio Universitario via Pascoli","note":"Circa 1,0 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"largo Antonio Brizi, Perugia","lat":43.101802,"lng":12.394592,"name":"Parcheggio Giardini del Frontone","note":"Circa 1,2 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":null,"region":"Umbria","scope":"perugia","sourceName":"Comune di Perugia - Perugia Comunica","sourceUrl":"https://perugiacomunica.comune.perugia.it/evento/perugia-illumina-il-natale","startDate":"2026-11-28","title":"I Mercatini di Natale","venue":"Piazza Italia, Piazza Matteotti","zone":"Centro storico"},{"address":null,"category":"altro","city":"Perugia","description":"Luminarie d'artista di Michelangelo Pistoletto nel centro storico. Installazioni luminose che accompagnano le festività perugine.","endDate":null,"hours":null,"id":145,"imageUrl":"https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg","images":["https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg"],"lat":43.111973,"lng":12.389253,"parking":[{"address":"Viale Sant'Antonio, Perugia","lat":43.114626,"lng":12.391338,"name":"Parcheggio Sant'Antonio","note":"Circa 450 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"Via Elce di Sotto, Perugia","lat":43.115619,"lng":12.385023,"name":"Parcheggio Universitario via Pascoli","note":"Circa 700 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"},{"address":"largo Antonio Brizi, Perugia","lat":43.101802,"lng":12.394592,"name":"Parcheggio Giardini del Frontone","note":"Circa 1,6 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"}],"price":null,"region":"Umbria","scope":"perugia","sourceName":"Comune di Perugia - Perugia Comunica","sourceUrl":"https://perugiacomunica.comune.perugia.it/evento/perugia-illumina-il-natale","startDate":"2026-12-03","title":"Luci d'Artista firmate da Michelangelo Pistoletto","venue":"Centro storico","zone":"Centro storico"},{"address":null,"category":"sport","city":"Pesaro","description":"Attrazione permanente delle feste per pattinare in centro, aperta fino al 10 gennaio.","endDate":"2027-01-10","hours":"sab e festivi 10-24; feriali 14-22","id":342,"imageUrl":"https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg","images":["https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg"],"lat":43.907692,"lng":12.909566,"parking":[{"address":"Piazzale Giosuè Carducci, Pesaro","lat":43.906132,"lng":12.912503,"name":"Parcheggio Piazzale Giacomo Carducci","note":"Circa 400 m a piedi"},{"address":"Via Cardinale Guglielmo Massaia, Pesaro","lat":43.904989,"lng":12.906408,"name":"Parcheggio PU","note":"Circa 500 m a piedi"},{"address":"Pesaro","lat":43.909002,"lng":12.915781,"name":"Parcheggio Piazzale Matteotti","note":"Circa 650 m a piedi"}],"price":null,"region":"Marche","scope":"pesaro","sourceName":"Comune di Pesaro","sourceUrl":"https://www.comune.pesaro.pu.it/novita-in-comune/dettaglio/news/pesaro-il-cuore-del-natale-dopo-il-successo-del-ponte-dellimmacolata-un-altro-weekend-ricco-di/","startDate":"2026-11-28","title":"Pista di pattinaggio sul ghiaccio","venue":"Piazzale Lazzarini","zone":null}],"updatedAt":"2026-12-26"}
+{
+ "count": 1291,
+ "events": [
+  {
+   "address": "Piazza della Repubblica, Orvieto",
+   "category": "mercatino",
+   "city": "Orvieto",
+   "description": "Decima edizione del programma natalizio comunale: mercatino con 40 espositori tra Piazza della Repubblica e Piazza Duomo, pista di ghiaccio e luminarie.",
+   "endDate": "2027-01-10",
+   "hours": "mercatino 09:30-19:30",
+   "id": 1449,
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.71845,
+   "lng": 12.10813,
+   "parking": [
+    {
+     "address": "Parcheggio Foro Boario, Orvieto",
+     "lat": 42.71677,
+     "lng": 12.10456,
+     "name": "Parcheggio Foro Boario",
+     "note": "Circa 350 m a piedi"
+    }
+   ],
+   "price": "ingresso libero",
+   "region": "Umbria",
+   "scope": "orvieto",
+   "sourceName": "Comune di Orvieto",
+   "sourceUrl": "https://www.comune.orvieto.tr.it/it/events/a-natale-regalati-orvieto-2026",
+   "startDate": "2026-11-27",
+   "title": "A Natale regalati Orvieto #10 - mercatini e pista di ghiaccio",
+   "venue": "Piazza della Repubblica e Piazza Duomo",
+   "zone": "Orvietano"
+  },
+  {
+   "address": "Orvieto",
+   "category": "festa",
+   "city": "Orvieto",
+   "description": "37ª edizione del presepe allestito negli ambienti sotterranei del Pozzo della Cava, tema Il braccio destro.",
+   "endDate": "2027-01-10",
+   "hours": "10:00-20:00",
+   "id": 1450,
+   "imageUrl": null,
+   "images": [],
+   "lat": 42.71845,
+   "lng": 12.10813,
+   "parking": [
+    {
+     "address": "Parcheggio Foro Boario, Orvieto",
+     "lat": 42.71677,
+     "lng": 12.10456,
+     "name": "Parcheggio Foro Boario",
+     "note": "Circa 350 m a piedi"
+    }
+   ],
+   "price": "a pagamento, vedi sito",
+   "region": "Umbria",
+   "scope": "orvieto",
+   "sourceName": "Comune di Orvieto",
+   "sourceUrl": "https://www.comune.orvieto.tr.it/it/news/2074870",
+   "startDate": "2026-12-23",
+   "title": "Presepe nel Pozzo della Cava a Orvieto",
+   "venue": "Pozzo della Cava",
+   "zone": "Orvietano"
+  },
+  {
+   "address": "Piazza Boccolino, Osimo",
+   "category": "altro",
+   "city": "Osimo",
+   "description": "Pista di pattinaggio nel centro storico nel cartellone Natale 2026 Città di Osimo.",
+   "endDate": "2027-01-10",
+   "hours": "Orari nel programma Natale 2026 Osimo",
+   "id": 1869,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.4868,
+   "lng": 13.4818,
+   "parking": [
+    {
+     "address": "Piazza Boccolino, Osimo",
+     "lat": 43.4868,
+     "lng": 13.4818,
+     "name": "Parcheggio Piazza Boccolino / centro storico",
+     "note": "Circa 0 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Marche",
+   "scope": "osimo",
+   "sourceName": "Turismo Marche - Natale 2026 Osimo",
+   "sourceUrl": "https://letsmarche.it/-/natale-2026",
+   "startDate": "2026-12-05",
+   "title": "Pista di ghiaccio in Piazza Boccolino",
+   "venue": "Piazza Boccolino",
+   "zone": "Colline anconetane"
+  },
+  {
+   "address": "Via Pompeiana 4, Osimo",
+   "category": "altro",
+   "city": "Osimo",
+   "description": "Cinque film per le festività: Bentornati al Sud, Salute!, Cambiare l'acqua ai fiori, Rocky sono io e Un talento per il crimine.",
+   "endDate": "2027-01-10",
+   "hours": "Proiezioni pomeridiane e serali secondo programma comunale",
+   "id": 1866,
+   "imageUrl": "https://www.comune.osimo.an.it/wp-content/uploads/2026/12/cinema-sotto-le-feste-1.jpg",
+   "images": [
+    "https://www.comune.osimo.an.it/wp-content/uploads/2026/12/cinema-sotto-le-feste-1.jpg"
+   ],
+   "lat": 43.4875,
+   "lng": 13.4835,
+   "parking": [
+    {
+     "address": "Piazza Boccolino, Osimo",
+     "lat": 43.4868,
+     "lng": 13.4818,
+     "name": "Parcheggio Piazza Boccolino / centro storico",
+     "note": "Circa 160 m a piedi"
+    }
+   ],
+   "price": "Intero €7, ridotto €5",
+   "region": "Marche",
+   "scope": "osimo",
+   "sourceName": "Comune di Osimo",
+   "sourceUrl": "https://www.comune.osimo.an.it/cinema-sotto-le-feste-25-dicembre-10-gennaio/",
+   "startDate": "2026-12-25",
+   "title": "Cinema Sotto le Feste al Teatrino Campana",
+   "venue": "Teatrino Campana",
+   "zone": "Colline anconetane"
+  },
+  {
+   "address": "Piazza del Teatro, Osimo",
+   "category": "musica",
+   "city": "Osimo",
+   "description": "Concerto di Capodanno della Fisorchestra Marchigiana diretta da Daiana Dionisi.",
+   "endDate": "2027-01-01",
+   "hours": "17:30",
+   "id": 1867,
+   "imageUrl": "https://www.comune.osimo.an.it/wp-content/uploads/2026/12/banner-capodanno-2027.jpg",
+   "images": [
+    "https://www.comune.osimo.an.it/wp-content/uploads/2026/12/banner-capodanno-2027.jpg"
+   ],
+   "lat": 43.4862,
+   "lng": 13.4808,
+   "parking": [
+    {
+     "address": "Piazza Boccolino, Osimo",
+     "lat": 43.4868,
+     "lng": 13.4818,
+     "name": "Parcheggio Piazza Boccolino / centro storico",
+     "note": "Circa 100 m a piedi"
+    }
+   ],
+   "price": "Posto numerato €12, bambini fino a 12 anni €10",
+   "region": "Marche",
+   "scope": "osimo",
+   "sourceName": "Comune di Osimo",
+   "sourceUrl": "https://www.comune.osimo.an.it/fisorchestra-marchigiana-osimo-concerto-di-capodanno-2027/",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno Fisorchestra Marchigiana",
+   "venue": "Teatro La Nuova Fenice",
+   "zone": "Colline anconetane"
+  },
+  {
+   "address": "Piazza del Teatro, Osimo",
+   "category": "musica",
+   "city": "Osimo",
+   "description": "FORM diretta da Mario Lamberto con soprano Kateryna Cebotova e tenore Marco Mancuso, musiche di Rossini, Gounod, Puccini, Verdi e Strauss.",
+   "endDate": "2027-01-03",
+   "hours": "17:00",
+   "id": 1868,
+   "imageUrl": null,
+   "images": [],
+   "lat": 43.4862,
+   "lng": 13.4808,
+   "parking": [
+    {
+     "address": "Piazza Boccolino, Osimo",
+     "lat": 43.4868,
+     "lng": 13.4818,
+     "name": "Parcheggio Piazza Boccolino / centro storico",
+     "note": "Circa 100 m a piedi"
+    }
+   ],
+   "price": "Intero €15, ridotto €12",
+   "region": "Marche",
+   "scope": "osimo",
+   "sourceName": "Comune di Osimo",
+   "sourceUrl": "https://www.comune.osimo.an.it/concerto-per-il-nuovo-anno-al-teatro-la-nuova-fenice/",
+   "startDate": "2027-01-03",
+   "title": "Concerto per il Nuovo Anno - Orchestra Filarmonica Marchigiana",
+   "venue": "Teatro La Nuova Fenice",
+   "zone": "Colline anconetane"
+  },
+  {
+   "address": "Piazza della Libertà, 72017 Ostuni BR",
+   "category": "musica",
+   "city": "Ostuni",
+   "description": "Concerto gospel in Piazza della Libertà nel cartellone Natale a Ostuni 2026.",
+   "endDate": "2026-12-27",
+   "hours": "20:00",
+   "id": 1750,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.7306,
+   "lng": 17.5783,
+   "parking": [
+    {
+     "address": "Via Peppino Orlando 1, 72017 Ostuni BR",
+     "lat": 40.7355,
+     "lng": 17.5751,
+     "name": "Parcheggio Foro Boario",
+     "note": "Circa 610 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "ostuni",
+   "sourceName": "VivaLaPuglia / Comune di Ostuni",
+   "sourceUrl": "https://www.vivalapuglia.it/eventi/natale-a-ostuni/",
+   "startDate": "2026-12-27",
+   "title": "The Golden Voices of Gospel",
+   "venue": "Piazza della Libertà",
+   "zone": "Valle d'Itria"
+  },
+  {
+   "address": "Piazza della Libertà, 72017 Ostuni BR",
+   "category": "festa",
+   "city": "Ostuni",
+   "description": "Notte di Capodanno in piazza con Italian Style Band e dj set.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 23:30",
+   "id": 1751,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.7306,
+   "lng": 17.5783,
+   "parking": [
+    {
+     "address": "Via Peppino Orlando 1, 72017 Ostuni BR",
+     "lat": 40.7355,
+     "lng": 17.5751,
+     "name": "Parcheggio Foro Boario",
+     "note": "Circa 610 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "ostuni",
+   "sourceName": "VivaLaPuglia / Comune di Ostuni",
+   "sourceUrl": "https://www.vivalapuglia.it/eventi/natale-a-ostuni/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Piazza della Libertà",
+   "venue": "Piazza della Libertà",
+   "zone": "Valle d'Itria"
+  },
+  {
+   "address": "Centro storico, 72017 Ostuni BR",
+   "category": "festa",
+   "city": "Ostuni",
+   "description": "Presepe biblico vivente nel centro storico della Città Bianca, il 2 e 3 gennaio.",
+   "endDate": "2027-01-03",
+   "hours": "17:00-20:00",
+   "id": 1752,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.7306,
+   "lng": 17.5783,
+   "parking": [
+    {
+     "address": "Via Peppino Orlando 1, 72017 Ostuni BR",
+     "lat": 40.7355,
+     "lng": 17.5751,
+     "name": "Parcheggio Foro Boario",
+     "note": "Circa 610 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "ostuni",
+   "sourceName": "VivaLaPuglia / Comune di Ostuni",
+   "sourceUrl": "https://www.vivalapuglia.it/eventi/natale-a-ostuni/",
+   "startDate": "2027-01-02",
+   "title": "Presepe biblico vivente",
+   "venue": "Centro storico",
+   "zone": "Valle d'Itria"
+  },
+  {
+   "address": "Castello Aragonese, 73028 Otranto LE",
+   "category": "musica",
+   "city": "Otranto",
+   "description": "Apertura della XXVIII edizione di Alba dei Popoli con concerto audiovisivo e live electronics al Castello Aragonese.",
+   "endDate": "2026-12-26",
+   "hours": "18:30",
+   "id": 1762,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.1485,
+   "lng": 18.4925,
+   "parking": [
+    {
+     "address": "Via Papa Giovanni Paolo II 21, 73028 Otranto LE",
+     "lat": 40.1445,
+     "lng": 18.486,
+     "name": "Parcheggio Sant'Antonio",
+     "note": "Circa 710 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "otranto",
+   "sourceName": "Puglia.com / Alba dei Popoli",
+   "sourceUrl": "https://www.puglia.com/alba-dei-popoli-otranto-nicola-piovani/",
+   "startDate": "2026-12-26",
+   "title": "Alba dei Popoli: Metamorfosi // Classico digitale",
+   "venue": "Castello Aragonese",
+   "zone": "Salento"
+  },
+  {
+   "address": "Piazza Basilica, 73028 Otranto LE",
+   "category": "musica",
+   "city": "Otranto",
+   "description": "Itinerario musicale tra canti devozionali del Sud, Cantigas, laudi e inni orientali, con ensemble del Conservatorio Tito Schipa diretto da Fabrizio Piepoli.",
+   "endDate": "2026-12-28",
+   "hours": "19:30",
+   "id": 1763,
+   "imageUrl": "https://www.diocesiotranto.it/wp-content/uploads/sites/4/2026/12/926501217_122094836253568924_6821600021130390899_n.jpg",
+   "images": [
+    "https://www.diocesiotranto.it/wp-content/uploads/sites/4/2026/12/926501217_122094836253568924_6821600021130390899_n.jpg"
+   ],
+   "lat": 40.1455,
+   "lng": 18.4905,
+   "parking": [
+    {
+     "address": "Via Papa Giovanni Paolo II 21, 73028 Otranto LE",
+     "lat": 40.1445,
+     "lng": 18.486,
+     "name": "Parcheggio Sant'Antonio",
+     "note": "Circa 400 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "otranto",
+   "sourceName": "Arcidiocesi di Otranto",
+   "sourceUrl": "https://www.diocesiotranto.it/alba-dei-popoli-2026-2027-luce-prima/",
+   "startDate": "2026-12-28",
+   "title": "Alba dei Popoli: Le vie del Sacro",
+   "venue": "Cattedrale di Otranto",
+   "zone": "Salento"
+  },
+  {
+   "address": "Lungomare degli Eroi, 73028 Otranto LE",
+   "category": "musica",
+   "city": "Otranto",
+   "description": "Prima alba del 2027 davanti al mare con Nicola Piovani e il racconto musicale Note a margine.",
+   "endDate": "2027-01-01",
+   "hours": "06:30",
+   "id": 1764,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.1435,
+   "lng": 18.4935,
+   "parking": [
+    {
+     "address": "Via Papa Giovanni Paolo II 21, 73028 Otranto LE",
+     "lat": 40.1445,
+     "lng": 18.486,
+     "name": "Parcheggio Sant'Antonio",
+     "note": "Circa 650 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "otranto",
+   "sourceName": "Puglia.com / Alba dei Popoli",
+   "sourceUrl": "https://www.puglia.com/alba-dei-popoli-otranto-nicola-piovani/",
+   "startDate": "2027-01-01",
+   "title": "Sunrise Coffee – Wake up in Otranto con Nicola Piovani",
+   "venue": "Spiaggia dei Gradoni e Lungomare degli Eroi",
+   "zone": "Salento"
+  },
+  {
+   "address": null,
+   "category": "sport",
+   "city": "Padova",
+   "description": "Grande pista di pattinaggio allestita in Prato della Valle. Aperta ogni giorno con prolungamenti serali in diverse date festive.",
+   "endDate": "2027-01-24",
+   "hours": "Tutti i giorni 9:30-21:00; prolungamento fino alle 23:00 in date selezionate",
+   "id": 110,
+   "imageUrl": "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w",
+   "images": [
+    "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"
+   ],
+   "lat": 45.398526,
+   "lng": 11.876368,
+   "parking": [
+    {
+     "address": "Via Marghera, 48, Padova",
+     "lat": 45.39359,
+     "lng": 11.875882,
+     "name": "Parcheggio Via Marghera",
+     "note": "Circa 700 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Cernaia, 27, Padova",
+     "lat": 45.402289,
+     "lng": 11.863756,
+     "name": "Parcheggio Via Cernaia",
+     "note": "Circa 1,4 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Gattamelata, 5687, Padova",
+     "lat": 45.402024,
+     "lng": 11.891146,
+     "name": "Parcheggio Via Gattamelata",
+     "note": "Circa 1,6 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "padova",
+   "sourceName": "Padova Cultura - Comune di Padova",
+   "sourceUrl": "https://padovacultura.padovanet.it/en/node/10211",
+   "startDate": "2026-11-27",
+   "title": "Natale sul Ghiaccio",
+   "venue": "Prato della Valle",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Padova",
+   "description": "Villaggio natalizio con casa di Babbo Natale e due giostre barocche. Le casette propongono specialità culinarie e oggettistica natalizia.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 108,
+   "imageUrl": "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w",
+   "images": [
+    "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"
+   ],
+   "lat": 45.410226,
+   "lng": 11.879274,
+   "parking": [
+    {
+     "address": "Piazza Eremitani, 17, Padova",
+     "lat": 45.410635,
+     "lng": 11.878811,
+     "name": "Parcheggio Piazza Eremitari",
+     "note": "Circa 100 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Trieste, Padova",
+     "lat": 45.412083,
+     "lng": 11.883872,
+     "name": "Parcheggio Via Trieste",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Enrico degli Scrovegni, 4, Padova",
+     "lat": 45.413238,
+     "lng": 11.883823,
+     "name": "Parcheggio Via Enrico degli Scrovegni",
+     "note": "Circa 650 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "padova",
+   "sourceName": "Padova Cultura - Comune di Padova",
+   "sourceUrl": "https://padovacultura.padovanet.it/en/node/10211",
+   "startDate": "2026-11-27",
+   "title": "Villaggio Eremitani",
+   "venue": "Piazza Eremitani",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Padova",
+   "description": "Trenino natalizio in partenza da Piazza Cavour per le vie del centro storico. Servizio sospeso il 25 dicembre.",
+   "endDate": "2027-01-06",
+   "hours": "Lun-ven 16:30-18:30; sab, dom e date festive selezionate 11:00-12:30 e 15:30-19:30",
+   "id": 111,
+   "imageUrl": "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w",
+   "images": [
+    "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"
+   ],
+   "lat": 45.408111,
+   "lng": 11.877913,
+   "parking": [
+    {
+     "address": "Via Trieste, Padova",
+     "lat": 45.412083,
+     "lng": 11.883872,
+     "name": "Parcheggio Via Trieste",
+     "note": "Circa 850 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Enrico degli Scrovegni, 4, Padova",
+     "lat": 45.413238,
+     "lng": 11.883823,
+     "name": "Parcheggio Via Enrico degli Scrovegni",
+     "note": "Circa 950 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Ugo Foscolo, 10, Padova",
+     "lat": 45.414949,
+     "lng": 11.880314,
+     "name": "Parcheggio Via Ugo Foscolo",
+     "note": "Circa 1,0 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": "5 euro",
+   "region": "Veneto",
+   "scope": "padova",
+   "sourceName": "Padova Cultura - Comune di Padova",
+   "sourceUrl": "https://padovacultura.padovanet.it/en/node/10211",
+   "startDate": "2026-11-28",
+   "title": "Il trenino del Natale",
+   "venue": "Piazza Cavour",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Padova",
+   "description": "Bancarelle tradizionali diffuse tra le principali piazze e vie del centro. Un percorso per idee regalo e prodotti delle feste.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 109,
+   "imageUrl": "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w",
+   "images": [
+    "https://padovacultura.padovanet.it/sites/default/files/styles/img_anteprima_eventi/public/gallery_eventi/natale_a_padova_5.jpg?itok=PavT752w"
+   ],
+   "lat": 45.406847,
+   "lng": 11.875197,
+   "parking": [
+    {
+     "address": "Via Niccolò Orsini, Padova",
+     "lat": 45.410042,
+     "lng": 11.865352,
+     "name": "Parcheggio Prandina",
+     "note": "Circa 1,1 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Trieste, Padova",
+     "lat": 45.412083,
+     "lng": 11.883872,
+     "name": "Parcheggio Via Trieste",
+     "note": "Circa 1,1 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via E. Vendramini, Padova",
+     "lat": 45.415325,
+     "lng": 11.872073,
+     "name": "Parcheggio Via E. Vendramini",
+     "note": "Circa 1,2 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "padova",
+   "sourceName": "Padova Cultura - Comune di Padova",
+   "sourceUrl": "https://padovacultura.padovanet.it/en/node/10211",
+   "startDate": "2026-12-05",
+   "title": "Fiera di Natale nelle piazze e vie del centro storico",
+   "venue": "Piazza Duomo, Piazza della Frutta, Piazza delle Erbe, Piazza dei Signori",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza due Palme, Palau",
+   "category": "Spettacolo",
+   "city": "Palau",
+   "description": "Spettacolo Il Vecchio Circo per famiglie nel cartellone comunale Natale in Festa 2026 in Piazza due Palme.",
+   "endDate": "2026-12-27",
+   "hours": "15:00-20:00 (fascia del programma in piazza)",
+   "id": 2050,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.1795,
+   "lng": 9.3845,
+   "parking": [
+    {
+     "address": "Via Fonte Vecchia, Palau",
+     "lat": 41.1789,
+     "lng": 9.3836,
+     "name": "Parcheggio di Via Fonte Vecchia",
+     "note": "Circa 100 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Sardegna",
+   "scope": "palau",
+   "sourceName": "Comune di Palau – Natale in Festa 2026",
+   "sourceUrl": "https://comune.palau.ss.it/eventi/3692620/natale-festa-2026-senso-percorso-condiviso",
+   "startDate": "2026-12-27",
+   "title": "Natale in Festa – Il Vecchio Circo",
+   "venue": "Piazza due Palme",
+   "zone": "Gallura"
+  },
+  {
+   "address": "Piazza due Palme, Palau",
+   "category": "musica",
+   "city": "Palau",
+   "description": "Serata musicale con il duo Lucky Sax & Mirko nel cartellone comunale Natale in Festa 2026.",
+   "endDate": "2026-12-30",
+   "hours": "15:00-20:00 (fascia del programma in piazza)",
+   "id": 2051,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.1795,
+   "lng": 9.3845,
+   "parking": [
+    {
+     "address": "Via Fonte Vecchia, Palau",
+     "lat": 41.1789,
+     "lng": 9.3836,
+     "name": "Parcheggio di Via Fonte Vecchia",
+     "note": "Circa 100 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Sardegna",
+   "scope": "palau",
+   "sourceName": "Comune di Palau – Natale in Festa 2026",
+   "sourceUrl": "https://comune.palau.ss.it/eventi/3692620/natale-festa-2026-senso-percorso-condiviso",
+   "startDate": "2026-12-30",
+   "title": "Natale in Festa – Lucky Sax & Mirko",
+   "venue": "Piazza due Palme",
+   "zone": "Gallura"
+  },
+  {
+   "address": "Piazza due Palme, Palau",
+   "category": "festa",
+   "city": "Palau",
+   "description": "Appuntamento dell'Epifania con gonfiabili, animazione e sorprese per bambini e famiglie, a chiusura di Natale in Festa 2026.",
+   "endDate": "2027-01-06",
+   "hours": "Orario da verificare sul programma comunale",
+   "id": 2052,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.1795,
+   "lng": 9.3845,
+   "parking": [
+    {
+     "address": "Via Fonte Vecchia, Palau",
+     "lat": 41.1789,
+     "lng": 9.3836,
+     "name": "Parcheggio di Via Fonte Vecchia",
+     "note": "Circa 100 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Sardegna",
+   "scope": "palau",
+   "sourceName": "Comune di Palau – Natale in Festa 2026",
+   "sourceUrl": "https://comune.palau.ss.it/eventi/3692620/natale-festa-2026-senso-percorso-condiviso",
+   "startDate": "2027-01-06",
+   "title": "Regno della Befana",
+   "venue": "Piazza due Palme",
+   "zone": "Gallura"
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Palermo",
+   "description": "Grande villaggio natalizio con pista di pattinaggio coperta, foresta ghiacciata, casa di Babbo Natale e mercatino gastronomico. Novità 2026 è Lumina, mercatino all'aperto con casette e luci.",
+   "endDate": "2027-01-10",
+   "hours": "Tutti i giorni dalle 10:00; lun-gio fino a mezzanotte, ven-dom fino all'1:00; 24 e 31 dicembre chiusura alle 19:00, 25 dicembre e 1 gennaio apertura dalle 15:00",
+   "id": 195,
+   "imageUrl": "https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg",
+   "images": [
+    "https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg",
+    "https://tourismi.it/wp-content/uploads/2026/12/Natale-a-Palermo.jpg",
+    "https://tourismi.it/wp-content/uploads/2026/12/Mercatini-di-Natale-Palermo.jpg"
+   ],
+   "lat": 38.144504,
+   "lng": 13.356549,
+   "parking": [
+    {
+     "address": "Via Autonomia Siciliana, Palermo",
+     "lat": 38.142273,
+     "lng": 13.355227,
+     "name": "Parcheggio Carsharing",
+     "note": "Circa 350 m a piedi"
+    },
+    {
+     "address": "Via Ammiraglio Luigi Rizzo, Palermo",
+     "lat": 38.143764,
+     "lng": 13.361989,
+     "name": "Parcheggio Carsharing Ammiraglio Rizzo",
+     "note": "Circa 650 m a piedi"
+    },
+    {
+     "address": "Piazza Antonino Caponnetto, Palermo",
+     "lat": 38.135456,
+     "lng": 13.358255,
+     "name": "Parcheggio carsharing Giachery",
+     "note": "Circa 1,3 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "palermo",
+   "sourceName": "Tourismi.it",
+   "sourceUrl": "https://tourismi.it/natale-2026-palermo-mercatini-concerto-capodanno/",
+   "startDate": "2026-12-05",
+   "title": "Christmas Village Palermo",
+   "venue": "Fiera del Mediterraneo, padiglioni 16 e 20",
+   "zone": "Fiera del Mediterraneo"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Palermo",
+   "description": "Mostra-mercato dedicata soprattutto ad artigianato e idee regalo. È uno dei mercatini a ingresso gratuito del centro città.",
+   "endDate": "2026-12-28",
+   "hours": "Tutti i giorni 10:00-20:00, sabato fino a mezzanotte",
+   "id": 197,
+   "imageUrl": "https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg",
+   "images": [
+    "https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg"
+   ],
+   "lat": 38.121911,
+   "lng": 13.356148,
+   "parking": [
+    {
+     "address": "Via della Libertà, Palermo",
+     "lat": 38.125336,
+     "lng": 13.355386,
+     "name": "Parcheggio carsharing",
+     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Filippo Turati, Palermo",
+     "lat": 38.125462,
+     "lng": 13.356646,
+     "name": "Parcheggio \"SmartPark\"",
+     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "accesso parking sotterraneo, Palermo",
+     "lat": 38.119432,
+     "lng": 13.352505,
+     "name": "Parcheggio Orlando",
+     "note": "Circa 550 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Sicilia",
+   "scope": "palermo",
+   "sourceName": "Tourismi.it",
+   "sourceUrl": "https://tourismi.it/natale-2026-palermo-mercatini-concerto-capodanno/",
+   "startDate": "2026-12-05",
+   "title": "Cittadella del Natale",
+   "venue": "Piazzale Ungheria",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza San Francesco di Paola",
+   "category": "bambini",
+   "city": "Palermo",
+   "description": "Parco natalizio in centro con casa di Babbo Natale, pista di ghiaccio, luna park e planetario. Completano l'offerta un market creativo e un'area food.",
+   "endDate": "2027-01-07",
+   "hours": null,
+   "id": 196,
+   "imageUrl": "https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg",
+   "images": [
+    "https://tourismi.it/wp-content/uploads/2026/12/Natale-Quattro-Canti-Palermo.jpg"
+   ],
+   "lat": 38.120653,
+   "lng": 13.352809,
+   "parking": [
+    {
+     "address": "accesso parking sotterraneo, Palermo",
+     "lat": 38.119432,
+     "lng": 13.352505,
+     "name": "Parcheggio Orlando",
+     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Cortile Gucciardi, Palermo",
+     "lat": 38.123112,
+     "lng": 13.349761,
+     "name": "Parcheggio Lavaggio Rapido",
+     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via della Libertà, Palermo",
+     "lat": 38.125336,
+     "lng": 13.355386,
+     "name": "Parcheggio carsharing",
+     "note": "Circa 750 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Sicilia",
+   "scope": "palermo",
+   "sourceName": "Tourismi.it",
+   "sourceUrl": "https://tourismi.it/natale-2026-palermo-mercatini-concerto-capodanno/",
+   "startDate": "2026-12-06",
+   "title": "Natalelandia",
+   "venue": "Villa Filippina",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza del Carmine",
+   "category": "festa",
+   "city": "Palestrina",
+   "description": "Oltre settanta figuranti animano le Scalette di via San Biagio in un percorso narrativo legato all'VIII centenario della morte di San Francesco. La visita può essere seguita in cuffia con narrazione audio, con partenze in gruppi ogni venti minuti. L'accesso è dal Convento di Sant'Antonio Abate in Piazza del Carmine.",
+   "endDate": "2026-12-28",
+   "hours": "17:00-20:00",
+   "id": 1121,
+   "imageUrl": null,
+   "images": [
+    "https://i0.wp.com/montiprenestini.info/wp-content/uploads/2026/12/935729067_1692026626289781_7414301881201058083_n.png.jpeg?fit=1638%2C2048&ssl=1"
+   ],
+   "lat": 41.8398,
+   "lng": 12.89049,
+   "parking": [
+    {
+     "address": "Piazzale della Pace",
+     "lat": 41.83932,
+     "lng": 12.8879,
+     "name": "Parcheggio Piazzale della Pace",
+     "note": "Ai piedi del centro storico"
+    },
+    {
+     "address": "Piazzale Italia",
+     "lat": 41.83523,
+     "lng": 12.88872,
+     "name": "Parcheggio Piazzale Italia",
+     "note": "Alternativa verso la stazione"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Monti Prenestini",
+   "sourceUrl": "https://montiprenestini.info/palestrina-il-presepe-vivente-torna-alle-scalette-di-san-biagio-oltre-70-figuranti-per-un-viaggio-nella-storia-e-nella-spiritualita-francescana/",
+   "startDate": "2026-12-27",
+   "title": "Presepe Vivente Noi, che fummo con lui",
+   "venue": "Scalette di via San Biagio",
+   "zone": "Palestrina"
+  },
+  {
+   "address": "Palù del Fersina, 38050 TN",
+   "category": "festa",
+   "city": "Palù del Fersina",
+   "description": "Antica tradizione mòchena: cantori e coscritti portano di casa in casa una grande stella luminosa intonando sette canti tradizionali. Rito intimo e identitario, non uno spettacolo per turisti: da seguire con rispetto, da fuori.",
+   "endDate": "2027-01-06",
+   "hours": "Solo tre serate tradizionali: 31 dicembre, 1 e 6 gennaio, al calar della sera; il 6 gennaio partenza ore 16:00 dal maso Frotten, conclusione circa 22:00. Orari indicativi",
+   "id": 1319,
+   "imageUrl": null,
+   "images": [
+    "https://www.visittrentino.info/assets-basic/events/visitvalsugana-it/il-rito-della-stella-di-pal-c3-b9-del-fersina_125920636/7749974/image-thumb__7749974__detailGallery/il-rito-della-stella-di-pal-c3-b9-del-fersina_125920636_1.2f2a276a.webp"
+   ],
+   "lat": 46.12971,
+   "lng": 11.35245,
+   "parking": [
+    {
+     "address": "Località Frotten 106, 38050 Palù del Fersina TN",
+     "lat": 46.12997,
+     "lng": 11.368953,
+     "name": "Parcheggio Frotten",
+     "note": "Circa 1,3 km a piedi; a pagamento 1 €/ora 7:00-20:00"
+    },
+    {
+     "address": "SP135, 38050 Palù del Fersina TN",
+     "lat": 46.1355814,
+     "lng": 11.3233208,
+     "name": "Area di sosta sulla SP135 a valle del paese",
+     "note": "Circa 2,3 km a piedi; area di sosta mappata OSM"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Trentino-Alto Adige",
+   "scope": "palu-del-fersina",
+   "sourceName": "VisitTrentino / Trentino Cultura",
+   "sourceUrl": "https://www.visittrentino.info/it/guida/cosa-fare/eventi/il-rito-della-stella-di-palu-del-fersina_e_125920636",
+   "startDate": "2026-12-31",
+   "title": "Il Rito della Stella di Palù del Fersina",
+   "venue": "Itinerante di maso in maso",
+   "zone": "Masi del paese"
+  },
+  {
+   "address": "Corso Roma, Paola",
+   "category": "mercatino",
+   "city": "Paola",
+   "description": "Casette natalizie lungo Corso Roma nel cartellone Natale a Paola.",
+   "endDate": "2026-12-30",
+   "hours": "Orari da verificare",
+   "id": 1999,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.36,
+   "lng": 16.041,
+   "parking": [
+    {
+     "address": "Paola (CS)",
+     "lat": 39.3714,
+     "lng": 16.0284,
+     "name": "Parcheggio Centro Commerciale",
+     "note": "Circa 1,7 km a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Calabria",
+   "scope": "paola",
+   "sourceName": "Calabria Straordinaria (Regione Calabria)",
+   "sourceUrl": "https://calabriastraordinaria.it/eventi/natale-a-paola",
+   "startDate": "2026-11-28",
+   "title": "Mercatini di Natale in Corso Roma",
+   "venue": "Corso Roma",
+   "zone": "Costa tirrenica cosentina"
+  },
+  {
+   "address": "Piazza IV Novembre, Paola",
+   "category": "Festival",
+   "city": "Paola",
+   "description": "Ciclovisita, trekking urbano e concerto finale gratuito con Joe T Vannelli.",
+   "endDate": "2026-12-30",
+   "hours": "Finale 30 dicembre dalle 21:00 in Piazza IV Novembre",
+   "id": 2000,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.36,
+   "lng": 16.041,
+   "parking": [
+    {
+     "address": "Paola (CS)",
+     "lat": 39.3714,
+     "lng": 16.0284,
+     "name": "Parcheggio Centro Commerciale",
+     "note": "Circa 1,7 km a piedi"
+    }
+   ],
+   "price": "Attività gratuite",
+   "region": "Calabria",
+   "scope": "paola",
+   "sourceName": "Marea Festival / Calabria Straordinaria",
+   "sourceUrl": "https://www.odnako.org/paola-the-marea-festival-returns-in-winter-guise-grand-finale-with-joe-t-vannelli/",
+   "startDate": "2026-12-28",
+   "title": "Marea Festival – Winter Edition",
+   "venue": "Piazza IV Novembre e centro",
+   "zone": "Costa tirrenica cosentina"
+  },
+  {
+   "address": "Paola",
+   "category": "festa",
+   "city": "Paola",
+   "description": "Tradizionale processione dell'Epifania a chiusura del Natale a Paola.",
+   "endDate": "2027-01-06",
+   "hours": "Orario da verificare",
+   "id": 2001,
+   "imageUrl": null,
+   "images": [],
+   "lat": 39.36,
+   "lng": 16.041,
+   "parking": [
+    {
+     "address": "Paola (CS)",
+     "lat": 39.3714,
+     "lng": 16.0284,
+     "name": "Parcheggio Centro Commerciale",
+     "note": "Circa 1,7 km a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Calabria",
+   "scope": "paola",
+   "sourceName": "Calabria Straordinaria (Regione Calabria)",
+   "sourceUrl": "https://calabriastraordinaria.it/eventi/natale-a-paola",
+   "startDate": "2027-01-06",
+   "title": "Processione di Gesù Bambino",
+   "venue": "Centro cittadino",
+   "zone": "Costa tirrenica cosentina"
+  },
+  {
+   "address": null,
+   "category": "sport",
+   "city": "Parma",
+   "description": "Pista sul ghiaccio accanto al Monumento a Verdi, aperta ogni giorno. Previsti spettacoli sul ghiaccio l'8 e il 20 dicembre alle 16:00.",
+   "endDate": "2027-01-31",
+   "hours": "Tutti i giorni 10:00-20:00; sabati di dicembre 10:00-22:00",
+   "id": 122,
+   "imageUrl": "https://visit.parma.it/wp-content/uploads/2026/12/natale_centro_oltretorrente_16_9-10-768x432.jpg",
+   "images": [
+    "https://visit.parma.it/wp-content/uploads/2026/12/natale_centro_oltretorrente_16_9-10-768x432.jpg",
+    "https://visit.parma.it/wp-content/uploads/2026/12/natale_centro_oltretorrente_16_9-10.jpg"
+   ],
+   "lat": 44.804308,
+   "lng": 10.327369,
+   "parking": [
+    {
+     "address": "Viale San Michele, Parma",
+     "lat": 44.797636,
+     "lng": 10.336922,
+     "name": "Parcheggio Viale San Michele",
+     "note": "Circa 1,4 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Bologna, Parma",
+     "lat": 44.811889,
+     "lng": 10.33719,
+     "name": "Parcheggio Via Bologna",
+     "note": "Circa 1,5 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Pescara, Parma",
+     "lat": 44.811089,
+     "lng": 10.338655,
+     "name": "Parcheggio Via Pescara",
+     "note": "Circa 1,5 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Emilia-Romagna",
+   "scope": "parma",
+   "sourceName": "VisitParma",
+   "sourceUrl": "https://visit.parma.it/evento/pista-di-pattinaggio-su-ghiaccio-in-piazzale-della-pace/",
+   "startDate": "2026-12-05",
+   "title": "Pista di pattinaggio su ghiaccio in Piazzale della Pace",
+   "venue": "Piazzale della Pace",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Viale Duca Alessandro 45, 43121 Parma",
+   "category": "teatro",
+   "city": "Parma",
+   "description": "Festival di circo contemporaneo e magie nouvelle con compagnie italiane, francesi e belghe. Il cuore della rassegna sono gli chapiteaux nel Parco della Cittadella.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 123,
+   "imageUrl": "https://visit.parma.it/wp-content/uploads/2026/12/tutti_matti_sottozero_2026-1.jpg",
+   "images": [
+    "https://visit.parma.it/wp-content/uploads/2026/12/tutti_matti_sottozero_2026-1.jpg",
+    "https://visit.parma.it/wp-content/uploads/2026/12/tutti_matti_sottozero_2026-1-768x445.jpg"
+   ],
+   "lat": 44.792038,
+   "lng": 10.332265,
+   "parking": [
+    {
+     "address": "Via Goito, Parma",
+     "lat": 44.796475,
+     "lng": 10.325404,
+     "name": "Parcheggio Interrato Goito",
+     "note": "Circa 950 m a piedi"
+    },
+    {
+     "address": "Via Giaime Pintor, Parma",
+     "lat": 44.796236,
+     "lng": 10.319313,
+     "name": "Parcheggio Dipendenti USL",
+     "note": "Circa 1,4 km a piedi"
+    },
+    {
+     "address": "Viale 4 Novembre, Parma",
+     "lat": 44.806031,
+     "lng": 10.325593,
+     "name": "Parcheggio Interrato Toschi",
+     "note": "Circa 2,1 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Emilia-Romagna",
+   "scope": "parma",
+   "sourceName": "VisitParma",
+   "sourceUrl": "https://visit.parma.it/evento/tutti-matti-sotto-zero-xii-edizione-dal-5-dicembre-2026-al-6-gennaio-2027/",
+   "startDate": "2026-12-05",
+   "title": "Tutti Matti Sotto Zero",
+   "venue": "Parco della Cittadella",
+   "zone": "Cittadella"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Pavia",
+   "description": "Mercatino con giostra e giochi per bambini nella piazza centrale.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 317,
+   "imageUrl": "https://chebello.info/wp-content/uploads/2026/12/Screenshot-2026-12-03-alle-13.02.24-dimensioni-medie.jpeg",
+   "images": [
+    "https://chebello.info/wp-content/uploads/2026/12/Screenshot-2026-12-03-alle-13.02.24-dimensioni-medie.jpeg"
+   ],
+   "lat": 45.185546,
+   "lng": 9.154451,
+   "parking": [
+    {
+     "address": "Viale Trieste, 19, Pavia",
+     "lat": 45.188973,
+     "lng": 9.146417,
+     "name": "Parcheggio Viale Trieste",
+     "note": "Circa 950 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "PAVIA XI Febbraio (Porta Milano, Pavia",
+     "lat": 45.192383,
+     "lng": 9.156675,
+     "name": "ParcheggioPv",
+     "note": "Circa 1,0 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Piazzale Caduti del Lavoro, Pavia",
+     "lat": 45.179694,
+     "lng": 9.167185,
+     "name": "Parcheggio Piazzale Caduti del Lavoro",
+     "note": "Circa 1,5 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": "gratuito (programma Natale a Pavia)",
+   "region": "Lombardia",
+   "scope": "pavia",
+   "sourceName": "Che bello (programma Comune di Pavia)",
+   "sourceUrl": "https://chebello.info/natale-a-pavia-dal-mercatino-in-piazza-al-corteo-delle-barche-della-vigilia/",
+   "startDate": "2026-12-05",
+   "title": "Mercatino di Natale, giostra a cavalli e giochi per bambini",
+   "venue": "Piazza della Vittoria",
+   "zone": "centro storico"
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Pavia",
+   "description": "Spettacolo di burattini per bambini seguito da laboratorio creativo.",
+   "endDate": "2027-01-06",
+   "hours": "16.00-18.00",
+   "id": 320,
+   "imageUrl": "https://www.visitpavia.com/sites/default/files/evento/images/98003/17417/natale_a_pavia_2026.jpg",
+   "images": [
+    "https://www.visitpavia.com/sites/default/files/evento/images/98003/17417/natale_a_pavia_2026.jpg",
+    "https://www.visitpavia.com/sites/default/files/styles/card_bg_h/public/luogo/images/99519/11684/cupola_arnaboldi_cciaa.jpg?itok=7AqEEbgn"
+   ],
+   "lat": 45.184882,
+   "lng": 9.155413,
+   "parking": [
+    {
+     "address": "Viale Trieste, 19, Pavia",
+     "lat": 45.188973,
+     "lng": 9.146417,
+     "name": "Parcheggio Viale Trieste",
+     "note": "Circa 1,1 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "PAVIA XI Febbraio (Porta Milano, Pavia",
+     "lat": 45.192383,
+     "lng": 9.156675,
+     "name": "ParcheggioPv",
+     "note": "Circa 1,1 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Piazzale Caduti del Lavoro, Pavia",
+     "lat": 45.179694,
+     "lng": 9.167185,
+     "name": "Parcheggio Piazzale Caduti del Lavoro",
+     "note": "Circa 1,4 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "pavia",
+   "sourceName": "VisitPavia",
+   "sourceUrl": "https://www.visitpavia.com/it/evento/natale-pavia-2026",
+   "startDate": "2027-01-06",
+   "title": "È arrivata la Befana",
+   "venue": "Cupola Arnaboldi",
+   "zone": "centro storico"
+  },
+  {
+   "address": "Piazza Fruet, 38057 Pergine Valsugana TN",
+   "category": "mercatino",
+   "city": "Pergine Valsugana",
+   "description": "Mercatino e festival natalizio nel centro storico con casette di artigianato e sapori, laboratori per famiglie, concerti e spettacoli gratuiti. Il 26 dicembre show cooking sui pani storici e concerto Fare Jazz; il 27 laboratorio e concerto swing/gospel Bolla Sisters.",
+   "endDate": "2026-12-27",
+   "hours": "Ultime aperture 26 e 27 dicembre 10:00-19:00; Piazzetta dei Gusti e dei Sapori in Piazza Fruet 10:00-21:30",
+   "id": 1276,
+   "imageUrl": null,
+   "images": [
+    "https://www.visittrentino.info/assets-basic/events/visitvalsugana-it/natale-a-pergine---mercatino-di-natale-di-pergine-valsugana-2026_54400143/7877811/image-thumb__7877811__ogimages/natale-a-pergine---mercatino-di-natale-di-pergine-valsugana-2026_54400143_1.155a18bd.jpg"
+   ],
+   "lat": 46.06068,
+   "lng": 11.24082,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 230 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 280 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 260 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Trentino.com / APT Valsugana",
+   "sourceUrl": "https://www.trentino.com/it/calendario/dettagli/mercatino-di-natale-di-pergine-valsugana-villaggio-delle-meraviglie/",
+   "startDate": "2026-11-14",
+   "title": "Natale a Pergine - Armonie d'Inverno, mercatino di Natale",
+   "venue": "Centro storico, da Piazza Gavazzi a Piazza Fruet",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Via al Castello 10, 38057 Pergine Valsugana TN",
+   "category": "mostra",
+   "city": "Pergine Valsugana",
+   "description": "Mostra natalizia nelle stanze del Castello allestite con costumi e atmosfere del Cinquecento, tavola imbandita e la storia di Dorothea Perl: percorso immersivo tra vita rinascimentale, abiti d'epoca e carte d'archivio.",
+   "endDate": "2027-01-10",
+   "hours": "Visite accompagnate ogni domenica 10:00-16:00 senza prenotazione; altri giorni prenotazione obbligatoria al 320 3368440",
+   "id": 1279,
+   "imageUrl": null,
+   "images": [
+    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fcastel-pergine-inverno%2F207370-1-ita-IT%2FCastel-Pergine-inverno_reference.jpg"
+   ],
+   "lat": 46.05952,
+   "lng": 11.24939,
+   "parking": [
+    {
+     "address": "Via al Castello, 38057 Pergine Valsugana TN",
+     "lat": 46.05779,
+     "lng": 11.2471,
+     "name": "Parcheggio libero P1 Pra de la Panizza",
+     "note": "Circa 260 m a piedi"
+    },
+    {
+     "address": "Via al Castello, 38057 Pergine Valsugana TN",
+     "lat": 46.0597,
+     "lng": 11.2484,
+     "name": "Parcheggio libero P2",
+     "note": "Circa 80 m a piedi; solo auto"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 510 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Comune di Pergine Valsugana / Fondazione CastelPergine",
+   "sourceUrl": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Christmas-Secrets-Segreti-di-Natale",
+   "startDate": "2026-12-04",
+   "title": "Christmas Secrets - Segreti di Natale al Castello di Pergine",
+   "venue": "Castello di Pergine",
+   "zone": "Castello"
+  },
+  {
+   "address": "Via al Ponte 1, Costa di Vigalzano, 38057 Pergine Valsugana TN",
+   "category": "sport",
+   "city": "Pergine Valsugana",
+   "description": "Pattinaggio libero serale a ritmo di musica e luci colorate allo stadio del ghiaccio, appuntamento del sabato per giovani e famiglie. La struttura offre anche pattinaggio pubblico pomeridiano in stagione invernale.",
+   "endDate": "2027-02-27",
+   "hours": "Tutti i sabati sera 21:00-24:00; pattinaggio pubblico anche pomeridiano secondo orari stagionali",
+   "id": 1280,
+   "imageUrl": "https://www.visitvalsugana.it/images/Cosa_Fare/pattinaggio/centro-sportivo-pergine-pattinaggio-artistico2000.JPG",
+   "images": [
+    "https://www.visitvalsugana.it/images/Cosa_Fare/pattinaggio/centro-sportivo-pergine-pattinaggio-artistico2000.JPG"
+   ],
+   "lat": 46.07139,
+   "lng": 11.23458,
+   "parking": [
+    {
+     "address": "Via al Ponte 1, Costa di Vigalzano, 38057 Pergine Valsugana TN",
+     "lat": 46.07139,
+     "lng": 11.23458,
+     "name": "Parcheggio Palapergine",
+     "note": "Circa 0 m a piedi"
+    },
+    {
+     "address": "Via Dossetti 10, 38057 Pergine Valsugana TN",
+     "lat": 46.05726,
+     "lng": 11.23775,
+     "name": "Parcheggio Dossetti",
+     "note": "Circa 1,6 km a piedi; gratuito"
+    },
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 1,1 km a piedi; a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Ingresso 4,50 € fino a 16 anni, 7 € oltre, universitari 5 €; noleggio pattini 4 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "APT Valsugana / Palaghiaccio Pergine",
+   "sourceUrl": "https://www.visitvalsugana.it/it/scopri-la-valsugana/sport/inverno/pattinaggio-su-ghiaccio/",
+   "startDate": "2026-12-26",
+   "title": "Disco Ice al Palaghiaccio di Pergine",
+   "venue": "Stadio del Ghiaccio di Pergine",
+   "zone": "Costa di Vigalzano"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "musica",
+   "city": "Pergine Valsugana",
+   "description": "Il foyer del teatro diventa un jazz club per la Sextet Quartet Dixie Band con special guest Michael Supnick: repertorio jazz tradizionale e dixieland in atmosfera da club.",
+   "endDate": "2026-12-28",
+   "hours": "21:00",
+   "id": 1277,
+   "imageUrl": null,
+   "images": [
+    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsextet-quartet-dixie-band%2F208912-1-ita-IT%2FSextet-Quartet-Dixie-Band_reference.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Gratuito, posti limitati; prenotazione consigliata al Cafè Teatro",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Comune di Pergine Valsugana",
+   "sourceUrl": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Sextet-Quartet-Dixie-Band-Michael-Supnick-in-concerto",
+   "startDate": "2026-12-28",
+   "title": "Sextet Quartet Dixie Band e Michael Supnick in concerto",
+   "venue": "Teatro Comunale di Pergine - foyer Bepi Roner",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Fruet, 38057 Pergine Valsugana TN",
+   "category": "festa",
+   "city": "Pergine Valsugana",
+   "description": "Festa di San Silvestro in Piazza Fruet con Supersonicband dal vivo e disco anni '70 e '80 da ballare. Casette gastronomiche con canederli e specialità calde, brindisi di mezzanotte al 2027.",
+   "endDate": "2027-01-01",
+   "hours": "22:00-01:00",
+   "id": 1278,
+   "imageUrl": null,
+   "images": [
+    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsupersonicband%2F209567-1-ita-IT%2FSupersonicband_reference.jpg"
+   ],
+   "lat": 46.06068,
+   "lng": 11.24082,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 230 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 280 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 260 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Comune di Pergine Valsugana",
+   "sourceUrl": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Capodanno-in-piazza",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in piazza a Pergine",
+   "venue": "Piazza Fruet",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "musica",
+   "city": "Pergine Valsugana",
+   "description": "Concerto di inizio anno dell'Orchestra Aurona diretta dal maestro Claudio Vadagnini.",
+   "endDate": "2027-01-04",
+   "hours": "20:30-22:30",
+   "id": 1281,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/concertodicapodanno2.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Intero 13 €, ridotto 11 €, Giovani a Teatro 3 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Comune di Pergine Valsugana",
+   "sourceUrl": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Concerto-di-Capodanno",
+   "startDate": "2027-01-04",
+   "title": "Concerto di Capodanno - Orchestra Aurona",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Spettacolo di danza e black-light theatre su pianeti, stelle e galassie, direzione artistica di Anthony Heinl e Nadessja Casavecchia, con effetti laser e visivi.",
+   "endDate": "2027-01-05",
+   "hours": "20:30-22:10",
+   "id": 1282,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Danza/cosmos1.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Intero 17 €, ridotto 16/15 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Comune di Pergine Valsugana / Teatro di Pergine",
+   "sourceUrl": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Cosmos",
+   "startDate": "2027-01-05",
+   "title": "Cosmos - eVolution dance theater",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Spettacolo di e con Mario Perrotta su Domenico Modugno, Premio UBU 2025 per il progetto sonoro: racconto intimo dell'artista che insegnò al mondo a volare, con musiche dal vivo.",
+   "endDate": "2027-01-07",
+   "hours": "20:30",
+   "id": 1283,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/nelblu1.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Intero 17 €, ridotto 16/15 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Teatro di Pergine",
+   "sourceUrl": "https://www.teatrodipergine.it/component/blog_calendar/2027/01",
+   "startDate": "2027-01-07",
+   "title": "Nel blu. Avere tra le braccia tanta felicità",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "musica",
+   "city": "Pergine Valsugana",
+   "description": "Concerto in foyer prima del cinema del venerdì, nella rassegna Generi Misti del Teatro di Pergine: formato breve e gratuito.",
+   "endDate": "2027-01-08",
+   "hours": "18:30, foyer del teatro",
+   "id": 1284,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/eliasnardi.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Teatro di Pergine",
+   "sourceUrl": "https://www.teatrodipergine.it/component/blog_calendar/2027/01",
+   "startDate": "2027-01-08",
+   "title": "Elias Nardi Project - Generi Misti",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Commedia drammatica di Patrick Marber con Paolo Kessisoglu, Roberta Caronia, Alessandro Averone e Yeva Sai, regia di Fabrizio Coniglio: relazioni, desiderio e incomunicabilità.",
+   "endDate": "2027-01-13",
+   "hours": "20:30-22:00",
+   "id": 1285,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/closer1.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Intero 17 €, ridotto 16/15 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Comune di Pergine Valsugana / Teatro di Pergine",
+   "sourceUrl": "https://www.comune.pergine.tn.it/Vivere-il-Comune/Eventi/Closer",
+   "startDate": "2027-01-13",
+   "title": "Closer",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "musica",
+   "city": "Pergine Valsugana",
+   "description": "Concerto tango con Roberto Caberlotto e Gilberto Meneghin alle fisarmoniche nel Ridotto del Teatro Comunale: serata intima dedicata al repertorio del tango.",
+   "endDate": "2027-01-14",
+   "hours": "20:30, Teatro Ridotto",
+   "id": 1286,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/fragranciadetango2.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Biglietti su LiveTicket, circa 12-14 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "LiveTicket / Ariateatro",
+   "sourceUrl": "https://www.liveticket.it/evento.aspx?Id=701816&InstantBuy=1",
+   "startDate": "2027-01-14",
+   "title": "Fragrancia de Tango - Duo dissonAnce",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "bambini",
+   "city": "Pergine Valsugana",
+   "description": "Spettacolo di Compagnia TTM per bambini dai 6 anni, drammaturgia di Martina Lazzari: appuntamento pomeridiano della rassegna Teatro Ragazzi.",
+   "endDate": "2027-01-17",
+   "hours": "16:00; laboratorio gratuito in foyer alle 15:00 su prenotazione",
+   "id": 1287,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/TeatroRagazzi/tempomatto1.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Teatro di Pergine",
+   "sourceUrl": "https://www.teatrodipergine.it/component/blog_calendar/2027/01",
+   "startDate": "2027-01-17",
+   "title": "Tempo matto - Teatro Ragazzi",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Testo di Stephen Belber, produzione Teatro Filodrammatici di Milano: in una stanza di motel due ex compagni di liceo si confrontano su memoria, verità e una registrazione.",
+   "endDate": "2027-01-21",
+   "hours": "20 e 21 gennaio ore 20:30",
+   "id": 1288,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/tape2.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Biglietti su LiveTicket, circa 16-19 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "LiveTicket / Ariateatro",
+   "sourceUrl": "https://liveticket.it/teatrodipergine",
+   "startDate": "2027-01-20",
+   "title": "Tape. La registrazione",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "musica",
+   "city": "Pergine Valsugana",
+   "description": "Concerto tribute a Vasco Rossi al Teatro Comunale, per rivivere i grandi successi del Blasco.",
+   "endDate": "2027-01-23",
+   "hours": "21:00",
+   "id": 1289,
+   "imageUrl": null,
+   "images": [
+    "https://www.rockstarvascotributeband.com/wp-content/uploads/2026/10/IMG_1914-MOD-scaled.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Da 28,75 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Trentino Cultura",
+   "sourceUrl": "https://www.cultura.trentino.it/Rassegne/Teatro-comunale-di-Pergine-Stagione-2026-2027/Altri-eventi-2026-2027-Teatro-comunale-di-Pergine",
+   "startDate": "2027-01-23",
+   "title": "Rockstar - Vasco Tribute Band",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Marco Baliani porta in scena Kohlhaas, storia di sopruso, ribellione e giustizia portata all'estremo: teatro di narrazione nella stagione 2026/27.",
+   "endDate": "2027-01-30",
+   "hours": "20:30",
+   "id": 1290,
+   "imageUrl": null,
+   "images": [
+    "https://spettacolo.periodicodaily.com/wp-content/uploads/2026/11/Kohlhaas2_phLuca-Deravignone-09800-vert.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "LiveTicket / Teatro di Pergine",
+   "sourceUrl": "https://liveticket.it/teatrodipergine",
+   "startDate": "2027-01-30",
+   "title": "Kohlhaas - Marco Baliani",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "bambini",
+   "city": "Pergine Valsugana",
+   "description": "Spettacolo per ragazzi con Gaia Amico e Giulio Macrì nella rassegna Teatro Ragazzi, con laboratorio gratuito in foyer prima dello spettacolo su prenotazione.",
+   "endDate": "2027-01-31",
+   "hours": "16:00",
+   "id": 1291,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "LiveTicket / Teatro di Pergine",
+   "sourceUrl": "https://liveticket.it/teatrodipergine",
+   "startDate": "2027-01-31",
+   "title": "Gli ultimi orsi polari - Teatro Ragazzi",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Produzione Ariateatro ispirata alla Leggenda del Santo Bevitore di Joseph Roth, regia di Giuseppe Amato: gli ultimi giorni di Andreas, senzatetto ai margini della società.",
+   "endDate": "2027-02-04",
+   "hours": "3 e 4 febbraio ore 20:30, Teatro Ridotto",
+   "id": 1292,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodimeano.it/wp-content/uploads/2025/11/Stagione-professionale-Il-santo-bevitore_Foto-Elisa-Vettori-per-Pergine-Festival-scaled.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Biglietti su LiveTicket, circa 12-14 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "LiveTicket / Ariateatro",
+   "sourceUrl": "https://www.liveticket.it/evento.aspx?Id=701818&",
+   "startDate": "2027-02-03",
+   "title": "Il santo bevitore",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Nuovo spettacolo di Carrozzeria Orfeo con Elsa Bossi, Marina Occhionero e Chiara Stoppa: racconto intimo su perdersi, ritrovarsi e su ciò che ci definisce.",
+   "endDate": "2027-02-11",
+   "hours": "20:30",
+   "id": 1293,
+   "imageUrl": null,
+   "images": [
+    "https://eorateatro.com/wp-content/uploads/2026/01/misurare-il-salto-delle-rane_carrozzeriaorfeo_ph.-s.infantino.jpg?w=1024"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Teatro di Pergine / Trentino Cultura",
+   "sourceUrl": "https://www.teatrodipergine.it/teatro?start=5",
+   "startDate": "2027-02-11",
+   "title": "Misurare il salto delle rane - Carrozzeria Orfeo",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "bambini",
+   "city": "Pergine Valsugana",
+   "description": "Spettacolo poetico per i più piccoli con Susanna Cro e Labros Mangheras: due bambini in attesa di nascere immaginano un mondo di piccole magie, colori e musica.",
+   "endDate": "2027-02-14",
+   "hours": "16:00",
+   "id": 1294,
+   "imageUrl": null,
+   "images": [
+    "https://www.iltrentinodeibambini.it/wp-content/uploads/2025/09/c-era-due-volte-cuore-teatro-pergine.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "LiveTicket / Teatro di Pergine",
+   "sourceUrl": "https://liveticket.it/teatrodipergine",
+   "startDate": "2027-02-14",
+   "title": "C'era due volte un cuore - Teatro Ragazzi",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Danza contemporanea, circo di creazione e alpinismo, creazione di Piergiorgio Milano: omaggio agli alpinisti e al white out, perdita totale di visibilità in montagna.",
+   "endDate": "2027-02-17",
+   "hours": "20:30",
+   "id": 1295,
+   "imageUrl": null,
+   "images": [
+    "https://teatroverdipordenone.it/wp-content/uploads/2026/06/whiteout_2-1024x1024.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Biglietti su LiveTicket, circa 10-15 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "LiveTicket / Centro Santa Chiara",
+   "sourceUrl": "https://lb.liveticket.it/evento.aspx?Id=703815&",
+   "startDate": "2027-02-17",
+   "title": "White Out. La conquista dell'inutile",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "musica",
+   "city": "Pergine Valsugana",
+   "description": "Concerto della Banda Sociale di Roncone nella tredicesima stagione di musica per banda al Teatro Comunale.",
+   "endDate": "2027-02-20",
+   "hours": "20:30",
+   "id": 1296,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/bandaroncone1.jpeg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Intero 5 €, ridotto under 30 e over 65 4 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Trentino Cultura",
+   "sourceUrl": "https://www.cultura.trentino.it/Rassegne/Teatro-comunale-di-Pergine-Stagione-2026-2027/Altri-eventi-2026-2027-Teatro-comunale-di-Pergine",
+   "startDate": "2027-02-20",
+   "title": "Banda Sociale di Roncone in concerto",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "teatro",
+   "city": "Pergine Valsugana",
+   "description": "Monologo del Teatro Stabile di Bolzano, testo di Massimo Sgorbani, sulla storia incredibile di Giò di Panico: libertà, autodeterminazione e ironia.",
+   "endDate": "2027-02-24",
+   "hours": "20:30",
+   "id": 1297,
+   "imageUrl": null,
+   "images": [
+    "https://www.liveticket.it/dati_flexa/Productions/00306979.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Teatro di Pergine / Trentino Cultura",
+   "sourceUrl": "https://www.teatrodipergine.it/teatro?start=5",
+   "startDate": "2027-02-24",
+   "title": "Beata oscenità",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "musica",
+   "city": "Pergine Valsugana",
+   "description": "Viaggio in musica in Argentina con Paola Scoppa alla voce e Fernando Mazza alla chitarra, tra folklore, tango e brani di Ariel Ramírez e Carlos Gardel.",
+   "endDate": "2027-02-25",
+   "hours": "20:30",
+   "id": 1298,
+   "imageUrl": null,
+   "images": [
+    "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/paesaggioargentino1.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": "Intero 13 €, ridotto 11 €",
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Teatro di Pergine",
+   "sourceUrl": "https://liveticket.it/teatrodipergine",
+   "startDate": "2027-02-25",
+   "title": "Paesaggio argentino",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": "Piazza Garibaldi 5/G, 38057 Pergine Valsugana TN",
+   "category": "bambini",
+   "city": "Pergine Valsugana",
+   "description": "Spettacolo per bambini 0-5 anni con Camilla da Vico e Giacomo Anderle: teatro, musica, canto e figure animate tra uccellini, nuvole e stelline.",
+   "endDate": "2027-02-28",
+   "hours": "11:00 e 16:30, sul palco, massimo 60 spettatori",
+   "id": 1299,
+   "imageUrl": null,
+   "images": [
+    "https://www.cultura.trentino.it/var/001/storage/images/media/images/la-bottega/25156549-1-ita-IT/la-bottega_imagefullwide.jpg"
+   ],
+   "lat": 46.06196,
+   "lng": 11.23858,
+   "parking": [
+    {
+     "address": "Piazza Giuseppe Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06225,
+     "lng": 11.23891,
+     "name": "Parcheggio Garibaldi",
+     "note": "Circa 40 m a piedi; a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via Garibaldi, 38057 Pergine Valsugana TN",
+     "lat": 46.06318,
+     "lng": 11.24007,
+     "name": "Parcheggio Canopi",
+     "note": "Circa 180 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    },
+    {
+     "address": "Via San Pietro 1, 38057 Pergine Valsugana TN",
+     "lat": 46.06186,
+     "lng": 11.24374,
+     "name": "Parcheggio San Pietro-Tegazzo",
+     "note": "Circa 400 m a piedi; sotterraneo a pagamento, prima ora gratis"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "pergine-valsugana",
+   "sourceName": "Teatro di Pergine / LiveTicket",
+   "sourceUrl": "https://liveticket.it/teatrodipergine",
+   "startDate": "2027-02-28",
+   "title": "La bottega dell'aria - Teatro Ragazzi",
+   "venue": "Teatro Comunale di Pergine",
+   "zone": "Centro"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Perugia",
+   "description": "Mercatini natalizi tra Piazza Italia e Piazza Matteotti, nel cuore dell'acropoli. Parte del programma Perugia accende il Natale con luci e giardini natalizi.",
+   "endDate": null,
+   "hours": null,
+   "id": 144,
+   "imageUrl": "https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg",
+   "images": [
+    "https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg"
+   ],
+   "lat": 43.109084,
+   "lng": 12.388503,
+   "parking": [
+    {
+     "address": "Viale Sant'Antonio, Perugia",
+     "lat": 43.114626,
+     "lng": 12.391338,
+     "name": "Parcheggio Sant'Antonio",
+     "note": "Circa 850 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Elce di Sotto, Perugia",
+     "lat": 43.115619,
+     "lng": 12.385023,
+     "name": "Parcheggio Universitario via Pascoli",
+     "note": "Circa 1,0 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "largo Antonio Brizi, Perugia",
+     "lat": 43.101802,
+     "lng": 12.394592,
+     "name": "Parcheggio Giardini del Frontone",
+     "note": "Circa 1,2 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Umbria",
+   "scope": "perugia",
+   "sourceName": "Comune di Perugia - Perugia Comunica",
+   "sourceUrl": "https://perugiacomunica.comune.perugia.it/evento/perugia-illumina-il-natale",
+   "startDate": "2026-11-28",
+   "title": "I Mercatini di Natale",
+   "venue": "Piazza Italia, Piazza Matteotti",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "altro",
+   "city": "Perugia",
+   "description": "Luminarie d'artista di Michelangelo Pistoletto nel centro storico. Installazioni luminose che accompagnano le festività perugine.",
+   "endDate": null,
+   "hours": null,
+   "id": 145,
+   "imageUrl": "https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg",
+   "images": [
+    "https://wp-perugiacomunica.comune.perugia.it/wp-content/uploads/2026/12/programma-natale-collestrada.jpeg"
+   ],
+   "lat": 43.111973,
+   "lng": 12.389253,
+   "parking": [
+    {
+     "address": "Viale Sant'Antonio, Perugia",
+     "lat": 43.114626,
+     "lng": 12.391338,
+     "name": "Parcheggio Sant'Antonio",
+     "note": "Circa 450 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "Via Elce di Sotto, Perugia",
+     "lat": 43.115619,
+     "lng": 12.385023,
+     "name": "Parcheggio Universitario via Pascoli",
+     "note": "Circa 700 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    },
+    {
+     "address": "largo Antonio Brizi, Perugia",
+     "lat": 43.101802,
+     "lng": 12.394592,
+     "name": "Parcheggio Giardini del Frontone",
+     "note": "Circa 1,6 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Umbria",
+   "scope": "perugia",
+   "sourceName": "Comune di Perugia - Perugia Comunica",
+   "sourceUrl": "https://perugiacomunica.comune.perugia.it/evento/perugia-illumina-il-natale",
+   "startDate": "2026-12-03",
+   "title": "Luci d'Artista firmate da Michelangelo Pistoletto",
+   "venue": "Centro storico",
+   "zone": "Centro storico"
+  },
+  {
+   "address": null,
+   "category": "sport",
+   "city": "Pesaro",
+   "description": "Attrazione permanente delle feste per pattinare in centro, aperta fino al 10 gennaio.",
+   "endDate": "2027-01-10",
+   "hours": "sab e festivi 10-24; feriali 14-22",
+   "id": 342,
+   "imageUrl": "https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg",
+   "images": [
+    "https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg"
+   ],
+   "lat": 43.907692,
+   "lng": 12.909566,
+   "parking": [
+    {
+     "address": "Piazzale Giosuè Carducci, Pesaro",
+     "lat": 43.906132,
+     "lng": 12.912503,
+     "name": "Parcheggio Piazzale Giacomo Carducci",
+     "note": "Circa 400 m a piedi"
+    },
+    {
+     "address": "Via Cardinale Guglielmo Massaia, Pesaro",
+     "lat": 43.904989,
+     "lng": 12.906408,
+     "name": "Parcheggio PU",
+     "note": "Circa 500 m a piedi"
+    },
+    {
+     "address": "Pesaro",
+     "lat": 43.909002,
+     "lng": 12.915781,
+     "name": "Parcheggio Piazzale Matteotti",
+     "note": "Circa 650 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Marche",
+   "scope": "pesaro",
+   "sourceName": "Comune di Pesaro",
+   "sourceUrl": "https://www.comune.pesaro.pu.it/novita-in-comune/dettaglio/news/pesaro-il-cuore-del-natale-dopo-il-successo-del-ponte-dellimmacolata-un-altro-weekend-ricco-di/",
+   "startDate": "2026-11-28",
+   "title": "Pista di pattinaggio sul ghiaccio",
+   "venue": "Piazzale Lazzarini",
+   "zone": null
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Pesaro",
+   "description": "Quindici casette per shopping e artigianato nel cuore del Natale pesarese, accanto ad albero e area spettacoli.",
+   "endDate": "2027-01-06",
+   "hours": "lun-ven 15-20; sab, dom e festivi 10-20",
+   "id": 341,
+   "imageUrl": "https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg",
+   "images": [
+    "https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg"
+   ],
+   "lat": 43.909408,
+   "lng": 12.912961,
+   "parking": [
+    {
+     "address": "Pesaro",
+     "lat": 43.909002,
+     "lng": 12.915781,
+     "name": "Parcheggio Piazzale Matteotti",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Piazzale Giosuè Carducci, Pesaro",
+     "lat": 43.906132,
+     "lng": 12.912503,
+     "name": "Parcheggio Piazzale Giacomo Carducci",
+     "note": "Circa 500 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Via Cardinale Guglielmo Massaia, Pesaro",
+     "lat": 43.904989,
+     "lng": 12.906408,
+     "name": "Parcheggio PU",
+     "note": "Circa 950 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Marche",
+   "scope": "pesaro",
+   "sourceName": "Comune di Pesaro",
+   "sourceUrl": "https://www.comune.pesaro.pu.it/novita-in-comune/dettaglio/news/pesaro-il-cuore-del-natale-dopo-il-successo-del-ponte-dellimmacolata-un-altro-weekend-ricco-di/",
+   "startDate": "2026-12-05",
+   "title": "Casette e mercatini natalizi in piazza del Popolo",
+   "venue": "Piazza del Popolo",
+   "zone": "centro storico"
+  },
+  {
+   "address": null,
+   "category": "mostra",
+   "city": "Pesaro",
+   "description": "Percorso itinerante tra decine di presepi allestiti dai residenti in vie, finestre e angoli del borgo del San Bartolo.",
+   "endDate": "2027-01-10",
+   "hours": null,
+   "id": 343,
+   "imageUrl": "https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg",
+   "images": [
+    "https://www.comune.pesaro.pu.it/fileadmin/_processed_/f/b/csm_Biancani_con_Babbbo_Natale_in_Baia_Flaminia_92d0cc8448.jpg"
+   ],
+   "lat": 43.907882,
+   "lng": 12.909566,
+   "parking": [
+    {
+     "address": "Piazzale Giosuè Carducci, Pesaro",
+     "lat": 43.906132,
+     "lng": 12.912503,
+     "name": "Parcheggio Piazzale Giacomo Carducci",
+     "note": "Circa 400 m a piedi"
+    },
+    {
+     "address": "Via Cardinale Guglielmo Massaia, Pesaro",
+     "lat": 43.904989,
+     "lng": 12.906408,
+     "name": "Parcheggio PU",
+     "note": "Circa 550 m a piedi"
+    },
+    {
+     "address": "Pesaro",
+     "lat": 43.909002,
+     "lng": 12.915781,
+     "name": "Parcheggio Piazzale Matteotti",
+     "note": "Circa 650 m a piedi"
+    }
+   ],
+   "price": "gratuito",
+   "region": "Marche",
+   "scope": "pesaro",
+   "sourceName": "Comune di Pesaro",
+   "sourceUrl": "https://www.comune.pesaro.pu.it/novita-in-comune/dettaglio/news/pesaro-il-cuore-del-natale-dopo-il-successo-del-ponte-dellimmacolata-un-altro-weekend-ricco-di/",
+   "startDate": null,
+   "title": "Borgopresepe (18ª edizione)",
+   "venue": "Borgo di Fiorenzuola di Focara",
+   "zone": "Fiorenzuola di Focara"
+  }
+ ],
+ "updatedAt": "2026-12-26"
+}
