@@ -1234,10 +1234,139 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     if (!overlay.hidden) { pushed = false; hide(); }
   });
 
+  /* Allegati foto/video: Web3Forms gratuito rifiuta gli upload (Pro),
+     quindi con allegati usiamo FormSubmit multipart gratuito (max 10 MB
+     totali, file consegnati come allegati email e non conservati). */
+  var bugFiles = [];
+  var fileInput = document.getElementById("bugFiles");
+  var fileList = document.getElementById("bugFileList");
+  var MAX_FILES = 3, MAX_TOTAL = 10 * 1024 * 1024;
+  function fmtSize(n) {
+    if (n < 1024) return n + " B";
+    if (n < 1024 * 1024) return Math.round(n / 1024) + " KB";
+    return (n / 1024 / 1024).toFixed(1).replace(".", ",") + " MB";
+  }
+  function totalSize() { return bugFiles.reduce(function (a, f) { return a + f.size; }, 0); }
+  function renderFiles() {
+    if (!fileList) return;
+    fileList.innerHTML = "";
+    bugFiles.forEach(function (f, i) {
+      var li = document.createElement("li");
+      if (f.type.indexOf("image/") === 0) {
+        var img = document.createElement("img"); img.alt = "";
+        img.src = URL.createObjectURL(f);
+        img.onload = function () { URL.revokeObjectURL(img.src); };
+        li.appendChild(img);
+      } else {
+        var kind = document.createElement("span"); kind.className = "file-kind";
+        kind.textContent = "VIDEO"; li.appendChild(kind);
+      }
+      var meta = document.createElement("span"); meta.className = "file-meta";
+      var name = document.createElement("span"); name.className = "file-name"; name.textContent = f.name;
+      var size = document.createElement("span"); size.className = "file-size";
+      size.textContent = fmtSize(f.size) + " · totale " + fmtSize(totalSize()) + " / 10 MB";
+      meta.appendChild(name); meta.appendChild(size); li.appendChild(meta);
+      var rm = document.createElement("button"); rm.type = "button"; rm.textContent = "Rimuovi";
+      rm.setAttribute("aria-label", "Rimuovi " + f.name);
+      rm.addEventListener("click", function () { bugFiles.splice(i, 1); renderFiles(); });
+      li.appendChild(rm); fileList.appendChild(li);
+    });
+  }
+  if (fileInput) fileInput.addEventListener("change", function () {
+    var chosen = Array.prototype.slice.call(fileInput.files || []);
+    fileInput.value = "";
+    for (var i = 0; i < chosen.length; i++) {
+      var f = chosen[i];
+      if (!/^(image|video)\//.test(f.type)) {
+        msg.className = "report-msg is-error";
+        msg.textContent = "Puoi allegare solo foto o video: " + f.name + " non è stato aggiunto.";
+        continue;
+      }
+      if (bugFiles.length >= MAX_FILES) {
+        msg.className = "report-msg is-error";
+        msg.textContent = "Massimo 3 file per segnalazione.";
+        break;
+      }
+      if (totalSize() + f.size > MAX_TOTAL) {
+        msg.className = "report-msg is-error";
+        msg.textContent = "Allegati troppo grandi: massimo 10 MB totali. " + f.name + " (" + fmtSize(f.size) + ") non è stato aggiunto; per i video registra pochi secondi.";
+        continue;
+      }
+      bugFiles.push(f);
+    }
+    renderFiles();
+  });
+  function sendWithAttachments(sendBtn) {
+    var original = sendBtn.textContent;
+    sendBtn.disabled = true; sendBtn.textContent = "Invio in corso…";
+    msg.className = "report-msg"; msg.textContent = "Invio segnalazione e allegati in corso…";
+    var iframe = document.createElement("iframe");
+    iframe.name = "giroventi-bug-upload"; iframe.hidden = true;
+    iframe.setAttribute("aria-hidden", "true");
+    document.body.appendChild(iframe);
+    var form = document.createElement("form");
+    form.method = "POST"; form.enctype = "multipart/form-data";
+    form.action = "https://formsubmit.co/info@giroventi.it";
+    form.target = iframe.name; form.hidden = true;
+    function field(name, val) {
+      var input = document.createElement("input");
+      input.type = "hidden"; input.name = name; input.value = val;
+      form.appendChild(input);
+    }
+    field("_subject", "Segnalazione bug Giroventi");
+    field("_captcha", "false"); field("_template", "table");
+    field("_next", location.origin + "/?bug=inviato");
+    field("_honey", value("bugBotcheck"));
+    field("message", reportText());
+    field("cosa_succede", value("bugWhat")); field("passi", value("bugSteps"));
+    field("sezione", value("bugSection")); field("gravita", value("bugSeverity"));
+    field("contatto", value("bugContact"));
+    field("info_tecniche", technicalLines().join("\n"));
+    field("allegati", bugFiles.map(function (f) { return f.name + " (" + fmtSize(f.size) + ")"; }).join(", "));
+    bugFiles.forEach(function (f, i) {
+      var input = document.createElement("input");
+      input.type = "file"; input.name = "attachment" + (i + 1);
+      input.accept = "image/*,video/*";
+      try {
+        var dt = new DataTransfer(); dt.items.add(f); input.files = dt.files;
+      } catch (e) {}
+      form.appendChild(input);
+    });
+    document.body.appendChild(form);
+    var done = false;
+    function finish(ok, text) {
+      if (done) return; done = true;
+      msg.className = "report-msg " + (ok ? "is-success" : "is-error");
+      msg.textContent = text;
+      sendBtn.disabled = !ok; sendBtn.textContent = ok ? "Inviato ✓" : original;
+      if (!ok) ["bugCopy", "bugEmail"].forEach(function (id) {
+        var n = document.getElementById(id); if (n) n.hidden = false;
+      });
+      setTimeout(function () { form.remove(); iframe.remove(); }, 1000);
+    }
+    var loads = 0;
+    iframe.addEventListener("load", function () {
+      loads++;
+      if (loads < 2) return; // primo load: iframe vuoto
+      var href = "";
+      try { href = iframe.contentWindow.location.href; } catch (e) {}
+      if (href.indexOf("bug=inviato") !== -1) {
+        finish(true, "Grazie! Segnalazione e allegati inviati ✅ La leggiamo e sistemiamo il problema.");
+      } else {
+        finish(true, "Segnalazione con allegati inviata ✅ Se è la prima con allegati, potrebbe servire la conferma che arriva a info@giroventi.it.");
+      }
+    });
+    setTimeout(function () {
+      finish(false, "Invio allegati non confermato. Riprova con file più piccoli, oppure usa copia testo / email qui sotto.");
+    }, 45000);
+    form.submit();
+  }
+
   var send = document.getElementById("bugSend");
   if (send) send.addEventListener("click", function () {
     if (!valid()) return;
     refreshAutoInfo();
+    if (bugFiles.length) { sendWithAttachments(send); return; }
     giroventiDirectSend({
       button: send, msg: msg, honeypotId: "bugBotcheck",
       subject: "Segnalazione bug Giroventi",

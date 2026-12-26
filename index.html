@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=36">
+<link rel="stylesheet" href="style.css?v=37">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -40,7 +40,7 @@
     </div>
     <div class="header-actions">
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
-      <a href="#bug" class="bug-btn-mobile" data-bug-open aria-label="Segnala un bug" title="Segnala un bug"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg></a>
+      <a href="#bug" class="bug-btn-mobile" data-bug-open aria-label="Segnala un bug" title="Segnala un bug"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg><span>Bug</span></a>
       <a href="#feedback" class="feedback-btn-mobile" data-feedback-open aria-label="Lascia un feedback" title="Lascia un feedback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg><span>Feedback</span></a>
       <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
       <a href="#feedback" class="report-btn report-btn-desktop feedback-btn-desktop" data-feedback-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg> Lascia un feedback</a>
@@ -191,6 +191,12 @@
           </select>
         </div>
       </div>
+      <label for="bugFiles">Foto o video del problema <span>(facoltativo)</span></label>
+      <div class="bug-files">
+        <input id="bugFiles" type="file" accept="image/*,video/*" multiple>
+        <p class="bug-files-hint">Massimo 3 file, 10 MB totali. Foto e video arrivano come allegati a info@giroventi.it; per video lunghi registra pochi secondi.</p>
+        <ul id="bugFileList" class="bug-file-list" aria-live="polite"></ul>
+      </div>
       <label for="bugContact">Contatto per eventuali domande <span>(facoltativo)</span></label>
       <input id="bugContact" type="text" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
       <details class="bug-auto">
@@ -204,7 +210,7 @@
         <button id="bugEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
       </div>
       <p id="bugMsg" class="report-msg" role="status" aria-live="polite"></p>
-      <p class="bug-note">Premendo Invia, la segnalazione arriva direttamente a <strong>info@giroventi.it</strong>.</p>
+      <p class="bug-note">Premendo Invia, la segnalazione e gli eventuali allegati arrivano direttamente a <strong>info@giroventi.it</strong>.</p>
     </div>
   </div>
 </div>
@@ -311,6 +317,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=33"></script>
+<script src="app.js?v=34"></script>
 </body>
 </html>
