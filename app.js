@@ -1072,7 +1072,7 @@ document.getElementById("repSend")?.addEventListener("click", () => {
     "Fonte: " + (v("repLink") || "-"), "", "Segnalato da un utente Giroventi."].join("\n");
   giroventiDirectSend({
     button: document.getElementById("repSend"), msg: msg, honeypotId: "repBotcheck",
-    subject: "Segnalazione evento Giroventi",
+    subject: "Segnalazione evento da Giroventi",
     fields: { message: body, evento: title, citta: city, data_orario: v("repWhen"), luogo: v("repWhere"), fonte: v("repLink") },
     success: "Grazie! Evento inviato ✅ Lo verifichiamo e, se è reale, lo aggiungiamo.",
     fallbackIds: ["repCopy", "repEmail"]
@@ -1385,7 +1385,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     if (bar) bar.style.width = "0%";
     if (ptext) ptext.textContent = "Preparazione invio\u2026";
     var data = new FormData();
-    data.append("_subject", "Segnalazione bug Giroventi");
+    data.append("_subject", "Segnalazione bug da Giroventi");
     data.append("_captcha", "false");
     data.append("_template", "table");
     data.append("_honey", value("bugBotcheck"));
@@ -1491,7 +1491,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     if (bugFiles.length) { sendWithAttachments(send); return; }
     giroventiDirectSend({
       button: send, msg: msg, honeypotId: "bugBotcheck",
-      subject: "Segnalazione bug Giroventi",
+      subject: "Segnalazione bug da Giroventi",
       fields: { message: reportText(), cosa_succede: value("bugWhat"), passi: value("bugSteps"),
         sezione: value("bugSection"), gravita: value("bugSeverity"), contatto: value("bugContact") },
       success: "Grazie! Segnalazione inviata ✅ La leggiamo e sistemiamo il problema.",
