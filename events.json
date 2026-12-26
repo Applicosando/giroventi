@@ -1,6 +1,99 @@
 {
- "count": 682,
+ "count": 854,
  "events": [
+  {
+   "address": "Piazza Fulvio Renella, centro storico, Acerra",
+   "category": "musica",
+   "city": "Acerra",
+   "description": "Apertura delle tre giornate di festa, musica e sorprese in Piazzale Renella (27-29 dicembre) promosse dal Comune.",
+   "endDate": "2026-12-27",
+   "hours": "Serata (orario nel programma comunale)",
+   "id": 1532,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.9465,
+   "lng": 14.37099,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza Fulvio Renella",
+     "address": "Piazza Fulvio Renella, 80011 Acerra NA",
+     "lat": 40.9477,
+     "lng": 14.37219,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "acerra",
+   "sourceName": "Comune di Acerra",
+   "sourceUrl": "https://www.comune.acerra.na.it/Novita/Notizie/NATALE-2026-AD-ACERRA-TRE-GIORNI-DI-FESTA-MUSICA-E-SORPRESE-A-PIAZZALE-RENELLA",
+   "startDate": "2026-12-27",
+   "title": "Natale a Piazzale Renella – Roberto Colella",
+   "venue": "Piazzale Renella",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Via Francesco Castaldi 15, Acerra",
+   "category": "teatro",
+   "city": "Acerra",
+   "description": "Commedia della stagione 2026/27 del circuito Teatro Pubblico Campano.",
+   "endDate": "2027-01-07",
+   "hours": "20:45",
+   "id": 1533,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.9485,
+   "lng": 14.37299,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza Fulvio Renella",
+     "address": "Piazza Fulvio Renella, 80011 Acerra NA",
+     "lat": 40.9477,
+     "lng": 14.37219,
+     "note": "Circa 110 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "acerra",
+   "sourceName": "Eventi Italiani / Teatro Pubblico Campano",
+   "sourceUrl": "https://eventi-italiani.it/eventi/teatro/vendesi-appartamento-vista-mario-al-teatro-italia-di-acerra/",
+   "startDate": "2027-01-07",
+   "title": "Vendesi appartamento vista Mario",
+   "venue": "Teatro Italia",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Via Francesco Castaldi 13, Acerra",
+   "category": "teatro",
+   "city": "Acerra",
+   "description": "Show comico di Ciro Giustiniani al Teatro Italia.",
+   "endDate": "2027-01-23",
+   "hours": "20:00",
+   "id": 1534,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.9485,
+   "lng": 14.37299,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza Fulvio Renella",
+     "address": "Piazza Fulvio Renella, 80011 Acerra NA",
+     "lat": 40.9477,
+     "lng": 14.37219,
+     "note": "Circa 110 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "acerra",
+   "sourceName": "Teatro Italia Acerra",
+   "sourceUrl": "https://www.glartent.com/IT/Acerra/278759355655647/Teatro-Italia-Acerra-Official",
+   "startDate": "2027-01-23",
+   "title": "Scrollo ma non mollo – Ciro Giustiniani",
+   "venue": "Teatro Italia",
+   "zone": "Centro storico"
+  },
   {
    "address": "Piazza Duomo, Acireale",
    "category": "festa",
@@ -78,6 +171,99 @@
    "zone": "Sicilia orientale"
   },
   {
+   "address": "Piazzale Unicef, Rione Salicelle, Afragola",
+   "category": "festa",
+   "city": "Afragola",
+   "description": "Ritorno dopo nove anni del presepe vivente diretto da Antonio Vitale, con compagnie teatrali, folk dance e zampognari; tutti i cittadini invitati.",
+   "endDate": "2026-12-27",
+   "hours": "18:30",
+   "id": 1529,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.93776,
+   "lng": 14.31403,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazzale Unicef",
+     "address": "Piazzale Unicef, Rione Salicelle, 80021 Afragola NA",
+     "lat": 40.93896,
+     "lng": 14.31523,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Campania",
+   "scope": "afragola",
+   "sourceName": "Afragola Informa (Facebook)",
+   "sourceUrl": "https://www.facebook.com/afragolainforma/posts/pfbid02KUhG8HVvC5TJqaYQhotcgjnax3wLPcg48r5XoRm1MhF4bEhzWCvx76aAZ1tPw2vul",
+   "startDate": "2026-12-27",
+   "title": "Presepe Vivente 'O mistero d'a nascita d'o criaturo",
+   "venue": "Piazzale Unicef, Rione Salicelle",
+   "zone": "Rione Salicelle"
+  },
+  {
+   "address": "Afragola (varie piazze)",
+   "category": "bambini",
+   "city": "Afragola",
+   "description": "Giochi gonfiabili e animazione per bambini nel calendario comunale Buone Feste Afragola, 26 dicembre-6 gennaio.",
+   "endDate": "2026-12-29",
+   "hours": "Orari nel programma comunale (27 e 29 dicembre)",
+   "id": 1530,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.94276,
+   "lng": 14.30403,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazzale Unicef",
+     "address": "Piazzale Unicef, Rione Salicelle, 80021 Afragola NA",
+     "lat": 40.93896,
+     "lng": 14.31523,
+     "note": "Circa 1,0 km a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Campania",
+   "scope": "afragola",
+   "sourceName": "Comune di Afragola (Instagram)",
+   "sourceUrl": "https://www.instagram.com/p/DhS8-VOgC77/",
+   "startDate": "2026-12-27",
+   "title": "Vivendo la magia del Natale – giochi gonfiabili",
+   "venue": "Luoghi del programma Buone Feste Afragola",
+   "zone": "Rione Salicelle"
+  },
+  {
+   "address": "Piazzale Unicef, Rione Salicelle, Afragola",
+   "category": "musica",
+   "city": "Afragola",
+   "description": "Concerto di chiusura del programma Buone Feste Afragola per l'Epifania.",
+   "endDate": "2027-01-06",
+   "hours": "20:00",
+   "id": 1531,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.93776,
+   "lng": 14.31403,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazzale Unicef",
+     "address": "Piazzale Unicef, Rione Salicelle, 80021 Afragola NA",
+     "lat": 40.93896,
+     "lng": 14.31523,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Campania",
+   "scope": "afragola",
+   "sourceName": "Comune di Afragola (Instagram)",
+   "sourceUrl": "https://www.instagram.com/p/DhXodRkAJ-U/",
+   "startDate": "2027-01-06",
+   "title": "Concerto di Gianni Fiorellino",
+   "venue": "Piazzale Unicef, Rione Salicelle",
+   "zone": "Rione Salicelle"
+  },
+  {
    "address": null,
    "category": "altro",
    "city": "Agrigento",
@@ -125,6 +311,120 @@
    "title": "Natale alla Kolymbethra – presepe contadino e novene",
    "venue": "Giardino della Kolymbethra e Case Montana",
    "zone": "Valle dei Templi"
+  },
+  {
+   "address": "Vicolo San Giuseppe, Alba",
+   "category": "festa",
+   "city": "Alba",
+   "description": "XXVI esposizione di presepi nella chiesa di San Giuseppe nel centro storico.",
+   "endDate": "2027-01-06",
+   "hours": "Venerdi-domenica 14:30-18:00",
+   "id": 1632,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.7008,
+   "lng": 8.035,
+   "parking": [
+    {
+     "name": "Parcheggio Centro Stazione",
+     "address": "Piazza Trento e Trieste 3, Alba",
+     "lat": 44.7005,
+     "lng": 8.0365,
+     "note": "Circa 120 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazza Medford",
+     "address": "Piazza Medford, Alba",
+     "lat": 44.702337,
+     "lng": 8.029396,
+     "note": "Circa 470 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Piemonte",
+   "scope": "alba",
+   "sourceName": "Visit Alba / Alba Cultura Eventi",
+   "sourceUrl": "https://visitalba.eu/en/events/",
+   "startDate": "2026-12-26",
+   "title": "Mostra dei presepi ad Alba",
+   "venue": "Chiesa di San Giuseppe",
+   "zone": "Langhe"
+  },
+  {
+   "address": "Via Vittorio Emanuele II 19, Alba",
+   "category": "mostra",
+   "city": "Alba",
+   "description": "Mostra per i cinquant'anni dalla riapertura del Museo civico Federico Eusebio, fino all'Epifania.",
+   "endDate": "2027-01-06",
+   "hours": "Orari museo",
+   "id": 1633,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.7003,
+   "lng": 8.0355,
+   "parking": [
+    {
+     "name": "Parcheggio Centro Stazione",
+     "address": "Piazza Trento e Trieste 3, Alba",
+     "lat": 44.7005,
+     "lng": 8.0365,
+     "note": "Circa 80 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazza Medford",
+     "address": "Piazza Medford, Alba",
+     "lat": 44.702337,
+     "lng": 8.029396,
+     "note": "Circa 530 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Piemonte",
+   "scope": "alba",
+   "sourceName": "Visit Alba / Alba Cultura Eventi",
+   "sourceUrl": "https://visitalba.eu/en/events/",
+   "startDate": "2026-12-26",
+   "title": "Oreste, specialiste general - mostra al Museo Eusebio",
+   "venue": "Museo civico Federico Eusebio",
+   "zone": "Langhe"
+  },
+  {
+   "address": "Piazza San Paolo, Alba",
+   "category": "musica",
+   "city": "Alba",
+   "description": "Concerto dell'Epifania nel calendario invernale di Alba Cultura Eventi.",
+   "endDate": "2027-01-06",
+   "hours": "Da programma Alba Cultura",
+   "id": 1634,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.698,
+   "lng": 8.034,
+   "parking": [
+    {
+     "name": "Parcheggio Centro Stazione",
+     "address": "Piazza Trento e Trieste 3, Alba",
+     "lat": 44.7005,
+     "lng": 8.0365,
+     "note": "Circa 340 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazza Medford",
+     "address": "Piazza Medford, Alba",
+     "lat": 44.702337,
+     "lng": 8.029396,
+     "note": "Circa 600 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Piemonte",
+   "scope": "alba",
+   "sourceName": "Visit Alba / Alba Cultura Eventi",
+   "sourceUrl": "https://visitalba.eu/en/events/",
+   "startDate": "2027-01-06",
+   "title": "Concerto dell'Epifania al Tempio di San Paolo",
+   "venue": "Tempio di San Paolo",
+   "zone": "Langhe"
   },
   {
    "address": "Piazza Giuseppe Mazzini, Albano Laziale",
@@ -207,6 +507,158 @@
    "zone": "Albano Laziale"
   },
   {
+   "address": "Piazza del Popolo, Alberobello",
+   "category": "cibo",
+   "city": "Alberobello",
+   "description": "Villaggio enogastronomico in Piazza del Popolo a cura della Pro Loco, nel programma We are in Trulli.",
+   "endDate": "2027-01-10",
+   "hours": "orari da programma Pro Loco",
+   "id": 1600,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.7878,
+   "lng": 17.2398,
+   "parking": [
+    {
+     "name": "Parcheggio Largo Trevisani",
+     "address": "Largo Trevisani, Alberobello",
+     "lat": 40.7865,
+     "lng": 17.2385,
+     "note": "Circa 180 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Indipendenza",
+     "address": "Via Indipendenza, Alberobello",
+     "lat": 40.7845,
+     "lng": 17.2405,
+     "note": "Circa 370 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "alberobello",
+   "sourceName": "TuttoAlberobello / Pro Loco Alberobello",
+   "sourceUrl": "https://www.tuttoalberobello.com/natale/",
+   "startDate": "2026-12-05",
+   "title": "Villaggio enogastronomico dei trulli",
+   "venue": "Piazza del Popolo",
+   "zone": "Valle d'Itria"
+  },
+  {
+   "address": "Piazza Ferdinando IV, Alberobello",
+   "category": "mostra",
+   "city": "Alberobello",
+   "description": "Cinque installazioni di luce e suono dal Trullo Sovrano a Casa d'Amore, Belvedere Santa Lucia, Villa Comunale e Via Monte Pasubio.",
+   "endDate": "2027-01-06",
+   "hours": "dopo il tramonto (orari di accensione non pubblicati)",
+   "id": 1599,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.7868,
+   "lng": 17.2378,
+   "parking": [
+    {
+     "name": "Parcheggio Largo Trevisani",
+     "address": "Largo Trevisani, Alberobello",
+     "lat": 40.7865,
+     "lng": 17.2385,
+     "note": "Circa 70 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Indipendenza",
+     "address": "Via Indipendenza, Alberobello",
+     "lat": 40.7845,
+     "lng": 17.2405,
+     "note": "Circa 340 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "alberobello",
+   "sourceName": "TuttoAlberobello / Comune di Alberobello",
+   "sourceUrl": "https://www.tuttoalberobello.com/natale/",
+   "startDate": "2026-12-06",
+   "title": "LIFE - Alberobello Light Festival Arboris",
+   "venue": "Dal Trullo Sovrano al Rione Monti",
+   "zone": "Valle d'Itria"
+  },
+  {
+   "address": "Rione Aia Piccola, Alberobello",
+   "category": "festa",
+   "city": "Alberobello",
+   "description": "Presepe vivente tra i trulli dell'Aia Piccola, organizzato da Da Betlemme a Gerusalemme APS; ingresso su prenotazione.",
+   "endDate": "2026-12-29",
+   "hours": "orari su prenotazione",
+   "id": 1598,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.7848,
+   "lng": 17.2368,
+   "parking": [
+    {
+     "name": "Parcheggio Largo Trevisani",
+     "address": "Largo Trevisani, Alberobello",
+     "lat": 40.7865,
+     "lng": 17.2385,
+     "note": "Circa 240 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Indipendenza",
+     "address": "Via Indipendenza, Alberobello",
+     "lat": 40.7845,
+     "lng": 17.2405,
+     "note": "Circa 310 m a piedi"
+    }
+   ],
+   "price": "Su prenotazione (prezzo da organizzatore)",
+   "region": "Puglia",
+   "scope": "alberobello",
+   "sourceName": "TuttoAlberobello / Comune di Alberobello",
+   "sourceUrl": "https://www.tuttoalberobello.com/natale/",
+   "startDate": "2026-12-26",
+   "title": "56° Presepe Vivente all'Aia Piccola",
+   "venue": "Rione Aia Piccola",
+   "zone": "Valle d'Itria"
+  },
+  {
+   "address": "Largo Martellotta, Alberobello",
+   "category": "festa",
+   "city": "Alberobello",
+   "description": "Festa di Capodanno ai piedi del Rione Monti.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 22:30",
+   "id": 1601,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.7858,
+   "lng": 17.2358,
+   "parking": [
+    {
+     "name": "Parcheggio Largo Trevisani",
+     "address": "Largo Trevisani, Alberobello",
+     "lat": 40.7865,
+     "lng": 17.2385,
+     "note": "Circa 240 m a piedi"
+    },
+    {
+     "name": "Parcheggio Via Indipendenza",
+     "address": "Via Indipendenza, Alberobello",
+     "lat": 40.7845,
+     "lng": 17.2405,
+     "note": "Circa 420 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "alberobello",
+   "sourceName": "TuttoAlberobello / Comune di Alberobello",
+   "sourceUrl": "https://www.tuttoalberobello.com/natale/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Largo Martellotta",
+   "venue": "Largo Martellotta",
+   "zone": "Valle d'Itria"
+  },
+  {
    "address": null,
    "category": "mercatino",
    "city": "Alessandria",
@@ -262,7 +714,9 @@
    "hours": "inaugurazione 18 dic ore 16:00; incontro con Babbo Natale 18 dic 16:00-19:00",
    "id": 383,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.alexala.it/image-proxy?url=https%3A%2F%2Fsid.alexala.it%2Fuploads%2Fevento%2Fcefc23d3e0063674d5e28aed6abe800b%2Ffoto%2Flocandinaa3_natale_2026.png&format=jpg&quality=85"
+   ],
    "lat": 44.912831,
    "lng": 8.615837,
    "parking": [
@@ -297,6 +751,403 @@
    "title": "Grande Chapiteau Quartiere Cristo",
    "venue": "Area verde antistante Scuola Morbelli",
    "zone": "Quartiere Cristo"
+  },
+  {
+   "address": "Largo Lo Quarter, Alghero",
+   "category": "mercatino",
+   "city": "Alghero",
+   "description": "Mercatini nel centro storico e pista di ghiaccio a Lo Quarter; possibile chiusura mercatini 25-26 dicembre e 1° gennaio.",
+   "endDate": "2027-01-10",
+   "hours": "Mercatini lun-ven 16:00-21:00, sab-dom e festivi 10:00-21:00; pista feriali 15:00-23:00, festivi 10:00-24:00",
+   "id": 1589,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.5618,
+   "lng": 8.3128,
+   "parking": [
+    {
+     "name": "Parcheggio Lo Quarter",
+     "address": "Via XX Settembre, Alghero",
+     "lat": 40.5615,
+     "lng": 8.3125,
+     "note": "Circa 40 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazzale della Pace",
+     "address": "Piazzale della Pace, Alghero",
+     "lat": 40.5595,
+     "lng": 8.3185,
+     "note": "Circa 550 m a piedi"
+    }
+   ],
+   "price": "Pista: 12 euro 30 minuti, 15 euro 60 minuti",
+   "region": "Sardegna",
+   "scope": "alghero",
+   "sourceName": "Comune di Alghero - programma Cap d'Any",
+   "sourceUrl": "https://comune.alghero.ss.it/.galleries/doc-notizie/Cap-DAny-2026-Programma-Web.pdf",
+   "startDate": "2026-12-01",
+   "title": "Mercatini di Natale e pista di pattinaggio a Lo Quarter",
+   "venue": "Centro storico e piazzale Lo Quarter",
+   "zone": "Riviera del Corallo"
+  },
+  {
+   "address": "Centro storico, Alghero",
+   "category": "musica",
+   "city": "Alghero",
+   "description": "Canti natalizi in algherese e concerto in Cattedrale con Enzo Favata e Nduduzo Makhathini, nel Cap d'Any de l'Alguer.",
+   "endDate": "2026-12-26",
+   "hours": "17:30 Cants de Llum; 19:30 Concerto di Santo Stefano in Cattedrale",
+   "id": 1586,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.5622,
+   "lng": 8.3148,
+   "parking": [
+    {
+     "name": "Parcheggio Lo Quarter",
+     "address": "Via XX Settembre, Alghero",
+     "lat": 40.5615,
+     "lng": 8.3125,
+     "note": "Circa 210 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazzale della Pace",
+     "address": "Piazzale della Pace, Alghero",
+     "lat": 40.5595,
+     "lng": 8.3185,
+     "note": "Circa 430 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Sardegna",
+   "scope": "alghero",
+   "sourceName": "bluAlghero / Alghero Turismo",
+   "sourceUrl": "https://www.blualghero.com/natale-capodanno-alghero-eventi/",
+   "startDate": "2026-12-26",
+   "title": "Cants de Llum e Concerto di Santo Stefano",
+   "venue": "Chiesa del Santissimo Nome di Gesù e Cattedrale di Santa Maria",
+   "zone": "Riviera del Corallo"
+  },
+  {
+   "address": "Piazza del Teatro, Alghero",
+   "category": "musica",
+   "city": "Alghero",
+   "description": "Percorso musicale per mezzosoprano, baritono, tromba e pianoforte.",
+   "endDate": "2026-12-27",
+   "hours": "20:30",
+   "id": 1587,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.5608,
+   "lng": 8.3138,
+   "parking": [
+    {
+     "name": "Parcheggio Lo Quarter",
+     "address": "Via XX Settembre, Alghero",
+     "lat": 40.5615,
+     "lng": 8.3125,
+     "note": "Circa 130 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazzale della Pace",
+     "address": "Piazzale della Pace, Alghero",
+     "lat": 40.5595,
+     "lng": 8.3185,
+     "note": "Circa 420 m a piedi"
+    }
+   ],
+   "price": "Gratuito con prenotazione",
+   "region": "Sardegna",
+   "scope": "alghero",
+   "sourceName": "bluAlghero / Alghero Turismo",
+   "sourceUrl": "https://www.blualghero.com/natale-capodanno-alghero-eventi/",
+   "startDate": "2026-12-27",
+   "title": "Natale all'Opera al Teatro Civico",
+   "venue": "Teatro Civico Gavì Ballero",
+   "zone": "Riviera del Corallo"
+  },
+  {
+   "address": "Banchina Dogana, Alghero",
+   "category": "festa",
+   "city": "Alghero",
+   "description": "Quattro ore di musica dal vivo in diretta su Canale 5 con Federica Panicucci e ospiti tra cui Gigi D'Alessio, Marco Masini, Patty Pravo e The Kolors.",
+   "endDate": "2027-01-01",
+   "hours": "21:30-01:30",
+   "id": 1588,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.5598,
+   "lng": 8.3115,
+   "parking": [
+    {
+     "name": "Parcheggio Lo Quarter",
+     "address": "Via XX Settembre, Alghero",
+     "lat": 40.5615,
+     "lng": 8.3125,
+     "note": "Circa 210 m a piedi"
+    },
+    {
+     "name": "Parcheggio Piazzale della Pace",
+     "address": "Piazzale della Pace, Alghero",
+     "lat": 40.5595,
+     "lng": 8.3185,
+     "note": "Circa 590 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Sardegna",
+   "scope": "alghero",
+   "sourceName": "bluAlghero / Comune di Alghero",
+   "sourceUrl": "https://www.blualghero.com/natale-capodanno-alghero-eventi/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno in Musica di Canale 5 al porto di Alghero",
+   "venue": "Banchina Dogana, porto di Alghero",
+   "zone": "Riviera del Corallo"
+  },
+  {
+   "address": "Chiesa di Santa Maria della Consolazione, Altamura",
+   "category": "musica",
+   "city": "Altamura",
+   "description": "Concerto del cartellone gratuito Un Magico Natale 2026 del Comune di Altamura (6 dicembre-6 gennaio, oltre 90 appuntamenti).",
+   "endDate": "2026-12-30",
+   "hours": "20:30",
+   "id": 1514,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.82947,
+   "lng": 16.55126,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza Duomo",
+     "address": "Piazza Duomo, 70022 Altamura BA",
+     "lat": 40.82867,
+     "lng": 16.55446,
+     "note": "Circa 280 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Puglia",
+   "scope": "altamura",
+   "sourceName": "Comune di Altamura",
+   "sourceUrl": "https://comune.altamura.ba.it/it/news/2094459",
+   "startDate": "2026-12-30",
+   "title": "Concerto della Natività – Theatre's Shadows",
+   "venue": "Chiesa di Santa Maria della Consolazione",
+   "zone": "Centro antico"
+  },
+  {
+   "address": "Chiesa della SS. Trasfigurazione, Altamura",
+   "category": "musica",
+   "city": "Altamura",
+   "description": "Concerto dell'Associazione Murgia Music Festival, ultimo dei quattro concerti di Un Magico Natale.",
+   "endDate": "2027-01-03",
+   "hours": "20:30",
+   "id": 1515,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.82247,
+   "lng": 16.55626,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza Duomo",
+     "address": "Piazza Duomo, 70022 Altamura BA",
+     "lat": 40.82867,
+     "lng": 16.55446,
+     "note": "Circa 710 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Puglia",
+   "scope": "altamura",
+   "sourceName": "Comune di Altamura",
+   "sourceUrl": "https://comune.altamura.ba.it/it/news/2094459",
+   "startDate": "2027-01-03",
+   "title": "Natale è Amore – concerto Murgia Music Festival",
+   "venue": "Auditorium Chiesa della SS. Trasfigurazione",
+   "zone": "Centro antico"
+  },
+  {
+   "address": "Parco San Giuliano, Altamura",
+   "category": "festa",
+   "city": "Altamura",
+   "description": "Presepe vivente con mercatini, artigiani e concerti serali; ingresso e parcheggio gratuiti, laboratori bambini a ticket.",
+   "endDate": "2027-01-05",
+   "hours": "Dalle 17:00 circa; spettacoli dalle 20:00",
+   "id": 1516,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.83747,
+   "lng": 16.56326,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza Duomo",
+     "address": "Piazza Duomo, 70022 Altamura BA",
+     "lat": 40.82867,
+     "lng": 16.55446,
+     "note": "Circa 1,2 km a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Puglia",
+   "scope": "altamura",
+   "sourceName": "AltamuraLive",
+   "sourceUrl": "https://altamuralive.it/2026/12/14/opresepio-il-19-e-20-dicembre-e-il-4-e-5-gennaio-la-magia-del-presepe-vivente-napoletano-di-altamura-alla-chiesa-carmine-nuovo/",
+   "startDate": "2027-01-04",
+   "title": "O'Presepio – Presepe Vivente Napoletano",
+   "venue": "Chiesa Carmine Nuovo (Maria Madre della Chiesa)",
+   "zone": "Centro antico"
+  },
+  {
+   "address": "Valle dei Mulini - Via Cardinale Marino del Giudice - Piazza Duomo, Amalfi",
+   "category": "festa",
+   "city": "Amalfi",
+   "description": "Gruppi folkloristici in sfilata tra Valle dei Mulini, via Cardinale Marino del Giudice e Piazza Duomo per le feste.",
+   "endDate": "2027-01-06",
+   "hours": "orari da programma comunale",
+   "id": 1562,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.6345,
+   "lng": 14.6028,
+   "parking": [
+    {
+     "name": "Parcheggio Luna Rossa",
+     "address": "Via Luna Rossa, Amalfi",
+     "lat": 40.6338,
+     "lng": 14.6006,
+     "note": "Circa 200 m a piedi"
+    },
+    {
+     "name": "Parcheggio Darsena",
+     "address": "Lungomare dei Cavalieri, Amalfi",
+     "lat": 40.6332,
+     "lng": 14.6038,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "amalfi",
+   "sourceName": "TrovaNapoli / Comune di Amalfi",
+   "sourceUrl": "https://www.trovanapoli.it/news/amalfi-natale-capodanno-2026-2027-programma-villaggio-di-natale-nyeamalfi/",
+   "startDate": "2026-12-26",
+   "title": "Capodanno Folk Amalfitano",
+   "venue": "Centro storico",
+   "zone": "Costiera Amalfitana"
+  },
+  {
+   "address": "Largo Cesareo Console, Amalfi",
+   "category": "musica",
+   "city": "Amalfi",
+   "description": "Concerto gratuito di Roberto Colella in duo all'Arsenale, nella rassegna InCanti d'Autore del Natale amalfitano.",
+   "endDate": "2026-12-28",
+   "hours": "19:00",
+   "id": 1559,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.6336,
+   "lng": 14.6018,
+   "parking": [
+    {
+     "name": "Parcheggio Luna Rossa",
+     "address": "Via Luna Rossa, Amalfi",
+     "lat": 40.6338,
+     "lng": 14.6006,
+     "note": "Circa 100 m a piedi"
+    },
+    {
+     "name": "Parcheggio Darsena",
+     "address": "Lungomare dei Cavalieri, Amalfi",
+     "lat": 40.6332,
+     "lng": 14.6038,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Campania",
+   "scope": "amalfi",
+   "sourceName": "TrovaNapoli / Comune di Amalfi",
+   "sourceUrl": "https://www.trovanapoli.it/news/amalfi-natale-capodanno-2026-2027-programma-villaggio-di-natale-nyeamalfi/",
+   "startDate": "2026-12-28",
+   "title": "Roberto Colella in duo - InCanti d'Autore",
+   "venue": "Arsenale della Repubblica",
+   "zone": "Costiera Amalfitana"
+  },
+  {
+   "address": "Piazza Duomo, Amalfi",
+   "category": "festa",
+   "city": "Amalfi",
+   "description": "Capodanno gratuito: dj set in Piazza Duomo nel pomeriggio, festa con Bianca Atzei in Piazza Flavio Gioia, fuochi a mezzanotte e disco show fino a notte fonda.",
+   "endDate": "2027-01-01",
+   "hours": "dalle 15:00; festa in Piazza Flavio Gioia dalle 23:00, fuochi a mezzanotte",
+   "id": 1560,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.6342,
+   "lng": 14.6025,
+   "parking": [
+    {
+     "name": "Parcheggio Luna Rossa",
+     "address": "Via Luna Rossa, Amalfi",
+     "lat": 40.6338,
+     "lng": 14.6006,
+     "note": "Circa 170 m a piedi"
+    },
+    {
+     "name": "Parcheggio Darsena",
+     "address": "Lungomare dei Cavalieri, Amalfi",
+     "lat": 40.6332,
+     "lng": 14.6038,
+     "note": "Circa 160 m a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Campania",
+   "scope": "amalfi",
+   "sourceName": "TrovaNapoli / Comune di Amalfi",
+   "sourceUrl": "https://www.trovanapoli.it/news/amalfi-natale-capodanno-2026-2027-programma-villaggio-di-natale-nyeamalfi/",
+   "startDate": "2026-12-31",
+   "title": "#NYEAMALFI - Capodanno ad Amalfi con Bianca Atzei",
+   "venue": "Piazza Duomo e Piazza Flavio Gioia",
+   "zone": "Costiera Amalfitana"
+  },
+  {
+   "address": "Largo Cesareo Console, Amalfi",
+   "category": "musica",
+   "city": "Amalfi",
+   "description": "Concerto di Capodanno di mezzogiorno all'Arsenale della Repubblica, nel programma Natale e Capodanno ad Amalfi.",
+   "endDate": "2027-01-01",
+   "hours": "12:00",
+   "id": 1561,
+   "imageUrl": null,
+   "images": [],
+   "lat": 40.6336,
+   "lng": 14.6018,
+   "parking": [
+    {
+     "name": "Parcheggio Luna Rossa",
+     "address": "Via Luna Rossa, Amalfi",
+     "lat": 40.6338,
+     "lng": 14.6006,
+     "note": "Circa 100 m a piedi"
+    },
+    {
+     "name": "Parcheggio Darsena",
+     "address": "Lungomare dei Cavalieri, Amalfi",
+     "lat": 40.6332,
+     "lng": 14.6038,
+     "note": "Circa 170 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "amalfi",
+   "sourceName": "TrovaNapoli / Comune di Amalfi",
+   "sourceUrl": "https://www.trovanapoli.it/news/amalfi-natale-capodanno-2026-2027-programma-villaggio-di-natale-nyeamalfi/",
+   "startDate": "2027-01-01",
+   "title": "Gran Concerto di Capodanno ad Amalfi",
+   "venue": "Arsenale della Repubblica",
+   "zone": "Costiera Amalfitana"
   },
   {
    "address": null,
@@ -448,7 +1299,9 @@
    "hours": "cadenza quasi quotidiana, orari nel programma comunale",
    "id": 240,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://andria-api.municipiumapp.it/s3/234/media/radici-del-natale-1.png"
+   ],
    "lat": 41.229678,
    "lng": 16.297459,
    "parking": [
@@ -761,7 +1614,10 @@
    "hours": null,
    "id": 75,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://archeologiavocidalpassato.com/wp-content/uploads/2026/12/aosta_megamuseo_mostra-e-la-casa-com-era_eta-del-rame_foto-megamuseo.jpg",
+    "https://archeologiavocidalpassato.com/wp-content/uploads/2026/12/aosta_megamuseo_mostra-e-la-casa-com-era_neolotico_foto-megamuseo.jpg"
+   ],
    "lat": 45.738624,
    "lng": 7.316098,
    "parking": [
@@ -1020,7 +1876,9 @@
    "hours": null,
    "id": 1245,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://comune.ardea.rm.it/sites/sito-comuneardea.cittadinopratico.it/files/2026-11/Natale%202026.jpg"
+   ],
    "lat": 41.60944,
    "lng": 12.54575,
    "parking": [
@@ -1504,1028 +2362,6 @@
    "title": "Alphonse Mucha",
    "venue": "Museo Civico di Palazzo Mazzetti",
    "zone": "centro"
-  },
-  {
-   "address": null,
-   "category": "festa",
-   "city": "Avellino",
-   "description": "Cinquecento metri quadrati di proiezioni artistiche sulle facciate e sul Vescovato, con opere di Gennaro Vallifuoco.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 380,
-   "imageUrl": "https://sistemairpinia.provincia.avellino.it/sites/default/files/styles/miniatura_gallery/public/2026-12/Screenshot%20%28318%29_0.png?itok=6RgQC_fI",
-   "images": [
-    "https://sistemairpinia.provincia.avellino.it/sites/default/files/styles/miniatura_gallery/public/2026-12/Screenshot%20%28318%29_0.png?itok=6RgQC_fI"
-   ],
-   "lat": 40.91439,
-   "lng": 14.792599,
-   "parking": [
-    {
-     "address": "Piazzale della Resistenza, 59/61, Avellino",
-     "lat": 40.916947,
-     "lng": 14.793978,
-     "name": "Parcheggio 2",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "Via G. Marotta, Avellino",
-     "lat": 40.917612,
-     "lng": 14.790072,
-     "name": "Parcheggio a Pagamento",
-     "note": "Circa 550 m a piedi"
-    },
-    {
-     "address": "Avellino",
-     "lat": 40.918052,
-     "lng": 14.794135,
-     "name": "Parcheggio privato",
-     "note": "Circa 550 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Campania",
-   "scope": "avellino",
-   "sourceName": "Sistema Irpinia (Provincia di Avellino)",
-   "sourceUrl": "https://sistemairpinia.provincia.avellino.it/en/node/7934",
-   "startDate": "2026-12-05",
-   "title": "Arte in Luce – videomapping in Piazza Libertà",
-   "venue": "Piazza Libertà",
-   "zone": "centro"
-  },
-  {
-   "address": null,
-   "category": "mercatino",
-   "city": "Avellino",
-   "description": "Casette bianche con artigiani e sapori irpini, pista sul ghiaccio, giostra, burattini e Casa di Babbo Natale.",
-   "endDate": "2027-01-10",
-   "hours": "attrazioni 10:00-mezzanotte",
-   "id": 377,
-   "imageUrl": "https://www.gazzettadellirpinia.it/wp-content/uploads/2026/12/LOeZnQJSEEvI.jpg",
-   "images": [
-    "https://www.gazzettadellirpinia.it/wp-content/uploads/2026/12/LOeZnQJSEEvI.jpg"
-   ],
-   "lat": 40.914196,
-   "lng": 14.788876,
-   "parking": [
-    {
-     "address": "Corso Europa, 135, Avellino",
-     "lat": 40.913007,
-     "lng": 14.786628,
-     "name": "Parcheggio Corso Europa",
-     "note": "Circa 300 m a piedi"
-    },
-    {
-     "address": "Via G. Marotta, Avellino",
-     "lat": 40.917612,
-     "lng": 14.790072,
-     "name": "Parcheggio a Pagamento",
-     "note": "Circa 500 m a piedi"
-    },
-    {
-     "address": "Piazzale della Resistenza, 59/61, Avellino",
-     "lat": 40.916947,
-     "lng": 14.793978,
-     "name": "Parcheggio 2",
-     "note": "Circa 700 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Campania",
-   "scope": "avellino",
-   "sourceName": "Gazzetta dell'Irpinia",
-   "sourceUrl": "https://www.gazzettadellirpinia.it/2026/12/11/la-magia-del-natale-illumina-avellino-con-la-terza-edizione-del-christmas-village/",
-   "startDate": "2026-12-11",
-   "title": "Avellino Christmas Village e mercatini",
-   "venue": "Corso Vittorio Emanuele, Piazza della Libertà, Viale Italia",
-   "zone": "centro"
-  },
-  {
-   "address": "Via Medail, Bardonecchia",
-   "category": "mostra",
-   "city": "Bardonecchia",
-   "description": "Oltre 150 presepi illuminati in vie, vicoli, piazze, cappelle, fontane e vetrine del paese e delle frazioni.",
-   "endDate": "2027-01-17",
-   "hours": null,
-   "id": 1414,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.07817,
-   "lng": 6.70677,
-   "parking": [
-    {
-     "name": "Parcheggio Campo Smith",
-     "address": "Regione Campo Smith, Bardonecchia",
-     "lat": 45.07166,
-     "lng": 6.69641,
-     "note": "Circa 1,1 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Piemonte",
-   "scope": "bardonecchia",
-   "sourceName": "Bardonecchia Turismo",
-   "sourceUrl": "https://bardonecchia.it/wp-content/uploads/2026/12/Bardonecchia-Welcome-News-10-13-dicembre-26.pdf",
-   "startDate": "2026-12-07",
-   "title": "Bardonecchia Paese dei Presepi",
-   "venue": "Via Medail, Borgo Vecchio e frazioni",
-   "zone": "Centro e frazioni"
-  },
-  {
-   "address": "Piazza Valle Stretta 4, Bardonecchia",
-   "category": "mostra",
-   "city": "Bardonecchia",
-   "description": "Mostra collettiva di scultura e intaglio del legno.",
-   "endDate": "2027-01-10",
-   "hours": "14:30-17:30",
-   "id": 1416,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.07634,
-   "lng": 6.69668,
-   "parking": [
-    {
-     "name": "Parcheggio Campo Smith",
-     "address": "Regione Campo Smith, Bardonecchia",
-     "lat": 45.07166,
-     "lng": 6.69641,
-     "note": "Circa 520 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Piemonte",
-   "scope": "bardonecchia",
-   "sourceName": "Turismo Torino e Provincia",
-   "sourceUrl": "https://turismotorino.org/en/visit/events/legno-sgorbie-and-fantasie",
-   "startDate": "2026-12-28",
-   "title": "Legno, sgorbie & fantasie",
-   "venue": "Palazzo delle Feste",
-   "zone": "Centro"
-  },
-  {
-   "address": "Piazza Valle Stretta 4, Bardonecchia",
-   "category": "musica",
-   "city": "Bardonecchia",
-   "description": "Concerto dell'ECLETTICA Orchestra diretta da Stefano Maccagno, stagione Bardonecchia Scena 1312.",
-   "endDate": "2027-01-01",
-   "hours": "21:00",
-   "id": 1415,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.07634,
-   "lng": 6.69668,
-   "parking": [
-    {
-     "name": "Parcheggio Campo Smith",
-     "address": "Regione Campo Smith, Bardonecchia",
-     "lat": 45.07166,
-     "lng": 6.69641,
-     "note": "Circa 520 m a piedi"
-    }
-   ],
-   "price": "10 € + prevendita",
-   "region": "Piemonte",
-   "scope": "bardonecchia",
-   "sourceName": "Turismo Torino e Provincia",
-   "sourceUrl": "https://turismotorino.org/en/visit/events/amarcord",
-   "startDate": "2027-01-01",
-   "title": "Amarcord – Concerto di Capodanno",
-   "venue": "Palazzo delle Feste, Sala Viglione",
-   "zone": "Centro"
-  },
-  {
-   "address": "Strada San Benedetto 15",
-   "category": "mostra",
-   "city": "Bari",
-   "description": "Viaggio nell'arte presepiale tra pietra, cartapesta e dettaglio, a cura del Gruppo Presepisti San Nicola. È promossa dalla Fondazione Teatro Petruzzelli.",
-   "endDate": "2027-01-10",
-   "hours": null,
-   "id": 169,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.12,
-   "lng": 16.87,
-   "parking": [
-    {
-     "address": "Bari",
-     "lat": 41.114843,
-     "lng": 16.870536,
-     "name": "Parcheggio Interrato",
-     "note": "Circa 750 m a piedi"
-    },
-    {
-     "address": "Parcheggio, Bari",
-     "lat": 41.104652,
-     "lng": 16.879748,
-     "name": "Parcheggio",
-     "note": "Circa 2,5 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "bari",
-   "sourceName": "Comune di Bari",
-   "sourceUrl": "https://www.comune.bari.it/-/natale-a-bari-2026-il-vero-dono-sei-tu-presentato-il-cartellone-con-oltre-200-eventi-per-il-lungo-mese-di-festa.-domani-il-via-con-l-accensione-dell-albero-in-piazza-del-ferrarese",
-   "startDate": "2026-12-06",
-   "title": "Et Incarnatus Est",
-   "venue": "Palazzo San Michele",
-   "zone": "Bari Vecchia"
-  },
-  {
-   "address": null,
-   "category": "bambini",
-   "city": "Bari",
-   "description": "Villaggio con Casa di Babbo Natale, Casa dell'Elfo, ufficio postale e laboratori per i più piccoli. Le Casette del Dono ospitano le associazioni di volontariato.",
-   "endDate": "2027-01-06",
-   "hours": "Lunedì-venerdì 17:30-20:30; weekend e festivi 09:00-22:00",
-   "id": 167,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.125593,
-   "lng": 16.86184,
-   "parking": [
-    {
-     "address": "Via Gioacchino Murat, Bari",
-     "lat": 41.127649,
-     "lng": 16.864076,
-     "name": "Parcheggio Via Gioacchino Murat",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "Largo Angelo Fraccacreta, Bari",
-     "lat": 41.128265,
-     "lng": 16.863991,
-     "name": "Parcheggio Largo Angelo Fraccacreta",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Via Abate Giacinto Gimma, Bari",
-     "lat": 41.124669,
-     "lng": 16.870019,
-     "name": "Parcheggio Via Abate Giacinto Gimma",
-     "note": "Circa 900 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "bari",
-   "sourceName": "Comune di Bari",
-   "sourceUrl": "https://www.comune.bari.it/-/natale-a-bari-2026-il-vero-dono-sei-tu-presentato-il-cartellone-con-oltre-200-eventi-per-il-lungo-mese-di-festa.-domani-il-via-con-l-accensione-dell-albero-in-piazza-del-ferrarese",
-   "startDate": "2026-12-06",
-   "title": "Villaggio di Babbo Natale",
-   "venue": "Piazza Garibaldi",
-   "zone": "Murat"
-  },
-  {
-   "address": null,
-   "category": "cibo",
-   "city": "Bari",
-   "description": "Trentasei casette di artigianato e sedici stand di prodotti tipici e gastronomia. La piazza ospita anche lo studio radiofonico a cielo aperto di Radionorba.",
-   "endDate": "2027-01-06",
-   "hours": "Da mattina a sera",
-   "id": 168,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.120596,
-   "lng": 16.869912,
-   "parking": [
-    {
-     "address": "Parcheggio sotterraneo, Bari",
-     "lat": 41.119921,
-     "lng": 16.867854,
-     "name": "Gestipark Battisti",
-     "note": "Circa 250 m a piedi"
-    },
-    {
-     "address": "Via Abate Giacinto Gimma, Bari",
-     "lat": 41.124669,
-     "lng": 16.870019,
-     "name": "Parcheggio Via Abate Giacinto Gimma",
-     "note": "Circa 600 m a piedi"
-    },
-    {
-     "address": "Via Giuseppe Re David, Bari",
-     "lat": 41.116027,
-     "lng": 16.87415,
-     "name": "Parcheggio Via Giuseppe Re David",
-     "note": "Circa 800 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "bari",
-   "sourceName": "Comune di Bari",
-   "sourceUrl": "https://www.comune.bari.it/-/natale-a-bari-2026-il-vero-dono-sei-tu-presentato-il-cartellone-con-oltre-200-eventi-per-il-lungo-mese-di-festa.-domani-il-via-con-l-accensione-dell-albero-in-piazza-del-ferrarese",
-   "startDate": null,
-   "title": "Villaggio del Gusto",
-   "venue": "Piazza Umberto",
-   "zone": "Murat"
-  },
-  {
-   "address": "Piazza Castello 76121",
-   "category": "mostra",
-   "city": "Barletta",
-   "description": "Confronto tra Pop Art di Andy Warhol e street art di Banksy, due modi opposti di usare le immagini popolari. Vedi nota su data di chiusura in Could not verify.",
-   "endDate": "2027-01-09",
-   "hours": "09:00-19:00, chiuso lunedì",
-   "id": 233,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.32115,
-   "lng": 16.289021,
-   "parking": [
-    {
-     "address": "Via Ferdinando I d'Aragona, 96, Barletta",
-     "lat": 41.317883,
-     "lng": 16.285614,
-     "name": "Parcheggio Moto",
-     "note": "Circa 600 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 50, Barletta",
-     "lat": 41.31804,
-     "lng": 16.28343,
-     "name": "Parcheggio Moto",
-     "note": "Circa 750 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 950 m a piedi"
-    }
-   ],
-   "price": "intero 13 euro, ridotto gruppi 10 euro",
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "Viaggiare in Puglia",
-   "sourceUrl": "https://viaggiareinpuglia.it/it/dettaglio-evento/mostra-warhol-vs-banksy",
-   "startDate": "2026-11-28",
-   "title": "Warhol vs Banksy",
-   "venue": "Castello di Barletta",
-   "zone": null
-  },
-  {
-   "address": null,
-   "category": "altro",
-   "city": "Barletta",
-   "description": "Percorso di luci tra le vie del centro e i palazzi storici, inaugurato in piazza Aldo Moro, nel programma regionale Segui le stelle.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 234,
-   "imageUrl": "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg",
-   "images": [
-    "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg"
-   ],
-   "lat": 41.319761,
-   "lng": 16.280277,
-   "parking": [
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 250 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 50, Barletta",
-     "lat": 41.31804,
-     "lng": 16.28343,
-     "name": "Parcheggio Moto",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 96, Barletta",
-     "lat": 41.317883,
-     "lng": 16.285614,
-     "name": "Parcheggio Moto",
-     "note": "Circa 650 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "L'Edicola",
-   "sourceUrl": "https://ledicola.it/puglia/segui-le-stelle-il-programma-delle-feste-in-puglia/",
-   "startDate": "2026-11-29",
-   "title": "Luminarie artistiche",
-   "venue": "Piazza Aldo Moro e vie del centro",
-   "zone": "centro"
-  },
-  {
-   "address": null,
-   "category": "festa",
-   "city": "Barletta",
-   "description": "Tre serate della Parrocchia Sacra Famiglia con scena della Natività e quadri viventi dedicati ad arti e antichi mestieri.",
-   "endDate": "2027-01-05",
-   "hours": "date 20 dicembre, 3 e 5 gennaio, 18:30-21:00",
-   "id": 235,
-   "imageUrl": "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531.jpg",
-   "images": [
-    "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531.jpg",
-    "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531-750x375.jpg",
-    "https://www.viaggiando-italia.it/wp-content/uploads/2026/12/Presepe-Vivente-a-Barletta-Barletta-20-dic-2026-5-gen-2027-Buzz-Event-Map-111531-1140x570.jpg"
-   ],
-   "lat": 41.314529,
-   "lng": 16.26913,
-   "parking": [
-    {
-     "address": "Via della Repubblica, Barletta",
-     "lat": 41.319669,
-     "lng": 16.262965,
-     "name": "Parcheggio Auto",
-     "note": "Circa 1,0 km a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 1,4 km a piedi"
-    },
-    {
-     "address": "Barletta",
-     "lat": 41.324943,
-     "lng": 16.26855,
-     "name": "Parcheggio colosseo",
-     "note": "Circa 1,5 km a piedi"
-    }
-   ],
-   "price": "ingresso libero",
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "Viaggiando Italia",
-   "sourceUrl": "https://www.viaggiando-italia.it/presepe-vivente-a-barletta-a-villa-bonelli-tra-nativita-e-antichi-mestieri/",
-   "startDate": "2026-12-20",
-   "title": "Presepe Vivente",
-   "venue": "Villa Bonelli",
-   "zone": null
-  },
-  {
-   "address": null,
-   "category": "musica",
-   "city": "Barletta",
-   "description": "Concerto mattutino dell'Epifania lungo il corso principale, chiusura del programma natalizio regionale in città.",
-   "endDate": "2027-01-06",
-   "hours": "10:30-13:30",
-   "id": 236,
-   "imageUrl": "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg",
-   "images": [
-    "https://ledicola.it/wp-content/uploads/2026/11/presentazione-segui-le-stelle-7.jpeg"
-   ],
-   "lat": 41.319761,
-   "lng": 16.280277,
-   "parking": [
-    {
-     "address": "Via Ferdinando I d'Aragona, 9, Barletta",
-     "lat": 41.318288,
-     "lng": 16.281351,
-     "name": "Parcheggio Moto",
-     "note": "Circa 250 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 50, Barletta",
-     "lat": 41.31804,
-     "lng": 16.28343,
-     "name": "Parcheggio Moto",
-     "note": "Circa 400 m a piedi"
-    },
-    {
-     "address": "Via Ferdinando I d'Aragona, 96, Barletta",
-     "lat": 41.317883,
-     "lng": 16.285614,
-     "name": "Parcheggio Moto",
-     "note": "Circa 650 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Puglia",
-   "scope": "barletta",
-   "sourceName": "L'Edicola",
-   "sourceUrl": "https://ledicola.it/puglia/segui-le-stelle-il-programma-delle-feste-in-puglia/",
-   "startDate": "2027-01-06",
-   "title": "Gran Concerto dell'Epifania",
-   "venue": "Corso Vittorio Emanuele II",
-   "zone": "centro"
-  },
-  {
-   "address": "Piazza San Rocco, Miola, 38042 Baselga di Piné TN",
-   "category": "festa",
-   "city": "Baselga di Piné",
-   "description": "Miola si trasforma nel Paese dei Presepi: decine di presepi su finestrelle e antichi portici, tra cui il presepe mobile della Famiglia Anesin, gioco degli oggetti nascosti, Casa dei 1000 Presepi a El Casel e Delizie a km 0 in piazza San Rocco. Appuntamenti: Festa degli Artigiani 26 dicembre, Notte delle Renne 27 dicembre fino alle 21:00, Festa del Tortel di Patate 3 gennaio, Arriva la Befana 6 gennaio. Trenino di Natale gratuito tra Miola, lago di Serraia e centro di Baselga (6 fermate, giro di circa 30 minuti).",
-   "endDate": "2027-01-06",
-   "hours": "Dal 26 dicembre 2026 al 6 gennaio 2027 tutti i giorni 10:30-17:30 (prima: 5-8, 12, 13, 19 e 20 dicembre). Trenino di Natale gratuito 10:00-18:00 il 26-31 dicembre e 4-6 gennaio; Casa dei 1000 Presepi a El Casel 10:30-17:00 nei giorni di apertura",
-   "id": 1260,
-   "imageUrl": null,
-   "images": [
-    "https://www.elpaesdeipresepi.it/wp-content/uploads/2024/10/PRESEPI-300x219.png",
-    "https://www.elpaesdeipresepi.it/wp-content/uploads/2023/12/casel-300x213.png"
-   ],
-   "lat": 46.12695,
-   "lng": 11.24893,
-   "parking": [
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 360 m a piedi"
-    },
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 910 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "El Paes dei Presepi",
-   "sourceUrl": "https://www.elpaesdeipresepi.it/",
-   "startDate": "2026-12-05",
-   "title": "El Paes dei Presepi",
-   "venue": "Centro storico di Miola di Piné",
-   "zone": "Miola"
-  },
-  {
-   "address": "Via del Lido 2/A, 38042 Baselga di Piné TN",
-   "category": "altro",
-   "city": "Baselga di Piné",
-   "description": "La biblioteca LAC di Baselga di Piné propone appuntamenti per grandi e piccini tra lettura e divertimento: gruppo di lettura per adulti e club del libro per ragazzi 11-14 anni.",
-   "endDate": "2027-01-23",
-   "hours": "Prossimi appuntamenti: 8 gennaio 2027 ore 17:30 Gruppo di lettura (Furore di Steinbeck); 23 gennaio 2027 ore 16:00 Il club del libro per ragazzi 11-14 anni. Biblioteca chiusa il 24, 25, 26, 27, 28 e 31 dicembre 2026 e il 1, 3, 4 e 6 gennaio 2027",
-   "id": 1266,
-   "imageUrl": null,
-   "images": [
-    "https://www.visittrentino.info/assets-basic/events/trento/attivita-in-biblioteca-lac_92200845/7873903/image-thumb__7873903__detailGallery/attivita-in-biblioteca-lac_92200845_1.c8f50635.jpg"
-   ],
-   "lat": 46.13338,
-   "lng": 11.25404,
-   "parking": [
-    {
-     "address": "Via Cesare Battisti, Baselga di Piné",
-     "lat": 46.13421,
-     "lng": 11.24928,
-     "name": "Parcheggio APT",
-     "note": "Circa 380 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 410 m a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 730 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrentino",
-   "sourceUrl": "https://www.visittrentino.info/it/guida/eventi/incontri-e-attivita-in-biblioteca_e_92200845",
-   "startDate": "2026-12-22",
-   "title": "Attività in biblioteca LAC",
-   "venue": "Biblioteca LAC",
-   "zone": "Centro"
-  },
-  {
-   "address": "Via Cesare Battisti 106, 38042 Baselga di Piné TN",
-   "category": "teatro",
-   "city": "Baselga di Piné",
-   "description": "Rassegna cinematografica invernale per tutta la famiglia al Centro Congressi Piné 1000: ultime uscite, animazione, commedie e grandi ritorni, da Dune parte tre e Avengers Doomsday a Bentornati al Sud e Angry Birds 3. Programma completo e prevendita su Trentino Spettacoli.",
-   "endDate": "2027-01-31",
-   "hours": "Proiezioni alle 17:00 e/o 20:30 secondo il giorno: 25 dicembre Dune parte tre 20:30; 26 dicembre Hexe 17:00 e Bentornati al Sud 20:30; 28 dicembre Avengers Doomsday 17:00 e Salute! 20:30; 29 dicembre Jumanji Open World 20:30; 30 dicembre Dune parte tre 17:00 e Nella Gioia e nel Dolore 20:30; poi 1, 2, 3, 4, 5, 6, 9, 10, 16, 17, 23, 24, 30 e 31 gennaio. Biglietteria aperta 30 minuti prima",
-   "id": 1262,
-   "imageUrl": null,
-   "images": [
-    "https://www.visittrento.it/imports/images/event/cinema-a-baselga-di-pin-f11aef21-dc97-5028-8173-22bbc418b28f/22306/image-thumb__22306__editorialGallery/content-dam-org-7-images-full-rights-eventi-baselga-di-pine-cinema-baselga-composizione-negli-elementi-del-film-di-vista-superiore-su-fondo-bianco.d886afaa.jpg"
-   ],
-   "lat": 46.13383,
-   "lng": 11.24857,
-   "parking": [
-    {
-     "address": "Via Cesare Battisti, Baselga di Piné",
-     "lat": 46.13421,
-     "lng": 11.24928,
-     "name": "Parcheggio APT",
-     "note": "Circa 70 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 160 m a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 870 m a piedi"
-    }
-   ],
-   "price": "Intero 7 €, ridotto 5 € (over 65, under 14, studenti fino a 25 anni, Trento Guest Card)",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/it/eventi/cinema-a-baselga-di-pine",
-   "startDate": "2026-12-25",
-   "title": "Cinema a Baselga di Piné",
-   "venue": "Centro Congressi Piné 1000 - Sala cinema",
-   "zone": "Centro"
-  },
-  {
-   "address": "Faida, 38042 Baselga di Piné TN",
-   "category": "musica",
-   "city": "Baselga di Piné",
-   "description": "Concerto di Natale del Coro Abete Rosso di Bedollo nella chiesa di Faida di Piné: una serata di musica e ricordi, in ricordo degli amici, nel clima intimo delle festività natalizie.",
-   "endDate": "2026-12-26",
-   "hours": "20:30-22:30",
-   "id": 1264,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.11058,
-   "lng": 11.25269,
-   "parking": [
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 1,8 km a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 1,8 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/it/eventi/melodie-dal-cuore-coro-abete-rosso",
-   "startDate": "2026-12-26",
-   "title": "Melodie dal Cuore - Coro Abete Rosso",
-   "venue": "Chiesa della SS. Trinità di Faida",
-   "zone": "Faida"
-  },
-  {
-   "address": "Via Cesare Battisti 106, 38042 Baselga di Piné TN",
-   "category": "bambini",
-   "city": "Baselga di Piné",
-   "description": "Spettacolo teatrale natalizio per famiglie con bambini dai 3 anni: attraverso cinque casette, come le finestrelle di un calendario dell'Avvento, Benedetta e Marta raccontano storie dolci di Natale tra desideri e sogni.",
-   "endDate": "2026-12-27",
-   "hours": "17:00-18:00 (durata 55 minuti)",
-   "id": 1263,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.13383,
-   "lng": 11.24857,
-   "parking": [
-    {
-     "address": "Via Cesare Battisti, Baselga di Piné",
-     "lat": 46.13421,
-     "lng": 11.24928,
-     "name": "Parcheggio APT",
-     "note": "Circa 70 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 160 m a piedi"
-    },
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 870 m a piedi"
-    }
-   ],
-   "price": "Ingresso unico 5 €",
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/en/events/pandizenzero-sweet-christmas-stories-centro-congressi-pine-1000",
-   "startDate": "2026-12-27",
-   "title": "PanDiZenzero - Storie dolci di Natale",
-   "venue": "Centro Congressi Piné 1000 - Sala cinema",
-   "zone": "Centro"
-  },
-  {
-   "address": "Via della Chiesa, Miola, 38042 Baselga di Piné TN",
-   "category": "musica",
-   "city": "Baselga di Piné",
-   "description": "Concerto folk natalizio del trio Rudemà (provincia di Belluno) nella chiesa di San Rocco a Miola: un viaggio musicale tra tradizioni popolari europee e canti di Natale, promosso da FederReti.",
-   "endDate": "2026-12-28",
-   "hours": "20:30-22:30",
-   "id": 1265,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.12673,
-   "lng": 11.24718,
-   "parking": [
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 490 m a piedi"
-    },
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 320 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 950 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/en/events/rudema-on-the-shepherds-trail-miola-di-pine",
-   "startDate": "2026-12-28",
-   "title": "Rudemà - Sul Sentiero dei Pastori",
-   "venue": "Chiesa di San Rocco, Miola",
-   "zone": "Miola"
-  },
-  {
-   "address": "Piazza San Rocco, Miola, 38042 Baselga di Piné TN",
-   "category": "bambini",
-   "city": "Baselga di Piné",
-   "description": "Tre laboratori creativi per bambini e ragazzi al Paes dei Presepi di Miola: 30 dicembre addobbo natalizio in pasta di sale, 3 gennaio lanterna personalizzata di inizio anno, 5 gennaio calza della Befana da appendere in casa.",
-   "endDate": "2027-01-05",
-   "hours": "30 dicembre 2026, 3 e 5 gennaio 2027, sempre 14:00-16:00",
-   "id": 1261,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.12695,
-   "lng": 11.24893,
-   "parking": [
-    {
-     "address": "Via dello Stadio 17, Miola, Baselga di Piné",
-     "lat": 46.1268,
-     "lng": 11.2536,
-     "name": "Parcheggio Ice Rink Piné",
-     "note": "Circa 360 m a piedi"
-    },
-    {
-     "address": "Via del 26 Maggio, Baselga di Piné",
-     "lat": 46.12546,
-     "lng": 11.24352,
-     "name": "Parcheggio Via del 26 Maggio",
-     "note": "Circa 450 m a piedi"
-    },
-    {
-     "address": "Viale della Serraia, Baselga di Piné",
-     "lat": 46.13514,
-     "lng": 11.24937,
-     "name": "Parcheggio Lido del Lago di Serraia",
-     "note": "Circa 910 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "baselga-di-pine",
-   "sourceName": "VisitTrento (APT Trento)",
-   "sourceUrl": "https://www.visittrento.it/en/events/workshops-el-paes-dei-presepi",
-   "startDate": "2026-12-30",
-   "title": "Laboratori creativi - El Paes dei Presepi",
-   "venue": "Piazza San Rocco, Miola",
-   "zone": "Miola"
-  },
-  {
-   "address": "Via Cavour, Piazze, 38043 Bedollo TN",
-   "category": "sport",
-   "city": "Bedollo",
-   "description": "Campo scuola sulla neve a Piazze di Bedollo, vicino al Lago delle Piazze: pista di circa 200 metri con impianto di risalita rinnovato, pista bob e slittino, snow tubing, lezioni di sci e snowboard per adulti e bambini, noleggio attrezzatura e ciaspolate. Stagione 2026/2027 aperta dal 19 dicembre 2026.",
-   "endDate": "2027-02-28",
-   "hours": "Dal 19 dicembre 2026 al 6 gennaio 2027 tutti i giorni 9:00-16:00 (chiuso a Natale); dal 7 gennaio al 28 febbraio 2027 lunedì-venerdì 14:00-17:00, sabato e domenica 9:00-17:00. Verificare neve e aperture sul sito ufficiale",
-   "id": 1269,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.15769,
-   "lng": 11.28761,
-   "parking": [
-    {
-     "address": "Via Cavour, Piazze di Bedollo",
-     "lat": 46.15549,
-     "lng": 11.27859,
-     "name": "Parcheggio Lago delle Piazze",
-     "note": "Circa 740 m a piedi"
-    },
-    {
-     "address": "Centrale di Bedollo",
-     "lat": 46.162,
-     "lng": 11.30417,
-     "name": "Parcheggio Campo Sportivo di Centrale",
-     "note": "Circa 1,4 km a piedi"
-    }
-   ],
-   "price": "A pagamento (skipass e noleggio)",
-   "region": "Trentino-Alto Adige",
-   "scope": "bedollo",
-   "sourceName": "Winter Park Pradis-ci",
-   "sourceUrl": "https://www.winterparkpradis-ci.it/",
-   "startDate": "2026-12-19",
-   "title": "Winter Park Pradis-ci - stagione sulla neve",
-   "venue": "Winter Park Pradis-ci, Lago delle Piazze",
-   "zone": "Piazze"
-  },
-  {
-   "address": "Via Verdi, Centrale, 38043 Bedollo TN",
-   "category": "musica",
-   "city": "Bedollo",
-   "description": "Serata tra grandi poeti e musica dal vivo, da Dante a Leonardo Mello, al Teatro Comunale di Bedollo, a cura dell'associazione Tebe APS.",
-   "endDate": "2026-12-29",
-   "hours": "20:00",
-   "id": 1267,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.16209,
-   "lng": 11.30371,
-   "parking": [
-    {
-     "address": "Via Giuseppe Verdi, Centrale di Bedollo",
-     "lat": 46.16211,
-     "lng": 11.30411,
-     "name": "Parcheggio Via Giuseppe Verdi",
-     "note": "Circa 30 m a piedi"
-    },
-    {
-     "address": "Centrale di Bedollo",
-     "lat": 46.162,
-     "lng": 11.30417,
-     "name": "Parcheggio Campo Sportivo di Centrale",
-     "note": "Circa 40 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "bedollo",
-   "sourceName": "Tebe APS",
-   "sourceUrl": "https://www.apstebe.org/",
-   "startDate": "2026-12-29",
-   "title": "Poesia&Musica",
-   "venue": "Teatro Comunale di Bedollo",
-   "zone": "Centrale"
-  },
-  {
-   "address": "Via Verdi, Centrale, 38043 Bedollo TN",
-   "category": "teatro",
-   "city": "Bedollo",
-   "description": "Commedia dialettale brillante in due atti di Fabio Svaldi, con la compagnia di Tebe, al Teatro Comunale di Bedollo (nuova data).",
-   "endDate": "2027-01-30",
-   "hours": "20:30",
-   "id": 1268,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.16209,
-   "lng": 11.30371,
-   "parking": [
-    {
-     "address": "Via Giuseppe Verdi, Centrale di Bedollo",
-     "lat": 46.16211,
-     "lng": 11.30411,
-     "name": "Parcheggio Via Giuseppe Verdi",
-     "note": "Circa 30 m a piedi"
-    },
-    {
-     "address": "Centrale di Bedollo",
-     "lat": 46.162,
-     "lng": 11.30417,
-     "name": "Parcheggio Campo Sportivo di Centrale",
-     "note": "Circa 40 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Trentino-Alto Adige",
-   "scope": "bedollo",
-   "sourceName": "Tebe APS",
-   "sourceUrl": "https://www.apstebe.org/",
-   "startDate": "2027-01-30",
-   "title": "Piciola bosìa, gran rebalton",
-   "venue": "Teatro Comunale di Bedollo",
-   "zone": "Centrale"
-  },
-  {
-   "address": null,
-   "category": "cibo",
-   "city": "Belluno",
-   "description": "Cucina sempre attiva con piatti caldi, dolci, cioccolata calda e vin brulé.",
-   "endDate": "2027-01-06",
-   "hours": "lun-ven 10:00-22:00; sabato, domenica e festivi 10:00-24:00",
-   "id": 328,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.139228,
-   "lng": 12.215986,
-   "parking": [
-    {
-     "address": "Piazza Giorgio Piloni, 20/21, Belluno",
-     "lat": 46.140727,
-     "lng": 12.216272,
-     "name": "Parcheggio Piazza Piloni",
-     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Viale dei Dendrofori, Belluno",
-     "lat": 46.137374,
-     "lng": 12.215994,
-     "name": "Parcheggio di Lambioi",
-     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via Ippolito Caffi, 17, Belluno",
-     "lat": 46.140598,
-     "lng": 12.213933,
-     "name": "Parcheggio Caffi",
-     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Veneto",
-   "scope": "belluno",
-   "sourceName": "Portale Eventi",
-   "sourceUrl": "https://portaleventi.it/evento/natale-a-belluno",
-   "startDate": "2026-11-27",
-   "title": "Area Food & Drink",
-   "venue": "Piazza dei Martiri e centro storico",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
-   "category": "mercatino",
-   "city": "Belluno",
-   "description": "Casette in legno con manufatti artigianali e specialità enogastronomiche, espositori a rotazione settimanale.",
-   "endDate": "2027-01-06",
-   "hours": "12-13 dicembre 10:00-19:00; 18 dicembre apertura ore 17:00; 19 dicembre-6 gennaio tutti i giorni 10:00-19:00; 25 dicembre chiuso",
-   "id": 325,
-   "imageUrl": null,
-   "images": [],
-   "lat": 46.139228,
-   "lng": 12.215986,
-   "parking": [
-    {
-     "address": "Piazza Giorgio Piloni, 20/21, Belluno",
-     "lat": 46.140727,
-     "lng": 12.216272,
-     "name": "Parcheggio Piazza Piloni",
-     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Viale dei Dendrofori, Belluno",
-     "lat": 46.137374,
-     "lng": 12.215994,
-     "name": "Parcheggio di Lambioi",
-     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Via Ippolito Caffi, 17, Belluno",
-     "lat": 46.140598,
-     "lng": 12.213933,
-     "name": "Parcheggio Caffi",
-     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Veneto",
-   "scope": "belluno",
-   "sourceName": "Portale Eventi",
-   "sourceUrl": "https://portaleventi.it/evento/natale-a-belluno",
-   "startDate": "2026-11-27",
-   "title": "Mercatini di Natale in Piazza dei Martiri",
-   "venue": "Piazza dei Martiri",
-   "zone": "centro storico"
   }
  ],
  "updatedAt": "2026-12-26"

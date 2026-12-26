@@ -50,7 +50,9 @@
    "hours": "20:30",
    "id": 1305,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Ftennapnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fpresepe2%2F43008-2-ita-IT%2Fpresepe_reference.png"
+   ],
    "lat": 46.01313,
    "lng": 11.26644,
    "parking": [
@@ -439,7 +441,9 @@
    "hours": "dom-gio 17:30-23:00; ven, sab e festivi 17:30-02:00",
    "id": 1056,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.comune.tivoli.rm.it/wp-content/uploads/2026/11/la-Citta-si-illumina.jpeg"
+   ],
    "lat": 41.96,
    "lng": 12.79822,
    "parking": [
@@ -484,7 +488,9 @@
    "hours": "pista di pattinaggio in Piazza Garibaldi tutti i giorni 10:00-21:00",
    "id": 1235,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.scopritivoli.it/wp-content/uploads/2026/12/scopritivoli-luminarie-natalizie.jpg"
+   ],
    "lat": 41.96108,
    "lng": 12.79656,
    "parking": [
@@ -576,7 +582,9 @@
    "hours": null,
    "id": 998,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.comune.tivoli.rm.it/wp-content/uploads/2026/11/Laboratori-welfare.jpeg"
+   ],
    "lat": 41.95999,
    "lng": 12.7983,
    "parking": [
@@ -714,7 +722,10 @@
    "hours": "Musica natalizia 17:00-22:00",
    "id": 70,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://marcominari.com/wp-content/uploads/2026/12/IMG_7006.jpg",
+    "https://marcominari.com/wp-content/uploads/2026/12/IMG_7002.jpg"
+   ],
    "lat": 45.067843,
    "lng": 7.682666,
    "parking": [
@@ -759,7 +770,9 @@
    "hours": null,
    "id": 71,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://eventi.comune.torino.it/wp-content/uploads/2026/12/presepe-luzzati-giardini-sambuy.png"
+   ],
    "lat": 45.063718,
    "lng": 7.679775,
    "parking": [
@@ -804,7 +817,9 @@
    "hours": "Pista di pattinaggio tutti i giorni 10:00-24:00",
    "id": 69,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.ilgiornaledelpiemonteedellaliguria.it/image/38892/10"
+   ],
    "lat": 45.069961,
    "lng": 7.67783,
    "parking": [
@@ -1210,7 +1225,9 @@
    "hours": "Tutti i giorni 10:00-20:00; venerdì e sabato gastronomia fino alle 21:00; 25 dicembre 16:00-20:00; 24 e 31 dicembre e 6 gennaio 10:00-18:00",
    "id": 92,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.mentesanaincorposano.it/wp-content/uploads/2026/12/2.Mercatino-Trento-960x540.jpg"
+   ],
    "lat": 46.065374,
    "lng": 11.123188,
    "parking": [
@@ -1255,7 +1272,9 @@
    "hours": "Lunedì-venerdì 10:00-20:00; sabato, domenica, festivi e prefestivi 10:00-23:00",
    "id": 93,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.visittrento.it/imports/images/event/pattinaggio-su-ghiaccio-piazza-cesare-battisti-2131cd87-28df-594c-8614-5df21599c7c6/19160/image-thumb__19160__thumb1920/content-dam-org-7-images-full-rights-eventi-trento-mercatino-di-natale-trento-nuova-gallery-25-pattini-battisti-25.cf662732.jpg"
+   ],
    "lat": 46.069428,
    "lng": 11.123707,
    "parking": [
@@ -1728,7 +1747,9 @@
    "hours": "Mar-ven 9:00-12:30 e 14:00-18:30; sab-dom 9:30-18:30; orari speciali nelle festività",
    "id": 118,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.cuadri.it/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-07-at-12.27.46-1200x1200.jpeg"
+   ],
    "lat": 46.060818,
    "lng": 13.235766,
    "parking": [
@@ -1773,7 +1794,9 @@
    "hours": null,
    "id": 117,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://trovaeventi.com/wp-content/uploads/2026/11/udineicepark-it_06.jpg"
+   ],
    "lat": 46.061254,
    "lng": 13.234557,
    "parking": [
@@ -1818,7 +1841,9 @@
    "hours": "nei fine settimana",
    "id": 345,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.lineanotizie.it/wp-content/uploads/2026/12/il-natale-che-non-ti-aspetti-nella-provincia-di-pesaro-e-urb.jpg"
+   ],
    "lat": 43.72426,
    "lng": 12.635457,
    "parking": [
@@ -1863,7 +1888,9 @@
    "hours": "punti principali weekend/festivi e ogni giorno 24/12-06/01, 10:00-13:00 e 15:00-19:00",
    "id": 346,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.guideturisticheurbino.it/s/cc_images/cache_87090534.jpg"
+   ],
    "lat": 43.72426,
    "lng": 12.635457,
    "parking": [
@@ -1908,7 +1935,9 @@
    "hours": "ogni giorno dalle 17:00",
    "id": 347,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.ilducato.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-13-at-17.57.08-1024x576.jpeg"
+   ],
    "lat": 43.72426,
    "lng": 12.635457,
    "parking": [
@@ -1953,7 +1982,9 @@
    "hours": "nei giorni di apertura del parco; spettacoli dalle 10:45",
    "id": 1059,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://magicland.it/Content/Media/Natale/Natale2026/Show/welcome_sito.jpg"
+   ],
    "lat": 41.76519,
    "lng": 12.95704,
    "parking": [
@@ -2077,7 +2108,9 @@
    "hours": "lun-ven 10:00-19:00; sab, dom e festivi 10:00-21:00",
    "id": 409,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.viviqui.com/media/eventi/mercatini-natale-varese-piazza-monte-grappa-2026.webp"
+   ],
    "lat": 45.817387,
    "lng": 8.826284,
    "parking": [
@@ -2122,7 +2155,9 @@
    "hours": "tutti i giorni 17:00-22:00",
    "id": 410,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://varesempre.it/wp-content/uploads/2026/11/giardini-678x381.jpg"
+   ],
    "lat": 45.817179,
    "lng": 8.824424,
    "parking": [
@@ -2167,7 +2202,9 @@
    "hours": "lun-ven 14:00-19:00; sab, dom e festivi 10:00-21:00",
    "id": 411,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.nataleavarese.it/wp-content/plugins/natale-varese-contatti/public/assets/pista-estensi.webp"
+   ],
    "lat": 45.816972,
    "lng": 8.822564,
    "parking": [
@@ -2373,7 +2410,9 @@
    "hours": null,
    "id": 100,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://nonsoloturisti.it/wp-content/uploads/Albero_mestre_drone_High-17-scaled.jpg"
+   ],
    "lat": 45.494036,
    "lng": 12.241678,
    "parking": [
@@ -2418,7 +2457,9 @@
    "hours": null,
    "id": 101,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.meetingvenice.it/sites/default/files/eventi/images/ridimensionata.jpg"
+   ],
    "lat": 45.437581,
    "lng": 12.329935,
    "parking": [

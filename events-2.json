@@ -10,7 +10,9 @@
    "hours": "feriali 08:00-22:00; festivi, prefestivi, sabato e domenica 08:00-24:00; prosegue dopo l'Epifania fino a febbraio",
    "id": 327,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://images.corrierealpi.it/view/acePublic/alias/contentid/af24ee52-cf5a-4efc-afa9-8dd5f9ae99dc/0/01capie4x11002capie4x11010capie4x11011-d.webp?f=16%3A9&w=840"
+   ],
    "lat": 46.139228,
    "lng": 12.215986,
    "parking": [
@@ -384,7 +386,9 @@
    "hours": "lun-gio 15:00-19:30; ven 15:00-19:30 e 20:45-1:00; sab/prefestivi 10:00-1:00; dom/festivi 10:00-20:00; orari estesi 23 dic-7 gen (vedi fonte)",
    "id": 389,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://portaleventi.it/uploads/2026/11/natale-nel-cuore-di-biella/large.webp"
+   ],
    "lat": 45.566359,
    "lng": 8.0536,
    "parking": [
@@ -827,7 +831,9 @@
    "hours": "Just-for-fun 10:45; gara amatoriale 11:30; trofeo giovanile 12:20; élite uomini 12:50; élite donne 13:30",
    "id": 98,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://news.germanroadraces.de/wp-content/uploads/2026/04/Kroess-2026-Elite_Frauen-femminile_BOclassic_Suedtirol-Alto_Adige_2026_Credits_Mosna.jpg"
+   ],
    "lat": 46.498313,
    "lng": 11.354808,
    "parking": [
@@ -2024,7 +2030,9 @@
    "hours": "Feriali 16:00-19:00; festivi 10:30-12:20 e 16:30-19:00",
    "id": 163,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://portaleventi.it/uploads/2026/12/il-mio-presepe-a-campobasso/hero.avif"
+   ],
    "lat": 41.558675,
    "lng": 14.656419,
    "parking": [
@@ -2529,7 +2537,9 @@
    "hours": "10:00-13:00",
    "id": 228,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.solocaserta.it/eventi/foto/Presepe-Vivente-del-700-Napoletano-2026-Vaccheria-Caserta.jpg"
+   ],
    "lat": 41.072052,
    "lng": 14.331291,
    "parking": [

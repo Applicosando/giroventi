@@ -106,7 +106,9 @@
    "hours": "Ore 17:30",
    "id": 1052,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.teatrinodeifondi.it/wp-content/uploads/2025/02/Frecciazzurra-3-scaled.jpg"
+   ],
    "lat": 41.73276,
    "lng": 12.2709,
    "parking": [
@@ -151,7 +153,9 @@
    "hours": "ore 17:30",
    "id": 906,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.teatrinodeifondi.it/wp-content/uploads/2025/02/Frecciazzurra-3-scaled.jpg"
+   ],
    "lat": 41.732731,
    "lng": 12.270871,
    "parking": [
@@ -245,7 +249,9 @@
    "hours": null,
    "id": 907,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://culture.roma.it/wp-content/uploads/2025/06/1-5.jpg"
+   ],
    "lat": 41.869779,
    "lng": 12.633999,
    "parking": [
@@ -290,7 +296,9 @@
    "hours": "mar-gio 9:00-13:00, ven-dom 9:00-19:00, lunedì chiuso",
    "id": 1259,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.arte.it/foto/600x450/73/162157-Copia_di_qu_africano_K25_0854_ligh.jpg"
+   ],
    "lat": 41.81336,
    "lng": 12.45805,
    "parking": [
@@ -517,7 +525,9 @@
    "hours": "17:00",
    "id": 1038,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.estateromana.com/wp-content/uploads/2026/12/un-natale-monaca-2027-1-800x450.jpg"
+   ],
    "lat": 41.86842,
    "lng": 12.63175,
    "parking": [
@@ -777,7 +787,9 @@
    "hours": "- (rassegna dal 28 novembre 2026 al 4 gennaio 2027)",
    "id": 329,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://raffineriacreativa.it/wp-content/uploads/2026/12/natale-a-rovigo-ascom-1024x683.jpg"
+   ],
    "lat": 45.07065,
    "lng": 11.790079,
    "parking": [
@@ -822,7 +834,9 @@
    "hours": "ore 16:00",
    "id": 332,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://www.filarmoniaveneta.it/wp-content/uploads/2026/11/ORV_natale.capodanno_2627-scaled.jpg"
+   ],
    "lat": 45.070976,
    "lng": 11.792237,
    "parking": [
@@ -1292,7 +1306,9 @@
    "hours": "20:00",
    "id": 1318,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fsantorsolapnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fkiki%2F67865-1-ita-IT%2Fkiki_reference.png"
+   ],
    "lat": 46.10837,
    "lng": 11.30156,
    "parking": [
@@ -1363,7 +1379,9 @@
    "hours": null,
    "id": 211,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://citynews-sassaritoday.stgy.ovh/~media/horizontal-hi/47818215220097/la-magia-del-natale-a-sassari-foto-sassari-today-7.jpeg"
+   ],
    "lat": 40.725582,
    "lng": 8.56393,
    "parking": [
@@ -1455,7 +1473,9 @@
    "hours": null,
    "id": 212,
    "imageUrl": null,
-   "images": [],
+   "images": [
+    "https://citynews-sassaritoday.stgy.ovh/~media/horizontal-mid/28607546142966/villaggio.jpeg"
+   ],
    "lat": 40.725582,
    "lng": 8.56393,
    "parking": [
