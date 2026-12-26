@@ -1170,6 +1170,13 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
   }
   window.openBugReport = function (trigger) {
     if (!overlay.hidden) return;
+    /* Dopo un invio riuscito il pulsante resta "Inviato" per evitare
+       doppioni; riaprendo il form torna pronto per una nuova segnalazione. */
+    var sendBtn = document.getElementById("bugSend");
+    if (sendBtn && sendBtn.disabled && /Inviato/.test(sendBtn.textContent)) {
+      sendBtn.disabled = false; sendBtn.textContent = "Invia segnalazione";
+      msg.className = "report-msg"; msg.textContent = "";
+    }
     lastTrigger = trigger || document.activeElement;
     show();
     try { history.pushState({ giroventiBug: true }, "", "#bug"); pushed = true; }
@@ -1393,7 +1400,31 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     }).join(", "));
     filesToSend.forEach(function (f, i) { data.append("attachment" + (i + 1), f, f.name); });
     var started = Date.now();
+    var uploadDone = false, settled = false;
+    var uploadTimer = null, confirmTimer = null;
+    function clearTimers() {
+      if (uploadTimer) clearTimeout(uploadTimer);
+      if (confirmTimer) clearTimeout(confirmTimer);
+      uploadTimer = confirmTimer = null;
+    }
+    function succeed(pending) {
+      if (settled) return;
+      settled = true; clearTimers();
+      if (bar) bar.style.width = "100%";
+      if (ptext) ptext.textContent = "Invio 100%";
+      setTimeout(function () { if (progress) progress.hidden = true; }, 600);
+      bugFiles = []; renderFiles(); setFileMsg("", true);
+      msg.className = "report-msg is-success";
+      msg.textContent = pending ?
+        "Invio completato \u2705 Conferma in arrivo: non serve reinviare." :
+        "Segnalazione con allegati inviata \u2705 Arriva a info@giroventi.it.";
+      /* Resta disabilitato finche' il form non viene chiuso e riaperto:
+         niente doppie segnalazioni per risposta lenta. */
+      sendBtn.disabled = true; sendBtn.textContent = "Inviato \u2713";
+    }
     function fail(text) {
+      if (settled) return;
+      settled = true; clearTimers();
       if (progress) progress.hidden = true;
       msg.className = "report-msg is-error"; msg.textContent = text;
       ["bugCopy", "bugEmail"].forEach(function (id) {
@@ -1403,9 +1434,31 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     }
     var xhr = new XMLHttpRequest();
     xhr.open("POST", "https://formsubmit.co/info@giroventi.it", true);
-    xhr.timeout = 45000;
+    /* Niente xhr.timeout totale: la risposta puo' arrivare molto dopo
+       l'upload, e la segnalazione risulta comunque consegnata.
+       Timeout solo se l'upload stesso non si completa. */
+    uploadTimer = setTimeout(function () {
+      if (settled || uploadDone) return;
+      try { xhr.abort(); } catch (e) {}
+      fail("Invio troppo lento: allegati non caricati. Restano selezionati: riprova con connessione migliore o video piu' breve, meglio sotto 5 MB.");
+    }, 60000);
+    function markUploadDone() {
+      if (uploadDone || settled) return;
+      uploadDone = true;
+      if (uploadTimer) clearTimeout(uploadTimer);
+      if (bar) bar.style.width = "100%";
+      if (ptext) ptext.textContent = "Invio 100% \u00b7 conferma\u2026";
+      sendBtn.textContent = "Conferma\u2026";
+      msg.textContent = "Allegati caricati: attendo conferma\u2026";
+      /* Upload completato = segnalazione partita: se la conferma tarda,
+         successo morbido invece di errore, senza chiedere reinvio. */
+      confirmTimer = setTimeout(function () {
+        try { xhr.abort(); } catch (e) {}
+        succeed(true);
+      }, 8000);
+    }
     xhr.upload.onprogress = function (ev) {
-      if (!ev.lengthComputable) return;
+      if (!ev.lengthComputable || settled) return;
       var pct = Math.min(100, Math.round(ev.loaded / ev.total * 100));
       if (bar) bar.style.width = pct + "%";
       var elapsed = (Date.now() - started) / 1000;
@@ -1414,26 +1467,21 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
       if (ptext) ptext.textContent = "Invio " + pct + "% \u00b7 " + fmtSize(ev.loaded) +
         " di " + fmtSize(ev.total) + (remain ? " \u00b7 circa " + remain + " s rimasti" : "");
       sendBtn.textContent = "Invio " + pct + "%\u2026";
+      if (ev.loaded >= ev.total) markUploadDone();
     };
+    xhr.upload.onload = markUploadDone;
     xhr.onload = function () {
-      if (xhr.status >= 200 && xhr.status < 400) {
-        if (bar) bar.style.width = "100%";
-        if (ptext) ptext.textContent = "Invio 100%";
-        setTimeout(function () { if (progress) progress.hidden = true; }, 600);
-        bugFiles = []; renderFiles(); setFileMsg("", true);
-        msg.className = "report-msg is-success";
-        msg.textContent = "Segnalazione con allegati inviata \u2705 Arriva a info@giroventi.it.";
-        sendBtn.disabled = true; sendBtn.textContent = "Inviato \u2713";
-      } else {
-        fail("Invio allegati non riuscito (errore " + xhr.status + "). Gli allegati restano selezionati: riprova, oppure usa copia testo / email qui sotto.");
-      }
-    };
-    xhr.ontimeout = function () {
-      fail("Invio troppo lento: fermato dopo 45 secondi. Gli allegati restano selezionati: riprova con connessione migliore o video piu' breve, meglio sotto 5 MB.");
+      if (settled) return;
+      if (xhr.status >= 200 && xhr.status < 400) succeed(false);
+      else if (uploadDone) succeed(true);
+      else fail("Invio allegati non riuscito (errore " + xhr.status + "). Gli allegati restano selezionati: riprova, oppure usa copia testo / email qui sotto.");
     };
     xhr.onerror = function () {
-      fail("Invio allegati non riuscito. Gli allegati restano selezionati: riprova con una connessione migliore o file piu' piccoli, oppure usa copia testo / email qui sotto.");
+      if (settled) return;
+      if (uploadDone) succeed(true);
+      else fail("Invio allegati non riuscito. Gli allegati restano selezionati: riprova con una connessione migliore o file piu' piccoli, oppure usa copia testo / email qui sotto.");
     };
+    xhr.onabort = function () { if (!settled && !uploadDone) fail("Invio interrotto. Gli allegati restano selezionati: riprova."); };
     xhr.send(data);
   }
 
