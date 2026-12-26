@@ -509,7 +509,15 @@ html[data-theme="dark"] .feedback-form textarea{background:#1e1e1e;color:var(--t
 
 /* Bug mobile con etichetta chiara + allegati foto/video */
 .bug-files{border:1px dashed var(--border);border-radius:14px;padding:12px 14px;background:var(--bg-soft)}
-.bug-files input[type=file]{width:100%;font:inherit;color:var(--text)}
+.bug-files{position:relative}
+.bug-file-input{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.bug-file-picker{display:flex;align-items:center;gap:12px;flex-wrap:wrap;cursor:pointer;margin:0!important}
+.bug-file-picker-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 16px;border-radius:999px;background:var(--green);color:#fff;font-weight:800}
+.bug-file-status{color:var(--muted);font-weight:650;min-width:0;overflow-wrap:anywhere}
+.bug-file-input:focus-visible+.bug-file-picker .bug-file-picker-btn{outline:3px solid #ffd8a8;outline-offset:2px}
+.bug-file-msg{margin:8px 0 0;font-weight:700}.bug-file-msg:empty{display:none}
+.bug-file-msg.is-success{color:var(--green-dark,#087f3f)}.bug-file-msg.is-error{color:#b42318}
+html[data-theme="dark"] .bug-file-msg.is-success{color:#7ee2a8}html[data-theme="dark"] .bug-file-msg.is-error{color:#ff9c94}
 .bug-files-hint{margin:8px 0 0;color:var(--muted);font-size:.88rem}
 .bug-file-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
 .bug-file-list:empty{display:none}

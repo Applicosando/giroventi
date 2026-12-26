@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=37">
+<link rel="stylesheet" href="style.css?v=38">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -193,8 +193,13 @@
       </div>
       <label for="bugFiles">Foto o video del problema <span>(facoltativo)</span></label>
       <div class="bug-files">
-        <input id="bugFiles" type="file" accept="image/*,video/*" multiple>
-        <p class="bug-files-hint">Massimo 3 file, 10 MB totali. Foto e video arrivano come allegati a info@giroventi.it; per video lunghi registra pochi secondi.</p>
+        <input id="bugFiles" class="bug-file-input" type="file" accept="image/*,video/*,.jpg,.jpeg,.png,.webp,.heic,.heif,.mp4,.mov,.webm" multiple>
+        <label class="bug-file-picker" for="bugFiles">
+          <span class="bug-file-picker-btn">📎 Scegli foto o video</span>
+          <span id="bugFileStatus" class="bug-file-status">Nessun allegato selezionato</span>
+        </label>
+        <p class="bug-files-hint">Massimo 3 file, 10 MB totali. Dopo la scelta devono comparire qui sotto anteprima, nome e dimensione: se non compaiono, l'allegato non è pronto. Per i video registra pochi secondi.</p>
+        <p id="bugFileMsg" class="bug-file-msg" role="status" aria-live="polite"></p>
         <ul id="bugFileList" class="bug-file-list" aria-live="polite"></ul>
       </div>
       <label for="bugContact">Contatto per eventuali domande <span>(facoltativo)</span></label>
@@ -210,7 +215,7 @@
         <button id="bugEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
       </div>
       <p id="bugMsg" class="report-msg" role="status" aria-live="polite"></p>
-      <p class="bug-note">Premendo Invia, la segnalazione e gli eventuali allegati arrivano direttamente a <strong>info@giroventi.it</strong>.</p>
+      <p class="bug-note">Premendo Invia, la segnalazione viene mandata senza aprire la tua app email. Con foto o video usiamo FormSubmit per consegnare gli allegati a <strong>info@giroventi.it</strong>; alla prima segnalazione con allegati può essere necessaria la conferma di attivazione che FormSubmit manda a quella casella.</p>
     </div>
   </div>
 </div>
@@ -317,6 +322,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=34"></script>
+<script src="app.js?v=35"></script>
 </body>
 </html>

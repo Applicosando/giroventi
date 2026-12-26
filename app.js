@@ -1012,8 +1012,10 @@ document.addEventListener("DOMContentLoaded", load);
 })();
 
 
-/* Invio diretto moduli via Web3Forms: chiave pubblica del sito, consegna
-   a info@giroventi.it senza aprire l'app email dell'utente. */
+/* Invio diretto moduli via Web3Forms, senza aprire l'app email.
+   IMPORTANTE: la consegna va alla casella con cui e' stata creata la
+   access key. Questa chiave e' temporanea: sostituire SOLO questa riga
+   con la nuova chiave creata da Manuel usando info@giroventi.it. */
 var GIROVENTI_WEB3FORMS_KEY = "73cffe3b-88f3-40f6-bbcb-47301739cbff";
 function giroventiDirectSend(opts) {
   var btn = opts.button, msg = opts.msg;
@@ -1236,10 +1238,15 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
 
   /* Allegati foto/video: Web3Forms gratuito rifiuta gli upload (Pro),
      quindi con allegati usiamo FormSubmit multipart gratuito (max 10 MB
-     totali, file consegnati come allegati email e non conservati). */
+     totali, file consegnati come allegati email e non conservati).
+     I File scelti restano in bugFiles e vengono aggiunti direttamente a
+     FormData: niente input sintetici/DataTransfer, che in alcune WebView
+     Android falliscono in silenzio e mandano solo il testo. */
   var bugFiles = [];
   var fileInput = document.getElementById("bugFiles");
   var fileList = document.getElementById("bugFileList");
+  var fileStatus = document.getElementById("bugFileStatus");
+  var fileMsg = document.getElementById("bugFileMsg");
   var MAX_FILES = 3, MAX_TOTAL = 10 * 1024 * 1024;
   function fmtSize(n) {
     if (n < 1024) return n + " B";
@@ -1247,15 +1254,32 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     return (n / 1024 / 1024).toFixed(1).replace(".", ",") + " MB";
   }
   function totalSize() { return bugFiles.reduce(function (a, f) { return a + f.size; }, 0); }
+  function isMediaFile(f) {
+    if (/^(image|video)\//i.test(f.type || "")) return true;
+    /* Alcuni selettori Android/WebView restituiscono MIME vuoto: in quel
+       caso accettiamo le estensioni foto/video dichiarate in accept. */
+    return /\.(jpe?g|png|webp|heic|heif|mp4|mov|webm)$/i.test(f.name || "");
+  }
+  function setFileMsg(text, ok) {
+    if (!fileMsg) return;
+    fileMsg.className = "bug-file-msg" + (text ? (ok ? " is-success" : " is-error") : "");
+    fileMsg.textContent = text || "";
+  }
   function renderFiles() {
+    if (fileStatus) {
+      fileStatus.textContent = !bugFiles.length ? "Nessun allegato selezionato" :
+        bugFiles.length === 1 ? bugFiles[0].name + " (" + fmtSize(bugFiles[0].size) + ")" :
+        bugFiles.length + " allegati pronti (" + fmtSize(totalSize()) + " totali)";
+    }
     if (!fileList) return;
     fileList.innerHTML = "";
     bugFiles.forEach(function (f, i) {
       var li = document.createElement("li");
-      if (f.type.indexOf("image/") === 0) {
-        var img = document.createElement("img"); img.alt = "";
+      if (/^image\//i.test(f.type || "") || /\.(jpe?g|png|webp|heic|heif)$/i.test(f.name || "")) {
+        var img = document.createElement("img"); img.alt = "Anteprima " + f.name;
         img.src = URL.createObjectURL(f);
         img.onload = function () { URL.revokeObjectURL(img.src); };
+        img.onerror = function () { URL.revokeObjectURL(img.src); img.remove(); };
         li.appendChild(img);
       } else {
         var kind = document.createElement("span"); kind.className = "file-kind";
@@ -1268,98 +1292,94 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
       meta.appendChild(name); meta.appendChild(size); li.appendChild(meta);
       var rm = document.createElement("button"); rm.type = "button"; rm.textContent = "Rimuovi";
       rm.setAttribute("aria-label", "Rimuovi " + f.name);
-      rm.addEventListener("click", function () { bugFiles.splice(i, 1); renderFiles(); });
+      rm.addEventListener("click", function () {
+        bugFiles.splice(i, 1); renderFiles();
+        setFileMsg(bugFiles.length ? "Allegati pronti: " + bugFiles.length + "." : "", true);
+      });
       li.appendChild(rm); fileList.appendChild(li);
     });
   }
   if (fileInput) fileInput.addEventListener("change", function () {
+    /* Snapshot prima del reset: il reset serve solo a poter riselezionare
+       lo stesso file; lo stato visibile lo gestiamo noi, cosi' il browser
+       non torna a dire "Nessun file selezionato" dopo una scelta valida. */
     var chosen = Array.prototype.slice.call(fileInput.files || []);
     fileInput.value = "";
-    for (var i = 0; i < chosen.length; i++) {
-      var f = chosen[i];
-      if (!/^(image|video)\//.test(f.type)) {
-        msg.className = "report-msg is-error";
-        msg.textContent = "Puoi allegare solo foto o video: " + f.name + " non è stato aggiunto.";
-        continue;
+    if (!chosen.length) return;
+    var added = [], errors = [];
+    chosen.forEach(function (f) {
+      if (!isMediaFile(f)) {
+        errors.push(f.name + " non e' una foto o un video riconosciuto");
+      } else if (bugFiles.length >= MAX_FILES) {
+        errors.push("massimo 3 file per segnalazione");
+      } else if (totalSize() + f.size > MAX_TOTAL) {
+        errors.push(f.name + " (" + fmtSize(f.size) + ") supera il limite di 10 MB totali");
+      } else {
+        bugFiles.push(f); added.push(f);
       }
-      if (bugFiles.length >= MAX_FILES) {
-        msg.className = "report-msg is-error";
-        msg.textContent = "Massimo 3 file per segnalazione.";
-        break;
-      }
-      if (totalSize() + f.size > MAX_TOTAL) {
-        msg.className = "report-msg is-error";
-        msg.textContent = "Allegati troppo grandi: massimo 10 MB totali. " + f.name + " (" + fmtSize(f.size) + ") non è stato aggiunto; per i video registra pochi secondi.";
-        continue;
-      }
-      bugFiles.push(f);
-    }
+    });
     renderFiles();
+    if (added.length && !errors.length) {
+      setFileMsg("Allegato pronto ✅ " + added.map(function (f) {
+        return f.name + " (" + fmtSize(f.size) + ")";
+      }).join(", ") + ". Ora tocca Invia segnalazione.", true);
+    } else if (added.length) {
+      setFileMsg("Allegati pronti: " + added.length + ". Non aggiunti: " + errors.join("; ") + ".", false);
+    } else {
+      setFileMsg("Allegato non aggiunto: " + errors.join("; ") + ". Per i video registra pochi secondi.", false);
+    }
   });
+  renderFiles();
+
   function sendWithAttachments(sendBtn) {
     var original = sendBtn.textContent;
+    var filesToSend = bugFiles.slice();
     sendBtn.disabled = true; sendBtn.textContent = "Invio in corso…";
-    msg.className = "report-msg"; msg.textContent = "Invio segnalazione e allegati in corso…";
-    var iframe = document.createElement("iframe");
-    iframe.name = "giroventi-bug-upload"; iframe.hidden = true;
-    iframe.setAttribute("aria-hidden", "true");
-    document.body.appendChild(iframe);
-    var form = document.createElement("form");
-    form.method = "POST"; form.enctype = "multipart/form-data";
-    form.action = "https://formsubmit.co/info@giroventi.it";
-    form.target = iframe.name; form.hidden = true;
-    function field(name, val) {
-      var input = document.createElement("input");
-      input.type = "hidden"; input.name = name; input.value = val;
-      form.appendChild(input);
-    }
-    field("_subject", "Segnalazione bug Giroventi");
-    field("_captcha", "false"); field("_template", "table");
-    field("_next", location.origin + "/?bug=inviato");
-    field("_honey", value("bugBotcheck"));
-    field("message", reportText());
-    field("cosa_succede", value("bugWhat")); field("passi", value("bugSteps"));
-    field("sezione", value("bugSection")); field("gravita", value("bugSeverity"));
-    field("contatto", value("bugContact"));
-    field("info_tecniche", technicalLines().join("\n"));
-    field("allegati", bugFiles.map(function (f) { return f.name + " (" + fmtSize(f.size) + ")"; }).join(", "));
-    bugFiles.forEach(function (f, i) {
-      var input = document.createElement("input");
-      input.type = "file"; input.name = "attachment" + (i + 1);
-      input.accept = "image/*,video/*";
-      try {
-        var dt = new DataTransfer(); dt.items.add(f); input.files = dt.files;
-      } catch (e) {}
-      form.appendChild(input);
+    msg.className = "report-msg";
+    msg.textContent = "Invio segnalazione e " + filesToSend.length +
+      (filesToSend.length === 1 ? " allegato" : " allegati") + " in corso…";
+    var data = new FormData();
+    data.append("_subject", "Segnalazione bug Giroventi");
+    data.append("_captcha", "false");
+    data.append("_template", "table");
+    data.append("_honey", value("bugBotcheck"));
+    data.append("message", reportText());
+    data.append("cosa_succede", value("bugWhat"));
+    data.append("passi", value("bugSteps"));
+    data.append("sezione", value("bugSection"));
+    data.append("gravita", value("bugSeverity"));
+    data.append("contatto", value("bugContact"));
+    data.append("info_tecniche", technicalLines().join("\n"));
+    data.append("allegati", filesToSend.map(function (f) {
+      return f.name + " (" + fmtSize(f.size) + ")";
+    }).join(", "));
+    filesToSend.forEach(function (f, i) {
+      data.append("attachment" + (i + 1), f, f.name);
     });
-    document.body.appendChild(form);
-    var done = false;
-    function finish(ok, text) {
-      if (done) return; done = true;
-      msg.className = "report-msg " + (ok ? "is-success" : "is-error");
-      msg.textContent = text;
-      sendBtn.disabled = !ok; sendBtn.textContent = ok ? "Inviato ✓" : original;
-      if (!ok) ["bugCopy", "bugEmail"].forEach(function (id) {
+
+    var controller = window.AbortController ? new window.AbortController() : null;
+    var timer = controller ? setTimeout(function () { controller.abort(); }, 60000) : null;
+    /* no-cors: FormSubmit non espone una risposta leggibile per multipart.
+       Possiamo confermare l'accettazione della richiesta dal browser, non
+       la consegna finale in casella; il testo sotto lo dice onestamente. */
+    fetch("https://formsubmit.co/info@giroventi.it", {
+      method: "POST", body: data, mode: "no-cors",
+      signal: controller ? controller.signal : undefined
+    }).then(function () {
+      if (timer) clearTimeout(timer);
+      bugFiles = []; renderFiles(); setFileMsg("", true);
+      msg.className = "report-msg is-success";
+      msg.textContent = "Segnalazione con allegati inviata al servizio di consegna ✅ Se e' la prima con allegati, potrebbe servire la conferma di attivazione arrivata a info@giroventi.it prima che l'email venga recapitata.";
+      sendBtn.disabled = true; sendBtn.textContent = "Inviato ✓";
+    }).catch(function () {
+      if (timer) clearTimeout(timer);
+      msg.className = "report-msg is-error";
+      msg.textContent = "Invio allegati non riuscito. Gli allegati restano selezionati: riprova con una connessione migliore o file piu' piccoli, oppure usa copia testo / email qui sotto.";
+      ["bugCopy", "bugEmail"].forEach(function (id) {
         var n = document.getElementById(id); if (n) n.hidden = false;
       });
-      setTimeout(function () { form.remove(); iframe.remove(); }, 1000);
-    }
-    var loads = 0;
-    iframe.addEventListener("load", function () {
-      loads++;
-      if (loads < 2) return; // primo load: iframe vuoto
-      var href = "";
-      try { href = iframe.contentWindow.location.href; } catch (e) {}
-      if (href.indexOf("bug=inviato") !== -1) {
-        finish(true, "Grazie! Segnalazione e allegati inviati ✅ La leggiamo e sistemiamo il problema.");
-      } else {
-        finish(true, "Segnalazione con allegati inviata ✅ Se è la prima con allegati, potrebbe servire la conferma che arriva a info@giroventi.it.");
-      }
+      sendBtn.disabled = false; sendBtn.textContent = original;
     });
-    setTimeout(function () {
-      finish(false, "Invio allegati non confermato. Riprova con file più piccoli, oppure usa copia testo / email qui sotto.");
-    }, 45000);
-    form.submit();
   }
 
   var send = document.getElementById("bugSend");
