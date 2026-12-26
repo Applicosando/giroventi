@@ -567,3 +567,6 @@ html[data-theme="dark"] .badge.closing{background:#3d2c07;color:#fcd34d}
 .fav-alert-btn{width:100%;min-height:52px;border-radius:16px;border:1px solid #f59e0b;
   background:#fffbeb;color:#92400e;font:inherit;font-weight:800;padding:12px 16px;cursor:pointer;text-align:left}
 html[data-theme="dark"] .fav-alert-btn{background:#2c2107;color:#fcd34d;border-color:#92600a}
+
+.badge.parking-badge{background:#e6f4ea;color:#14532d}
+html[data-theme="dark"] .badge.parking-badge{background:#123524;color:#86efac}

@@ -198,7 +198,8 @@ const state = {
   userPos: null,         // {lat,lng}
   radius: 10,
   radiusChosen: false,
-  view: "tutti" // tutti | preferiti | chiusura
+  view: "tutti", // tutti | preferiti | chiusura
+  freeParking: false
 };
 
 const $ = (id) => document.getElementById(id);
@@ -303,6 +304,28 @@ function favButton(e, big) {
   return b;
 }
 
+/* ---------- parcheggi: prezzo solo se verificabile ---------- */
+function parkingType(p) {
+  const t = norm([p.priceType, p.name, p.note].filter(Boolean).join(" "));
+  if (/strisce blu|striscia blu/.test(t)) return "blu";
+  if (/gratis|gratuito|gratuita|gratuite|sosta libera|parcheggio libero|free parking/.test(t)) return "gratis";
+  if (/pagamento|tariffa|parcometro|a pagamento|saba|apcoa|q park|parkingo|garage|autosilo|autorimessa|custodito|ecopark/.test(t)) return "pagamento";
+  return "nonverificato";
+}
+function parkingBadge(p) {
+  const t = parkingType(p);
+  return t === "gratis" ? "🅿️ Gratis" : t === "blu" ? "🅿️ Strisce blu"
+    : t === "pagamento" ? "🅿️ A pagamento" : "🅿️ Prezzo non verificato";
+}
+function hasFreeParking(e) { return (e.parking || []).some((p) => parkingType(p) === "gratis"); }
+function parkingSummary(e) {
+  const types = (e.parking || []).map(parkingType);
+  if (types.includes("gratis")) return "🅿️ Parcheggio gratis";
+  if (types.includes("blu")) return "🅿️ Strisce blu";
+  if (types.includes("pagamento")) return "🅿️ Parcheggio a pagamento";
+  return "🅿️ Prezzo parcheggio non verificato";
+}
+
 /* ---------- filtri ---------- */
 function overlaps(e, from, to) {
   const s = parseDate(e.startDate), en = parseDate(e.endDate);
@@ -342,7 +365,8 @@ function filteredEvents() {
   if (state.view === "preferiti" || state.view === "chiusura") {
     let list = state.events.filter((e) =>
       queryOk(e) && (state.category === "tutti" || e.category === state.category) &&
-      (state.view === "preferiti" ? isFav(e) : isClosing(e)));
+      (state.view === "preferiti" ? isFav(e) : isClosing(e)) &&
+      (!state.freeParking || hasFreeParking(e)));
     list = list.slice().sort((a,b) =>
       String(a.endDate || a.startDate || "9999").localeCompare(String(b.endDate || b.startDate || "9999")));
     return list;
@@ -352,13 +376,15 @@ function filteredEvents() {
     return state.events
       .map((e) => ({ e, km: haversineKm(state.cap, e) }))
       .filter((x) => x.km <= state.radius &&
-        dateOk(x.e) && (state.category === "tutti" || x.e.category === state.category))
+        dateOk(x.e) && (state.category === "tutti" || x.e.category === state.category) &&
+        (!state.freeParking || hasFreeParking(x.e)))
       .sort((a, b) => a.km - b.km)
       .map((x) => Object.assign({}, x.e, { _capKm: x.km }));
   }
   let list = state.events.filter((e) =>
     areaOk(e) && queryOk(e) && dateOk(e) &&
-    (state.category === "tutti" || e.category === state.category));
+    (state.category === "tutti" || e.category === state.category) &&
+    (!state.freeParking || hasFreeParking(e)));
   if (state.userPos) {
     // Il raggio "vicino a me" non deve nascondere i risultati di una
     // ricerca testuale o di una città/regione scelta a mano.
@@ -568,7 +594,7 @@ function cardFor(e) {
   if (e.price)
     body.appendChild(el("span", "badge price", "🎟️ " + e.price));
   if (e.parking && e.parking.length)
-    body.appendChild(el("span", "badge", "🅿️ " + e.parking.length + " parcheggi consigliati"));
+    body.appendChild(el("span", "badge parking-badge", parkingSummary(e) + " · " + e.parking.length + " consigliati"));
   if (isClosing(e))
     body.appendChild(el("span", "badge closing", closingLabel(e)));
   card.appendChild(body);
@@ -727,6 +753,7 @@ function openDetail(e) {
       info.appendChild(el("strong", null, p.name || "Parcheggio"));
       if (p.address) info.appendChild(el("p", null, p.address));
       if (p.note) info.appendChild(el("p", null, p.note));
+      info.appendChild(el("span", "badge parking-badge", parkingBadge(p)));
       item.appendChild(info);
       const dest = (typeof p.lat === "number" && typeof p.lng === "number")
         ? p.lat + "," + p.lng
@@ -779,7 +806,9 @@ function syncChips() {
     chip("❤️ Preferiti" + (favCount ? " (" + favCount + ")" : ""),
       state.view === "preferiti", () => { state.view = "preferiti"; render(); }),
     chip("⏳ In chiusura" + (closingCount ? " (" + closingCount + ")" : ""),
-      state.view === "chiusura", () => { state.view = "chiusura"; render(); })
+      state.view === "chiusura", () => { state.view = "chiusura"; render(); }),
+    chip("🅿️ Parcheggio gratis", state.freeParking,
+      () => { state.freeParking = !state.freeParking; render(); })
   );
   const cats = [chip("Tutte le categorie", state.category === "tutti",
     () => { state.category = "tutti"; render(); })];
@@ -1066,7 +1095,7 @@ async function load() {
   try { if (new URLSearchParams(location.search).has("preferiti")) state.view = "preferiti"; } catch (_) {}
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=51",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=52",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
