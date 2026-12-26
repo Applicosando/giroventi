@@ -955,7 +955,7 @@ async function load() {
     " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=40",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=41",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
