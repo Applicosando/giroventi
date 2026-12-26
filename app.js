@@ -197,14 +197,15 @@ const state = {
   cap: null,             // {code,name,lat,lng} oppure {code,unresolved:true}
   userPos: null,         // {lat,lng}
   radius: 10,
-  radiusChosen: false
+  radiusChosen: false,
+  view: "tutti" // tutti | preferiti | chiusura
 };
 
 const $ = (id) => document.getElementById(id);
 const els = {};
 ["metaLine","searchInput","clearSearch","nearBtn","radiusRow","radiusChips","clearPos",
  "dateChips","catChips","map","listTitle","listSub","emptyState","eventList",
- "shortcutChips","regionSelect","citySelect","resetArea",
+ "shortcutChips","regionSelect","citySelect","resetArea","favAlert",
  "detailOverlay","detailContent","detailClose",
  "geoOverlay","geoConfirm","geoCancel","geoMsg",
  "cookieBanner","cookieAccept","cookieReject","cookieCustomize",
@@ -250,6 +251,58 @@ function fmtKm(km) {
   return km < 1 ? Math.round(km * 1000) + " m" : km.toFixed(km < 10 ? 1 : 0).replace(".", ",") + " km";
 }
 
+/* ---------- preferiti e chiusura ---------- */
+const FAV_KEY = "giroventi-preferiti";
+function loadFavs() {
+  try { const v = JSON.parse(localStorage.getItem(FAV_KEY) || "[]");
+    return new Set(Array.isArray(v) ? v.map(String) : []); } catch (_) { return new Set(); }
+}
+let favorites = loadFavs();
+function isFav(e) { return favorites.has(String(e.id)); }
+function syncNativeFavorites() {
+  try {
+    if (window.GiroventiNative && GiroventiNative.setFavorites) {
+      const items = state.events.filter(isFav).map((e) => ({
+        id: String(e.id), title: e.title || "", city: e.city || "",
+        endDate: e.endDate || e.startDate || ""
+      }));
+      GiroventiNative.setFavorites(JSON.stringify(items));
+    }
+  } catch (_) {}
+}
+function toggleFav(e) {
+  const id = String(e.id);
+  if (favorites.has(id)) favorites.delete(id); else favorites.add(id);
+  try { localStorage.setItem(FAV_KEY, JSON.stringify([...favorites])); } catch (_) {}
+  syncNativeFavorites();
+  try { if (new URLSearchParams(location.search).has("preferiti")) state.view = "preferiti"; } catch (_) {}
+  render();
+  if (!els.detailOverlay.hidden) openDetail(e);
+}
+function closingDays(e) {
+  const end = parseDate(e.endDate || e.startDate);
+  if (!end) return null;
+  const today = new Date(); today.setHours(0,0,0,0);
+  return Math.round((end - today) / 86400000);
+}
+function isClosing(e) { const d = closingDays(e); return d !== null && d >= 0 && d <= 3; }
+function closingLabel(e) {
+  const d = closingDays(e);
+  if (d === 0) return "⏳ Ultimo giorno";
+  if (d === 1) return "⏳ Chiude domani";
+  return "⏳ In chiusura · " + d + " giorni";
+}
+function favButton(e, big) {
+  const b = el("button", "fav-btn" + (big ? " fav-btn-big" : "") + (isFav(e) ? " is-fav" : ""),
+    isFav(e) ? (big ? "❤️ Salvato nei preferiti" : "❤️") : (big ? "🤍 Salva nei preferiti" : "🤍"));
+  b.type = "button";
+  b.setAttribute("aria-pressed", isFav(e) ? "true" : "false");
+  b.setAttribute("aria-label", (isFav(e) ? "Rimuovi dai preferiti: " : "Salva nei preferiti: ") + e.title);
+  b.title = isFav(e) ? "Rimuovi dai preferiti" : "Salva nei preferiti";
+  b.addEventListener("click", (ev) => { ev.stopPropagation(); toggleFav(e); });
+  return b;
+}
+
 /* ---------- filtri ---------- */
 function overlaps(e, from, to) {
   const s = parseDate(e.startDate), en = parseDate(e.endDate);
@@ -286,6 +339,14 @@ function areaOk(e) {
   return norm(state.area.name) === "ostia" && norm(e.zone || "").includes("ostia");
 }
 function filteredEvents() {
+  if (state.view === "preferiti" || state.view === "chiusura") {
+    let list = state.events.filter((e) =>
+      queryOk(e) && (state.category === "tutti" || e.category === state.category) &&
+      (state.view === "preferiti" ? isFav(e) : isClosing(e)));
+    list = list.slice().sort((a,b) =>
+      String(a.endDate || a.startDate || "9999").localeCompare(String(b.endDate || b.startDate || "9999")));
+    return list;
+  }
   if (state.cap) {
     if (state.cap.unresolved) return [];
     return state.events
@@ -488,9 +549,13 @@ function galleryBlock(e) {
   return wrap;
 }
 function cardFor(e) {
-  const card = el("button", "card");
-  card.type = "button";
-  card.appendChild(heroBlock(e, false));
+  const card = el("article", "card");
+  card.tabIndex = 0;
+  card.setAttribute("role", "button");
+  card.setAttribute("aria-label", "Apri scheda: " + e.title);
+  const hero = heroBlock(e, false);
+  hero.appendChild(favButton(e, false));
+  card.appendChild(hero);
   const body = el("div", "card-body");
   body.appendChild(el("h3", null, e.title));
   const where = [e.zone, e.city].filter(Boolean).join(" · ");
@@ -504,8 +569,13 @@ function cardFor(e) {
     body.appendChild(el("span", "badge price", "🎟️ " + e.price));
   if (e.parking && e.parking.length)
     body.appendChild(el("span", "badge", "🅿️ " + e.parking.length + " parcheggi consigliati"));
+  if (isClosing(e))
+    body.appendChild(el("span", "badge closing", closingLabel(e)));
   card.appendChild(body);
   card.addEventListener("click", () => openDetail(e));
+  card.addEventListener("keydown", (ev) => {
+    if (ev.key === "Enter" || ev.key === " ") { ev.preventDefault(); openDetail(e); }
+  });
   return card;
 }
 let renderedEvents = [], renderedCount = 0, listObserver = null;
@@ -542,7 +612,9 @@ function startChunkedList(list) {
 function render() {
   const list = filteredEvents();
   const areaLabel = state.area ? state.area.name : null;
-  els.listTitle.textContent = state.cap
+  els.listTitle.textContent = state.view === "preferiti" ? "❤️ I tuoi preferiti"
+    : state.view === "chiusura" ? "⏳ In chiusura"
+    : state.cap
     ? (state.cap.unresolved
         ? "CAP " + state.cap.code + " non trovato"
         : "Eventi vicino al CAP " + state.cap.code + (state.cap.name ? " (" + state.cap.name + ")" : ""))
@@ -552,7 +624,24 @@ function render() {
   els.listSub.textContent = (list.length === 1
     ? "1 evento trovato"
     : list.length + " eventi trovati") +
-    (state.cap && !state.cap.unresolved ? " entro " + state.radius + " km dal CAP" : "");
+    (state.view === "preferiti" ? " salvati su questo dispositivo"
+      : state.view === "chiusura" ? " · terminano entro 3 giorni, prima quelli in scadenza"
+      : state.cap && !state.cap.unresolved ? " entro " + state.radius + " km dal CAP" : "");
+  if (els.favAlert) {
+    const closingFavs = state.events.filter((e) => isFav(e) && isClosing(e));
+    els.favAlert.hidden = !closingFavs.length;
+    if (closingFavs.length) {
+      els.favAlert.replaceChildren();
+      const b = el("button", "fav-alert-btn",
+        "⏰ " + closingFavs.length + (closingFavs.length === 1
+          ? " preferito in chiusura: " + closingFavs[0].title
+          : " preferiti in chiusura") + " — vedi");
+      b.type = "button";
+      b.addEventListener("click", () => { state.view = "preferiti"; render();
+        document.querySelector(".list-wrap").scrollIntoView({ behavior: "smooth" }); });
+      els.favAlert.appendChild(b);
+    }
+  }
   els.eventList.replaceChildren();
   els.emptyState.hidden = list.length > 0;
   if (!list.length) {
@@ -571,6 +660,14 @@ function render() {
         state.radius < 25
           ? "Prova ad allargare il raggio qui sopra fino a 25 km, oppure segnala un evento con il pulsante \u201cAggiungi un evento\u201d."
           : "La mappa è centrata su quella zona, ma non abbiamo ancora eventi caricati entro 25 km. Puoi segnalarne uno con il pulsante \u201cAggiungi un evento\u201d."));
+    } else if (state.view === "preferiti") {
+      els.emptyState.appendChild(el("strong", null, "Nessun preferito salvato"));
+      els.emptyState.appendChild(el("p", null,
+        "Tocca il cuore 🤍 su una scheda o nella pagina dell'evento per salvarlo qui. I preferiti restano solo su questo dispositivo."));
+    } else if (state.view === "chiusura") {
+      els.emptyState.appendChild(el("strong", null, "Nessun evento in chiusura"));
+      els.emptyState.appendChild(el("p", null,
+        "Al momento nessun evento caricato termina entro 3 giorni con questi filtri."));
     } else if (missing) {
       els.emptyState.appendChild(el("strong", null, "Eventi a " + missing + " non ancora caricati"));
       els.emptyState.appendChild(el("p", null,
@@ -585,7 +682,7 @@ function render() {
   } else {
     startChunkedList(list);
   }
-  els.radiusRow.hidden = !(state.userPos || (state.cap && !state.cap.unresolved));
+  els.radiusRow.hidden = state.view !== "tutti" || !(state.userPos || (state.cap && !state.cap.unresolved));
   els.clearPos.hidden = !state.userPos;
   renderMap(list);
   syncChips();
@@ -607,6 +704,8 @@ function openDetail(e) {
   if (gallery) box.appendChild(gallery);
   const h = el("h2", null, e.title); h.id = "detailTitle";
   box.appendChild(h);
+  box.appendChild(favButton(e, true));
+  if (isClosing(e)) box.appendChild(el("span", "badge closing", closingLabel(e)));
   if (typeof e._km === "number")
     box.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
   if (typeof e._capKm === "number")
@@ -668,10 +767,19 @@ function chip(label, pressed, onClick) {
   return b;
 }
 function syncChips() {
+  const favCount = state.events.filter(isFav).length;
+  const closingCount = state.events.filter(isClosing).length;
   els.dateChips.replaceChildren(
-    chip("Tutti", state.dateFilter === "tutti", () => { state.dateFilter = "tutti"; render(); }),
-    chip("Oggi", state.dateFilter === "oggi", () => { state.dateFilter = "oggi"; render(); }),
-    chip("Weekend", state.dateFilter === "weekend", () => { state.dateFilter = "weekend"; render(); })
+    chip("Tutti", state.view === "tutti" && state.dateFilter === "tutti",
+      () => { state.view = "tutti"; state.dateFilter = "tutti"; render(); }),
+    chip("Oggi", state.view === "tutti" && state.dateFilter === "oggi",
+      () => { state.view = "tutti"; state.dateFilter = "oggi"; render(); }),
+    chip("Weekend", state.view === "tutti" && state.dateFilter === "weekend",
+      () => { state.view = "tutti"; state.dateFilter = "weekend"; render(); }),
+    chip("❤️ Preferiti" + (favCount ? " (" + favCount + ")" : ""),
+      state.view === "preferiti", () => { state.view = "preferiti"; render(); }),
+    chip("⏳ In chiusura" + (closingCount ? " (" + closingCount + ")" : ""),
+      state.view === "chiusura", () => { state.view = "chiusura"; render(); })
   );
   const cats = [chip("Tutte le categorie", state.category === "tutti",
     () => { state.category = "tutti"; render(); })];
@@ -689,6 +797,7 @@ function syncChips() {
     chip(name, !!state.area && norm(state.area.name) === norm(name), () => setArea(name))));
 }
 function setArea(name) {
+  state.view = "tutti";
   state.cap = null;
   if (!name) { state.area = null; }
   else if (REGIONS.some((r) => norm(r) === norm(name))) state.area = { kind: "region", name };
@@ -953,9 +1062,11 @@ async function load() {
   els.metaLine.textContent = state.events.length + " eventi caricati" +
     (when ? " · aggiornato il " + when : "") +
     " · in tutta Italia";
+  syncNativeFavorites();
+  try { if (new URLSearchParams(location.search).has("preferiti")) state.view = "preferiti"; } catch (_) {}
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=41",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=51",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
