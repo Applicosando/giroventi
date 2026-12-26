@@ -198,8 +198,7 @@ const state = {
   userPos: null,         // {lat,lng}
   radius: 10,
   radiusChosen: false,
-  view: "tutti", // tutti | preferiti | chiusura
-  freeParking: false
+  view: "tutti" // tutti | preferiti
 };
 
 const $ = (id) => document.getElementById(id);
@@ -466,7 +465,6 @@ function parkingBadge(p) {
   return t === "gratis" ? "🅿️ Gratis" : t === "blu" ? "🅿️ Strisce blu"
     : t === "pagamento" ? "🅿️ A pagamento" : "🅿️ Prezzo non verificato";
 }
-function hasFreeParking(e) { return (e.parking || []).some((p) => parkingType(p) === "gratis"); }
 function parkingSummary(e) {
   const types = (e.parking || []).map(parkingType);
   if (types.includes("gratis")) return "🅿️ Parcheggio gratis";
@@ -511,11 +509,10 @@ function areaOk(e) {
   return norm(state.area.name) === "ostia" && norm(e.zone || "").includes("ostia");
 }
 function filteredEvents() {
-  if (state.view === "preferiti" || state.view === "chiusura") {
+  if (state.view === "preferiti") {
     let list = state.events.filter((e) =>
       queryOk(e) && (state.category === "tutti" || e.category === state.category) &&
-      (state.view === "preferiti" ? isFav(e) : isClosing(e)) &&
-      (!state.freeParking || hasFreeParking(e)));
+      isFav(e));
     list = list.slice().sort((a,b) =>
       String(a.endDate || a.startDate || "9999").localeCompare(String(b.endDate || b.startDate || "9999")));
     return list;
@@ -525,15 +522,13 @@ function filteredEvents() {
     return state.events
       .map((e) => ({ e, km: haversineKm(state.cap, e) }))
       .filter((x) => x.km <= state.radius &&
-        dateOk(x.e) && (state.category === "tutti" || x.e.category === state.category) &&
-        (!state.freeParking || hasFreeParking(x.e)))
+        dateOk(x.e) && (state.category === "tutti" || x.e.category === state.category))
       .sort((a, b) => a.km - b.km)
       .map((x) => Object.assign({}, x.e, { _capKm: x.km }));
   }
   let list = state.events.filter((e) =>
     areaOk(e) && queryOk(e) && dateOk(e) &&
-    (state.category === "tutti" || e.category === state.category) &&
-    (!state.freeParking || hasFreeParking(e)));
+    (state.category === "tutti" || e.category === state.category));
   if (state.userPos) {
     // Il raggio "vicino a me" non deve nascondere i risultati di una
     // ricerca testuale o di una città/regione scelta a mano.
@@ -788,7 +783,6 @@ function render() {
   const list = filteredEvents();
   const areaLabel = state.area ? state.area.name : null;
   els.listTitle.textContent = state.view === "preferiti" ? "❤️ I tuoi preferiti"
-    : state.view === "chiusura" ? "⏳ In chiusura"
     : state.cap
     ? (state.cap.unresolved
         ? "CAP " + state.cap.code + " non trovato"
@@ -800,7 +794,6 @@ function render() {
     ? "1 evento trovato"
     : list.length + " eventi trovati") +
     (state.view === "preferiti" ? " salvati su questo dispositivo"
-      : state.view === "chiusura" ? " · terminano entro 3 giorni, prima quelli in scadenza"
       : state.cap && !state.cap.unresolved ? " entro " + state.radius + " km dal CAP" : "");
   if (els.favAlert) {
     const closingFavs = state.events.filter((e) => isFav(e) && isClosing(e));
@@ -838,10 +831,6 @@ function render() {
       els.emptyState.appendChild(el("strong", null, "Nessun preferito salvato"));
       els.emptyState.appendChild(el("p", null,
         "Tocca il cuore 🤍 su una scheda o nella pagina dell'evento per salvarlo qui. I preferiti restano solo su questo dispositivo."));
-    } else if (state.view === "chiusura") {
-      els.emptyState.appendChild(el("strong", null, "Nessun evento in chiusura"));
-      els.emptyState.appendChild(el("p", null,
-        "Al momento nessun evento caricato termina entro 3 giorni con questi filtri."));
     } else if (missing) {
       els.emptyState.appendChild(el("strong", null, "Eventi a " + missing + " non ancora caricati"));
       els.emptyState.appendChild(el("p", null,
@@ -959,18 +948,13 @@ function syncChips() {
   const favBadge = document.getElementById("favNavBadge");
   if (favBadge) { favBadge.textContent = favCount; favBadge.hidden = !favCount; }
   document.querySelector('[data-nav="preferiti"]')?.classList.toggle("active", state.view === "preferiti");
-  const closingCount = state.events.filter(isClosing).length;
   els.dateChips.replaceChildren(
     chip("Tutti", state.view === "tutti" && state.dateFilter === "tutti",
       () => { state.view = "tutti"; state.dateFilter = "tutti"; render(); }),
     chip("Oggi", state.view === "tutti" && state.dateFilter === "oggi",
       () => { state.view = "tutti"; state.dateFilter = "oggi"; render(); }),
     chip("Weekend", state.view === "tutti" && state.dateFilter === "weekend",
-      () => { state.view = "tutti"; state.dateFilter = "weekend"; render(); }),
-    chip("⏳ In chiusura" + (closingCount ? " (" + closingCount + ")" : ""),
-      state.view === "chiusura", () => { state.view = "chiusura"; trackAnalytics("/filtro/in-chiusura"); render(); }),
-    chip("🅿️ Parcheggio gratis", state.freeParking,
-      () => { state.freeParking = !state.freeParking; if (state.freeParking) trackAnalytics("/filtro/parcheggio-gratis"); render(); })
+      () => { state.view = "tutti"; state.dateFilter = "weekend"; render(); })
   );
   const cats = [chip("Tutte le categorie", state.category === "tutti",
     () => { state.category = "tutti"; render(); })];
@@ -1269,7 +1253,7 @@ async function load() {
   render();
   try { const q=new URLSearchParams(location.search); if(q.has("preferiti")) openFavorites(); const ev=state.events.find(x=>String(x.id)===q.get("evento")); if(ev) openDetail(ev); } catch (_) {}
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=57",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=58",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
