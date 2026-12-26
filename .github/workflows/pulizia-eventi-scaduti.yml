@@ -1,0 +1,36 @@
+name: Pulizia eventi scaduti Giroventi
+
+# Ogni mattina rimuove gli eventi scaduti dai dati pubblici, anche senza
+# Crash/Muse. Non aggiunge eventi nuovi: quelli vanno inseriti a mano o
+# con l'aggiornamento giornaliero assistito (vedi piano di sicurezza).
+on:
+  schedule:
+    - cron: "17 5 * * *" # 05:17 UTC = 06:17/07:17 in Italia
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pulizia-eventi
+  cancel-in-progress: false
+
+jobs:
+  pulisci:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Rimuovi eventi scaduti
+        run: python3 scripts/pulisci-scaduti.py
+      - name: Commit solo se cambia qualcosa
+        run: |
+          if git diff --quiet; then
+            echo "Nessun evento scaduto oggi: nessun commit."
+            exit 0
+          fi
+          git config user.name "giroventi-bot"
+          git config user.email "actions@github.com"
+          git add events.json events-*.json
+          git commit -m "Pulizia automatica eventi scaduti $(date +%F)"
+          git push
