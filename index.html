@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=31">
+<link rel="stylesheet" href="style.css?v=32">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -42,6 +42,7 @@
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
       <a href="#bug" class="bug-btn-mobile" data-bug-open aria-label="Segnala un bug" title="Segnala un bug"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg></a>
       <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
+      <a href="#feedback" class="report-btn report-btn-desktop feedback-btn-desktop" data-feedback-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg> Lascia un feedback</a>
       <a href="#bug" class="report-btn report-btn-desktop bug-btn-desktop" data-bug-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg> Segnala un bug</a>
     </div>
   </div>
@@ -95,6 +96,14 @@
     </div>
     <button id="resetArea" class="link-btn" type="button">Mostra tutti gli eventi caricati</button>
   </section>
+
+  <section class="feedback-cta" aria-label="Lascia un feedback su Giroventi">
+    <div>
+      <h2>Giroventi è in anteprima</h2>
+      <p>Non siamo ancora su Google Play: il tuo parere ci aiuta a migliorarla. Ti piace? Cosa manca? Quale città aggiungiamo?</p>
+    </div>
+    <a href="#feedback" class="btn primary feedback-cta-btn" data-feedback-open>Lascia un feedback</a>
+  </section>
 </main>
 
 <footer class="app-footer">
@@ -110,6 +119,7 @@
     <a href="/lecce/">Eventi a Lecce</a>
   </nav>
   <nav>
+    <a href="#feedback" data-feedback-open>Lascia un feedback</a>
     <a href="#bug" data-bug-open>Segnala un bug</a>
     <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">Segnala un evento via email</a>
     <a href="privacy.html">Privacy Policy</a>
@@ -192,6 +202,51 @@
   </div>
 </div>
 
+<!-- Feedback anteprima: finché Giroventi non è su Play Store -->
+<div id="feedbackOverlay" class="overlay report-overlay feedback-overlay" hidden>
+  <div class="sheet report-sheet feedback-sheet" role="dialog" aria-modal="true" aria-labelledby="feedbackTitle">
+    <button id="feedbackClose" class="sheet-close report-close" type="button" aria-label="Chiudi lascia un feedback">×</button>
+    <h2 id="feedbackTitle">Lascia un feedback</h2>
+    <p>Giroventi è ancora in anteprima, non su Google Play. Dicci in un minuto se ti è utile e cosa migliorare: niente account, invio via email.</p>
+    <div class="report-form feedback-form">
+      <fieldset class="feedback-rating">
+        <legend>Quanto ti è utile Giroventi? *</legend>
+        <div class="rating-row" role="radiogroup" aria-label="Valutazione utilità da 1 a 5">
+          <label><input type="radio" name="fbRating" value="1"><span>1</span></label>
+          <label><input type="radio" name="fbRating" value="2"><span>2</span></label>
+          <label><input type="radio" name="fbRating" value="3"><span>3</span></label>
+          <label><input type="radio" name="fbRating" value="4"><span>4</span></label>
+          <label><input type="radio" name="fbRating" value="5"><span>5</span></label>
+        </div>
+        <div class="rating-scale"><span>Poco utile</span><span>Molto utile</span></div>
+      </fieldset>
+      <label for="fbLike">Cosa ti piace?</label>
+      <textarea id="fbLike" rows="3" placeholder="Es. Mappa, parcheggi, date chiare…" autocomplete="off"></textarea>
+      <label for="fbMissing">Cosa manca? Città da aggiungere?</label>
+      <textarea id="fbMissing" rows="3" placeholder="Es. Più eventi vicino a… / manca la città di…" autocomplete="off"></textarea>
+      <fieldset class="feedback-weekend">
+        <legend>La useresti per decidere cosa fare nel weekend?</legend>
+        <div class="yesno-row">
+          <label><input type="radio" name="fbWeekend" value="Sì"><span>Sì</span></label>
+          <label><input type="radio" name="fbWeekend" value="No"><span>No</span></label>
+        </div>
+      </fieldset>
+      <label for="fbContact">Contatto <span>(facoltativo)</span></label>
+      <input id="fbContact" type="text" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
+      <div class="bug-auto" aria-label="Informazioni tecniche aggiunte automaticamente">
+        <strong>Informazioni tecniche aggiunte automaticamente</strong>
+        <span id="feedbackAutoInfo">Versione, dispositivo/browser e data vengono preparati al momento dell'invio. Nessuna posizione e nessun dato personale.</span>
+      </div>
+      <div class="bug-actions">
+        <button id="feedbackSend" class="btn primary" type="button">Invia via email</button>
+        <button id="feedbackCopy" class="btn" type="button">Copia il testo</button>
+      </div>
+      <p id="feedbackMsg" class="report-msg" role="status" aria-live="polite"></p>
+      <p class="bug-note">“Invia via email” apre la tua app email con destinatario <strong>info@giroventi.it</strong> e oggetto <strong>Feedback Giroventi</strong>: controlla il testo e premi Invia. Per un problema tecnico usa invece “Segnala un bug”, per un evento mancante “Aggiungi un evento”.</p>
+    </div>
+  </div>
+</div>
+
 <!-- Spiegazione geolocalizzazione -->
 <div id="geoOverlay" class="overlay" hidden>
   <div class="sheet small" role="dialog" aria-modal="true" aria-labelledby="geoTitle">
@@ -247,6 +302,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=31"></script>
+<script src="app.js?v=32"></script>
 </body>
 </html>

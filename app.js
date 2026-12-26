@@ -1209,3 +1209,91 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
 
   if (location.hash === "#bug") window.openBugReport(null);
 })();
+
+/* Feedback anteprima pre-Play Store: distinto da bug/evento, invio email
+   o copia testo, oggetto esatto "Feedback Giroventi", nessuna posizione. */
+(function () {
+  var overlay = document.getElementById("feedbackOverlay");
+  if (!overlay) return;
+  var closeBtn = document.getElementById("feedbackClose");
+  var msg = document.getElementById("feedbackMsg");
+  var autoInfo = document.getElementById("feedbackAutoInfo");
+  var lastTrigger = null, pushed = false, savedScroll = 0;
+  function value(id) { var n = document.getElementById(id); return n ? String(n.value || "").trim() : ""; }
+  function radio(name) { var n = document.querySelector('input[name="' + name + '"]:checked'); return n ? n.value : ""; }
+  function technicalLines() {
+    var ua = navigator.userAgent || "", lines = [], native = null;
+    try { if (window.GiroventiNative && GiroventiNative.getBugReportInfo) native = JSON.parse(GiroventiNative.getBugReportInfo()); } catch (e) {}
+    var appMatch = ua.match(/GiroventiApp\/([0-9.]+)/);
+    if (native && native.appVersion) {
+      lines.push("Versione app: Giroventi " + native.appVersion + (native.versionCode ? " (" + native.versionCode + ")" : ""));
+      lines.push("Dispositivo: " + (native.device || "Android") + (native.android ? " · Android " + native.android : ""));
+    } else if (appMatch) { lines.push("Versione app: Giroventi " + appMatch[1]); lines.push("Dispositivo/browser: " + ua); }
+    else { lines.push("Versione: sito Giroventi (giroventi.it)"); lines.push("Dispositivo/browser: " + ua); }
+    lines.push("Data e ora: " + new Date().toLocaleString("it-IT"));
+    lines.push("Pagina: " + location.origin + location.pathname);
+    lines.push("Tema: " + (document.documentElement.dataset.theme === "dark" ? "scuro" : "chiaro") + " · Schermo: " + window.innerWidth + "×" + window.innerHeight);
+    return lines;
+  }
+  function refreshAutoInfo() { if (autoInfo) autoInfo.textContent = technicalLines().join(" · ") + ". Nessuna posizione e nessun dato personale."; }
+  function feedbackText() {
+    return ["Feedback Giroventi", "",
+      "Utilità (1-5): " + (radio("fbRating") || "-"), "",
+      "Cosa piace:", value("fbLike") || "-", "",
+      "Cosa manca / città da aggiungere:", value("fbMissing") || "-", "",
+      "La useresti nel weekend: " + (radio("fbWeekend") || "-"),
+      "Contatto (facoltativo): " + (value("fbContact") || "-"), "",
+      "Informazioni tecniche:"].concat(technicalLines()).join("\n");
+  }
+  function valid() {
+    if (radio("fbRating")) return true;
+    msg.textContent = "Dai prima una valutazione da 1 a 5: è l'informazione più importante.";
+    var first = document.querySelector('input[name="fbRating"]'); if (first) first.focus();
+    return false;
+  }
+  function show() {
+    savedScroll = window.scrollY || 0; refreshAutoInfo(); overlay.hidden = false;
+    document.body.classList.add("report-open");
+    var sheet = overlay.querySelector(".feedback-sheet"); if (sheet) sheet.scrollTop = 0;
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
+  }
+  function hide() {
+    overlay.hidden = true; document.body.classList.remove("report-open");
+    window.scrollTo(0, savedScroll);
+    if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+  }
+  window.openFeedback = function (trigger) {
+    if (!overlay.hidden) return;
+    lastTrigger = trigger || document.activeElement; show();
+    try { history.pushState({ giroventiFeedback: true }, "", "#feedback"); pushed = true; } catch (e) { pushed = false; }
+  };
+  function closeFeedback() { if (overlay.hidden) return; if (pushed) { pushed = false; history.back(); } else hide(); }
+  window.closeFeedback = closeFeedback;
+  document.querySelectorAll("[data-feedback-open]").forEach(function (a) {
+    a.addEventListener("click", function (ev) { ev.preventDefault(); window.openFeedback(a); });
+  });
+  if (closeBtn) closeBtn.addEventListener("click", closeFeedback);
+  overlay.addEventListener("click", function (ev) { if (ev.target === overlay) closeFeedback(); });
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !overlay.hidden) closeFeedback(); });
+  window.addEventListener("popstate", function () { if (!overlay.hidden) { pushed = false; hide(); } });
+  var send = document.getElementById("feedbackSend");
+  if (send) send.addEventListener("click", function () {
+    if (!valid()) return; refreshAutoInfo();
+    msg.textContent = "Grazie! Si apre la tua app email: destinatario info@giroventi.it, oggetto Feedback Giroventi. Controlla e premi Invia.";
+    location.href = "mailto:info@giroventi.it?subject=" + encodeURIComponent("Feedback Giroventi") + "&body=" + encodeURIComponent(feedbackText());
+  });
+  var copy = document.getElementById("feedbackCopy");
+  if (copy) copy.addEventListener("click", function () {
+    if (!valid()) return; refreshAutoInfo();
+    var text = feedbackText();
+    function done() { msg.textContent = "Testo copiato ✅ Incollalo in un'email a info@giroventi.it con oggetto Feedback Giroventi. Grazie!"; }
+    function fallback() {
+      var ta = document.createElement("textarea"); ta.value = text; ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select();
+      try { document.execCommand("copy"); done(); } catch (e) { msg.textContent = "Copia non riuscita: usa “Invia via email”."; }
+      ta.remove();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done).catch(fallback); else fallback();
+  });
+  if (location.hash === "#feedback") window.openFeedback(null);
+})();
