@@ -252,6 +252,45 @@ function fmtKm(km) {
   return km < 1 ? Math.round(km * 1000) + " m" : km.toFixed(km < 10 ? 1 : 0).replace(".", ",") + " km";
 }
 
+/* ---------- statistiche anonime GoatCounter (solo con consenso) ---------- */
+const GOATCOUNTER_ENDPOINT = "https://giroventi.goatcounter.com/count";
+let goatCounterLoaded = false, goatCounterLoading = false;
+const goatCounterQueue = [];
+function analyticsAllowed() {
+  try { const c = JSON.parse(localStorage.getItem("giroventi-consent")); return !!(c && c.analytics); }
+  catch (_) { return false; }
+}
+function analyticsSlug(value) {
+  return norm(value || "sconosciuta").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "") || "sconosciuta";
+}
+function sendAnalyticsEvent(path) {
+  if (!analyticsAllowed()) return;
+  if (window.goatcounter && typeof window.goatcounter.count === "function") {
+    try { window.goatcounter.count({ path, event: true }); } catch (_) {}
+  } else {
+    goatCounterQueue.push(path);
+    loadGoatCounter();
+  }
+}
+function trackAnalytics(path) { sendAnalyticsEvent(path); }
+function loadGoatCounter() {
+  if (!analyticsAllowed() || goatCounterLoaded || goatCounterLoading) return;
+  goatCounterLoading = true;
+  const script = document.createElement("script");
+  script.async = true;
+  script.dataset.goatcounter = GOATCOUNTER_ENDPOINT;
+  script.src = "https://gc.zgo.at/count.js";
+  script.onload = () => {
+    goatCounterLoaded = true; goatCounterLoading = false;
+    while (goatCounterQueue.length) {
+      const path = goatCounterQueue.shift();
+      try { window.goatcounter.count({ path, event: true }); } catch (_) {}
+    }
+  };
+  script.onerror = () => { goatCounterLoading = false; goatCounterQueue.length = 0; };
+  document.head.appendChild(script);
+}
+
 /* ---------- preferiti e chiusura ---------- */
 const FAV_KEY = "giroventi-preferiti";
 function loadFavs() {
@@ -273,7 +312,9 @@ function syncNativeFavorites() {
 }
 function toggleFav(e) {
   const id = String(e.id);
-  if (favorites.has(id)) favorites.delete(id); else favorites.add(id);
+  const adding = !favorites.has(id);
+  if (adding) favorites.add(id); else favorites.delete(id);
+  if (adding) trackAnalytics("/preferito-salvato/" + analyticsSlug(e.city) + "/" + analyticsSlug(e.category));
   try { localStorage.setItem(FAV_KEY, JSON.stringify([...favorites])); } catch (_) {}
   syncNativeFavorites();
   render();
@@ -760,7 +801,12 @@ function fact(label, value) {
   p.appendChild(document.createTextNode(value));
   return p;
 }
+let lastDetailAnalyticsId = null;
 function openDetail(e) {
+  if (els.detailOverlay.hidden || lastDetailAnalyticsId !== String(e.id)) {
+    lastDetailAnalyticsId = String(e.id);
+    trackAnalytics("/evento-aperto/" + analyticsSlug(e.city) + "/" + analyticsSlug(e.category));
+  }
   const box = els.detailContent;
   box.replaceChildren();
   box.appendChild(heroBlock(e, true));
@@ -845,9 +891,9 @@ function syncChips() {
     chip("Weekend", state.view === "tutti" && state.dateFilter === "weekend",
       () => { state.view = "tutti"; state.dateFilter = "weekend"; render(); }),
     chip("⏳ In chiusura" + (closingCount ? " (" + closingCount + ")" : ""),
-      state.view === "chiusura", () => { state.view = "chiusura"; render(); }),
+      state.view === "chiusura", () => { state.view = "chiusura"; trackAnalytics("/filtro/in-chiusura"); render(); }),
     chip("🅿️ Parcheggio gratis", state.freeParking,
-      () => { state.freeParking = !state.freeParking; render(); })
+      () => { state.freeParking = !state.freeParking; if (state.freeParking) trackAnalytics("/filtro/parcheggio-gratis"); render(); })
   );
   const cats = [chip("Tutte le categorie", state.category === "tutti",
     () => { state.category = "tutti"; render(); })];
@@ -872,6 +918,7 @@ function setArea(name) {
   else state.area = { kind: "city", name };
   els.regionSelect.value = state.area && state.area.kind === "region" ? state.area.name : "";
   els.citySelect.value = state.area && state.area.kind === "city" ? state.area.name : "";
+  if (state.area) trackAnalytics("/citta-cercata/" + analyticsSlug(state.area.name));
   render();
   document.querySelector(".list-wrap").scrollIntoView({ behavior: "smooth" });
 }
@@ -905,6 +952,7 @@ function askPosition() {
       els.clearPos.hidden = false;
       els.geoOverlay.hidden = true;
       resetGeoBtn();
+      trackAnalytics("/vicino-a-me");
       render();
     },
     () => {
@@ -933,9 +981,11 @@ function setConsent(analytics, marketing) {
   } catch (_) { /* storage non disponibile: il banner ricomparirà */ }
   els.cookieBanner.hidden = true;
   els.cookieOverlay.hidden = true;
+  if (analytics) loadGoatCounter();
 }
 function initCookies() {
   if (!getConsent()) els.cookieBanner.hidden = false;
+  if (analyticsAllowed()) loadGoatCounter();
   els.cookieAccept.addEventListener("click", () => setConsent(true, true));
   els.cookieReject.addEventListener("click", () => setConsent(false, false));
   els.cookieCustomize.addEventListener("click", openCookiePrefs);
@@ -974,6 +1024,7 @@ function bindEvents() {
       ? { kind: "region", name } : { kind: "city", name };
     els.regionSelect.value = state.area.kind === "region" ? name : "";
     els.citySelect.value = state.area.kind === "city" ? name : "";
+    trackAnalytics("/citta-cercata/" + analyticsSlug(name));
     render();
     // Se la zona non ha ancora eventi, centra comunque la mappa lì.
     if (map && !filteredEvents().length && PLACE_COORDS[name])
@@ -1026,6 +1077,7 @@ function bindEvents() {
     }
     if (seq !== capSeq) return; // l'utente ha già cambiato ricerca
     state.cap = found || { code, unresolved: true };
+    if (found && found.name) trackAnalytics("/citta-cercata/" + analyticsSlug(found.name));
     render();
     if (map && found) map.setView([found.lat, found.lng], 12);
   };
@@ -1139,7 +1191,7 @@ async function load() {
   render();
   try { if (new URLSearchParams(location.search).has("preferiti")) openFavorites(); } catch (_) {}
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=55",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=56",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
@@ -1225,6 +1277,7 @@ function giroventiDirectSend(opts) {
     if (!res.ok || res.json.success !== true) throw new Error("send failed");
     msg.className = "report-msg is-success"; msg.textContent = opts.success;
     btn.textContent = "Inviato ✓";
+    if (opts.analyticsEvent) trackAnalytics(opts.analyticsEvent);
     return true;
   }).catch(function () {
     msg.className = "report-msg is-error";
@@ -1256,7 +1309,7 @@ document.getElementById("repSend")?.addEventListener("click", () => {
     "Fonte: " + (v("repLink") || "-"), "", "Segnalato da un utente Giroventi."].join("\n");
   giroventiDirectSend({
     button: document.getElementById("repSend"), msg: msg, honeypotId: "repBotcheck",
-    subject: "Segnalazione evento da Giroventi",
+    subject: "Segnalazione evento da Giroventi", analyticsEvent: "/modulo/evento-inviato",
     fields: { Messaggio: body },
     success: "Grazie! Evento inviato ✅ Lo verifichiamo e, se è reale, lo aggiungiamo.",
     fallbackIds: ["repCopy", "repEmail"]
@@ -1602,6 +1655,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
       /* Resta disabilitato finche' il form non viene chiuso e riaperto:
          niente doppie segnalazioni per risposta lenta. */
       sendBtn.disabled = true; sendBtn.textContent = "Inviato \u2713";
+      trackAnalytics("/modulo/bug-inviato");
     }
     function fail(text) {
       if (settled) return;
@@ -1672,7 +1726,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     if (bugFiles.length) { sendWithAttachments(send); return; }
     giroventiDirectSend({
       button: send, msg: msg, honeypotId: "bugBotcheck",
-      subject: "Segnalazione bug da Giroventi",
+      subject: "Segnalazione bug da Giroventi", analyticsEvent: "/modulo/bug-inviato",
 fields: { Messaggio: reportText() },
       success: "Grazie! Segnalazione inviata ✅ La leggiamo e sistemiamo il problema.",
       fallbackIds: ["bugCopy", "bugEmail"]
@@ -1762,7 +1816,7 @@ fields: { Messaggio: reportText() },
     if (!valid()) return;
     giroventiDirectSend({
       button: send, msg: msg, honeypotId: "fbBotcheck",
-      subject: "Feedback Giroventi",
+      subject: "Feedback Giroventi", analyticsEvent: "/modulo/feedback-inviato",
 fields: { Messaggio: feedbackText() },
       success: "Grazie! Feedback inviato ✅ Ci aiuta a migliorare Giroventi.",
       fallbackIds: ["feedbackCopy", "feedbackEmail"]
