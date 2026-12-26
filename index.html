@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=26">
+<link rel="stylesheet" href="style.css?v=27">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -41,6 +41,7 @@
     <div class="header-actions">
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
       <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
+      <a href="#bug" class="report-btn report-btn-desktop bug-btn-desktop" data-bug-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg> Segnala un bug</a>
     </div>
   </div>
   <p class="meta" id="metaLine">Caricamento eventi…</p>
@@ -67,7 +68,7 @@
     <div class="chip-group" id="radiusChips" role="group" aria-label="Raggio di ricerca"></div>
     <button id="clearPos" class="link-btn" type="button">Rimuovi posizione</button>
   </div>
-  <div class="report-row"><a href="#segnala" class="near-btn report-btn" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a></div>
+  <div class="report-row"><a href="#segnala" class="near-btn report-btn" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a><a href="#bug" class="near-btn report-btn bug-btn" data-bug-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg> Segnala un bug</a></div>
   <nav class="filters" aria-label="Filtri eventi">
     <div class="chip-group" id="dateChips"></div>
     <div class="chip-group" id="catChips"></div>
@@ -109,6 +110,7 @@
     <a href="/lecce/">Eventi a Lecce</a>
   </nav>
   <nav>
+    <a href="#bug" data-bug-open>Segnala un bug</a>
     <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">info@giroventi.it</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="cookie.html">Cookie Policy</a>
@@ -141,6 +143,52 @@
     <button id="repSend" class="btn primary" type="button">Invia l'evento</button>
     <p id="repMsg" class="report-msg" role="status"></p>
   </div>
+  </div>
+</div>
+
+<!-- Segnala un bug: sezione dedicata per i tester, separata da Aggiungi un evento -->
+<div id="bugOverlay" class="overlay report-overlay bug-overlay" hidden>
+  <div class="sheet report-sheet bug-sheet" role="dialog" aria-modal="true" aria-labelledby="bugTitle">
+    <button id="bugClose" class="sheet-close report-close" type="button" aria-label="Chiudi segnala un bug">×</button>
+    <h2 id="bugTitle">Segnala un bug</h2>
+    <p>Hai trovato un problema provando Giroventi? Raccontalo qui: prepariamo una segnalazione completa da inviare via email, senza account. Per un evento mancante usa invece “Aggiungi un evento”.</p>
+    <div class="report-form bug-form">
+      <label for="bugWhat">Cosa succede? *</label>
+      <textarea id="bugWhat" rows="4" placeholder="Es. Toccando un pin la scheda resta bianca…" autocomplete="off"></textarea>
+      <label for="bugSteps">Passi per riprodurlo</label>
+      <textarea id="bugSteps" rows="4" placeholder="1. Apro…&#10;2. Tocco…&#10;3. Succede…" autocomplete="off"></textarea>
+      <div class="bug-grid">
+        <div>
+          <label for="bugSection">Schermata / sezione</label>
+          <select id="bugSection">
+            <option>Apertura app</option><option selected>Mappa</option><option>Elenco eventi</option>
+            <option>Scheda evento</option><option>Ricerca / città / CAP</option><option>Vicino a me / posizione</option>
+            <option>Aggiungi un evento</option><option>Notifiche</option><option>Modalità scura</option><option>Altro</option>
+          </select>
+        </div>
+        <div>
+          <label for="bugSeverity">Gravità</label>
+          <select id="bugSeverity">
+            <option>Bloccante — non riesco a usare l'app</option>
+            <option>Alta — una funzione importante non va</option>
+            <option selected>Media — funziona, ma con un problema</option>
+            <option>Bassa — dettaglio grafico o testo</option>
+          </select>
+        </div>
+      </div>
+      <label for="bugContact">Contatto per eventuali domande <span>(facoltativo)</span></label>
+      <input id="bugContact" type="text" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
+      <div class="bug-auto" aria-label="Informazioni tecniche aggiunte automaticamente">
+        <strong>Informazioni tecniche aggiunte automaticamente</strong>
+        <span id="bugAutoInfo">Versione, dispositivo/browser e data vengono preparati al momento dell'invio. Nessuna posizione e nessun dato personale.</span>
+      </div>
+      <div class="bug-actions">
+        <button id="bugSend" class="btn primary" type="button">Invia via email</button>
+        <button id="bugCopy" class="btn" type="button">Copia il testo</button>
+      </div>
+      <p id="bugMsg" class="report-msg" role="status" aria-live="polite"></p>
+      <p class="bug-note">“Invia via email” apre la tua app email con destinatario <strong>info@giroventi.it</strong> e testo già compilato: controllalo e premi Invia. Se non hai un'app email configurata, copia il testo e mandalo come preferisci.</p>
+    </div>
   </div>
 </div>
 
@@ -199,6 +247,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=26"></script>
+<script src="app.js?v=27"></script>
 </body>
 </html>
