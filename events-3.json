@@ -1,6 +1,765 @@
 {
- "count": 1086,
+ "count": 1281,
  "events": [
+  {
+   "address": "Via Verdi, Centrale, 38043 Bedollo TN",
+   "category": "teatro",
+   "city": "Bedollo",
+   "description": "Commedia dialettale brillante in due atti di Fabio Svaldi, con la compagnia di Tebe, al Teatro Comunale di Bedollo (nuova data).",
+   "endDate": "2027-01-30",
+   "hours": "20:30",
+   "id": 1268,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.16209,
+   "lng": 11.30371,
+   "parking": [
+    {
+     "address": "Via Giuseppe Verdi, Centrale di Bedollo",
+     "lat": 46.16211,
+     "lng": 11.30411,
+     "name": "Parcheggio Via Giuseppe Verdi",
+     "note": "Circa 30 m a piedi"
+    },
+    {
+     "address": "Centrale di Bedollo",
+     "lat": 46.162,
+     "lng": 11.30417,
+     "name": "Parcheggio Campo Sportivo di Centrale",
+     "note": "Circa 40 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Trentino-Alto Adige",
+   "scope": "bedollo",
+   "sourceName": "Tebe APS",
+   "sourceUrl": "https://www.apstebe.org/",
+   "startDate": "2027-01-30",
+   "title": "Piciola bosìa, gran rebalton",
+   "venue": "Teatro Comunale di Bedollo",
+   "zone": "Centrale"
+  },
+  {
+   "address": "Viale A. Pinzon 159, Bellaria-Igea Marina",
+   "category": "festa",
+   "city": "Bellaria-Igea Marina",
+   "description": "Monumentali sculture di sabbia con nuova scenografia natalizia ogni anno sul lungomare di Igea Marina.",
+   "endDate": "2027-01-10",
+   "hours": "Dal 19 dicembre al 10 gennaio 9:00-18:30 secondo programma comunale",
+   "id": 1862,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.1585,
+   "lng": 12.4615,
+   "parking": [
+    {
+     "name": "Parcheggio lungomare Igea Marina",
+     "address": "Viale Pinzon, Bellaria-Igea Marina",
+     "lat": 44.1575,
+     "lng": 12.4625,
+     "note": "Circa 140 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Emilia-Romagna",
+   "scope": "bellaria-igea-marina",
+   "sourceName": "Comune di Bellaria Igea Marina",
+   "sourceUrl": "https://comune.bellaria-igea-marina.rn.it/it/eventi/734109",
+   "startDate": "2026-12-05",
+   "title": "Presepe di Sabbia",
+   "venue": "Piazza Alda Merini, lungomare di Igea Marina (Bagno 78)",
+   "zone": "Riviera romagnola"
+  },
+  {
+   "address": "Viale P. Guidi, Bellaria-Igea Marina",
+   "category": "musica",
+   "city": "Bellaria-Igea Marina",
+   "description": "Rassegna jazz natalizia lungo il viale pedonale Guidi nel BIM Christmas.",
+   "endDate": "2026-12-26",
+   "hours": "16:00 Maria Pia Gobbi Duo; 16:30 Elisa Sedioli & Vociferando Band in Piazzetta Fellini",
+   "id": 1863,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.1435,
+   "lng": 12.4715,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Matteotti",
+     "address": "Piazza Matteotti, Bellaria-Igea Marina",
+     "lat": 44.1428,
+     "lng": 12.4728,
+     "note": "Circa 130 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Emilia-Romagna",
+   "scope": "bellaria-igea-marina",
+   "sourceName": "Bellaria Igea Marina Vacanze / Fondazione Verdeblu",
+   "sourceUrl": "https://www.bellariaigeamarina.org/it/news/8724/Bellaria-Igea-Marina-apre-il-BIM-Christmas.html",
+   "startDate": "2026-12-26",
+   "title": "Christmas Jazz - Santo Stefano in Viale Guidi",
+   "venue": "Viale Paolo Guidi e Piazzetta Fellini",
+   "zone": "Riviera romagnola"
+  },
+  {
+   "address": "Viale P. Guidi, Bellaria-Igea Marina",
+   "category": "festa",
+   "city": "Bellaria-Igea Marina",
+   "description": "Notte di San Silvestro diffusa su cinque palchi lungo Viale Guidi, con BIM Ice aperta fino a notte fonda.",
+   "endDate": "2027-01-01",
+   "hours": "20:30 Capodanno dei bambini alla Serra; dalle 23:00 Giuliano Palma e dj set; pista di ghiaccio fino alle 3:00",
+   "id": 1864,
+   "imageUrl": "https://www.santiesagre.com/img/eventi/bellaria-igea-marina-natale/bellaria-igea-marina-natale-locandina-2026-1891dbda-1200x630-intera.jpg",
+   "images": [
+    "https://www.santiesagre.com/img/eventi/bellaria-igea-marina-natale/bellaria-igea-marina-natale-locandina-2026-1891dbda-1200x630-intera.jpg"
+   ],
+   "lat": 44.1435,
+   "lng": 12.4715,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Matteotti",
+     "address": "Piazza Matteotti, Bellaria-Igea Marina",
+     "lat": 44.1428,
+     "lng": 12.4728,
+     "note": "Circa 130 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Emilia-Romagna",
+   "scope": "bellaria-igea-marina",
+   "sourceName": "Santi e Sagre / BIM Christmas",
+   "sourceUrl": "https://www.santiesagre.com/it/emilia-romagna/bellaria-igea-marina/natale-a-bellaria-igea-marina/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno Diffuso con Giuliano Palma",
+   "venue": "Viale Paolo Guidi, cinque palchi",
+   "zone": "Riviera romagnola"
+  },
+  {
+   "address": "Piazza Don Minzoni, Bellaria-Igea Marina",
+   "category": "musica",
+   "city": "Bellaria-Igea Marina",
+   "description": "Chiusura di Christmas Jazz con la San Marino Concert Band diretta da Dino Gnassi e la cantante Chiara Bartoletti Stella.",
+   "endDate": "2027-01-01",
+   "hours": "16:00",
+   "id": 1865,
+   "imageUrl": null,
+   "images": [],
+   "lat": 44.1418,
+   "lng": 12.4745,
+   "parking": [
+    {
+     "name": "Parcheggio Piazza Matteotti",
+     "address": "Piazza Matteotti, Bellaria-Igea Marina",
+     "lat": 44.1428,
+     "lng": 12.4728,
+     "note": "Circa 180 m a piedi"
+    }
+   ],
+   "price": "Ingresso libero",
+   "region": "Emilia-Romagna",
+   "scope": "bellaria-igea-marina",
+   "sourceName": "Bellaria Igea Marina Vacanze / Fondazione Verdeblu",
+   "sourceUrl": "https://www.bellariaigeamarina.org/it/news/8724/Bellaria-Igea-Marina-apre-il-BIM-Christmas.html",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno San Marino Concert Band",
+   "venue": "Piazza Don Minzoni",
+   "zone": "Riviera romagnola"
+  },
+  {
+   "address": null,
+   "category": "cibo",
+   "city": "Belluno",
+   "description": "Cucina sempre attiva con piatti caldi, dolci, cioccolata calda e vin brulé.",
+   "endDate": "2027-01-06",
+   "hours": "lun-ven 10:00-22:00; sabato, domenica e festivi 10:00-24:00",
+   "id": 328,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.139228,
+   "lng": 12.215986,
+   "parking": [
+    {
+     "address": "Piazza Giorgio Piloni, 20/21, Belluno",
+     "lat": 46.140727,
+     "lng": 12.216272,
+     "name": "Parcheggio Piazza Piloni",
+     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Viale dei Dendrofori, Belluno",
+     "lat": 46.137374,
+     "lng": 12.215994,
+     "name": "Parcheggio di Lambioi",
+     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Via Ippolito Caffi, 17, Belluno",
+     "lat": 46.140598,
+     "lng": 12.213933,
+     "name": "Parcheggio Caffi",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "belluno",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-belluno",
+   "startDate": "2026-11-27",
+   "title": "Area Food & Drink",
+   "venue": "Piazza dei Martiri e centro storico",
+   "zone": "centro storico"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Belluno",
+   "description": "Casette in legno con manufatti artigianali e specialità enogastronomiche, espositori a rotazione settimanale.",
+   "endDate": "2027-01-06",
+   "hours": "12-13 dicembre 10:00-19:00; 18 dicembre apertura ore 17:00; 19 dicembre-6 gennaio tutti i giorni 10:00-19:00; 25 dicembre chiuso",
+   "id": 325,
+   "imageUrl": null,
+   "images": [
+    "https://www.gentepocket.it/wp-content/uploads/2026/11/415.png"
+   ],
+   "lat": 46.139228,
+   "lng": 12.215986,
+   "parking": [
+    {
+     "address": "Piazza Giorgio Piloni, 20/21, Belluno",
+     "lat": 46.140727,
+     "lng": 12.216272,
+     "name": "Parcheggio Piazza Piloni",
+     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Viale dei Dendrofori, Belluno",
+     "lat": 46.137374,
+     "lng": 12.215994,
+     "name": "Parcheggio di Lambioi",
+     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Via Ippolito Caffi, 17, Belluno",
+     "lat": 46.140598,
+     "lng": 12.213933,
+     "name": "Parcheggio Caffi",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "belluno",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-belluno",
+   "startDate": "2026-11-27",
+   "title": "Mercatini di Natale in Piazza dei Martiri",
+   "venue": "Piazza dei Martiri",
+   "zone": "centro storico"
+  },
+  {
+   "address": null,
+   "category": "sport",
+   "city": "Belluno",
+   "description": "Pista sul ghiaccio nel cuore del villaggio natalizio ai piedi delle Dolomiti.",
+   "endDate": null,
+   "hours": "feriali 08:00-22:00; festivi, prefestivi, sabato e domenica 08:00-24:00; prosegue dopo l'Epifania fino a febbraio",
+   "id": 327,
+   "imageUrl": null,
+   "images": [
+    "https://images.corrierealpi.it/view/acePublic/alias/contentid/af24ee52-cf5a-4efc-afa9-8dd5f9ae99dc/0/01capie4x11002capie4x11010capie4x11011-d.webp?f=16%3A9&w=840"
+   ],
+   "lat": 46.139228,
+   "lng": 12.215986,
+   "parking": [
+    {
+     "address": "Piazza Giorgio Piloni, 20/21, Belluno",
+     "lat": 46.140727,
+     "lng": 12.216272,
+     "name": "Parcheggio Piazza Piloni",
+     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Viale dei Dendrofori, Belluno",
+     "lat": 46.137374,
+     "lng": 12.215994,
+     "name": "Parcheggio di Lambioi",
+     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Via Ippolito Caffi, 17, Belluno",
+     "lat": 46.140598,
+     "lng": 12.213933,
+     "name": "Parcheggio Caffi",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": "10 euro/ora con pattini; 7 euro ridotto sotto i 6 anni; 8 euro/ora senza pattini",
+   "region": "Veneto",
+   "scope": "belluno",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-belluno",
+   "startDate": "2026-11-27",
+   "title": "Pista di pattinaggio sul ghiaccio",
+   "venue": "Piazza dei Martiri",
+   "zone": "centro storico"
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Belluno",
+   "description": "Laboratori creativi, cassetta delle lettere per Babbo Natale e trenino su rotaie per bambini.",
+   "endDate": "2027-01-06",
+   "hours": "laboratori 15:30-17:30 nei giorni di apertura dei mercatini",
+   "id": 326,
+   "imageUrl": null,
+   "images": [],
+   "lat": 46.139228,
+   "lng": 12.215986,
+   "parking": [
+    {
+     "address": "Piazza Giorgio Piloni, 20/21, Belluno",
+     "lat": 46.140727,
+     "lng": 12.216272,
+     "name": "Parcheggio Piazza Piloni",
+     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Viale dei Dendrofori, Belluno",
+     "lat": 46.137374,
+     "lng": 12.215994,
+     "name": "Parcheggio di Lambioi",
+     "note": "Circa 250 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    },
+    {
+     "address": "Via Ippolito Caffi, 17, Belluno",
+     "lat": 46.140598,
+     "lng": 12.213933,
+     "name": "Parcheggio Caffi",
+     "note": "Circa 300 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Veneto",
+   "scope": "belluno",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "https://portaleventi.it/evento/natale-a-belluno",
+   "startDate": "2026-11-27",
+   "title": "Villaggio degli Elfi e animazione per bambini",
+   "venue": "Piazza dei Martiri (giardini)",
+   "zone": "centro storico"
+  },
+  {
+   "address": null,
+   "category": "musica",
+   "city": "Benevento",
+   "description": "Tradizionale concerto di Capodanno, XXXIV edizione, con l'Orchestra Internazionale della Campania e danza classica. Due repliche nella stessa giornata.",
+   "endDate": "2027-01-01",
+   "hours": "18:00 e 20:30",
+   "id": 223,
+   "imageUrl": "https://www.iamitaly.it/upload/images/posts/342/real/slide_6afb469ac90c1.jpg",
+   "images": [
+    "https://www.iamitaly.it/upload/images/posts/342/real/slide_6afb469ac90c1.jpg"
+   ],
+   "lat": 41.13058,
+   "lng": 14.780563,
+   "parking": [
+    {
+     "address": "Piazza Risorgimento, Benevento",
+     "lat": 41.129856,
+     "lng": 14.784819,
+     "name": "Parking piazza Risorgimento",
+     "note": "Circa 500 m a piedi"
+    },
+    {
+     "address": "Via Porta Rufina, 36, Benevento",
+     "lat": 41.128475,
+     "lng": 14.776209,
+     "name": "Parcheggio Scavi di Porta Rufina",
+     "note": "Circa 550 m a piedi"
+    },
+    {
+     "address": "Via Vittime di Nassiriya, Benevento",
+     "lat": 41.134226,
+     "lng": 14.776142,
+     "name": "Parking Center TrottaMobility",
+     "note": "Circa 700 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "benevento",
+   "sourceName": "I AM Italy",
+   "sourceUrl": "https://www.iamitaly.it/blog/342/si-accende-il-natale-a-benevento-un-viaggio-tra-luci-emozioni-e-meraviglia.html",
+   "startDate": "2027-01-01",
+   "title": "Concerto di Capodanno – La famiglia Strauss e… dintorni",
+   "venue": "Teatro Comunale Vittorio Emmanuele",
+   "zone": null
+  },
+  {
+   "address": null,
+   "category": "bambini",
+   "city": "Benevento",
+   "description": "Appuntamento dell'Epifania dedicato ai più piccoli nella piazza che ospita anche il Villaggio di Babbo Natale.",
+   "endDate": "2027-01-06",
+   "hours": "11:00",
+   "id": 224,
+   "imageUrl": "https://www.iamitaly.it/upload/images/posts/342/real/slide_6afb469ac90c1.jpg",
+   "images": [
+    "https://www.iamitaly.it/upload/images/posts/342/real/slide_6afb469ac90c1.jpg"
+   ],
+   "lat": 41.130724,
+   "lng": 14.778878,
+   "parking": [
+    {
+     "address": "Via Porta Rufina, 36, Benevento",
+     "lat": 41.128475,
+     "lng": 14.776209,
+     "name": "Parcheggio Scavi di Porta Rufina",
+     "note": "Circa 450 m a piedi"
+    },
+    {
+     "address": "Via Vittime di Nassiriya, Benevento",
+     "lat": 41.134226,
+     "lng": 14.776142,
+     "name": "Parking Center TrottaMobility",
+     "note": "Circa 600 m a piedi"
+    },
+    {
+     "address": "Piazza Risorgimento, Benevento",
+     "lat": 41.129856,
+     "lng": 14.784819,
+     "name": "Parking piazza Risorgimento",
+     "note": "Circa 650 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Campania",
+   "scope": "benevento",
+   "sourceName": "I AM Italy",
+   "sourceUrl": "https://www.iamitaly.it/blog/342/si-accende-il-natale-a-benevento-un-viaggio-tra-luci-emozioni-e-meraviglia.html",
+   "startDate": "2027-01-06",
+   "title": "Arriva la Befana",
+   "venue": "Piazza Federico Torre",
+   "zone": null
+  },
+  {
+   "address": null,
+   "category": "sport",
+   "city": "Bergamo",
+   "description": "La pista di pattinaggio in piazzale degli Alpini, accanto alla stazione, resta aperta fino al 10 gennaio. Gli orari si allungano nei fine settimana e durante le feste.",
+   "endDate": "2027-01-10",
+   "hours": "Lunedì-giovedì 13:00-20:00; venerdì fino alle 23:30; sabato e domenica 10:30-23:30",
+   "id": 78,
+   "imageUrl": "https://bergamodowntown.com/og/natale.jpg",
+   "images": [
+    "https://bergamodowntown.com/og/natale.jpg",
+    "https://bergamodowntown.com/foto/bergamo/natale-3200.jpg",
+    "https://bergamodowntown.com/foto/bergamo-hideout/soggiorno-3200.jpg"
+   ],
+   "lat": 45.692246,
+   "lng": 9.674005,
+   "parking": [
+    {
+     "address": "Via Pietro Paleocapa, 3, Bergamo",
+     "lat": 45.691816,
+     "lng": 9.671768,
+     "name": "Parcheggio Central Parking",
+     "note": "Circa 250 m a piedi"
+    },
+    {
+     "address": "Via Bartolomeo Bono, Bergamo",
+     "lat": 45.691938,
+     "lng": 9.676413,
+     "name": "Parcheggio Riservato Car Sharing",
+     "note": "Circa 250 m a piedi"
+    },
+    {
+     "address": "Via Bartolomeo Bono, Bergamo",
+     "lat": 45.69221,
+     "lng": 9.676677,
+     "name": "Parcheggio Autolinee",
+     "note": "Circa 250 m a piedi"
+    }
+   ],
+   "price": "Noleggio pattini 10 €/ora, 7 € fino a 10 anni",
+   "region": "Lombardia",
+   "scope": "bergamo",
+   "sourceName": "Bergamo Downtown",
+   "sourceUrl": "https://bergamodowntown.com/it/natale-a-bergamo/",
+   "startDate": "2026-11-20",
+   "title": "Bergamo On Ice",
+   "venue": "Piazzale degli Alpini",
+   "zone": "Città Bassa"
+  },
+  {
+   "address": null,
+   "category": "mercatino",
+   "city": "Bergamo",
+   "description": "Le casette del mercatino stanno sotto la ruota panoramica in Città Bassa. Si trovano specialità, dolci natalizi, regali e decorazioni.",
+   "endDate": "2027-01-06",
+   "hours": "Lunedì-mercoledì 9:00-20:00; giovedì-domenica fino alle 22:00",
+   "id": 76,
+   "imageUrl": "https://bergamodowntown.com/og/natale.jpg",
+   "images": [
+    "https://bergamodowntown.com/og/natale.jpg"
+   ],
+   "lat": 45.694334,
+   "lng": 9.668994,
+   "parking": [
+    {
+     "address": "Via S. Lazzaro, 7d, Bergamo",
+     "lat": 45.691535,
+     "lng": 9.661509,
+     "name": "Parcheggio Via S. Lazzaro",
+     "note": "Circa 850 m a piedi"
+    },
+    {
+     "address": "Via Francesco Nullo, 48b, Bergamo",
+     "lat": 45.698563,
+     "lng": 9.660734,
+     "name": "Parcheggio Via Francesco Nullo",
+     "note": "Circa 1,1 km a piedi"
+    },
+    {
+     "address": "Via della Fara, 3a, Bergamo",
+     "lat": 45.705653,
+     "lng": 9.666871,
+     "name": "Parcheggio Città Alta | BEST IN PARKING",
+     "note": "Circa 1,6 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "bergamo",
+   "sourceName": "Bergamo Downtown",
+   "sourceUrl": "https://bergamodowntown.com/it/natale-a-bergamo/",
+   "startDate": "2026-11-20",
+   "title": "Christmas Village di piazza Matteotti",
+   "venue": "Piazza Matteotti",
+   "zone": "Città Bassa"
+  },
+  {
+   "address": null,
+   "category": "altro",
+   "city": "Bergamo",
+   "description": "Tredici installazioni luminose d'autore gratuite animano soprattutto Città Bassa e per la prima volta anche ChorusLife. La colonna sonora è del Conservatorio Donizetti.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 79,
+   "imageUrl": "https://bergamodowntown.com/og/natale.jpg",
+   "images": [
+    "https://bergamodowntown.com/og/natale.jpg"
+   ],
+   "lat": 45.694334,
+   "lng": 9.668994,
+   "parking": [
+    {
+     "address": "Via S. Lazzaro, 7d, Bergamo",
+     "lat": 45.691535,
+     "lng": 9.661509,
+     "name": "Parcheggio Via S. Lazzaro",
+     "note": "Circa 850 m a piedi"
+    },
+    {
+     "address": "Via Francesco Nullo, 48b, Bergamo",
+     "lat": 45.698563,
+     "lng": 9.660734,
+     "name": "Parcheggio Via Francesco Nullo",
+     "note": "Circa 1,1 km a piedi"
+    },
+    {
+     "address": "Via della Fara, 3a, Bergamo",
+     "lat": 45.705653,
+     "lng": 9.666871,
+     "name": "Parcheggio Città Alta | BEST IN PARKING",
+     "note": "Circa 1,6 km a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Lombardia",
+   "scope": "bergamo",
+   "sourceName": "Bergamo Downtown",
+   "sourceUrl": "https://bergamodowntown.com/it/natale-a-bergamo/",
+   "startDate": "2026-11-21",
+   "title": "Christmas Design",
+   "venue": "Città Bassa e ChorusLife",
+   "zone": "Città Bassa"
+  },
+  {
+   "address": null,
+   "category": "festa",
+   "city": "Bergamo",
+   "description": "Nel giardino tra i monasteri di Sant'Agata e del Carmine ci sono mercatini, street food, concerti e laboratori. Per i bambini ci sono la Posta per Babbo Natale e l'Albero dei Desideri.",
+   "endDate": "2027-01-06",
+   "hours": "12-13 dicembre e dal 19 dicembre al 6 gennaio 11:00-20:00; 31 dicembre 11:00-18:00; chiuso 25 dicembre",
+   "id": 77,
+   "imageUrl": "https://www.visitbergamo.net/wp-content/uploads/2026/12/308162.jpg",
+   "images": [
+    "https://www.visitbergamo.net/wp-content/uploads/2026/12/308162.jpg"
+   ],
+   "lat": 45.70517,
+   "lng": 9.661598,
+   "parking": [
+    {
+     "address": "Via della Fara, 3a, Bergamo",
+     "lat": 45.705653,
+     "lng": 9.666871,
+     "name": "Parcheggio Città Alta | BEST IN PARKING",
+     "note": "Circa 550 m a piedi"
+    },
+    {
+     "address": "Via Francesco Nullo, 48b, Bergamo",
+     "lat": 45.698563,
+     "lng": 9.660734,
+     "name": "Parcheggio Via Francesco Nullo",
+     "note": "Circa 950 m a piedi"
+    },
+    {
+     "address": "Via al Castello, 7, Bergamo",
+     "lat": 45.709225,
+     "lng": 9.651722,
+     "name": "Parcheggio Via al Castello",
+     "note": "Circa 1,1 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lombardia",
+   "scope": "bergamo",
+   "sourceName": "Visit Bergamo",
+   "sourceUrl": "https://www.visitbergamo.net/oggetto/il-giardino-di-natale-del-circolino/",
+   "startDate": "2026-12-05",
+   "title": "Il Giardino di Natale del Circolino",
+   "venue": "Circolino di Città Alta",
+   "zone": "Città Alta"
+  },
+  {
+   "address": null,
+   "category": "sport",
+   "city": "Biella",
+   "description": "Pista sul ghiaccio accanto al Battistero, attrazione stabile del Natale biellese.",
+   "endDate": "2027-01-24",
+   "hours": "lun-gio 15:00-19:30; ven 15:00-19:30 e 20:45-1:00; sab/prefestivi 10:00-1:00; dom/festivi 10:00-20:00; orari estesi 23 dic-7 gen (vedi fonte)",
+   "id": 389,
+   "imageUrl": null,
+   "images": [
+    "https://portaleventi.it/uploads/2026/11/natale-nel-cuore-di-biella/large.webp"
+   ],
+   "lat": 45.566359,
+   "lng": 8.0536,
+   "parking": [
+    {
+     "address": "Costa delle Noci, 1, Biella",
+     "lat": 45.565364,
+     "lng": 8.049313,
+     "name": "Parcheggio della Funicolare",
+     "note": "Circa 450 m a piedi"
+    },
+    {
+     "address": "Via Piero Gobetti, Biella",
+     "lat": 45.565488,
+     "lng": 8.049144,
+     "name": "Piazza De Agostini",
+     "note": "Circa 450 m a piedi"
+    },
+    {
+     "address": "Piazza Gaudenzio Sella, Biella",
+     "lat": 45.562831,
+     "lng": 8.053402,
+     "name": "Parcheggio Piazza Gaudenzio Sella",
+     "note": "Circa 500 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Piemonte",
+   "scope": "biella",
+   "sourceName": "Portale Eventi",
+   "sourceUrl": "http://portaleventi.it/evento/natale-nel-cuore-di-biella",
+   "startDate": "2026-11-27",
+   "title": "Pista di pattinaggio sul ghiaccio – Natale nel Cuore di Biella",
+   "venue": "Piazza Monsignor Carlo Rossi (Battistero)",
+   "zone": "centro"
+  },
+  {
+   "address": "Viale Fred Buscaglione 2",
+   "category": "festa",
+   "city": "Biella",
+   "description": "Festa di fine anno con musica al Biella Forum per salutare l'arrivo del 2027.",
+   "endDate": "2027-01-01",
+   "hours": "22:00-3:00",
+   "id": 392,
+   "imageUrl": "https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199471992%252F3023318472492%252F1%252Foriginal.20261209-102203%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D2c0180b90cc4055943e9e4eef950ac99&w=940&q=75",
+   "images": [
+    "https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199471992%252F3023318472492%252F1%252Foriginal.20261209-102203%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D2c0180b90cc4055943e9e4eef950ac99&w=940&q=75",
+    "https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199471992%252F3023318472492%252F1%252Foriginal.20261209-102203%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D7ef725273914ec1187b47494ab23d2e7&w=1880&q=75",
+    "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1199471992%2F3023318472492%2F1%2Foriginal.20261209-102203?crop=focalpoint&fit=crop&w=940&auto=format%2Ccompress&q=75&sharp=10&fp-x=0.5&fp-y=0.5&s=2c0180b90cc4055943e9e4eef950ac99"
+   ],
+   "lat": 45.546818,
+   "lng": 8.079722,
+   "parking": [
+    {
+     "address": "Biella",
+     "lat": 45.546212,
+     "lng": 8.07836,
+     "name": "Area di parcheggio",
+     "note": "Circa 150 m a piedi"
+    },
+    {
+     "address": "Via Trieste, 22, Biella",
+     "lat": 45.560413,
+     "lng": 8.060838,
+     "name": "Autorimessa Tarasco",
+     "note": "Circa 2,7 km a piedi"
+    },
+    {
+     "address": "Piazza Gaudenzio Sella, Biella",
+     "lat": 45.562831,
+     "lng": 8.053402,
+     "name": "Parcheggio Piazza Gaudenzio Sella",
+     "note": "Circa 3,5 km a piedi"
+    }
+   ],
+   "price": "0,00 €",
+   "region": "Piemonte",
+   "scope": "biella",
+   "sourceName": "Eventbrite / Comune di Biella",
+   "sourceUrl": "https://www.eventbrite.it/e/capodanno-citta-di-biella-tickets-2006244435112",
+   "startDate": "2026-12-31",
+   "title": "Capodanno Città di Biella",
+   "venue": "Biella Forum",
+   "zone": null
+  },
+  {
+   "address": "Piazza Tre Santi, Bisceglie",
+   "category": "festa",
+   "city": "Bisceglie",
+   "description": "Tredicesima edizione del presepe vivente a cura di Schara ODV, nel cartellone comunale Natale a Colori.",
+   "endDate": "2026-12-27",
+   "hours": "Dalle 19:00",
+   "id": 1544,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.24335,
+   "lng": 16.49787,
+   "parking": [
+    {
+     "name": "Sosta pubblica in centro – Piazza Vittorio Emanuele II",
+     "address": "Piazza Vittorio Emanuele II, 76011 Bisceglie BT",
+     "lat": 41.24155,
+     "lng": 16.50207,
+     "note": "Circa 400 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Puglia",
+   "scope": "bisceglie",
+   "sourceName": "Comune di Bisceglie",
+   "sourceUrl": "https://www.comune.bisceglie.bt.it/notizia/natale-a-colori-2026/",
+   "startDate": "2026-12-27",
+   "title": "Presepe Vivente in Piazza Tre Santi",
+   "venue": "Piazza Tre Santi",
+   "zone": "Centro"
+  },
   {
    "address": "Via Tupputi, Bisceglie",
    "category": "musica",
@@ -1190,8 +1949,10 @@
    "endDate": "2027-01-09",
    "hours": "Spettacoli 17:30 e 18:30 (sabato anche 19:30); no 24-25 dicembre",
    "id": 1394,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.brixen.org/fileadmin/_processed_/9/e/csm_25_Light_Music_Show_OOPS_c__Argento_Artistry___88__d16e4a8ca3.jpg",
+   "images": [
+    "https://www.brixen.org/fileadmin/_processed_/9/e/csm_25_Light_Music_Show_OOPS_c__Argento_Artistry___88__d16e4a8ca3.jpg"
+   ],
    "lat": 46.71494,
    "lng": 11.65596,
    "parking": [
@@ -1221,8 +1982,10 @@
    "endDate": "2027-01-06",
    "hours": "Lun-gio 11:00-19:00, ven-dom/festivi 10:00-19:00; chiuso 25 dicembre",
    "id": 1393,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.brixen.org/fileadmin/_processed_/e/9/csm__c__Brixen_Tourismus_Alex_Filz_6_30e583cfe5.jpg",
+   "images": [
+    "https://www.brixen.org/fileadmin/_processed_/e/9/csm__c__Brixen_Tourismus_Alex_Filz_6_30e583cfe5.jpg"
+   ],
    "lat": 46.71601,
    "lng": 11.65657,
    "parking": [
@@ -1346,8 +2109,10 @@
    "endDate": "2027-01-06",
    "hours": "10:00-19:00 (chiuso 25 dicembre)",
    "id": 1390,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.suedtirol.info/content/dam/idm/im/images/events/c/c_1/BEC3605B7992423CBF0A4C31AA033DD3/E67BEE8A61214C119898485093ADACAF.jpeg",
+   "images": [
+    "https://www.suedtirol.info/content/dam/idm/im/images/events/c/c_1/BEC3605B7992423CBF0A4C31AA033DD3/E67BEE8A61214C119898485093ADACAF.jpeg"
+   ],
    "lat": 46.79617,
    "lng": 11.93706,
    "parking": [
@@ -1453,8 +2218,10 @@
    "endDate": "2027-01-31",
    "hours": "18:00",
    "id": 1468,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.comune.bustoarsizio.va.it/s3/720x960/s3/1013/media/ba-musica-anca-vasile-caraman-e-davide-malacuso.jpg",
+   "images": [
+    "https://www.comune.bustoarsizio.va.it/s3/720x960/s3/1013/media/ba-musica-anca-vasile-caraman-e-davide-malacuso.jpg"
+   ],
    "lat": 45.61361,
    "lng": 8.84634,
    "parking": [
@@ -1491,8 +2258,10 @@
    "endDate": "2027-02-12",
    "hours": "21:00",
    "id": 1469,
-   "imageUrl": null,
-   "images": [],
+   "imageUrl": "https://www.connesse.it/wp-content/uploads/2026/06/image-7-e1781878928303.png",
+   "images": [
+    "https://www.connesse.it/wp-content/uploads/2026/06/image-7-e1781878928303.png"
+   ],
    "lat": 45.6072,
    "lng": 8.85012,
    "parking": [
@@ -1614,738 +2383,6 @@
    "title": "Christmas Roller Park",
    "venue": "Piazza del Carmine",
    "zone": "Centro storico"
-  },
-  {
-   "address": null,
-   "category": "mercatino",
-   "city": "Cagliari",
-   "description": "Sessantatré casette in legno con 67 operatori tra corso Vittorio Emanuele II, piazza Yenne e piazza del Carmine. Decimo anniversario dei mercatini nati nel 2016.",
-   "endDate": "2027-01-06",
-   "hours": "10:00-21:00 (orario indicativo)",
-   "id": 207,
-   "imageUrl": "https://www.insardegnacondani.it/wp-content/uploads/2025/07/daniele-puddu-profilo.webp",
-   "images": [
-    "https://www.insardegnacondani.it/wp-content/uploads/2025/07/daniele-puddu-profilo.webp",
-    "https://www.insardegnacondani.it/wp-content/uploads/2025/11/mercatini-di-natale-cagliari.webp",
-    "https://www.insardegnacondani.it/wp-content/uploads/2025/11/mercatini-di-natale-cagliari-1024x559.webp"
-   ],
-   "lat": 39.217993,
-   "lng": 9.113751,
-   "parking": [
-    {
-     "address": "Piazza Santa Croce, Cagliari",
-     "lat": 39.219315,
-     "lng": 9.114332,
-     "name": "Parcheggio Via Cammino Nuovo",
-     "note": "Circa 200 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via Alessandro Manzoni, Cagliari",
-     "lat": 39.221599,
-     "lng": 9.122739,
-     "name": "Parcheggio Coperto Via Manzoni",
-     "note": "Circa 1,1 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via Sant'Alenixedda, Cagliari",
-     "lat": 39.225389,
-     "lng": 9.123025,
-     "name": "Parkar Parcheggio Nazzari",
-     "note": "Circa 1,5 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Sardegna",
-   "scope": "cagliari",
-   "sourceName": "In Sardegna con Dani",
-   "sourceUrl": "https://www.insardegnacondani.it/eventi/natale-cagliari-2026/",
-   "startDate": "2026-12-01",
-   "title": "Mercatini di Natale",
-   "venue": "Corso Vittorio Emanuele II, Piazza Yenne e Piazza del Carmine",
-   "zone": "Centro storico"
-  },
-  {
-   "address": "Piazza Municipio 1, 38052 Caldonazzo TN",
-   "category": "mostra",
-   "city": "Caldonazzo",
-   "description": "Percorso diffuso tra le vie di Caldonazzo con 54 presepi artigianali allestiti da abitanti e attività, con mappa ufficiale del Comune per una passeggiata in autonomia fino all'Epifania.",
-   "endDate": "2027-01-06",
-   "hours": "Percorso all'aperto visitabile liberamente; chiusura 6 gennaio ore 16:00",
-   "id": 1300,
-   "imageUrl": null,
-   "images": [
-    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcaldonazzopnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fmappa-presepi-2026%2F78473-1-ita-IT%2FMappa-presepi-2026_reference.png"
-   ],
-   "lat": 45.99152,
-   "lng": 11.26166,
-   "parking": [
-    {
-     "address": "Via Guglielmo Marconi 6, 38052 Caldonazzo TN",
-     "lat": 45.993056,
-     "lng": 11.26129,
-     "name": "Parcheggio Via Marconi",
-     "note": "Circa 170 m a piedi"
-    },
-    {
-     "address": "Piazza della Chiesa, 38052 Caldonazzo TN",
-     "lat": 45.98991,
-     "lng": 11.26437,
-     "name": "Parcheggio Piazza della Chiesa",
-     "note": "Circa 280 m a piedi"
-    },
-    {
-     "address": "Via Broleto 9, 38052 Caldonazzo TN",
-     "lat": 45.99776,
-     "lng": 11.264497,
-     "name": "Parcheggio Stazione",
-     "note": "Circa 730 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "caldonazzo",
-   "sourceName": "Comune di Caldonazzo",
-   "sourceUrl": "https://www.comune.caldonazzo.tn.it/Novita/Notizie/Itinerario-dei-presepi-2026",
-   "startDate": "2026-12-04",
-   "title": "Itinerario dei Presepi 2026",
-   "venue": "Percorso diffuso, partenza Piazza Municipio",
-   "zone": "Centro storico"
-  },
-  {
-   "address": "Piazza della Chiesa, 38052 Caldonazzo TN",
-   "category": "musica",
-   "city": "Caldonazzo",
-   "description": "Concerto natalizio del Corpo Bandistico di Caldonazzo con la Bandina degli allievi nella chiesa parrocchiale di San Sisto, appuntamento del programma Natale 2026. Ingresso libero.",
-   "endDate": "2026-12-29",
-   "hours": "20:00-22:00",
-   "id": 1301,
-   "imageUrl": null,
-   "images": [
-    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcaldonazzopnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fbanda%2F39358-1-ita-IT%2FBanda_reference.jpg"
-   ],
-   "lat": 45.98991,
-   "lng": 11.26437,
-   "parking": [
-    {
-     "address": "Via Guglielmo Marconi 6, 38052 Caldonazzo TN",
-     "lat": 45.993056,
-     "lng": 11.26129,
-     "name": "Parcheggio Via Marconi",
-     "note": "Circa 420 m a piedi"
-    },
-    {
-     "address": "Piazza della Chiesa, 38052 Caldonazzo TN",
-     "lat": 45.98991,
-     "lng": 11.26437,
-     "name": "Parcheggio Piazza della Chiesa",
-     "note": "Circa 0 m a piedi"
-    },
-    {
-     "address": "Via Broleto 9, 38052 Caldonazzo TN",
-     "lat": 45.99776,
-     "lng": 11.264497,
-     "name": "Parcheggio Stazione",
-     "note": "Circa 870 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "caldonazzo",
-   "sourceName": "Comune di Caldonazzo",
-   "sourceUrl": "https://www.comune.caldonazzo.tn.it/Vivere-il-Comune/Eventi/Concerto-di-Natale2",
-   "startDate": "2026-12-29",
-   "title": "Concerto di Natale - Corpo Bandistico di Caldonazzo",
-   "venue": "Chiesa di San Sisto",
-   "zone": "Centro"
-  },
-  {
-   "address": "Piazza Municipio 1, 38052 Caldonazzo TN",
-   "category": "festa",
-   "city": "Caldonazzo",
-   "description": "Tradizionale sfilata e canto itinerante delle festività natalizie ed epifaniche: bambini, ragazzi e adulti animano il paese accompagnati dalla stella, intonando canti della tradizione.",
-   "endDate": "2027-01-02",
-   "hours": "Orario da verificare col Comune",
-   "id": 1302,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.99152,
-   "lng": 11.26166,
-   "parking": [
-    {
-     "address": "Via Guglielmo Marconi 6, 38052 Caldonazzo TN",
-     "lat": 45.993056,
-     "lng": 11.26129,
-     "name": "Parcheggio Via Marconi",
-     "note": "Circa 170 m a piedi"
-    },
-    {
-     "address": "Piazza della Chiesa, 38052 Caldonazzo TN",
-     "lat": 45.98991,
-     "lng": 11.26437,
-     "name": "Parcheggio Piazza della Chiesa",
-     "note": "Circa 280 m a piedi"
-    },
-    {
-     "address": "Via Broleto 9, 38052 Caldonazzo TN",
-     "lat": 45.99776,
-     "lng": 11.264497,
-     "name": "Parcheggio Stazione",
-     "note": "Circa 730 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "caldonazzo",
-   "sourceName": "VisitTrentino / Comune di Caldonazzo",
-   "sourceUrl": "https://www.visittrentino.info/it/guida/cosa-fare/eventi/natale-2026-a-caldonazzo_e_137771099",
-   "startDate": "2027-01-02",
-   "title": "I Cantori della Stella",
-   "venue": "Per le vie del centro",
-   "zone": "Centro"
-  },
-  {
-   "address": "Viale Stazione 6, 38052 Caldonazzo TN",
-   "category": "festa",
-   "city": "Caldonazzo",
-   "description": "Momento conclusivo dell'Itinerario dei Presepi 2026 alla Casa della Cultura nel giorno dell'Epifania: ultima occasione per vedere i 54 presepi del percorso.",
-   "endDate": "2027-01-06",
-   "hours": "Dalle 16:00",
-   "id": 1303,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.992365,
-   "lng": 11.262581,
-   "parking": [
-    {
-     "address": "Via Guglielmo Marconi 6, 38052 Caldonazzo TN",
-     "lat": 45.993056,
-     "lng": 11.26129,
-     "name": "Parcheggio Via Marconi",
-     "note": "Circa 130 m a piedi"
-    },
-    {
-     "address": "Piazza della Chiesa, 38052 Caldonazzo TN",
-     "lat": 45.98991,
-     "lng": 11.26437,
-     "name": "Parcheggio Piazza della Chiesa",
-     "note": "Circa 310 m a piedi"
-    },
-    {
-     "address": "Via Broleto 9, 38052 Caldonazzo TN",
-     "lat": 45.99776,
-     "lng": 11.264497,
-     "name": "Parcheggio Stazione",
-     "note": "Circa 620 m a piedi"
-    }
-   ],
-   "price": "Gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "caldonazzo",
-   "sourceName": "VisitTrentino",
-   "sourceUrl": "https://www.visittrentino.info/it/guida/cosa-fare/eventi/natale-2026-a-caldonazzo_e_137771099",
-   "startDate": "2027-01-06",
-   "title": "Chiusura Itinerario dei Presepi",
-   "venue": "Casa della Cultura",
-   "zone": "Centro"
-  },
-  {
-   "address": "Piazza Umberto, 95041 Caltagirone CT",
-   "category": "mercatino",
-   "city": "Caltagirone",
-   "description": "Mercatini in Piazza Umberto, Mercatino degli Hobbisti in Galleria Luigi Sturzo e albero con 130 piatti in ceramica fino all'11 gennaio.",
-   "endDate": "2027-01-10",
-   "hours": null,
-   "id": 1791,
-   "imageUrl": null,
-   "images": [],
-   "lat": 37.2385,
-   "lng": 14.5145,
-   "parking": [
-    {
-     "name": "Parcheggio San Giorgio",
-     "address": "Viale Regina Elena, 95041 Caltagirone CT",
-     "lat": 37.2365,
-     "lng": 14.512,
-     "note": "Circa 310 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Sicilia",
-   "scope": "caltagirone",
-   "sourceName": "ACatania / Lumina Caltagirone",
-   "sourceUrl": "https://www.acatania.it/lumina-natale-caltagirone-2026/",
-   "startDate": "2026-12-26",
-   "title": "Mercatini di Natale in Piazza Umberto e albero della ceramica",
-   "venue": "Piazza Umberto",
-   "zone": "Calatino"
-  },
-  {
-   "address": "Centro storico, 95041 Caltagirone CT",
-   "category": "festa",
-   "city": "Caltagirone",
-   "description": "Quindici siti presepiali nel centro storico UNESCO, dal 6 dicembre al 6 gennaio; presepe Sotto il Campanile in via ex Matrice 117 fino al 10 gennaio.",
-   "endDate": "2027-01-06",
-   "hours": null,
-   "id": 1790,
-   "imageUrl": null,
-   "images": [],
-   "lat": 37.238,
-   "lng": 14.514,
-   "parking": [
-    {
-     "name": "Parcheggio San Giorgio",
-     "address": "Viale Regina Elena, 95041 Caltagirone CT",
-     "lat": 37.2365,
-     "lng": 14.512,
-     "note": "Circa 240 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Sicilia",
-   "scope": "caltagirone",
-   "sourceName": "ACatania / Lumina Caltagirone",
-   "sourceUrl": "https://www.acatania.it/lumina-natale-caltagirone-2026/",
-   "startDate": "2026-12-26",
-   "title": "Percorso dei presepi artistici di Lumina",
-   "venue": "Centro storico",
-   "zone": "Calatino"
-  },
-  {
-   "address": "Via Discesa Verdumai 4, 95041 Caltagirone CT",
-   "category": "teatro",
-   "city": "Caltagirone",
-   "description": "Spettacolo dell'Opera dei Pupi; repliche annunciate il 3 e 6 gennaio.",
-   "endDate": "2026-12-27",
-   "hours": null,
-   "id": 1789,
-   "imageUrl": null,
-   "images": [],
-   "lat": 37.2375,
-   "lng": 14.5135,
-   "parking": [
-    {
-     "name": "Parcheggio San Giorgio",
-     "address": "Viale Regina Elena, 95041 Caltagirone CT",
-     "lat": 37.2365,
-     "lng": 14.512,
-     "note": "Circa 170 m a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Sicilia",
-   "scope": "caltagirone",
-   "sourceName": "ACatania / Lumina Caltagirone",
-   "sourceUrl": "https://www.acatania.it/lumina-natale-caltagirone-2026/",
-   "startDate": "2026-12-27",
-   "title": "Opera dei Pupi al Teatro stabile",
-   "venue": "Teatro stabile dei pupi",
-   "zone": "Calatino"
-  },
-  {
-   "address": "Corso Umberto I",
-   "category": "mercatino",
-   "city": "Caltanissetta",
-   "description": "Mercatini nel corso principale dentro il cartellone comunale natalizio con pista di pattinaggio, presepi e spettacoli.",
-   "endDate": "2026-12-27",
-   "hours": "ogni giorno tranne 25 dic; lun-gio dalle 17:30; ven-dom dalle 18:00",
-   "id": 421,
-   "imageUrl": "https://comune.caltanissetta.it/s3/1099/media/caltanissetta-citta-del-natale-2026.png",
-   "images": [
-    "https://comune.caltanissetta.it/s3/1099/media/caltanissetta-citta-del-natale-2026.png"
-   ],
-   "lat": 37.49242,
-   "lng": 14.06121,
-   "parking": [
-    {
-     "address": "Via Rochester, 2, Caltanissetta",
-     "lat": 37.487702,
-     "lng": 14.058048,
-     "name": "Stazione autobus Caltanissetta",
-     "note": "Circa 750 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Vicolo Piccola Conceria, Caltanissetta",
-     "lat": 37.487409,
-     "lng": 14.065209,
-     "name": "Parcheggio Ufficio Tecnico",
-     "note": "Circa 850 m a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    },
-    {
-     "address": "Viale Regina Margherita, 41-45, Caltanissetta",
-     "lat": 37.484407,
-     "lng": 14.05992,
-     "name": "Parcheggio Viale Regina Margherita",
-     "note": "Circa 1,2 km a piedi; attenzione alla ZTL del centro storico, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Sicilia",
-   "scope": "caltanissetta",
-   "sourceName": "Comune di Caltanissetta",
-   "sourceUrl": "https://comune.caltanissetta.it/it/news/2092327",
-   "startDate": "2026-12-08",
-   "title": "Mercatini di Natale – Caltanissetta Città del Natale 2026",
-   "venue": "Corso Umberto I",
-   "zone": "centro storico"
-  },
-  {
-   "address": null,
-   "category": "mostra",
-   "city": "Caltanissetta",
-   "description": "Mostra di pitture e tecniche miste ospitata nella galleria civica durante le festività.",
-   "endDate": "2027-01-06",
-   "hours": "10:00-13:00 e 17:00-20:00",
-   "id": 424,
-   "imageUrl": "https://comune.caltanissetta.it/s3/1099/media/caltanissetta-citta-del-natale-2026.png",
-   "images": [
-    "https://comune.caltanissetta.it/s3/1099/media/caltanissetta-citta-del-natale-2026.png"
-   ],
-   "lat": 37.491414,
-   "lng": 14.062497,
-   "parking": [
-    {
-     "address": "Vicolo Piccola Conceria, Caltanissetta",
-     "lat": 37.487409,
-     "lng": 14.065209,
-     "name": "Parcheggio Ufficio Tecnico",
-     "note": "Circa 650 m a piedi"
-    },
-    {
-     "address": "Via Rochester, 2, Caltanissetta",
-     "lat": 37.487702,
-     "lng": 14.058048,
-     "name": "Stazione autobus Caltanissetta",
-     "note": "Circa 750 m a piedi"
-    },
-    {
-     "address": "Viale Regina Margherita, 41-45, Caltanissetta",
-     "lat": 37.484407,
-     "lng": 14.05992,
-     "name": "Parcheggio Viale Regina Margherita",
-     "note": "Circa 1,1 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Sicilia",
-   "scope": "caltanissetta",
-   "sourceName": "Comune di Caltanissetta",
-   "sourceUrl": "https://comune.caltanissetta.it/it/news/2092327",
-   "startDate": "2026-12-24",
-   "title": "Mostra Dal Levante Ligure",
-   "venue": "Galleria Civica di Palazzo Moncada",
-   "zone": null
-  },
-  {
-   "address": "ingresso da Via Angeli",
-   "category": "festa",
-   "city": "Caltanissetta",
-   "description": "Presepe vivente serale nel quartiere storico, con benedizione dopo la messa della Vigilia e chiusura all'Epifania.",
-   "endDate": "2027-01-06",
-   "hours": "26 e 27 dic e 3 gen 18:30-21:30; 6 gen dalle 18:00 con arrivo dei Magi a cavallo alla Chiesa di San Domenico",
-   "id": 423,
-   "imageUrl": "https://comune.caltanissetta.it/s3/1099/media/caltanissetta-citta-del-natale-2026.png",
-   "images": [
-    "https://comune.caltanissetta.it/s3/1099/media/caltanissetta-citta-del-natale-2026.png"
-   ],
-   "lat": 37.491414,
-   "lng": 14.062497,
-   "parking": [
-    {
-     "address": "Vicolo Piccola Conceria, Caltanissetta",
-     "lat": 37.487409,
-     "lng": 14.065209,
-     "name": "Parcheggio Ufficio Tecnico",
-     "note": "Circa 650 m a piedi"
-    },
-    {
-     "address": "Via Rochester, 2, Caltanissetta",
-     "lat": 37.487702,
-     "lng": 14.058048,
-     "name": "Stazione autobus Caltanissetta",
-     "note": "Circa 750 m a piedi"
-    },
-    {
-     "address": "Viale Regina Margherita, 41-45, Caltanissetta",
-     "lat": 37.484407,
-     "lng": 14.05992,
-     "name": "Parcheggio Viale Regina Margherita",
-     "note": "Circa 1,1 km a piedi"
-    }
-   ],
-   "price": null,
-   "region": "Sicilia",
-   "scope": "caltanissetta",
-   "sourceName": "Comune di Caltanissetta",
-   "sourceUrl": "https://comune.caltanissetta.it/it/news/2092327",
-   "startDate": "2026-12-26",
-   "title": "Presepe vivente nel Quartiere Arabo",
-   "venue": "Quartiere Arabo",
-   "zone": "Quartiere Arabo"
-  },
-  {
-   "address": null,
-   "category": "bambini",
-   "city": "Campobasso",
-   "description": "Casa di Babbo Natale con animazione, danze e canti. È aperta nei fine settimana fino al 6 gennaio.",
-   "endDate": "2027-01-06",
-   "hours": "Fine settimana, orari non pubblicati",
-   "id": 161,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.560812,
-   "lng": 14.660284,
-   "parking": [
-    {
-     "address": "Via Sant'Antonio Abate, Campobasso",
-     "lat": 41.56332,
-     "lng": 14.652043,
-     "name": "Parcheggio Camper Via Sant'Antonio Abate",
-     "note": "Circa 950 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via Giambattista Vico, Campobasso",
-     "lat": 41.559294,
-     "lng": 14.66917,
-     "name": "Parcheggio Terminal",
-     "note": "Circa 1,0 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Viale Alessandro Manzoni, Campobasso",
-     "lat": 41.553908,
-     "lng": 14.662231,
-     "name": "Manzoni Parcheggio",
-     "note": "Circa 1,0 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Molise",
-   "scope": "campobasso",
-   "sourceName": "Comune di Campobasso",
-   "sourceUrl": "https://www.facebook.com/campobassocitta/posts/pfbid02V8Avi2QpdmRnusTVRzwvoK2nSrDtCztP1RHyebgQqXeFfiTEzMEPcZRyotVHo8ERl",
-   "startDate": "2026-12-08",
-   "title": "Casa di Babbo Natale a Campobasso",
-   "venue": "Largo della Maddalena",
-   "zone": "Centro storico"
-  },
-  {
-   "address": null,
-   "category": "mostra",
-   "city": "Campobasso",
-   "description": "Esposizione presepiale nell'atrio del Palazzo di Città, inaugurata l'8 dicembre. Resta aperta ogni giorno fino all'Epifania.",
-   "endDate": "2027-01-06",
-   "hours": "Tutti i giorni 10:00-13:00 e 16:30-20:30",
-   "id": 160,
-   "imageUrl": null,
-   "images": [],
-   "lat": 41.56,
-   "lng": 14.67,
-   "parking": [
-    {
-     "address": "Via Giambattista Vico, Campobasso",
-     "lat": 41.559294,
-     "lng": 14.66917,
-     "name": "Parcheggio Terminal",
-     "note": "Circa 150 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Viale Alessandro Manzoni, Campobasso",
-     "lat": 41.553908,
-     "lng": 14.662231,
-     "name": "Manzoni Parcheggio",
-     "note": "Circa 1,2 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via Sant'Antonio Abate, Campobasso",
-     "lat": 41.56332,
-     "lng": 14.652043,
-     "name": "Parcheggio Camper Via Sant'Antonio Abate",
-     "note": "Circa 2,0 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Molise",
-   "scope": "campobasso",
-   "sourceName": "Comune di Campobasso",
-   "sourceUrl": "https://www.facebook.com/campobassocitta/posts/pfbid02V8Avi2QpdmRnusTVRzwvoK2nSrDtCztP1RHyebgQqXeFfiTEzMEPcZRyotVHo8ERl",
-   "startDate": "2026-12-08",
-   "title": "II Mostra del Presepe",
-   "venue": "Atrio Palazzo di Città",
-   "zone": "Centro storico"
-  },
-  {
-   "address": "Via Trento 3",
-   "category": "mostra",
-   "city": "Campobasso",
-   "description": "Diciottesima edizione della mostra delle opere presepiali di Giovanni Teberino. Inaugurazione il 13 dicembre alle 17:00.",
-   "endDate": "2027-01-06",
-   "hours": "Feriali 16:00-19:00; festivi 10:30-12:20 e 16:30-19:00",
-   "id": 163,
-   "imageUrl": null,
-   "images": [
-    "https://portaleventi.it/uploads/2026/12/il-mio-presepe-a-campobasso/hero.avif"
-   ],
-   "lat": 41.558675,
-   "lng": 14.656419,
-   "parking": [
-    {
-     "address": "Via Sant'Antonio Abate, Campobasso",
-     "lat": 41.56332,
-     "lng": 14.652043,
-     "name": "Parcheggio Camper Via Sant'Antonio Abate",
-     "note": "Circa 800 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Viale Alessandro Manzoni, Campobasso",
-     "lat": 41.553908,
-     "lng": 14.662231,
-     "name": "Manzoni Parcheggio",
-     "note": "Circa 950 m a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    },
-    {
-     "address": "Via Giambattista Vico, Campobasso",
-     "lat": 41.559294,
-     "lng": 14.66917,
-     "name": "Parcheggio Terminal",
-     "note": "Circa 1,4 km a piedi; attenzione alla ZTL del centro, verifica varchi e orari"
-    }
-   ],
-   "price": null,
-   "region": "Molise",
-   "scope": "campobasso",
-   "sourceName": "Piazza in Festa Molise",
-   "sourceUrl": "https://molise.piazzainfesta.it/campobasso/il-mio-presepe-i-presepi-di-giovanni-teberino-200538",
-   "startDate": "2026-12-13",
-   "title": "Il mio Presepe - I Presepi di Giovanni Teberino",
-   "venue": "Museo dei Misteri",
-   "zone": "Centro storico"
-  },
-  {
-   "address": "Piaz G. Marconi 5, Canazei",
-   "category": "mercatino",
-   "city": "Canazei",
-   "description": "Casette in legno tra sculture di neve e luci nel parco, con pergolato per concerti e ristoro.",
-   "endDate": "2026-12-27",
-   "hours": "18-27 dicembre 11:00-19:00 (25 dicembre dalle 15:00)",
-   "id": 1395,
-   "imageUrl": "https://www.fassa.com/imports/foto-eventi/maitin-il-mercatino-di-natale-a-canazei-e6349e1f-83e5-4ed4-b17d-01e0684a72af/60714/image-thumb__60714__thumb800/images-trn-1-453e8165-a146-4c81-898a-8e8767716835-99-image.jpg",
-   "images": [
-    "https://www.fassa.com/imports/foto-eventi/maitin-il-mercatino-di-natale-a-canazei-e6349e1f-83e5-4ed4-b17d-01e0684a72af/60714/image-thumb__60714__thumb800/images-trn-1-453e8165-a146-4c81-898a-8e8767716835-99-image.jpg"
-   ],
-   "lat": 46.47689,
-   "lng": 11.77122,
-   "parking": [
-    {
-     "name": "Parcheggio Strèda Roma",
-     "address": "Strèda Roma, Canazei",
-     "lat": 46.47541,
-     "lng": 11.76864,
-     "note": "Circa 260 m a piedi"
-    }
-   ],
-   "price": "Ingresso gratuito",
-   "region": "Trentino-Alto Adige",
-   "scope": "canazei",
-   "sourceName": "APT Val di Fassa",
-   "sourceUrl": "https://www.fassa.com/en/events/maitin-the-christmas-market-in-canazei",
-   "startDate": "2026-11-27",
-   "title": "Maitin – Mercatino di Natale di Canazei",
-   "venue": "Parco pubblico di Canazei",
-   "zone": "Centro"
-  },
-  {
-   "address": "Via Roma 38, Canazei",
-   "category": "musica",
-   "city": "Canazei",
-   "description": "Cinque voci e band dal vivo: spirituals, canti natalizi e sonorità contemporanee.",
-   "endDate": "2026-12-30",
-   "hours": "21:00",
-   "id": 1396,
-   "imageUrl": "https://www.fassa.com/imports/foto-eventi/gospel-voices-family-e57676c6-4a4f-400a-9801-c5306fc2ba93/92843/image-thumb__92843__thumb800/images-trn-1-3e3a8496-dbeb-439d-8254-7d2704cac09c-99-image.jpg",
-   "images": [
-    "https://www.fassa.com/imports/foto-eventi/gospel-voices-family-e57676c6-4a4f-400a-9801-c5306fc2ba93/92843/image-thumb__92843__thumb800/images-trn-1-3e3a8496-dbeb-439d-8254-7d2704cac09c-99-image.jpg"
-   ],
-   "lat": 46.47652,
-   "lng": 11.76909,
-   "parking": [
-    {
-     "name": "Parcheggio Strèda Roma",
-     "address": "Strèda Roma, Canazei",
-     "lat": 46.47541,
-     "lng": 11.76864,
-     "note": "Circa 130 m a piedi"
-    }
-   ],
-   "price": "15 €",
-   "region": "Trentino-Alto Adige",
-   "scope": "canazei",
-   "sourceName": "APT Val di Fassa",
-   "sourceUrl": "https://www.fassa.com/en/events/gospel-voices-family",
-   "startDate": "2026-12-30",
-   "title": "Gospel Voices Family",
-   "venue": "Cinema Teatro Marmolada",
-   "zone": "Centro"
-  },
-  {
-   "address": "Via Corbetta 7, Cantù",
-   "category": "teatro",
-   "city": "Cantù",
-   "description": "Spettacolo comico di Capodanno dei comici del Comedyficio con brindisi, panettone e pandoro a mezzanotte.",
-   "endDate": "2027-01-01",
-   "hours": "Apertura 21:00, show 22:00-02:00 con brindisi a mezzanotte",
-   "id": 1814,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.7378,
-   "lng": 9.1305,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Garibaldi",
-     "address": "Piazza Garibaldi, Cantù",
-     "lat": 45.7395,
-     "lng": 9.1285,
-     "note": "Circa 240 m a piedi"
-    }
-   ],
-   "price": "Prima o seconda parte €30, show completo €50",
-   "region": "Lombardia",
-   "scope": "cantu",
-   "sourceName": "Cheventi / Teatro San Teodoro",
-   "sourceUrl": "https://www.cheventi.it/eventi/2026-capodannificio-2027-cantu-co/",
-   "startDate": "2026-12-31",
-   "title": "Capodannificio 2026-2027",
-   "venue": "Teatro Comunale San Teodoro",
-   "zone": "Centro"
-  },
-  {
-   "address": "Piazza Garibaldi, Cantù",
-   "category": "festa",
-   "city": "Cantù",
-   "description": "Motobefana del Moto Club Galliano in Piazza Garibaldi, nel programma Scintille di Natale (28 novembre-17 gennaio) con pista di pattinaggio in piazza.",
-   "endDate": "2027-01-06",
-   "hours": "15:00",
-   "id": 1815,
-   "imageUrl": null,
-   "images": [],
-   "lat": 45.7395,
-   "lng": 9.1285,
-   "parking": [
-    {
-     "name": "Parcheggio Piazza Garibaldi",
-     "address": "Piazza Garibaldi, Cantù",
-     "lat": 45.7395,
-     "lng": 9.1285,
-     "note": "Circa 0 m a piedi"
-    }
-   ],
-   "price": "Ingresso libero",
-   "region": "Lombardia",
-   "scope": "cantu",
-   "sourceName": "in-Lombardia - programma Scintille di Natale Cantù",
-   "sourceUrl": "https://www.in-lombardia.it/sites/default/files/evento/attachments/427962/Locandina_Scintille%20di%20Natale%20-%20Cantu.pdf",
-   "startDate": "2027-01-06",
-   "title": "Motobefana - Scintille di Natale",
-   "venue": "Piazza Garibaldi",
-   "zone": "Centro"
   }
  ],
  "updatedAt": "2026-12-26"
