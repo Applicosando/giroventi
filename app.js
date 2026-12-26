@@ -318,45 +318,110 @@ function knownPlaceWithoutEvents() {
 
 /* ---------- mappa ---------- */
 let map = null, markersLayer = null, userMarker = null;
+let currentMapEvents = [], mapDrawQueued = false, mapWasVisible = true;
+function scheduleMapDraw() {
+  if (mapDrawQueued) return;
+  mapDrawQueued = true;
+  requestAnimationFrame(() => { mapDrawQueued = false; drawMarkers(); });
+}
 function initMap() {
   if (typeof L === "undefined") {
     els.map.textContent = "Mappa non disponibile: controlla la connessione. L'elenco qui sotto funziona comunque.";
     return;
   }
-  map = L.map("map", { scrollWheelZoom: true }).setView([41.9028, 12.4964], 11);
+  map = L.map("map", {
+    scrollWheelZoom: true, preferCanvas: true,
+    fadeAnimation: false, markerZoomAnimation: false
+  }).setView([41.9028, 12.4964], 11);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 19,
+    maxZoom: 19, keepBuffer: 4, updateWhenIdle: true, updateWhenZooming: false,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
   }).addTo(map);
   markersLayer = L.layerGroup().addTo(map);
+  // A zoom diversi cambia il raggruppamento: ridisegna solo i pin, senza
+  // rifare elenco/filtri. Debounce via rAF per non lavorare durante il gesto.
+  map.on("zoomend moveend", scheduleMapDraw);
+  // Quando la mappa rientra sullo schermo dopo uno scroll veloce, Leaflet
+  // deve ricalcolare dimensioni/tile: altrimenti WebView puo' lasciare
+  // una fascia vuota/nera finche' non si scorre ancora.
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver((entries) => {
+      const visible = entries[0].isIntersecting;
+      if (visible && !mapWasVisible) {
+        requestAnimationFrame(() => { if (map) map.invalidateSize(false); });
+      }
+      mapWasVisible = visible;
+    }, { threshold: 0.01 }).observe(els.map);
+  }
+  let resizeTimer = 0;
+  window.addEventListener("resize", () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => { if (map) map.invalidateSize(false); }, 120);
+  }, { passive: true });
 }
+const pinIconCache = {};
 function pinIcon(e) {
-  const c = catOf(e);
-  const wrap = el("div", "pin");
-  wrap.style.background = c.color;
-  wrap.appendChild(el("span", null, c.icon));
-  return L.divIcon({ className: "", html: wrap.outerHTML, iconSize: [34, 34], iconAnchor: [17, 32] });
+  const key = e.category || "altro";
+  if (!pinIconCache[key]) {
+    const c = catOf(e);
+    const wrap = el("div", "pin");
+    wrap.style.background = c.color;
+    wrap.appendChild(el("span", null, c.icon));
+    pinIconCache[key] = L.divIcon({ className: "pin-wrap", html: wrap.outerHTML, iconSize: [34, 34], iconAnchor: [17, 32] });
+  }
+  return pinIconCache[key];
 }
-function renderMap(list) {
+function clusterIcon(count) {
+  const size = count >= 50 ? 46 : count >= 10 ? 40 : 36;
+  return L.divIcon({
+    className: "pin-wrap",
+    html: '<div class="pin-cluster">' + count + '</div>',
+    iconSize: [size, size], iconAnchor: [size / 2, size / 2]
+  });
+}
+function drawMarkers() {
   if (!map || !markersLayer) return;
   markersLayer.clearLayers();
-  const pts = [];
-  list.forEach((e) => {
-    if (typeof e.lat !== "number" || typeof e.lng !== "number") return;
-    const m = L.marker([e.lat, e.lng], { icon: pinIcon(e), title: e.title });
-    m.on("click", () => openDetail(e));
-    m.addTo(markersLayer);
-    pts.push([e.lat, e.lng]);
+  const zoom = map.getZoom();
+  // Cella ~56px allo zoom corrente: a vista Italia/citta' i 537 eventi
+  // diventano poche decine di nodi DOM invece di 537 pin con ombra/emoji.
+  const cell = 360 / (256 * Math.pow(2, zoom)) * 56;
+  const groups = new Map();
+  currentMapEvents.forEach((e) => {
+    const key = Math.floor(e.lng / cell) + ":" + Math.floor(e.lat / cell);
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(e);
+  });
+  groups.forEach((events) => {
+    if (events.length === 1) {
+      const e = events[0];
+      L.marker([e.lat, e.lng], { icon: pinIcon(e), title: e.title, keyboard: false })
+        .on("click", () => openDetail(e)).addTo(markersLayer);
+      return;
+    }
+    const lat = events.reduce((a, e) => a + e.lat, 0) / events.length;
+    const lng = events.reduce((a, e) => a + e.lng, 0) / events.length;
+    L.marker([lat, lng], { icon: clusterIcon(events.length), title: events.length + " eventi", keyboard: false })
+      .on("click", () => {
+        if (map.getZoom() >= 15) openDetail(events[0]);
+        else map.setView([lat, lng], Math.min(15, map.getZoom() + 2));
+      }).addTo(markersLayer);
   });
   if (userMarker) { userMarker.remove(); userMarker = null; }
   if (state.userPos) {
     userMarker = L.marker([state.userPos.lat, state.userPos.lng], {
       icon: L.divIcon({ className: "", html: '<div class="user-dot"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }),
-      title: "Sei qui"
+      title: "Sei qui", keyboard: false
     }).addTo(map);
-    pts.push([state.userPos.lat, state.userPos.lng]);
   }
-  map.invalidateSize();
+}
+function renderMap(list) {
+  if (!map || !markersLayer) return;
+  currentMapEvents = list.filter((e) => typeof e.lat === "number" && typeof e.lng === "number");
+  const pts = currentMapEvents.map((e) => [e.lat, e.lng]);
+  if (state.userPos) pts.push([state.userPos.lat, state.userPos.lng]);
+  drawMarkers();
+  map.invalidateSize(false);
   if (state.cap && !state.cap.unresolved) {
     map.setView([state.cap.lat, state.cap.lng], 12);
   } else if (state.area && PLACE_COORDS[state.area.name] && !state.userPos) {
@@ -381,6 +446,9 @@ function heroBlock(e, big) {
     img.src = photos[0];
     img.alt = "Foto: " + e.title;
     img.loading = "lazy";
+    img.decoding = "async";
+    img.fetchPriority = big ? "auto" : "low";
+    img.width = 800; img.height = 450;
     img.referrerPolicy = "no-referrer";
     img.addEventListener("error", () => img.remove());
     hero.appendChild(img);
@@ -399,6 +467,9 @@ function galleryBlock(e) {
     img.src = u;
     img.alt = "Foto " + (i + 1) + " di " + photos.length + ": " + e.title;
     img.loading = "lazy";
+    img.decoding = "async";
+    img.fetchPriority = "low";
+    img.width = 840; img.height = 440;
     img.referrerPolicy = "no-referrer";
     img.addEventListener("error", () => img.remove());
     wrap.appendChild(img);
@@ -426,6 +497,37 @@ function cardFor(e) {
   card.appendChild(body);
   card.addEventListener("click", () => openDetail(e));
   return card;
+}
+let renderedEvents = [], renderedCount = 0, listObserver = null;
+const LIST_CHUNK = 36;
+function appendListChunk() {
+  const next = renderedEvents.slice(renderedCount, renderedCount + LIST_CHUNK);
+  const frag = document.createDocumentFragment();
+  next.forEach((e) => frag.appendChild(cardFor(e)));
+  renderedCount += next.length;
+  const sentinel = els.eventList.querySelector(".list-sentinel");
+  if (sentinel) els.eventList.insertBefore(frag, sentinel);
+  else els.eventList.appendChild(frag);
+  if (sentinel && renderedCount >= renderedEvents.length) {
+    if (listObserver) listObserver.disconnect();
+    sentinel.remove();
+  }
+}
+function startChunkedList(list) {
+  renderedEvents = list; renderedCount = 0;
+  if (listObserver) listObserver.disconnect();
+  appendListChunk();
+  if (renderedCount >= renderedEvents.length) return;
+  const sentinel = el("div", "list-sentinel", "Carico altri eventi…");
+  els.eventList.appendChild(sentinel);
+  if (!("IntersectionObserver" in window)) {
+    while (renderedCount < renderedEvents.length) appendListChunk();
+    return;
+  }
+  listObserver = new IntersectionObserver((entries) => {
+    if (entries.some((entry) => entry.isIntersecting)) appendListChunk();
+  }, { rootMargin: "1000px 0px" });
+  listObserver.observe(sentinel);
 }
 function render() {
   const list = filteredEvents();
@@ -470,7 +572,7 @@ function render() {
       els.emptyState.appendChild(el("p", null, "Prova a cambiare ricerca o filtri."));
     }
   } else {
-    list.forEach((e) => els.eventList.appendChild(cardFor(e)));
+    startChunkedList(list);
   }
   renderMap(list);
   syncChips();
@@ -831,7 +933,7 @@ async function load() {
     " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=15",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=16",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
