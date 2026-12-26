@@ -795,6 +795,9 @@ function chip(label, pressed, onClick) {
 }
 function syncChips() {
   const favCount = state.events.filter(isFav).length;
+  const favBadge = document.getElementById("favNavBadge");
+  if (favBadge) { favBadge.textContent = favCount; favBadge.hidden = !favCount; }
+  document.querySelector('[data-nav="preferiti"]')?.classList.toggle("active", state.view === "preferiti");
   const closingCount = state.events.filter(isClosing).length;
   els.dateChips.replaceChildren(
     chip("Tutti", state.view === "tutti" && state.dateFilter === "tutti",
@@ -1095,7 +1098,7 @@ async function load() {
   try { if (new URLSearchParams(location.search).has("preferiti")) state.view = "preferiti"; } catch (_) {}
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=52",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=53",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
@@ -1237,6 +1240,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     if (btn.dataset.nav === "mappa") go(".map-wrap");
     else if (btn.dataset.nav === "eventi") go(".list-wrap");
     else if (btn.dataset.nav === "vicino") document.getElementById("nearBtn")?.click();
+    else if (btn.dataset.nav === "preferiti") { state.view = "preferiti"; render(); go(".list-wrap"); }
     else if (btn.dataset.nav === "segnala") window.openReport && window.openReport(btn);
   });
 });

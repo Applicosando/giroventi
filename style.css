@@ -570,3 +570,10 @@ html[data-theme="dark"] .fav-alert-btn{background:#2c2107;color:#fcd34d;border-c
 
 .badge.parking-badge{background:#e6f4ea;color:#14532d}
 html[data-theme="dark"] .badge.parking-badge{background:#123524;color:#86efac}
+
+/* Barra basso 5 voci: Preferiti accanto a Vicino a me */
+@media(max-width:820px){
+  .bottom-nav button{position:relative;font-size:.68rem;padding-left:2px;padding-right:2px;min-width:0}
+  .bottom-nav .nav-icon svg{width:22px;height:22px}
+  .bottom-nav .nav-badge{position:absolute;top:5px;right:calc(50% - 22px);min-width:18px;height:18px;padding:0 5px;border-radius:999px;background:#e63946;color:#fff;font-size:.68rem;font-weight:800;line-height:18px;text-align:center}
+}
