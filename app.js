@@ -936,11 +936,61 @@ async function load() {
     " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=17",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=24",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
 document.addEventListener("DOMContentLoaded", load);
+
+
+/* Segnala: pagina dedicata a tutto schermo, niente salto in fondo.
+   Apertura immediata da barra basso/header/riga controlli; chiusura con
+   ×, tocco fuori (desktop), Esc o tasto indietro: si torna dove si era. */
+(function () {
+  var overlay = document.getElementById("reportOverlay");
+  if (!overlay) return;
+  var closeBtn = document.getElementById("reportClose");
+  var lastTrigger = null, pushed = false, savedScroll = 0;
+  function show() {
+    savedScroll = window.scrollY || 0;
+    overlay.hidden = false;
+    document.body.classList.add("report-open");
+    var sheet = overlay.querySelector(".report-sheet");
+    if (sheet) sheet.scrollTop = 0;
+    if (closeBtn) closeBtn.focus({ preventScroll: true });
+  }
+  function hide() {
+    overlay.hidden = true;
+    document.body.classList.remove("report-open");
+    window.scrollTo(0, savedScroll);
+    if (lastTrigger) lastTrigger.focus({ preventScroll: true });
+  }
+  window.openReport = function (trigger) {
+    if (!overlay.hidden) return;
+    lastTrigger = trigger || document.activeElement;
+    show();
+    try { history.pushState({ giroventiReport: true }, "", "#segnala"); pushed = true; }
+    catch (e) { pushed = false; }
+  };
+  function closeReport() {
+    if (overlay.hidden) return;
+    if (pushed) { pushed = false; history.back(); }  // popstate nasconde
+    else hide();
+  }
+  window.closeReport = closeReport;
+  document.querySelectorAll("[data-report-open]").forEach(function (a) {
+    a.addEventListener("click", function (ev) { ev.preventDefault(); window.openReport(a); });
+  });
+  if (closeBtn) closeBtn.addEventListener("click", closeReport);
+  overlay.addEventListener("click", function (ev) { if (ev.target === overlay) closeReport(); });
+  document.addEventListener("keydown", function (ev) {
+    if (ev.key === "Escape" && !overlay.hidden) closeReport();
+  });
+  window.addEventListener("popstate", function () {
+    if (!overlay.hidden) { pushed = false; hide(); }
+  });
+  if (location.hash === "#segnala") window.openReport(null);
+})();
 
 // Segnala un evento mancante: prepara una segnalazione precompilata.
 document.getElementById("repSend")?.addEventListener("click", () => {
@@ -967,7 +1017,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     if (btn.dataset.nav === "mappa") go(".map-wrap");
     else if (btn.dataset.nav === "eventi") go(".list-wrap");
     else if (btn.dataset.nav === "vicino") document.getElementById("nearBtn")?.click();
-    else if (btn.dataset.nav === "segnala") go("#segnala");
+    else if (btn.dataset.nav === "segnala") window.openReport && window.openReport(btn);
   });
 });
 
