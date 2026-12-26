@@ -299,13 +299,59 @@ function loadFavs() {
 }
 let favorites = loadFavs();
 function isFav(e) { return favorites.has(String(e.id)); }
+const PART_KEY = "giroventi-partecipazioni";
+const HISTORY_KEY = "giroventi-storico-partecipati";
+function loadJson(key, fallback) { try { const v=JSON.parse(localStorage.getItem(key)||"null"); return v==null?fallback:v; } catch(_){return fallback;} }
+let participations = loadJson(PART_KEY, {});
+let historyAttended = loadJson(HISTORY_KEY, []);
+if (!participations || typeof participations!=="object" || Array.isArray(participations)) participations={};
+if (!Array.isArray(historyAttended)) historyAttended=[];
+function eventSnapshot(e){return {id:String(e.id),title:e.title||"",city:e.city||"",zone:e.zone||"",venue:e.venue||"",category:e.category||"",startDate:e.startDate||"",endDate:e.endDate||e.startDate||"",sourceUrl:e.sourceUrl||"",images:photosOf(e).slice(0,1)};}
+function saveParticipation(){try{localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){}}
+function partStatus(e){return participations[String(e.id)]?.status||"";}
+function setParticipation(e,status){
+ const id=String(e.id);
+ if(status) participations[id]={status,snapshot:eventSnapshot(e),updatedAt:new Date().toISOString()}; else delete participations[id];
+ saveParticipation(); syncNativeFavorites(); render();
+ if(!document.getElementById("favOverlay")?.hidden) renderFavorites();
+ if(!els.detailOverlay.hidden) openDetail(e);
+}
+function answerAttended(snapshot,yes){
+ const id=String(snapshot.id);
+ favorites.delete(id); try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));}catch(_){}
+ if(yes){ if(!historyAttended.some(x=>String(x.id)===id)) historyAttended.unshift({...snapshot,attendedAt:new Date().toISOString()}); participations[id]={status:"attended",snapshot,updatedAt:new Date().toISOString()};}
+ else participations[id]={status:"missed",snapshot,updatedAt:new Date().toISOString()};
+ saveParticipation(); syncNativeFavorites(); render();
+ if(!document.getElementById("favOverlay")?.hidden) renderFavorites();
+ if(!els.detailOverlay.hidden) closeDetail();
+}
+function consumeNativeAnswers(){
+ try{
+  if(!window.GiroventiNative?.getParticipationAnswers) return;
+  const answers=JSON.parse(GiroventiNative.getParticipationAnswers()||"[]");
+  answers.forEach(a=>{if(a&&a.snapshot) answerAttended(a.snapshot,!!a.yes);});
+ }catch(_){}
+}
+function participationControls(e){
+ if(!isFav(e)) return null;
+ const wrap=el("div","part-controls"); const st=partStatus(e); const d=closingDays(e);
+ if(d!==null && d<=0 && st!=="attended" && st!=="missed"){
+   wrap.appendChild(el("strong","part-question","Hai partecipato a questo evento?"));
+   const yes=el("button","part-btn yes","Sì"); yes.type="button"; yes.onclick=ev=>{ev.stopPropagation();answerAttended(eventSnapshot(e),true);};
+   const no=el("button","part-btn no","No"); no.type="button"; no.onclick=ev=>{ev.stopPropagation();answerAttended(eventSnapshot(e),false);};
+   wrap.append(yes,no); return wrap;
+ }
+ const go=el("button","part-btn"+(st==="going"?" selected":""),st==="going"?"✅ Partecipo":"Partecipo"); go.type="button"; go.setAttribute("aria-pressed",st==="going");
+ go.onclick=ev=>{ev.stopPropagation();setParticipation(e,st==="going"?"":"going");};
+ const no=el("button","part-btn"+(st==="not"?" selected":""),st==="not"?"🚫 Non partecipo":"Non partecipo"); no.type="button"; no.setAttribute("aria-pressed",st==="not");
+ no.onclick=ev=>{ev.stopPropagation();setParticipation(e,st==="not"?"":"not");};
+ wrap.append(go,no); return wrap;
+}
 function syncNativeFavorites() {
   try {
     if (window.GiroventiNative && GiroventiNative.setFavorites) {
-      const items = state.events.filter(isFav).map((e) => ({
-        id: String(e.id), title: e.title || "", city: e.city || "",
-        endDate: e.endDate || e.startDate || ""
-      }));
+      const byId=new Map(state.events.map(e=>[String(e.id),e]));
+      const items=[...favorites].map(id=>{const e=byId.get(id); const snap=e?eventSnapshot(e):(participations[id]?.snapshot||{id}); return {...snap,status:partStatus({id})};}).filter(x=>x.title);
       GiroventiNative.setFavorites(JSON.stringify(items));
     }
   } catch (_) {}
@@ -362,9 +408,18 @@ function renderFavorites() {
     empty.appendChild(el("strong", null, "Nessun preferito salvato"));
     empty.appendChild(el("p", null, "Tocca il cuore 🤍 su una scheda o nella pagina dell'evento per salvarlo qui."));
     listEl.appendChild(empty);
+    renderHistory();
     return;
   }
-  favs.forEach((e) => listEl.appendChild(cardFor(e)));
+  favs.forEach((e) => { const wrap=el("div","fav-card-wrap"); wrap.appendChild(cardFor(e)); const pc=participationControls(e); if(pc) wrap.appendChild(pc); listEl.appendChild(wrap); });
+  renderHistory();
+}
+function renderHistory(){
+ const list=document.getElementById("historyList"), sub=document.getElementById("historySub"); if(!list)return;
+ if(sub) sub.textContent=historyAttended.length?historyAttended.length+" eventi a cui hai partecipato, salvati solo su questo dispositivo":"Nessun evento partecipato nello storico";
+ list.replaceChildren();
+ if(!historyAttended.length){const e=el("div","empty");e.append(el("strong",null,"Storico vuoto"),el("p",null,"Quando confermi di aver partecipato a un preferito in scadenza, lo ritrovi qui se lo rifanno."));list.appendChild(e);return;}
+ historyAttended.forEach(snap=>{const item=el("article","history-item"); const photos=photosOf(snap); if(photos.length){const img=el("img","history-photo");img.src=photos[0];img.alt="";img.loading="lazy";item.appendChild(img);} const body=el("div");body.append(el("h3",null,snap.title),el("p","card-meta","📍 "+[snap.venue,snap.zone,snap.city].filter(Boolean).join(" · ")),el("p","card-meta","🗓️ "+dateRange(snap))); const again=el("button","part-btn","Cerca se lo rifanno");again.type="button";again.onclick=()=>{closeFavorites(false);els.searchInput.value=snap.title;state.query=snap.title;els.clearSearch.hidden=false;render();document.querySelector(".list-wrap")?.scrollIntoView({behavior:"smooth"});};body.appendChild(again);item.appendChild(body);list.appendChild(item);});
 }
 function openFavorites() {
   const overlay = document.getElementById("favOverlay");
@@ -809,12 +864,20 @@ function openDetail(e) {
   }
   const box = els.detailContent;
   box.replaceChildren();
+  const top=el("div","detail-top-actions");
+  const share=el("button","share-btn","↗ Condividi"); share.type="button";
+  share.onclick=async()=>{const url="https://giroventi.it/?evento="+encodeURIComponent(e.id); const text=e.title+" — "+[e.city,dateRange(e)].filter(Boolean).join(" · ");
+    try{ if(window.GiroventiNative?.share) GiroventiNative.share(e.title,text,url);
+      else if(navigator.share) await navigator.share({title:e.title,text,url});
+      else {await navigator.clipboard.writeText(text+"\n"+url); share.textContent="✅ Link copiato"; setTimeout(()=>share.textContent="↗ Condividi",2000);} trackAnalytics("/evento-condiviso/"+analyticsSlug(e.city));}catch(_){}};
+  top.appendChild(share); box.appendChild(top);
   box.appendChild(heroBlock(e, true));
   const gallery = galleryBlock(e);
   if (gallery) box.appendChild(gallery);
   const h = el("h2", null, e.title); h.id = "detailTitle";
   box.appendChild(h);
   box.appendChild(favButton(e, true));
+  const pc=participationControls(e); if(pc) box.appendChild(pc);
   if (isClosing(e)) box.appendChild(el("span", "badge closing", closingLabel(e)));
   if (typeof e._km === "number")
     box.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
@@ -1187,11 +1250,12 @@ async function load() {
   els.metaLine.textContent = state.events.length + " eventi caricati" +
     (when ? " · aggiornato il " + when : "") +
     " · in tutta Italia";
+  consumeNativeAnswers();
   syncNativeFavorites();
   render();
-  try { if (new URLSearchParams(location.search).has("preferiti")) openFavorites(); } catch (_) {}
+  try { const q=new URLSearchParams(location.search); if(q.has("preferiti")) openFavorites(); const ev=state.events.find(x=>String(x.id)===q.get("evento")); if(ev) openDetail(ev); } catch (_) {}
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=56",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=57",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 

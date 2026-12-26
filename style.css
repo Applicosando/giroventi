@@ -585,3 +585,14 @@ html[data-theme="dark"] .badge.parking-badge{background:#123524;color:#86efac}
 .fav-list{grid-template-columns:1fr}
 @media(min-width:720px){.fav-list{grid-template-columns:1fr 1fr}}
 @media(max-width:719px){.fav-overlay{align-items:stretch}.fav-sheet{width:100%;max-width:none;height:100dvh;max-height:100dvh;border-radius:0}}
+
+.detail-top-actions{display:flex;justify-content:flex-start;margin:0 0 10px;padding-right:56px}
+.share-btn{min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-weight:800;cursor:pointer}
+.part-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.fav-card-wrap{display:flex;flex-direction:column}.fav-card-wrap .part-controls{margin:8px 2px 14px}
+.part-question{flex-basis:100%}
+.part-btn{min-height:44px;padding:9px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.part-btn.selected{background:#0f5132;color:#fff;border-color:#0f5132}
+html[data-theme="dark"] .part-btn.selected{background:#157347}
+.history-list{display:grid;gap:12px;margin-bottom:24px}.history-item{display:flex;gap:14px;padding:14px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
+.history-photo{width:96px;height:96px;object-fit:cover;border-radius:14px}.history-item h3{margin:0 0 6px}
