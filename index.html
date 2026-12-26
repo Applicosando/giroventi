@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=38">
+<link rel="stylesheet" href="style.css?v=39">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -198,7 +198,8 @@
           <span class="bug-file-picker-btn">📎 Scegli foto o video</span>
           <span id="bugFileStatus" class="bug-file-status">Nessun allegato selezionato</span>
         </label>
-        <p class="bug-files-hint">Massimo 3 foto o video, 10 MB totali.</p>
+        <p class="bug-files-hint">Massimo 3 allegati, 10 MB totali dopo l'ottimizzazione. Le foto vengono alleggerite automaticamente; per un invio rapido usa video brevi, meglio sotto 5 MB.</p>
+        <div id="bugUploadProgress" class="bug-upload-progress" hidden><div class="bug-upload-track"><div id="bugUploadBar" class="bug-upload-bar"></div></div><span id="bugUploadText" class="bug-upload-text"></span></div>
         <p id="bugFileMsg" class="bug-file-msg" role="status" aria-live="polite"></p>
         <ul id="bugFileList" class="bug-file-list" aria-live="polite"></ul>
       </div>
@@ -314,6 +315,6 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=38"></script>
+<script src="app.js?v=39"></script>
 </body>
 </html>

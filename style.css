@@ -546,3 +546,5 @@ html[data-theme="dark"] .bug-file-list li{background:#262626}
   .bug-btn-mobile{height:33px;padding:0 7px;font-size:.76rem}.bug-btn-mobile svg{width:15px;height:15px}
   .feedback-btn-mobile{height:33px;padding:0 6px;gap:3px;font-size:.74rem}.feedback-btn-mobile svg{width:15px;height:15px}
 }
+
+.bug-upload-progress{margin:10px 0 0;display:grid;gap:6px}.bug-upload-progress[hidden]{display:none}.bug-upload-track{height:10px;border-radius:999px;background:var(--border);overflow:hidden}.bug-upload-bar{height:100%;width:0;border-radius:999px;background:var(--green);transition:width .25s ease}.bug-upload-text{font-weight:750;color:var(--muted);font-size:.9rem}

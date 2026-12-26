@@ -1221,6 +1221,52 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
        caso accettiamo le estensioni foto/video dichiarate in accept. */
     return /\.(jpe?g|png|webp|heic|heif|mp4|mov|webm)$/i.test(f.name || "");
   }
+  function isImageFile(f) {
+    return /^image\//i.test(f.type || "") || /\.(jpe?g|png|webp|heic|heif)$/i.test(f.name || "");
+  }
+  function isVideoFile(f) {
+    return /^video\//i.test(f.type || "") || /\.(mp4|mov|webm)$/i.test(f.name || "");
+  }
+  function estSeconds(bytes) { return Math.max(1, Math.round(bytes / (0.8 * 1024 * 1024))); }
+  /* Compressione foto sul dispositivo: lato massimo 1600px, JPEG 0.8.
+     Screenshot e foto restano leggibili ma pesano molto meno (tipico
+     -60/85%). Se non riesce o non conviene, resta l'originale. I video
+     non vengono ricodificati nel browser: lento e inaffidabile, meglio
+     progresso reale, stima tempo e video brevi sotto 5 MB. */
+  function compressImage(file) {
+    return new Promise(function (resolve) {
+      if (!isImageFile(file) || /gif/i.test(file.type || "")) { resolve(file); return; }
+      var url = URL.createObjectURL(file);
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var w = img.naturalWidth, h = img.naturalHeight;
+          if (!w || !h || (Math.max(w, h) <= 1600 && file.size <= 400 * 1024)) {
+            URL.revokeObjectURL(url); resolve(file); return;
+          }
+          var scale = Math.min(1, 1600 / Math.max(w, h));
+          var canvas = document.createElement("canvas");
+          canvas.width = Math.max(1, Math.round(w * scale));
+          canvas.height = Math.max(1, Math.round(h * scale));
+          var ctx = canvas.getContext("2d");
+          ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          URL.revokeObjectURL(url);
+          canvas.toBlob(function (blob) {
+            if (!blob || blob.size >= file.size) { resolve(file); return; }
+            var name = (file.name || "foto").replace(/\.[^.]+$/, "") + ".jpg";
+            var out;
+            try { out = new File([blob], name, { type: "image/jpeg" }); }
+            catch (e) { out = blob; out.name = name; }
+            out._origSize = file.size;
+            resolve(out);
+          }, "image/jpeg", 0.8);
+        } catch (e) { URL.revokeObjectURL(url); resolve(file); }
+      };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(file); };
+      img.src = url;
+    });
+  }
   function setFileMsg(text, ok) {
     if (!fileMsg) return;
     fileMsg.className = "bug-file-msg" + (text ? (ok ? " is-success" : " is-error") : "");
@@ -1249,7 +1295,10 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
       var meta = document.createElement("span"); meta.className = "file-meta";
       var name = document.createElement("span"); name.className = "file-name"; name.textContent = f.name;
       var size = document.createElement("span"); size.className = "file-size";
-      size.textContent = fmtSize(f.size) + " · totale " + fmtSize(totalSize()) + " / 10 MB";
+      size.textContent = fmtSize(f.size) +
+        (f._origSize ? " (ottimizzata da " + fmtSize(f._origSize) + ")" : "") +
+        (isVideoFile(f) ? " \u00b7 invio circa " + estSeconds(f.size) + " s" : "") +
+        " \u00b7 totale " + fmtSize(totalSize()) + " / 10 MB";
       meta.appendChild(name); meta.appendChild(size); li.appendChild(meta);
       var rm = document.createElement("button"); rm.type = "button"; rm.textContent = "Rimuovi";
       rm.setAttribute("aria-label", "Rimuovi " + f.name);
@@ -1269,44 +1318,65 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     var chosen = Array.prototype.slice.call(fileInput.files || []);
     if (!chosen.length) {
       if (!bugFiles.length && fileStatus) {
-        fileStatus.textContent = "⚠️ Nessun file ricevuto: riprova a scegliere foto o video";
+        fileStatus.textContent = "\u26a0\ufe0f Nessun file ricevuto: riprova a scegliere foto o video";
       }
       setFileMsg("Nessun file ricevuto dal selettore. Se hai confermato in Google Foto, aggiorna l'app Giroventi e riprova.", false);
       return;
     }
-    var added = [], errors = [];
+    setFileMsg("Ottimizzo gli allegati\u2026", true);
+    var added = [], errors = [], notes = [];
+    var chain = Promise.resolve();
     chosen.forEach(function (f) {
-      if (!isMediaFile(f)) {
-        errors.push(f.name + " non e' una foto o un video riconosciuto");
-      } else if (bugFiles.length >= MAX_FILES) {
-        errors.push("massimo 3 file per segnalazione");
-      } else if (totalSize() + f.size > MAX_TOTAL) {
-        errors.push(f.name + " (" + fmtSize(f.size) + ") supera il limite di 10 MB totali");
+      chain = chain.then(function () {
+        if (!isMediaFile(f)) { errors.push(f.name + " non e' una foto o un video riconosciuto"); return; }
+        if (bugFiles.length >= MAX_FILES) { errors.push("massimo 3 file per segnalazione"); return; }
+        return compressImage(f).then(function (ready) {
+          if (totalSize() + ready.size > MAX_TOTAL) {
+            errors.push(ready.name + " (" + fmtSize(ready.size) + ") supera il limite di 10 MB totali" +
+              (isVideoFile(ready) ? ": usa un video piu' breve, meglio sotto 5 MB" : ""));
+            return;
+          }
+          bugFiles.push(ready); added.push(ready);
+          if (isVideoFile(ready) && ready.size > 5 * 1024 * 1024) {
+            notes.push("video da " + fmtSize(ready.size) + ": invio circa " + estSeconds(ready.size) +
+              " s, per fare prima usa un video breve sotto 5 MB");
+          }
+        });
+      });
+    });
+    chain.then(function () {
+      renderFiles();
+      if (added.length && !errors.length) {
+        setFileMsg("Allegato pronto \u2705 " + added.map(function (f) {
+          return f.name + " (" + fmtSize(f.size) +
+            (f._origSize ? ", ottimizzata da " + fmtSize(f._origSize) : "") + ")";
+        }).join(", ") + ". Ora tocca Invia segnalazione." +
+          (notes.length ? " Attenzione: " + notes.join("; ") + "." : ""), !notes.length);
+      } else if (added.length) {
+        setFileMsg("Allegati pronti: " + added.length + ". Non aggiunti: " + errors.join("; ") + ".", false);
       } else {
-        bugFiles.push(f); added.push(f);
+        if (fileStatus) fileStatus.textContent = "\u26a0\ufe0f Allegato non aggiunto: " + errors.join("; ");
+        setFileMsg("Allegato non aggiunto: " + errors.join("; ") + ".", false);
       }
     });
-    renderFiles();
-    if (added.length && !errors.length) {
-      setFileMsg("Allegato pronto ✅ " + added.map(function (f) {
-        return f.name + " (" + fmtSize(f.size) + ")";
-      }).join(", ") + ". Ora tocca Invia segnalazione.", true);
-    } else if (added.length) {
-      setFileMsg("Allegati pronti: " + added.length + ". Non aggiunti: " + errors.join("; ") + ".", false);
-    } else {
-      if (fileStatus) fileStatus.textContent = "⚠️ Allegato non aggiunto: " + errors.join("; ");
-      setFileMsg("Allegato non aggiunto: " + errors.join("; ") + ". Per i video registra pochi secondi.", false);
-    }
   });
   renderFiles();
 
   function sendWithAttachments(sendBtn) {
     var original = sendBtn.textContent;
     var filesToSend = bugFiles.slice();
-    sendBtn.disabled = true; sendBtn.textContent = "Invio in corso…";
+    var total = filesToSend.reduce(function (a, f) { return a + f.size; }, 0);
+    var progress = document.getElementById("bugUploadProgress");
+    var bar = document.getElementById("bugUploadBar");
+    var ptext = document.getElementById("bugUploadText");
+    sendBtn.disabled = true; sendBtn.textContent = "Invio in corso\u2026";
     msg.className = "report-msg";
     msg.textContent = "Invio segnalazione e " + filesToSend.length +
-      (filesToSend.length === 1 ? " allegato" : " allegati") + " in corso…";
+      (filesToSend.length === 1 ? " allegato" : " allegati") + " (" + fmtSize(total) +
+      ", circa " + estSeconds(total) + " s)\u2026";
+    if (progress) progress.hidden = false;
+    if (bar) bar.style.width = "0%";
+    if (ptext) ptext.textContent = "Preparazione invio\u2026";
     var data = new FormData();
     data.append("_subject", "Segnalazione bug Giroventi");
     data.append("_captcha", "false");
@@ -1321,33 +1391,50 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     data.append("allegati", filesToSend.map(function (f) {
       return f.name + " (" + fmtSize(f.size) + ")";
     }).join(", "));
-    filesToSend.forEach(function (f, i) {
-      data.append("attachment" + (i + 1), f, f.name);
-    });
-
-    var controller = window.AbortController ? new window.AbortController() : null;
-    var timer = controller ? setTimeout(function () { controller.abort(); }, 60000) : null;
-    /* no-cors: FormSubmit non espone una risposta leggibile per multipart.
-       Possiamo confermare l'accettazione della richiesta dal browser, non
-       la consegna finale in casella; il testo sotto lo dice onestamente. */
-    fetch("https://formsubmit.co/info@giroventi.it", {
-      method: "POST", body: data, mode: "no-cors",
-      signal: controller ? controller.signal : undefined
-    }).then(function () {
-      if (timer) clearTimeout(timer);
-      bugFiles = []; renderFiles(); setFileMsg("", true);
-      msg.className = "report-msg is-success";
-      msg.textContent = "Segnalazione con allegati inviata ✅ Arriva a info@giroventi.it.";
-      sendBtn.disabled = true; sendBtn.textContent = "Inviato ✓";
-    }).catch(function () {
-      if (timer) clearTimeout(timer);
-      msg.className = "report-msg is-error";
-      msg.textContent = "Invio allegati non riuscito. Gli allegati restano selezionati: riprova con una connessione migliore o file piu' piccoli, oppure usa copia testo / email qui sotto.";
+    filesToSend.forEach(function (f, i) { data.append("attachment" + (i + 1), f, f.name); });
+    var started = Date.now();
+    function fail(text) {
+      if (progress) progress.hidden = true;
+      msg.className = "report-msg is-error"; msg.textContent = text;
       ["bugCopy", "bugEmail"].forEach(function (id) {
         var n = document.getElementById(id); if (n) n.hidden = false;
       });
       sendBtn.disabled = false; sendBtn.textContent = original;
-    });
+    }
+    var xhr = new XMLHttpRequest();
+    xhr.open("POST", "https://formsubmit.co/info@giroventi.it", true);
+    xhr.timeout = 45000;
+    xhr.upload.onprogress = function (ev) {
+      if (!ev.lengthComputable) return;
+      var pct = Math.min(100, Math.round(ev.loaded / ev.total * 100));
+      if (bar) bar.style.width = pct + "%";
+      var elapsed = (Date.now() - started) / 1000;
+      var remain = ev.loaded > 0 && pct < 100 ?
+        Math.max(1, Math.round(elapsed * (ev.total - ev.loaded) / ev.loaded)) : 0;
+      if (ptext) ptext.textContent = "Invio " + pct + "% \u00b7 " + fmtSize(ev.loaded) +
+        " di " + fmtSize(ev.total) + (remain ? " \u00b7 circa " + remain + " s rimasti" : "");
+      sendBtn.textContent = "Invio " + pct + "%\u2026";
+    };
+    xhr.onload = function () {
+      if (xhr.status >= 200 && xhr.status < 400) {
+        if (bar) bar.style.width = "100%";
+        if (ptext) ptext.textContent = "Invio 100%";
+        setTimeout(function () { if (progress) progress.hidden = true; }, 600);
+        bugFiles = []; renderFiles(); setFileMsg("", true);
+        msg.className = "report-msg is-success";
+        msg.textContent = "Segnalazione con allegati inviata \u2705 Arriva a info@giroventi.it.";
+        sendBtn.disabled = true; sendBtn.textContent = "Inviato \u2713";
+      } else {
+        fail("Invio allegati non riuscito (errore " + xhr.status + "). Gli allegati restano selezionati: riprova, oppure usa copia testo / email qui sotto.");
+      }
+    };
+    xhr.ontimeout = function () {
+      fail("Invio troppo lento: fermato dopo 45 secondi. Gli allegati restano selezionati: riprova con connessione migliore o video piu' breve, meglio sotto 5 MB.");
+    };
+    xhr.onerror = function () {
+      fail("Invio allegati non riuscito. Gli allegati restano selezionati: riprova con una connessione migliore o file piu' piccoli, oppure usa copia testo / email qui sotto.");
+    };
+    xhr.send(data);
   }
 
   var send = document.getElementById("bugSend");
