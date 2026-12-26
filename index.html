@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=33">
+<link rel="stylesheet" href="style.css?v=34">
 </head>
 <body>
 <div class="splash" aria-hidden="true"><img src="icon-192.png" alt="" width="192" height="192" decoding="async"><p>Giroventi</p></div>
@@ -189,10 +189,10 @@
       </div>
       <label for="bugContact">Contatto per eventuali domande <span>(facoltativo)</span></label>
       <input id="bugContact" type="text" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
-      <div class="bug-auto" aria-label="Informazioni tecniche aggiunte automaticamente">
-        <strong>Informazioni tecniche aggiunte automaticamente</strong>
+      <details class="bug-auto">
+        <summary>Info tecniche incluse</summary>
         <span id="bugAutoInfo">Versione, dispositivo/browser e data vengono preparati al momento dell'invio. Nessuna posizione e nessun dato personale.</span>
-      </div>
+      </details>
       <div class="bug-actions">
         <button id="bugSend" class="btn primary" type="button">Invia via email</button>
         <button id="bugCopy" class="btn" type="button">Copia il testo</button>
@@ -234,10 +234,10 @@
       </fieldset>
       <label for="fbContact">Contatto <span>(facoltativo)</span></label>
       <input id="fbContact" type="text" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
-      <div class="bug-auto" aria-label="Informazioni tecniche aggiunte automaticamente">
-        <strong>Informazioni tecniche aggiunte automaticamente</strong>
+      <details class="bug-auto">
+        <summary>Info tecniche incluse</summary>
         <span id="feedbackAutoInfo">Versione, dispositivo/browser e data vengono preparati al momento dell'invio. Nessuna posizione e nessun dato personale.</span>
-      </div>
+      </details>
       <div class="bug-actions">
         <button id="feedbackSend" class="btn primary" type="button">Invia via email</button>
         <button id="feedbackCopy" class="btn" type="button">Copia il testo</button>

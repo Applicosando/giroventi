@@ -401,9 +401,16 @@ html[data-theme="dark"] .report-close{background:#242424;color:#f2f2f2;border-co
 .bug-form select{min-height:50px}
 .bug-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .bug-grid label{display:block;margin-bottom:6px}
-.bug-auto{background:var(--bg-soft);border:1px solid var(--border);border-radius:14px;padding:12px 14px;
-  display:grid;gap:3px;color:var(--muted);font-size:.92rem}
-.bug-auto strong{color:var(--text)}
+.bug-auto{background:var(--bg-soft);border:1px solid var(--border);border-radius:14px;padding:10px 14px;
+  color:var(--muted);font-size:.92rem}
+.bug-auto summary{cursor:pointer;color:var(--muted);font-weight:600;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:28px}
+.bug-auto summary::-webkit-details-marker{display:none}
+.bug-auto summary::after{content:"▸";color:var(--muted);transition:transform .15s ease}
+.bug-auto[open] summary{margin-bottom:6px}
+.bug-auto[open] summary::after{transform:rotate(90deg)}
+.bug-auto span{display:block;overflow-wrap:anywhere}
+html[data-theme="dark"] .bug-auto{background:#1e1e1e;border-color:var(--border)}
 .bug-actions{display:flex;gap:10px;flex-wrap:wrap}
 .bug-actions .btn{flex:1 1 180px;min-height:52px}
 .bug-note{font-size:.9rem}
