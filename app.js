@@ -1016,7 +1016,7 @@ document.addEventListener("DOMContentLoaded", load);
    IMPORTANTE: la consegna va alla casella con cui e' stata creata la
    access key. Questa chiave e' temporanea: sostituire SOLO questa riga
    con la nuova chiave creata da Manuel usando info@giroventi.it. */
-var GIROVENTI_WEB3FORMS_KEY = "73cffe3b-88f3-40f6-bbcb-47301739cbff";
+var GIROVENTI_WEB3FORMS_KEY = "9e309ecc-f9f5-4084-a23e-bc170899e0a8";
 function giroventiDirectSend(opts) {
   var btn = opts.button, msg = opts.msg;
   var honeypot = opts.honeypotId ? document.getElementById(opts.honeypotId) : null;
