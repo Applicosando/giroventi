@@ -298,6 +298,40 @@ function loadFavs() {
 }
 let favorites = loadFavs();
 function isFav(e) { return favorites.has(String(e.id)); }
+const FAV_ALERT_KEY = "giroventi-avvisi-preferiti";
+function favoriteAlertsEnabled() {
+  try {
+    if (window.GiroventiNative?.getFavoriteAlertsEnabled) {
+      const native = !!GiroventiNative.getFavoriteAlertsEnabled();
+      localStorage.setItem(FAV_ALERT_KEY, native ? "on" : "off");
+      return native;
+    }
+  } catch (_) {}
+  return localStorage.getItem(FAV_ALERT_KEY) === "on";
+}
+function renderFavoriteAlertToggle() {
+  const toggle = document.getElementById("favAlertToggle");
+  const hint = document.getElementById("favAlertHint");
+  if (!toggle) return;
+  const enabled = favoriteAlertsEnabled();
+  toggle.checked = enabled;
+  toggle.setAttribute("aria-checked", enabled ? "true" : "false");
+  if (hint) hint.textContent = enabled
+    ? "Attivi: ti avvisiamo 3 giorni prima, il giorno della chiusura e ti chiediamo se hai partecipato."
+    : "Spenti: accendi l'interruttore per ricevere la notifica sul telefono.";
+}
+async function setFavoriteAlerts(enabled) {
+  try { localStorage.setItem(FAV_ALERT_KEY, enabled ? "on" : "off"); } catch (_) {}
+  try {
+    if (window.GiroventiNative?.setFavoriteAlertsEnabled) {
+      GiroventiNative.setFavoriteAlertsEnabled(!!enabled);
+    } else if (enabled && "Notification" in window && Notification.permission === "default") {
+      // Solo dopo l'attivazione esplicita dell'interruttore.
+      await Notification.requestPermission();
+    }
+  } catch (_) {}
+  renderFavoriteAlertToggle();
+}
 const PART_KEY = "giroventi-partecipazioni";
 const HISTORY_KEY = "giroventi-storico-partecipati";
 function loadJson(key, fallback) { try { const v=JSON.parse(localStorage.getItem(key)||"null"); return v==null?fallback:v; } catch(_){return fallback;} }
@@ -410,6 +444,7 @@ function renderFavorites() {
   const listEl = document.getElementById("favList");
   const sub = document.getElementById("favSub");
   if (!overlay || !listEl) return;
+  renderFavoriteAlertToggle();
   const favs = state.events.filter(isFav)
     .sort((a, b) => (closingDays(a) ?? 9999) - (closingDays(b) ?? 9999));
   if (sub) sub.textContent = favs.length
@@ -1206,6 +1241,9 @@ function bindEvents() {
   els.resetArea.addEventListener("click", () => setArea(null));
   els.detailClose.addEventListener("click", closeDetail);
   document.getElementById("favClose")?.addEventListener("click", () => closeFavorites(false));
+  document.getElementById("favAlertToggle")?.addEventListener("change", (ev) => {
+    setFavoriteAlerts(!!ev.currentTarget.checked);
+  });
   document.getElementById("favOverlay")?.addEventListener("click", (ev) => {
     if (ev.target.id === "favOverlay") closeFavorites(false);
   });
@@ -1253,7 +1291,7 @@ async function load() {
   render();
   try { const q=new URLSearchParams(location.search); if(q.has("preferiti")) openFavorites(); const ev=state.events.find(x=>String(x.id)===q.get("evento")); if(ev) openDetail(ev); } catch (_) {}
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=58",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=59",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
