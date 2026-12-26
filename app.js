@@ -831,7 +831,7 @@ async function load() {
     " · in tutta Italia";
   render();
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js").catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=15",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
@@ -872,7 +872,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
   if (!btn) return;
   function sync() {
     var dark = document.documentElement.dataset.theme === "dark";
-    btn.textContent = dark ? "☀️" : "🌙";
+    btn.innerHTML = dark ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>' : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>';
     btn.setAttribute("aria-label", dark ? "Attiva modalità chiara" : "Attiva modalità scura");
     btn.title = dark ? "Modalità chiara" : "Modalità scura";
     var meta = document.querySelector('meta[name="theme-color"]');

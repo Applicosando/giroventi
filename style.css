@@ -3,7 +3,7 @@
    a tutto bordo, badge distanza/prezzo, barra in basso bianca.
    Logo: G-vento originale scelto da Manuel il 16/12/2026 (icon-192/512). */
 :root{
-  --green:#0f5132; --green-2:#157347; --accent:#e8590c; --bg:#ffffff; --bg-soft:#f7f7f7;
+  --green:#0f5132; --green-2:#157347; --accent:#0f5132; --bg:#ffffff; --bg-soft:#f7f7f7;
   --card:#fff; --text:#222222; --muted:#6a6a6a; --border:#e3e3e3; --radius:20px;
   --shadow:0 2px 12px rgba(0,0,0,.08); --shadow-lg:0 8px 28px rgba(0,0,0,.14);
 }
@@ -268,4 +268,47 @@ img{max-width:100%}
 }
 @media(min-width:821px){
   .sheet{max-height:calc(100dvh - 48px);padding-bottom:28px}
+}
+
+/* --- Allineamento mobile tema G scelto (26/12/2026, screenshot Manuel) ---
+   Anteprima G: bianco, verde scuro, ricerca pillola sulla mappa, chip pulite,
+   barra basso icone linea. Niente arancione, niente emoji nella barra. */
+.brand h1{color:var(--text)}
+html[data-theme="dark"] .brand h1{color:#ffffff}
+.search-icon{display:flex;color:var(--muted);flex:0 0 auto}
+.search-icon svg{width:20px;height:20px}
+.near-btn{background:var(--green);display:inline-flex;align-items:center;gap:7px;justify-content:center}
+.near-btn svg{width:19px;height:19px;flex:0 0 auto}
+html[data-theme="dark"] .near-btn{background:var(--green-2);color:#fff}
+.theme-toggle svg{width:21px;height:21px}
+.report-btn svg{width:18px;height:18px;flex:0 0 auto}
+.bottom-nav .nav-icon{display:flex;line-height:0}
+.bottom-nav .nav-icon svg{width:24px;height:24px}
+.bottom-nav button.active{box-shadow:none}
+.controls{max-width:980px;margin:0 auto;padding:4px 16px 0}
+.controls .radius-row,.controls .filters{width:auto;margin-left:0;margin-right:0}
+.controls .report-row{margin-top:6px}
+.controls .report-row .report-btn{justify-content:flex-start;width:auto;min-height:44px;border:0;box-shadow:none;background:none;color:var(--green-2);padding:0 2px;font-size:1rem}
+html[data-theme="dark"] .controls .report-row .report-btn{background:none;color:#7fd6a8}
+/* Raggio a segmenti come anteprima G */
+#radiusChips{background:var(--bg-soft);border-radius:999px;padding:4px;gap:2px}
+#radiusChips .chip{border:0;background:transparent;box-shadow:none;padding:7px 14px;color:var(--muted)}
+#radiusChips .chip[aria-pressed="true"]{background:#fff;color:var(--text);box-shadow:var(--shadow)}
+html[data-theme="dark"] #radiusChips{background:#242424}
+html[data-theme="dark"] #radiusChips .chip{background:transparent;color:var(--muted)}
+html[data-theme="dark"] #radiusChips .chip[aria-pressed="true"]{background:#f2f2f2;color:#121212}
+@media(max-width:820px){
+  .app-header{padding:14px 16px 10px}
+  .search-row{position:absolute;top:12px;left:12px;right:12px;z-index:600;width:auto;margin:0}
+  .search-box{min-height:52px}
+  .near-btn{min-height:52px;padding:0 16px;font-size:.98rem}
+  #map{height:46vh;min-height:320px}
+  .controls{padding:2px 16px 0}
+  .radius-row{margin-top:12px}
+  .filters{margin-top:10px}
+}
+@media(min-width:821px){
+  .search-row{position:absolute;top:16px;left:16px;right:16px;z-index:600;width:auto;max-width:760px;margin:0}
+  .controls{padding:6px 0 0}
+  .controls .report-row{display:none}
 }
