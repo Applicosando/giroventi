@@ -306,6 +306,10 @@ let participations = loadJson(PART_KEY, {});
 let historyAttended = loadJson(HISTORY_KEY, []);
 if (!participations || typeof participations!=="object" || Array.isArray(participations)) participations={};
 if (!Array.isArray(historyAttended)) historyAttended=[];
+// Migrazione: "Non partecipo"/"No" non lascia stato persistente.
+let migrated=false;
+Object.entries(participations).forEach(([id,v])=>{if(v?.status==="not"||v?.status==="missed"){delete participations[id];favorites.delete(String(id));historyAttended=historyAttended.filter(x=>String(x.id)!==String(id));migrated=true;}});
+if(migrated){try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){}}
 function eventSnapshot(e){return {id:String(e.id),title:e.title||"",city:e.city||"",zone:e.zone||"",venue:e.venue||"",category:e.category||"",startDate:e.startDate||"",endDate:e.endDate||e.startDate||"",sourceUrl:e.sourceUrl||"",images:photosOf(e).slice(0,1)};}
 function saveParticipation(){try{localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){}}
 function partStatus(e){return participations[String(e.id)]?.status||"";}
@@ -316,11 +320,19 @@ function setParticipation(e,status){
  if(!document.getElementById("favOverlay")?.hidden) renderFavorites();
  if(!els.detailOverlay.hidden) openDetail(e);
 }
+function removeFavoriteCompletely(id){
+ id=String(id); favorites.delete(id); delete participations[id];
+ historyAttended=historyAttended.filter(x=>String(x.id)!==id);
+ try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));}catch(_){}
+ saveParticipation(); syncNativeFavorites();
+}
 function answerAttended(snapshot,yes){
  const id=String(snapshot.id);
- favorites.delete(id); try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));}catch(_){}
- if(yes){ if(!historyAttended.some(x=>String(x.id)===id)) historyAttended.unshift({...snapshot,attendedAt:new Date().toISOString()}); participations[id]={status:"attended",snapshot,updatedAt:new Date().toISOString()};}
- else participations[id]={status:"missed",snapshot,updatedAt:new Date().toISOString()};
+ if(yes){ favorites.delete(id); try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));}catch(_){}
+   if(!historyAttended.some(x=>String(x.id)===id)) historyAttended.unshift({...snapshot,attendedAt:new Date().toISOString()});
+   participations[id]={status:"attended",snapshot,updatedAt:new Date().toISOString()};
+   saveParticipation(); syncNativeFavorites();
+ } else removeFavoriteCompletely(id);
  saveParticipation(); syncNativeFavorites(); render();
  if(!document.getElementById("favOverlay")?.hidden) renderFavorites();
  if(!els.detailOverlay.hidden) closeDetail();
@@ -343,8 +355,9 @@ function participationControls(e){
  }
  const go=el("button","part-btn"+(st==="going"?" selected":""),st==="going"?"✅ Partecipo":"Partecipo"); go.type="button"; go.setAttribute("aria-pressed",st==="going");
  go.onclick=ev=>{ev.stopPropagation();setParticipation(e,st==="going"?"":"going");};
- const no=el("button","part-btn"+(st==="not"?" selected":""),st==="not"?"🚫 Non partecipo":"Non partecipo"); no.type="button"; no.setAttribute("aria-pressed",st==="not");
- no.onclick=ev=>{ev.stopPropagation();setParticipation(e,st==="not"?"":"not");};
+ const no=el("button","part-btn","Non partecipo"); no.type="button";
+ no.title="Rimuove l'evento dai preferiti";
+ no.onclick=ev=>{ev.stopPropagation();removeFavoriteCompletely(e.id);render();if(!document.getElementById("favOverlay")?.hidden)renderFavorites();if(!els.detailOverlay.hidden)openDetail(e);};
  wrap.append(go,no); return wrap;
 }
 function syncNativeFavorites() {
@@ -360,6 +373,7 @@ function toggleFav(e) {
   const id = String(e.id);
   const adding = !favorites.has(id);
   if (adding) favorites.add(id); else favorites.delete(id);
+  if (!adding && participations[id]?.status!=="attended") { delete participations[id]; saveParticipation(); }
   if (adding) trackAnalytics("/preferito-salvato/" + analyticsSlug(e.city) + "/" + analyticsSlug(e.category));
   try { localStorage.setItem(FAV_KEY, JSON.stringify([...favorites])); } catch (_) {}
   syncNativeFavorites();
