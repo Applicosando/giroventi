@@ -1073,7 +1073,7 @@ document.getElementById("repSend")?.addEventListener("click", () => {
   giroventiDirectSend({
     button: document.getElementById("repSend"), msg: msg, honeypotId: "repBotcheck",
     subject: "Segnalazione evento da Giroventi",
-    fields: { message: body, evento: title, citta: city, data_orario: v("repWhen"), luogo: v("repWhere"), fonte: v("repLink") },
+    fields: { Messaggio: body },
     success: "Grazie! Evento inviato ✅ Lo verifichiamo e, se è reale, lo aggiungiamo.",
     fallbackIds: ["repCopy", "repEmail"]
   });
@@ -1387,15 +1387,9 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     var data = new FormData();
     data.append("_subject", "Segnalazione bug da Giroventi");
     data.append("_captcha", "false");
-    data.append("_template", "table");
+    data.append("_template", "basic");
     data.append("_honey", value("bugBotcheck"));
-    data.append("message", reportText());
-    data.append("cosa_succede", value("bugWhat"));
-    data.append("passi", value("bugSteps"));
-    data.append("sezione", value("bugSection"));
-    data.append("gravita", value("bugSeverity"));
-    data.append("contatto", value("bugContact"));
-    data.append("allegati", filesToSend.map(function (f) {
+    data.append("Messaggio", reportText() + "\n\nAllegati: " + filesToSend.map(function (f) {
       return f.name + " (" + fmtSize(f.size) + ")";
     }).join(", "));
     filesToSend.forEach(function (f, i) { data.append("attachment" + (i + 1), f, f.name); });
@@ -1492,8 +1486,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     giroventiDirectSend({
       button: send, msg: msg, honeypotId: "bugBotcheck",
       subject: "Segnalazione bug da Giroventi",
-      fields: { message: reportText(), cosa_succede: value("bugWhat"), passi: value("bugSteps"),
-        sezione: value("bugSection"), gravita: value("bugSeverity"), contatto: value("bugContact") },
+fields: { Messaggio: reportText() },
       success: "Grazie! Segnalazione inviata ✅ La leggiamo e sistemiamo il problema.",
       fallbackIds: ["bugCopy", "bugEmail"]
     });
@@ -1583,8 +1576,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     giroventiDirectSend({
       button: send, msg: msg, honeypotId: "fbBotcheck",
       subject: "Feedback Giroventi",
-      fields: { message: feedbackText(), utilita: radio("fbRating"), cosa_piace: value("fbLike"),
-        cosa_manca: value("fbMissing"), weekend: radio("fbWeekend"), contatto: value("fbContact") },
+fields: { Messaggio: feedbackText() },
       success: "Grazie! Feedback inviato ✅ Ci aiuta a migliorare Giroventi.",
       fallbackIds: ["feedbackCopy", "feedbackEmail"]
     });
