@@ -23,7 +23,23 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=50">
+<link rel="stylesheet" href="style.css?v=51">
+<style id="critical-desktop">
+header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
+html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
+@media(min-width:900px){
+ main .controls{margin:16px 0 0;padding:18px 20px;background:var(--card,#fff);border:1px solid var(--border,#ddd);border-radius:20px;box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px}
+ main .controls::before{content:"Filtra gli eventi";order:0;margin-right:auto;font-size:1.08rem;font-weight:800}
+ main .controls .filters{display:contents}
+ main .controls .radius-row{order:1;width:auto;margin:0;gap:10px;flex-wrap:nowrap}
+ main .controls #dateChips{order:2;align-items:center;gap:2px;padding:4px;background:var(--bg-soft,#f1f5f2);border-radius:999px;overflow:visible}
+ main .controls #dateChips::before{content:"Quando";margin:0 8px 0 10px;font-size:.78rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+ main .controls #catChips{order:3;flex:1 1 100%;align-items:center;gap:8px;padding:16px 0 2px;border-top:1px solid var(--border,#ddd);flex-wrap:wrap;overflow:visible}
+ main .controls #catChips::before{content:"Categoria";margin-right:4px;font-size:.78rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+ main .controls #catChips .chip{flex:1 1 auto;min-height:44px;padding:10px 14px;text-align:center}
+ html[data-theme="dark"] main .controls{background:#1a1a1a}
+}
+</style>
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/icon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
