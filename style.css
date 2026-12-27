@@ -624,3 +624,38 @@ html[data-theme="dark"] .part-btn.selected{background:#157347}
 #accountEmailBtn.primary{background:var(--green,#157347);border-color:var(--green,#157347);color:#fff}
 .btn.danger{border-color:#c62828;color:#c62828;background:transparent}
 @media(max-width:640px){.account-btn{padding:.4rem .55rem}.account-btn span{font-size:.85rem}}
+
+/* --- Filtri desktop riordinati 27/12/2026 (screenshot Manuel) ---
+   Solo >=1024px: card toolbar unica, titolo + distanza/quando segmentati
+   sulla stessa riga, categorie a tutta larghezza sotto. Mobile/APK invariati. */
+@media(min-width:1024px){
+  .controls{max-width:none;margin:16px 0 0;padding:18px 20px;
+    background:var(--card);border:1px solid var(--border);border-radius:20px;
+    box-shadow:var(--shadow);
+    display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px}
+  .controls::before{content:"Filtra gli eventi";order:0;margin-right:auto;
+    font-size:1.08rem;font-weight:800;letter-spacing:-.01em}
+  .controls .filters{display:contents}
+  .controls .radius-row{order:1;width:auto;margin:0;gap:10px;flex-wrap:nowrap}
+  .controls .radius-row>span{font-size:.78rem;font-weight:800;letter-spacing:.07em;
+    text-transform:uppercase;color:var(--muted)}
+  .controls #clearPos{font-size:.85rem;white-space:nowrap}
+  .controls #dateChips{order:2;align-items:center;gap:2px;padding:4px;
+    background:var(--bg-soft);border-radius:999px;overflow:visible}
+  .controls #dateChips::before{content:"Quando";margin:0 8px 0 10px;
+    font-size:.78rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .controls #dateChips .chip{border:0;background:transparent;box-shadow:none;
+    padding:8px 18px;color:var(--muted);font-weight:700}
+  .controls #dateChips .chip[aria-pressed="true"]{background:#fff;color:var(--text);box-shadow:var(--shadow)}
+  .controls #catChips{order:3;flex:1 1 100%;align-items:center;gap:8px;
+    padding:16px 0 2px;border-top:1px solid var(--border);
+    flex-wrap:wrap;overflow:visible}
+  .controls #catChips::before{content:"Categoria";flex:0 0 auto;margin-right:4px;
+    font-size:.78rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  .controls #catChips .chip{flex:1 1 auto;min-height:44px;padding:10px 14px;
+    text-align:center;font-size:.95rem}
+  html[data-theme="dark"] .controls{background:#1a1a1a}
+  html[data-theme="dark"] .controls #dateChips{background:#242424}
+  html[data-theme="dark"] .controls #dateChips .chip{background:transparent;color:var(--muted)}
+  html[data-theme="dark"] .controls #dateChips .chip[aria-pressed="true"]{background:#f2f2f2;color:#121212}
+}
