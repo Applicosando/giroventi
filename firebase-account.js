@@ -10,6 +10,7 @@ const KEYS = {
   history: "giroventi-storico-partecipati",
   alerts: "giroventi-avvisi-preferiti",
   backup: "giroventi-account-backup-locale",
+  owner: "giroventi-account-owner",
   importDecision: "giroventi-account-import-decision"
 };
 
@@ -88,6 +89,17 @@ export function writeLocalState(state, storage = localStorage) {
 }
 
 let servicesPromise, currentUser = null, unsubscribeDoc = null;
+const FIRST_SCREEN_LOGIN = new URLSearchParams(location.search).get("accesso") === "1";
+let firstScreenDone = false, pendingDeleteAfterReauth = false, authKnown = false;
+function closeAccountOverlay() {
+  const overlay = document.getElementById("accountOverlay");
+  if (overlay) overlay.hidden = true;
+}
+function loginGateReady() {
+  if (firstScreenDone) return;
+  firstScreenDone = true;
+  try { window.GiroventiNative?.onLoginGateReady?.(); } catch {}
+}
 let applyingCloud = false, saveTimer = null, analyticsStarted = false;
 
 async function loadFirebase() {
@@ -138,6 +150,7 @@ function renderAccount(user) {
   const verifyBtn = document.getElementById("accountVerifyBtn");
   if (verifyNote) verifyNote.hidden = !needsVerify;
   if (verifyBtn) verifyBtn.hidden = !needsVerify;
+  if (user && FIRST_SCREEN_LOGIN) closeAccountOverlay();
 }
 
 async function saveCloudNow() {
@@ -165,15 +178,20 @@ async function startSync(user) {
   const hasLocal = local.favorites.length || local.historyAttended.length ||
     Object.keys(local.participations).length;
   const decisionKey = `${KEYS.importDecision}:${user.uid}`;
+  const owner = localStorage.getItem(KEYS.owner);
   let importLocal = true;
-  if (hasLocal && !localStorage.getItem(decisionKey)) {
+  if (owner && owner !== user.uid) {
+    // Preferiti locali di un ALTRO account: mai mischiarli in questo.
+    importLocal = false;
+  } else if (hasLocal && !localStorage.getItem(decisionKey)) {
     importLocal = window.confirm(
       "Importare nel tuo account i preferiti e lo storico salvati su questo dispositivo?");
     localStorage.setItem(decisionKey, importLocal ? "yes" : "no");
   } else if (localStorage.getItem(decisionKey) === "no") importLocal = false;
 
   localStorage.setItem(KEYS.backup, JSON.stringify({ at: new Date().toISOString(), local }));
-  const merged = mergeStates(importLocal ? local : normalizeState({}), cloud);
+  const merged = importLocal ? mergeStates(local, cloud) : normalizeState(cloud);
+  localStorage.setItem(KEYS.owner, user.uid);
   if (!merged.migrationId) merged.migrationId = `mig-${user.uid}-${Date.now()}`;
   applyingCloud = true;
   try {
@@ -209,7 +227,8 @@ async function signInGoogle() {
   const { auth, authMod } = await loadFirebase();
   const provider = new authMod.GoogleAuthProvider();
   provider.setCustomParameters({ prompt: "select_account" });
-  await authMod.signInWithPopup(auth, provider);
+  // Redirect (non popup): i browser bloccano spesso le finestre popup.
+  await authMod.signInWithRedirect(auth, provider);
 }
 
 // Bridge APK futuro: Android Credential Manager restituisce qui l'ID token Google.
@@ -217,8 +236,20 @@ window.GiroventiNativeAuthResult = async (idToken) => {
   try {
     const { auth, authMod } = await loadFirebase();
     const credential = authMod.GoogleAuthProvider.credential(idToken);
+    if (pendingDeleteAfterReauth && auth.currentUser) {
+      pendingDeleteAfterReauth = false;
+      await authMod.reauthenticateWithCredential(auth.currentUser, credential);
+      await deleteAccount();
+      return;
+    }
     await authMod.signInWithCredential(auth, credential);
+    setStatus("Accesso riuscito ✓");
+    if (FIRST_SCREEN_LOGIN) closeAccountOverlay();
   } catch { setStatus("Accesso Google non riuscito. Riprova o usa email e password."); }
+};
+window.GiroventiNativeAuthError = (message) => {
+  pendingDeleteAfterReauth = false;
+  setStatus(message || "Accesso Google annullato.");
 };
 
 let accountMode = "login";
@@ -354,8 +385,13 @@ async function deleteAccount() {
   try {
     // Reautenticazione recente prima della cancellazione.
     const providerId = currentUser.providerData[0]?.providerId;
-    if (providerId === "google.com" && !window.GiroventiNative) {
-      await authMod.reauthenticateWithPopup(currentUser, new authMod.GoogleAuthProvider());
+    if (providerId === "google.com" && window.GiroventiNative?.signInWithGoogle) {
+      pendingDeleteAfterReauth = true;
+      setStatus("Conferma l'account Google sul telefono per eliminare l'account…");
+      window.GiroventiNative.signInWithGoogle();
+      return;
+    } else if (providerId === "google.com") {
+      await authMod.reauthenticateWithRedirect(currentUser, new authMod.GoogleAuthProvider());
     } else if (providerId === "password") {
       const password = window.prompt("Per sicurezza scrivi la password attuale") || "";
       if (!password) return;
@@ -417,17 +453,50 @@ function bindUi() {
     await authMod.signOut(auth);
     setStatus("Uscito. I preferiti restano su questo dispositivo.");
   }));
+  document.getElementById("accountSkipBtn")?.addEventListener("click", () => {
+    close(); loginGateReady();
+  });
   if (new URLSearchParams(location.search).get("account") === "login") open();
+  if (FIRST_SCREEN_LOGIN) {
+    const skip = document.getElementById("accountSkipBtn");
+    if (skip) skip.hidden = false;
+    const closeBtn = document.getElementById("accountClose");
+    if (closeBtn) closeBtn.hidden = true;
+    const title = document.getElementById("accountTitle");
+    if (title) title.textContent = "Accedi a Giroventi";
+    open();
+  }
 }
 
-window.GiroventiAccount = { queueSave: queueCloudSave, syncAnalyticsConsent };
+window.GiroventiAccount = {
+  queueSave: queueCloudSave, syncAnalyticsConsent,
+  isSignedIn: () => !!currentUser,
+  authKnown: () => authKnown,
+  openLogin: () => { document.getElementById("accountOverlay")?.removeAttribute("hidden"); }
+};
 
 bindUi();
 syncAnalyticsConsent().catch(() => {});
 window.addEventListener("giroventi-consent-changed", () => syncAnalyticsConsent().catch(() => {}));
 
-loadFirebase().then(({ auth, authMod }) => {
+loadFirebase().then(async ({ auth, authMod }) => {
+  try { await authMod.getRedirectResult(auth); }
+  catch { setStatus("Accesso Google non riuscito. Riprova o usa email e password.");
+    document.getElementById("accountOverlay")?.removeAttribute("hidden"); }
   authMod.onAuthStateChanged(auth, async user => {
+    authKnown = true;
+    window.dispatchEvent(new CustomEvent("giroventi-auth-changed",
+      { detail: { signedIn: !!user } }));
+    if (!user && localStorage.getItem(KEYS.owner)) {
+      // Uscito dall'account: i preferiti di quell'account non restano
+      // visibili sul dispositivo; rientrando si ricaricano da Firestore.
+      localStorage.removeItem(KEYS.owner);
+      writeLocalState(normalizeState({}));
+    }
+    if (FIRST_SCREEN_LOGIN) {
+      if (user) closeAccountOverlay();
+      loginGateReady();
+    }
     renderAccount(user);
     if (user) {
       try { await startSync(user); }

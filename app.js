@@ -403,9 +403,19 @@ function syncNativeFavorites() {
     }
   } catch (_) {}
 }
-function toggleFav(e) {
+async function requireLoginForFavorites() {
+  // Aspetta che Firebase sappia se c'e' una sessione (max ~3s).
+  for (let i = 0; i < 30 && !window.GiroventiAccount?.authKnown?.(); i++)
+    await new Promise(r => setTimeout(r, 100));
+  if (window.GiroventiAccount?.isSignedIn?.()) return true;
+  const overlay = document.getElementById("loginGateOverlay");
+  if (overlay) overlay.hidden = false;
+  return false;
+}
+async function toggleFav(e) {
   const id = String(e.id);
   const adding = !favorites.has(id);
+  if (adding && !(await requireLoginForFavorites())) return;
   if (adding) favorites.add(id); else favorites.delete(id);
   if (!adding && participations[id]?.status!=="attended") { delete participations[id]; saveParticipation(); }
   if (adding) trackAnalytics("/preferito-salvato/" + analyticsSlug(e.city) + "/" + analyticsSlug(e.category));
@@ -450,7 +460,7 @@ function renderFavorites() {
   const favs = state.events.filter(isFav)
     .sort((a, b) => (closingDays(a) ?? 9999) - (closingDays(b) ?? 9999));
   if (sub) sub.textContent = favs.length
-    ? favs.length + (favs.length === 1 ? " evento salvato" : " eventi salvati") + " su questo dispositivo"
+    ? favs.length + (favs.length === 1 ? " evento salvato" : " eventi salvati") + " nel tuo account"
     : "Nessun preferito salvato";
   listEl.replaceChildren();
   if (!favs.length) {
@@ -466,12 +476,13 @@ function renderFavorites() {
 }
 function renderHistory(){
  const list=document.getElementById("historyList"), sub=document.getElementById("historySub"); if(!list)return;
- if(sub) sub.textContent=historyAttended.length?historyAttended.length+" eventi a cui hai partecipato, salvati solo su questo dispositivo":"Nessun evento partecipato nello storico";
+ if(sub) sub.textContent=historyAttended.length?historyAttended.length+" eventi a cui hai partecipato, salvati nel tuo account":"Nessun evento partecipato nello storico";
  list.replaceChildren();
  if(!historyAttended.length){const e=el("div","empty");e.append(el("strong",null,"Storico vuoto"),el("p",null,"Quando confermi di aver partecipato a un preferito in scadenza, lo ritrovi qui se lo rifanno."));list.appendChild(e);return;}
  historyAttended.forEach(snap=>{const item=el("article","history-item"); const photos=photosOf(snap); if(photos.length){const img=el("img","history-photo");img.src=photos[0];img.alt="";img.loading="lazy";item.appendChild(img);} const body=el("div");body.append(el("h3",null,snap.title),el("p","card-meta","📍 "+[snap.venue,snap.zone,snap.city].filter(Boolean).join(" · ")),el("p","card-meta","🗓️ "+dateRange(snap))); const again=el("button","part-btn","Cerca se lo rifanno");again.type="button";again.onclick=()=>{closeFavorites(false);els.searchInput.value=snap.title;state.query=snap.title;els.clearSearch.hidden=false;render();document.querySelector(".list-wrap")?.scrollIntoView({behavior:"smooth"});};body.appendChild(again);item.appendChild(body);list.appendChild(item);});
 }
-function openFavorites() {
+async function openFavorites() {
+  if (!(await requireLoginForFavorites())) return;
   const overlay = document.getElementById("favOverlay");
   if (!overlay) return;
   renderFavorites();
@@ -489,6 +500,17 @@ function closeFavorites(fromPop) {
   else favPushed = false;
 }
 
+document.getElementById("loginGateCancelBtn")?.addEventListener("click", () => {
+  const o = document.getElementById("loginGateOverlay"); if (o) o.hidden = true;
+});
+document.getElementById("loginGateLoginBtn")?.addEventListener("click", () => {
+  const o = document.getElementById("loginGateOverlay"); if (o) o.hidden = true;
+  if (window.GiroventiAccount?.openLogin) window.GiroventiAccount.openLogin();
+  else document.getElementById("accountOverlay")?.removeAttribute("hidden");
+});
+document.getElementById("loginGateOverlay")?.addEventListener("click", e => {
+  if (e.target.id === "loginGateOverlay") e.target.hidden = true;
+});
 window.addEventListener("giroventi-account-state-applied", () => {
   favorites = loadFavs();
   participations = loadJson(PART_KEY, {});
@@ -840,7 +862,7 @@ function render() {
   els.listSub.textContent = (list.length === 1
     ? "1 evento trovato"
     : list.length + " eventi trovati") +
-    (state.view === "preferiti" ? " salvati su questo dispositivo"
+    (state.view === "preferiti" ? " salvati nel tuo account"
       : state.cap && !state.cap.unresolved ? " entro " + state.radius + " km dal CAP" : "");
   if (els.favAlert) {
     const closingFavs = state.events.filter((e) => isFav(e) && isClosing(e));
@@ -877,7 +899,7 @@ function render() {
     } else if (state.view === "preferiti") {
       els.emptyState.appendChild(el("strong", null, "Nessun preferito salvato"));
       els.emptyState.appendChild(el("p", null,
-        "Tocca il cuore 🤍 su una scheda o nella pagina dell'evento per salvarlo qui. I preferiti restano solo su questo dispositivo."));
+        "Tocca il cuore 🤍 su una scheda o nella pagina dell'evento per salvarlo qui. I preferiti sono legati al tuo account."));
     } else if (missing) {
       els.emptyState.appendChild(el("strong", null, "Eventi a " + missing + " non ancora caricati"));
       els.emptyState.appendChild(el("p", null,

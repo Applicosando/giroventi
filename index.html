@@ -149,7 +149,7 @@
   <div class="sheet small account-sheet" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
     <button id="accountClose" class="sheet-close" type="button" aria-label="Chiudi account">×</button>
     <h2 id="accountTitle">Account Giroventi</h2>
-    <p>Facoltativo: senza account Giroventi funziona come sempre e i preferiti restano su questo dispositivo. Con l'account li sincronizzi tra sito e app.</p>
+    <p>Puoi guardare gli eventi senza account. Per salvare i preferiti e ritrovarli su sito e app serve accedere: i preferiti sono legati al tuo account.</p>
     <div id="accountSignedOut">
       <button id="accountGoogleBtn" class="btn primary account-wide" type="button">Continua con Google</button>
       <p class="account-or">oppure usa email e password</p>
@@ -166,8 +166,9 @@
         <input id="accountPasswordConfirmInput" type="password" autocomplete="new-password" placeholder="Ripeti la password">
         <p class="bug-note">Almeno 8 caratteri. Ti invieremo un'email per verificare l'indirizzo.</p>
       </div>
-      <button id="accountEmailBtn" class="btn account-wide" type="button">Accedi</button>
+      <button id="accountEmailBtn" class="btn primary account-wide" type="button">Accedi</button>
       <button id="accountResetBtn" class="link-btn account-reset" type="button">Password dimenticata?</button>
+      <button id="accountSkipBtn" class="link-btn account-skip" type="button" hidden>Continua senza account</button>
     </div>
     <div id="accountSignedIn" hidden>
       <p>Accesso attivo come <strong id="accountEmail"></strong></p>
@@ -181,6 +182,16 @@
     </div>
     <p id="accountStatus" class="report-msg" role="status" aria-live="polite"></p>
     <p class="bug-note">Dati account e privacy: <a href="privacy.html">Privacy Policy</a>. Cancellazione anche da <a href="elimina-account.html">questa pagina</a>.</p>
+  </div>
+</div>
+
+<!-- Popup: preferiti solo con account -->
+<div id="loginGateOverlay" class="overlay" hidden>
+  <div class="sheet small" role="alertdialog" aria-modal="true" aria-labelledby="loginGateTitle">
+    <h2 id="loginGateTitle">Accedi per i preferiti</h2>
+    <p>Per salvare e vedere i tuoi preferiti devi prima accedere al tuo account Giroventi. Così li ritrovi sincronizzati su sito e app.</p>
+    <button id="loginGateLoginBtn" class="btn primary account-wide" type="button">Accedi</button>
+    <button id="loginGateCancelBtn" class="link-btn account-skip" type="button">Annulla</button>
   </div>
 </div>
 
@@ -384,6 +395,6 @@
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="app.js?v=55"></script>
-<script type="module" src="firebase-account.js?v=1"></script>
+<script type="module" src="firebase-account.js?v=2"></script>
 </body>
 </html>

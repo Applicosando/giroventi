@@ -620,5 +620,7 @@ html[data-theme="dark"] .part-btn.selected{background:#157347}
 .account-actions{display:flex;flex-wrap:wrap;gap:.5rem}
 .account-mode{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin:.7rem 0 .2rem}
 .account-reset{display:block;margin:.7rem auto 0}
+.account-skip{display:block;margin:1rem auto 0;font-size:.85rem;opacity:.75}
+#accountEmailBtn.primary{background:var(--green,#157347);border-color:var(--green,#157347);color:#fff}
 .btn.danger{border-color:#c62828;color:#c62828;background:transparent}
 @media(max-width:640px){.account-btn{padding:.4rem .55rem}.account-btn span{font-size:.85rem}}
