@@ -23,7 +23,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=47">
+<link rel="stylesheet" href="style.css?v=48">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/icon-48.png" type="image/png" sizes="48x48">
 <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
@@ -45,6 +45,7 @@
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
       <a href="#bug" class="bug-btn-mobile" data-bug-open aria-label="Segnala un bug" title="Segnala un bug"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg><span>Bug</span></a>
       <a href="#feedback" class="feedback-btn-mobile" data-feedback-open aria-label="Lascia un feedback" title="Lascia un feedback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg><span>Feedback</span></a>
+      <button type="button" id="accountBtn" class="account-btn" aria-label="Accedi o apri account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>Accedi</span></button>
       <button type="button" class="report-btn report-btn-desktop" data-fav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6.2a5 5 0 1 1 7.5 6.4Z"/></svg> Preferiti</button>
       <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
       <a href="#feedback" class="report-btn report-btn-desktop feedback-btn-desktop" data-feedback-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg> Lascia un feedback</a>
@@ -140,6 +141,46 @@
   <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle">
     <button id="detailClose" class="sheet-close" type="button" aria-label="Chiudi scheda">×</button>
     <div id="detailContent"></div>
+  </div>
+</div>
+
+<!-- Account facoltativo Firebase -->
+<div id="accountOverlay" class="overlay account-overlay" hidden>
+  <div class="sheet small account-sheet" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
+    <button id="accountClose" class="sheet-close" type="button" aria-label="Chiudi account">×</button>
+    <h2 id="accountTitle">Account Giroventi</h2>
+    <p>Facoltativo: senza account Giroventi funziona come sempre e i preferiti restano su questo dispositivo. Con l'account li sincronizzi tra sito e app.</p>
+    <div id="accountSignedOut">
+      <button id="accountGoogleBtn" class="btn primary account-wide" type="button">Continua con Google</button>
+      <p class="account-or">oppure usa email e password</p>
+      <div class="account-mode" role="group" aria-label="Accedi o crea account">
+        <button id="accountModeLogin" class="btn primary" type="button" aria-pressed="true">Accedi</button>
+        <button id="accountModeRegister" class="btn" type="button" aria-pressed="false">Crea account</button>
+      </div>
+      <label for="accountEmailInput">Email</label>
+      <input id="accountEmailInput" type="email" autocomplete="email" inputmode="email" placeholder="nome@email.it">
+      <label for="accountPasswordInput">Password</label>
+      <input id="accountPasswordInput" type="password" autocomplete="current-password" placeholder="La tua password">
+      <div id="accountConfirmWrap" hidden>
+        <label for="accountPasswordConfirmInput">Ripeti password</label>
+        <input id="accountPasswordConfirmInput" type="password" autocomplete="new-password" placeholder="Ripeti la password">
+        <p class="bug-note">Almeno 8 caratteri. Ti invieremo un'email per verificare l'indirizzo.</p>
+      </div>
+      <button id="accountEmailBtn" class="btn account-wide" type="button">Accedi</button>
+      <button id="accountResetBtn" class="link-btn account-reset" type="button">Password dimenticata?</button>
+    </div>
+    <div id="accountSignedIn" hidden>
+      <p>Accesso attivo come <strong id="accountEmail"></strong></p>
+      <p id="accountVerifyNote" class="bug-note" hidden>Email non ancora verificata. Controlla la posta, anche spam.</p>
+      <button id="accountVerifyBtn" class="btn" type="button" hidden>Reinvia email di verifica</button>
+      <div class="account-actions">
+        <button id="accountExportBtn" class="btn" type="button">Scarica i miei dati</button>
+        <button id="accountSignOutBtn" class="btn" type="button">Esci</button>
+        <button id="accountDeleteBtn" class="btn danger" type="button">Elimina account</button>
+      </div>
+    </div>
+    <p id="accountStatus" class="report-msg" role="status" aria-live="polite"></p>
+    <p class="bug-note">Dati account e privacy: <a href="privacy.html">Privacy Policy</a>. Cancellazione anche da <a href="elimina-account.html">questa pagina</a>.</p>
   </div>
 </div>
 
@@ -302,7 +343,7 @@
 
 <!-- Banner cookie -->
 <div id="cookieBanner" class="cookie-banner" role="dialog" aria-label="Informativa cookie" hidden>
-  <p><strong>Cookie.</strong> Usiamo solo cookie tecnici necessari per far funzionare Giroventi e ricordare le tue scelte. Nessuna pubblicità. Statistiche anonime GoatCounter solo con il tuo consenso. Dettagli nella <a href="cookie.html">Cookie Policy</a>.</p>
+  <p><strong>Cookie.</strong> Usiamo solo cookie tecnici necessari per far funzionare Giroventi e ricordare le tue scelte. Nessuna pubblicità. Statistiche GoatCounter e Google Analytics solo con il tuo consenso. Dettagli nella <a href="cookie.html">Cookie Policy</a>.</p>
   <div class="btn-row">
     <button id="cookieAccept" class="btn primary" type="button">Accetta</button>
     <button id="cookieReject" class="btn" type="button">Rifiuta</button>
@@ -319,7 +360,7 @@
       <input type="checkbox" checked disabled>
     </label>
     <label class="pref-row">
-      <span><strong>Statistiche</strong><br><small>Statistiche anonime e aggregate GoatCounter (visite e azioni utili): caricate solo se accetti. Nessun dato personale o testo dei moduli.</small></span>
+      <span><strong>Statistiche</strong><br><small>Statistiche GoatCounter anonime/aggregate e Google Analytics: caricate solo se accetti. Nessun testo dei moduli, posizione precisa o CAP.</small></span>
       <input type="checkbox" id="prefAnalytics">
     </label>
     <label class="pref-row">
@@ -342,6 +383,7 @@
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=54"></script>
+<script src="app.js?v=55"></script>
+<script type="module" src="firebase-account.js?v=1"></script>
 </body>
 </html>

@@ -331,6 +331,7 @@ async function setFavoriteAlerts(enabled) {
     }
   } catch (_) {}
   renderFavoriteAlertToggle();
+  window.GiroventiAccount?.queueSave();
 }
 const PART_KEY = "giroventi-partecipazioni";
 const HISTORY_KEY = "giroventi-storico-partecipati";
@@ -344,7 +345,7 @@ let migrated=false;
 Object.entries(participations).forEach(([id,v])=>{if(v?.status==="not"||v?.status==="missed"){delete participations[id];favorites.delete(String(id));historyAttended=historyAttended.filter(x=>String(x.id)!==String(id));migrated=true;}});
 if(migrated){try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){}}
 function eventSnapshot(e){return {id:String(e.id),title:e.title||"",city:e.city||"",zone:e.zone||"",venue:e.venue||"",category:e.category||"",startDate:e.startDate||"",endDate:e.endDate||e.startDate||"",sourceUrl:e.sourceUrl||"",images:photosOf(e).slice(0,1)};}
-function saveParticipation(){try{localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){}}
+function saveParticipation(){try{localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){} window.GiroventiAccount?.queueSave();}
 function partStatus(e){return participations[String(e.id)]?.status||"";}
 function setParticipation(e,status){
  const id=String(e.id);
@@ -410,6 +411,7 @@ function toggleFav(e) {
   if (adding) trackAnalytics("/preferito-salvato/" + analyticsSlug(e.city) + "/" + analyticsSlug(e.category));
   try { localStorage.setItem(FAV_KEY, JSON.stringify([...favorites])); } catch (_) {}
   syncNativeFavorites();
+  window.GiroventiAccount?.queueSave();
   render();
   if (!document.getElementById("favOverlay")?.hidden) renderFavorites();
   if (!els.detailOverlay.hidden) openDetail(e);
@@ -486,6 +488,16 @@ function closeFavorites(fromPop) {
   if (favPushed && !fromPop) { favPushed = false; history.back(); }
   else favPushed = false;
 }
+
+window.addEventListener("giroventi-account-state-applied", () => {
+  favorites = loadFavs();
+  participations = loadJson(PART_KEY, {});
+  historyAttended = loadJson(HISTORY_KEY, []);
+  if (!participations || typeof participations !== "object" || Array.isArray(participations)) participations = {};
+  if (!Array.isArray(historyAttended)) historyAttended = [];
+  syncNativeFavorites(); renderFavoriteAlertToggle(); render();
+  if (!document.getElementById("favOverlay")?.hidden) renderFavorites();
+});
 
 /* ---------- parcheggi: prezzo solo se verificabile ---------- */
 function parkingType(p) {
@@ -1078,6 +1090,7 @@ function setConsent(analytics, marketing) {
   els.cookieBanner.hidden = true;
   els.cookieOverlay.hidden = true;
   if (analytics) loadGoatCounter();
+  window.dispatchEvent(new CustomEvent("giroventi-consent-changed"));
 }
 function initCookies() {
   if (!getConsent()) els.cookieBanner.hidden = false;
@@ -1426,7 +1439,6 @@ document.getElementById("repEmail")?.addEventListener("click", () => {
 });
 
 document.querySelector("[data-fav-open]")?.addEventListener("click", openFavorites);
-});
 
 // Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
 document.querySelectorAll(".bottom-nav button").forEach((btn) => {
