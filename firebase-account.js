@@ -230,7 +230,11 @@ function signInGoogle() {
   // altrimenti in app resta disponibile email/password finché il login nativo non è pronto.
   if (window.GiroventiNative?.signInWithGoogle) {
     window.GiroventiNative.signInWithGoogle();
-    setStatus("Completa l'accesso Google sul telefono…");
+    setStatus("Scegli l'account Google sul telefono… Se non si apre nulla, tocca di nuovo Continua con Google.");
+    clearTimeout(window.__giroventiNativeAuthTimer);
+    window.__giroventiNativeAuthTimer = setTimeout(() => {
+      setStatus("L'accesso Google non ha risposto. Tocca di nuovo Continua con Google, o usa email e password.");
+    }, 45000);
     return Promise.resolve();
   }
   if (window.GiroventiNative) {
@@ -255,6 +259,8 @@ function signInGoogle() {
 
 // Bridge APK futuro: Android Credential Manager restituisce qui l'ID token Google.
 window.GiroventiNativeAuthResult = async (idToken) => {
+  clearTimeout(window.__giroventiNativeAuthTimer);
+  setStatus("Accesso Google ricevuto, entro in Giroventi…");
   try {
     const { auth, authMod } = await loadFirebase();
     const credential = authMod.GoogleAuthProvider.credential(idToken);
@@ -270,6 +276,7 @@ window.GiroventiNativeAuthResult = async (idToken) => {
   } catch { setStatus("Accesso Google non riuscito. Riprova o usa email e password."); }
 };
 window.GiroventiNativeAuthError = (message) => {
+  clearTimeout(window.__giroventiNativeAuthTimer);
   pendingDeleteAfterReauth = false;
   setStatus(message || "Accesso Google annullato.");
 };
