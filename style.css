@@ -659,3 +659,12 @@ html[data-theme="dark"] .part-btn.selected{background:#157347}
   html[data-theme="dark"] .controls #dateChips .chip{background:transparent;color:var(--muted)}
   html[data-theme="dark"] .controls #dateChips .chip[aria-pressed="true"]{background:#f2f2f2;color:#121212}
 }
+
+/* Pulsanti login verdi evidenti 27/12/2026: header Accedi/Account + submit finestra */
+.account-btn{background:#157347;border-color:#157347;color:#fff;min-height:44px;padding:.55rem 1rem;font-weight:800;box-shadow:var(--shadow)}
+.account-btn:hover{background:#0f5132;border-color:#0f5132}
+#accountEmailBtn.primary,#accountGoogleBtn.primary,#loginGateLoginBtn.primary{background:#157347;border-color:#157347;color:#fff;font-weight:800;min-height:52px;font-size:1rem}
+#accountEmailBtn.primary:hover,#accountGoogleBtn.primary:hover,#loginGateLoginBtn.primary:hover{background:#0f5132;border-color:#0f5132}
+html[data-theme="dark"] .account-btn{background:#1d9d63;border-color:#1d9d63;color:#fff}
+html[data-theme="dark"] .account-btn:hover{background:#157347;border-color:#157347}
+html[data-theme="dark"] #accountEmailBtn.primary,html[data-theme="dark"] #accountGoogleBtn.primary,html[data-theme="dark"] #loginGateLoginBtn.primary{background:#1d9d63;border-color:#1d9d63;color:#fff}
