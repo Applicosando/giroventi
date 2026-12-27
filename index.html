@@ -23,7 +23,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=54">
+<link rel="stylesheet" href="style.css?v=55">
 <style id="critical-desktop">
 #accountBtn[hidden]{display:none!important}html.giroventi-logged-in #accountBtn{display:none!important}html:not(.giroventi-logged-in) #burgerBtn{display:none!important}header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
 html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
@@ -176,27 +176,31 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
 <!-- Account facoltativo Firebase -->
 <div id="accountOverlay" class="overlay account-overlay" hidden>
   <div class="sheet small account-sheet" role="dialog" aria-modal="true" aria-labelledby="accountTitle">
-    <button id="accountClose" class="sheet-close" type="button" aria-label="Chiudi account">×</button>
-    <h2 id="accountTitle">Account Giroventi</h2>
-    <p>Puoi guardare gli eventi senza account. Per salvare i preferiti e ritrovarli su sito e app serve accedere: i preferiti sono legati al tuo account.</p>
+    <button id="accountClose" class="sheet-close account-close" type="button" aria-label="Chiudi account">×</button>
+    <div class="account-hero">
+      <img class="account-logo" src="icon-192.png" alt="" width="96" height="96">
+      <h2 id="accountTitle">Benvenuto su Giroventi</h2>
+      <p id="accountSubtitle">Accedi per salvare i preferiti e ritrovarli su sito e app.</p>
+    </div>
+    <div class="account-card">
     <div id="accountSignedOut">
-      <button id="accountGoogleBtn" class="btn primary account-wide" type="button">Continua con Google</button>
-      <p class="account-or">oppure usa email e password</p>
-      <div class="account-mode" role="group" aria-label="Accedi o crea account">
-        <button id="accountModeLogin" class="btn primary" type="button" aria-pressed="true">Accedi</button>
-        <button id="accountModeRegister" class="btn" type="button" aria-pressed="false">Crea account</button>
-      </div>
-      <label for="accountEmailInput">Email</label>
-      <input id="accountEmailInput" type="email" autocomplete="email" inputmode="email" placeholder="nome@email.it">
-      <label for="accountPasswordInput">Password</label>
-      <input id="accountPasswordInput" type="password" autocomplete="current-password" placeholder="La tua password">
+      <button id="accountGoogleBtn" class="btn account-google account-wide" type="button"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.7-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.7-.4-3.9z"/></svg>Continua con Google</button>
+      <p class="account-or"><span>oppure</span></p>
+      <label class="sr-only" for="accountEmailInput">Email</label>
+      <input id="accountEmailInput" type="email" autocomplete="email" inputmode="email" placeholder="✉  Email">
+      <label class="sr-only" for="accountPasswordInput">Password</label>
+      <input id="accountPasswordInput" type="password" autocomplete="current-password" placeholder="🔒  Password">
       <div id="accountConfirmWrap" hidden>
-        <label for="accountPasswordConfirmInput">Ripeti password</label>
-        <input id="accountPasswordConfirmInput" type="password" autocomplete="new-password" placeholder="Ripeti la password">
+        <label class="sr-only" for="accountPasswordConfirmInput">Ripeti password</label>
+        <input id="accountPasswordConfirmInput" type="password" autocomplete="new-password" placeholder="🔒  Ripeti password">
         <p class="bug-note">Almeno 8 caratteri. Ti invieremo un'email per verificare l'indirizzo.</p>
       </div>
-      <button id="accountEmailBtn" class="btn primary account-wide" type="button">Accedi</button>
       <button id="accountResetBtn" class="link-btn account-reset" type="button">Password dimenticata?</button>
+      <button id="accountEmailBtn" class="btn primary account-wide account-submit" type="button">Accedi</button>
+      <p class="account-switch"><span id="accountSwitchText">Non hai un account?</span>
+        <button id="accountModeRegister" class="link-btn" type="button" aria-pressed="false">Crea account</button>
+        <button id="accountModeLogin" class="link-btn" type="button" aria-pressed="true" hidden>Accedi</button>
+      </p>
       <button id="accountSkipBtn" class="link-btn account-skip" type="button" hidden>Continua senza account</button>
     </div>
     <div id="accountSignedIn" hidden>
@@ -210,7 +214,8 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
       </div>
     </div>
     <p id="accountStatus" class="report-msg" role="status" aria-live="polite"></p>
-    <p class="bug-note">Dati account e privacy: <a href="privacy.html">Privacy Policy</a>. Cancellazione anche da <a href="elimina-account.html">questa pagina</a>.</p>
+    <p class="bug-note account-privacy">Dati account e privacy: <a href="privacy.html">Privacy Policy</a>. Cancellazione anche da <a href="elimina-account.html">questa pagina</a>.</p>
+    </div>
   </div>
 </div>
 
@@ -424,6 +429,6 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="app.js?v=57"></script>
-<script type="module" src="firebase-account.js?v=6"></script>
+<script type="module" src="firebase-account.js?v=7"></script>
 </body>
 </html>

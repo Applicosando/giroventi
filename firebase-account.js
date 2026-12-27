@@ -153,6 +153,8 @@ function renderAccount(user) {
   const burger = document.getElementById("burgerBtn");
   if (burger) { burger.hidden = !user; burger.style.display = user ? "" : "none"; }
   if (!user && window.giroventiCloseBurger) window.giroventiCloseBurger();
+  if (user) { const tt=document.getElementById("accountTitle"); if(tt) tt.textContent="Account Giroventi";
+    const ss=document.getElementById("accountSubtitle"); if(ss) ss.textContent="I tuoi preferiti sono sincronizzati su sito e app."; }
   if (signedOut) signedOut.hidden = !!user;
   if (signedIn) signedIn.hidden = !user;
   if (email) email.textContent = user?.email || "Account Giroventi";
@@ -282,8 +284,16 @@ function setAccountMode(mode) {
   const submit = document.getElementById("accountEmailBtn");
   const reset = document.getElementById("accountResetBtn");
   const password = document.getElementById("accountPasswordInput");
-  loginBtn?.classList.toggle("primary", accountMode === "login");
-  registerBtn?.classList.toggle("primary", accountMode === "register");
+  if (loginBtn) loginBtn.hidden = accountMode === "login";
+  if (registerBtn) registerBtn.hidden = accountMode === "register";
+  const title = document.getElementById("accountTitle");
+  if (title) title.textContent = accountMode === "register" ? "Crea il tuo account" : "Benvenuto su Giroventi";
+  const subtitle = document.getElementById("accountSubtitle");
+  if (subtitle) subtitle.textContent = accountMode === "register"
+    ? "Registrati per salvare i preferiti e ritrovarli su sito e app."
+    : "Accedi per salvare i preferiti e ritrovarli su sito e app.";
+  const switchText = document.getElementById("accountSwitchText");
+  if (switchText) switchText.textContent = accountMode === "register" ? "Hai già un account?" : "Non hai un account?";
   loginBtn?.setAttribute("aria-pressed", String(accountMode === "login"));
   registerBtn?.setAttribute("aria-pressed", String(accountMode === "register"));
   if (confirmWrap) confirmWrap.hidden = accountMode !== "register";
@@ -487,7 +497,7 @@ function bindUi() {
     const closeBtn = document.getElementById("accountClose");
     if (closeBtn) closeBtn.hidden = true;
     const title = document.getElementById("accountTitle");
-    if (title) title.textContent = "Accedi a Giroventi";
+    if (title) title.textContent = "Benvenuto su Giroventi";
     open();
   }
 }
