@@ -1,8 +1,8 @@
 "use strict";
 /* Giroventi service worker: shell in cache, eventi sempre freschi se c'è rete. */
-const CACHE = "giroventi-v61";
+const CACHE = "giroventi-v62";
 const SHELL = ["./", "index.html", "style.css", "app.js", "favicon.ico", "icon-48.png", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
-               "manifest.webmanifest", "privacy.html", "cookie.html", "termini.html", "sponsor/", "sponsor/media-kit.html"];
+               "manifest.webmanifest", "privacy.html", "cookie.html", "termini.html"];
 
 self.addEventListener("install", (ev) => {
   ev.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));

@@ -1426,8 +1426,6 @@ document.getElementById("repEmail")?.addEventListener("click", () => {
 });
 
 document.querySelector("[data-fav-open]")?.addEventListener("click", openFavorites);
-document.querySelectorAll("[data-sponsor-link]").forEach(function(a){
-  a.addEventListener("click", function(){ trackAnalytics("/sponsor/click-home"); });
 });
 
 // Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
