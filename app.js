@@ -1460,7 +1460,7 @@ document.getElementById("repEmail")?.addEventListener("click", () => {
   location.href="mailto:info@giroventi.it?subject="+encodeURIComponent("Segnalazione evento Giroventi")+"&body="+encodeURIComponent(body);
 });
 
-document.querySelector("[data-fav-open]")?.addEventListener("click", openFavorites);
+document.querySelectorAll("[data-fav-open]").forEach((b)=>b.addEventListener("click", openFavorites));
 
 // Barra navigazione rapida in basso (mobile): usa le funzioni esistenti.
 document.querySelectorAll(".bottom-nav button").forEach((btn) => {
@@ -1976,4 +1976,30 @@ fields: { Messaggio: feedbackText() },
     location.href = "mailto:info@giroventi.it?subject=" + encodeURIComponent("Feedback Giroventi") + "&body=" + encodeURIComponent(feedbackText());
   });
   if (location.hash === "#feedback") window.openFeedback(null);
+})();
+
+/* Menu burger: visibile solo da loggati (lo mostra firebase-account.js).
+   Da non loggati resta il pulsante Accedi verde. */
+(function () {
+  var btn = document.getElementById("burgerBtn");
+  var menu = document.getElementById("burgerMenu");
+  if (!btn || !menu) return;
+  function close() { menu.hidden = true; btn.setAttribute("aria-expanded", "false"); btn.setAttribute("aria-label", "Apri menu"); }
+  function toggle() {
+    var open = menu.hidden;
+    menu.hidden = !open;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.setAttribute("aria-label", open ? "Chiudi menu" : "Apri menu");
+  }
+  btn.addEventListener("click", function (ev) { ev.stopPropagation(); toggle(); });
+  menu.addEventListener("click", function (ev) {
+    var prefs = ev.target.closest("[data-cookie-prefs]");
+    if (prefs) { close(); document.getElementById("cookiePrefsBtn")?.click(); return; }
+    if (ev.target.closest(".burger-item")) close();
+  });
+  document.addEventListener("click", function (ev) {
+    if (!menu.hidden && !menu.contains(ev.target) && ev.target !== btn) close();
+  });
+  document.addEventListener("keydown", function (ev) { if (ev.key === "Escape" && !menu.hidden) close(); });
+  window.giroventiCloseBurger = close;
 })();

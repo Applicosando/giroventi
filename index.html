@@ -23,7 +23,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=52">
+<link rel="stylesheet" href="style.css?v=53">
 <style id="critical-desktop">
 header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
 html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
@@ -59,15 +59,26 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
     </div>
     <div class="header-actions">
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
-      <a href="#bug" class="bug-btn-mobile" data-bug-open aria-label="Segnala un bug" title="Segnala un bug"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg><span>Bug</span></a>
-      <a href="#feedback" class="feedback-btn-mobile" data-feedback-open aria-label="Lascia un feedback" title="Lascia un feedback"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg><span>Feedback</span></a>
-      <button type="button" id="accountBtn" class="account-btn" aria-label="Accedi o apri account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>Accedi</span></button>
       <button type="button" class="report-btn report-btn-desktop" data-fav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6.2a5 5 0 1 1 7.5 6.4Z"/></svg> Preferiti</button>
       <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
-      <a href="#feedback" class="report-btn report-btn-desktop feedback-btn-desktop" data-feedback-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg> Lascia un feedback</a>
-      <a href="#bug" class="report-btn report-btn-desktop bug-btn-desktop" data-bug-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg> Segnala un bug</a>
+      <button type="button" id="accountBtn" class="account-btn" aria-label="Accedi a Giroventi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>Accedi</span></button>
+      <button type="button" id="burgerBtn" class="burger-btn" aria-label="Apri menu" aria-haspopup="true" aria-expanded="false" aria-controls="burgerMenu" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
   </div>
+  <nav id="burgerMenu" class="burger-menu" aria-label="Menu Giroventi" hidden>
+    <button type="button" id="menuAccountBtn" class="burger-item burger-account"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg> Account</button>
+    <button type="button" class="burger-item" data-fav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6.2a5 5 0 1 1 7.5 6.4Z"/></svg> Preferiti</button>
+    <a class="burger-item" href="/faq/#informazioni"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg> Informazioni</a>
+    <a class="burger-item" href="/faq/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5A2.5 2.5 0 1 1 12 12.5V14M12 17h.01"/></svg> FAQ — Domande frequenti</a>
+    <a class="burger-item" href="#segnala" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
+    <a class="burger-item" href="#feedback" data-feedback-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg> Lascia un feedback</a>
+    <a class="burger-item" href="#bug" data-bug-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M5 10H2M22 10h-3M5 17H2M22 17h-3M8 22l1.5-3M16 22l-1.5-3"/><rect x="7" y="6" width="10" height="13" rx="5"/><path d="M7 12h10M12 6v13"/></svg> Segnala un bug</a>
+    <hr>
+    <a class="burger-item burger-small" href="privacy.html">Privacy Policy</a>
+    <a class="burger-item burger-small" href="cookie.html">Cookie Policy</a>
+    <a class="burger-item burger-small" href="termini.html">Termini d'uso</a>
+    <button type="button" class="burger-item burger-small" data-cookie-prefs>Preferenze cookie</button>
+  </nav>
   <p class="meta" id="metaLine">Caricamento eventi…</p>
 </header>
 
@@ -145,6 +156,8 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
     <a href="#feedback" data-feedback-open>Lascia un feedback</a>
     <a href="#bug" data-bug-open>Segnala un bug</a>
     <a href="mailto:info@giroventi.it?subject=Segnalazione%20evento%20Giroventi">Segnala un evento via email</a>
+    <a href="/faq/">FAQ</a>
+    <a href="/faq/#informazioni">Informazioni</a>
     <a href="privacy.html">Privacy Policy</a>
     <a href="cookie.html">Cookie Policy</a>
     <a href="termini.html">Termini d'uso</a>
@@ -410,7 +423,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=56"></script>
-<script type="module" src="firebase-account.js?v=4"></script>
+<script src="app.js?v=57"></script>
+<script type="module" src="firebase-account.js?v=5"></script>
 </body>
 </html>

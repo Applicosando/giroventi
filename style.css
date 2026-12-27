@@ -703,3 +703,37 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
   .feedback-btn-mobile svg{width:17px;height:17px}
 }
 @media(max-width:380px){.feedback-btn-mobile{width:31px;flex-basis:31px}}
+
+/* Menu burger 27/12: solo da loggati; non loggati pulsante Accedi verde */
+.app-header{position:relative}
+.burger-btn{width:46px;height:46px;flex:0 0 auto;border:0;border-radius:50%;background:#157347;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow);cursor:pointer}
+.burger-btn svg{width:24px;height:24px}
+.burger-btn:hover{background:#0f5132}
+.burger-btn:focus-visible{outline:3px solid #ffd8a8;outline-offset:2px}
+.burger-btn[hidden]{display:none}
+html[data-theme="dark"] .burger-btn{background:#1d9d63}
+.burger-menu{position:absolute;top:calc(100% - 2px);right:max(16px,calc(50% - 490px));z-index:1200;width:min(320px,calc(100vw - 24px));background:var(--card,#fff);border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow-lg);padding:10px;display:grid;gap:2px}
+.burger-menu[hidden]{display:none}
+.burger-item{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:10px 14px;border:0;border-radius:14px;background:none;color:var(--text);font:inherit;font-weight:700;text-align:left;text-decoration:none;cursor:pointer}
+.burger-item svg{width:21px;height:21px;flex:0 0 auto;color:var(--green-2)}
+.burger-item:hover{background:var(--bg-soft,#f1f5f2)}
+.burger-account{background:#157347;color:#fff}
+.burger-account svg{color:#fff}
+.burger-account:hover{background:#0f5132}
+html[data-theme="dark"] .burger-account{background:#1d9d63}
+html[data-theme="dark"] .burger-item svg{color:#7fd6a8}
+html[data-theme="dark"] .burger-account svg{color:#fff}
+html[data-theme="dark"] .burger-item:hover{background:#2a2a2a}
+html[data-theme="dark"] .burger-account:hover{background:#157347}
+.burger-menu hr{border:0;border-top:1px solid var(--border);margin:6px 4px}
+.burger-small{min-height:40px;font-weight:600;font-size:.92rem;color:var(--muted)}
+@media(max-width:640px){.burger-btn{width:42px;height:42px}.burger-menu{right:12px}}
+/* FAQ / Informazioni */
+.faq details{border:1px solid var(--border);border-radius:16px;padding:4px 18px;margin:10px 0;background:var(--card,#fff)}
+.faq summary{cursor:pointer;font-weight:800;padding:14px 0;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--green-2);font-size:1.2rem}
+.faq details[open ] summary::after{content:"–"}
+.faq details p{margin:0 0 16px}
+.faq .info-card{border:1px solid var(--border);border-radius:20px;padding:20px;margin:16px 0;background:var(--bg-soft,#f7f7f7)}
+html[data-theme="dark"] .faq details,html[data-theme="dark"] .faq .info-card{background:#1e1e1e}

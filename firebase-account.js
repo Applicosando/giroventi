@@ -148,7 +148,10 @@ function renderAccount(user) {
   const signedOut = document.getElementById("accountSignedOut");
   const signedIn = document.getElementById("accountSignedIn");
   const email = document.getElementById("accountEmail");
-  if (btn) btn.querySelector("span").textContent = user ? "Account" : "Accedi";
+  if (btn) { btn.querySelector("span").textContent = "Accedi"; btn.hidden = !!user; }
+  const burger = document.getElementById("burgerBtn");
+  if (burger) burger.hidden = !user;
+  if (!user && window.giroventiCloseBurger) window.giroventiCloseBurger();
   if (signedOut) signedOut.hidden = !!user;
   if (signedIn) signedIn.hidden = !user;
   if (email) email.textContent = user?.email || "Account Giroventi";
@@ -430,6 +433,7 @@ function bindUi() {
   const open = () => { if (overlay) overlay.hidden = false; };
   const close = () => { if (overlay) overlay.hidden = true; };
   document.getElementById("accountBtn")?.addEventListener("click", open);
+  document.getElementById("menuAccountBtn")?.addEventListener("click", open);
   document.getElementById("accountClose")?.addEventListener("click", close);
   overlay?.addEventListener("click", e => { if (e.target === overlay) close(); });
   document.addEventListener("keydown", e => { if (e.key === "Escape") close(); });
