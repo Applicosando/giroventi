@@ -608,3 +608,7 @@ html[data-theme="dark"] .fav-alert-toggle input:checked + .fav-alert-switch{back
 html[data-theme="dark"] .part-btn.selected{background:#157347}
 .history-list{display:grid;gap:12px;margin-bottom:24px}.history-item{display:flex;gap:14px;padding:14px;border:1px solid var(--border);border-radius:18px;background:var(--surface)}
 .history-photo{width:96px;height:96px;object-fit:cover;border-radius:14px}.history-item h3{margin:0 0 6px}
+
+/* Link Sponsor discreto in header: solo desktop largo, footer sempre */
+.sponsor-btn{display:none!important}
+@media(min-width:1100px){.sponsor-btn{display:inline-flex!important}}
