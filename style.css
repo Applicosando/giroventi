@@ -672,3 +672,34 @@ html[data-theme="dark"] #accountEmailBtn.primary,html[data-theme="dark"] #accoun
 /* Rinforzo 27/12: selettori forti, vince su tema scuro/header */
 header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important}
 html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
+
+/* Header mobile 27/12: Accedi aggiunto copriva il nome Giroventi.
+   Compatta sole/Bug/Feedback/Accedi, nome intero visibile a 390px. */
+@media(max-width:640px){
+  .header-top{gap:6px}
+  .brand{flex:0 0 auto;gap:6px}
+  .brand-icon{width:32px;height:32px;flex:0 0 32px}
+  .brand h1{font-size:1.02rem;white-space:nowrap}
+  .header-actions{gap:4px;flex:0 0 auto;margin-left:auto}
+  .theme-toggle{width:34px;height:34px;flex:0 0 34px}
+  .bug-btn-mobile{height:34px;padding:0 7px;gap:3px;font-size:.76rem}
+  .bug-btn-mobile svg{width:15px;height:15px}
+  .feedback-btn-mobile{height:34px;padding:0 7px;gap:3px;font-size:.76rem}
+  .feedback-btn-mobile svg{width:15px;height:15px}
+  header .header-actions #accountBtn.account-btn{min-height:34px;padding:.35rem .6rem;gap:.25rem;font-size:.85rem}
+  .account-btn svg{width:16px;height:16px}
+}
+@media(max-width:380px){
+  .brand-icon{width:29px;height:29px;flex-basis:29px}
+  .brand h1{font-size:.95rem}
+  .theme-toggle{width:31px;height:31px;flex-basis:31px}
+  .bug-btn-mobile,.feedback-btn-mobile{height:31px;padding:0 5px;font-size:.72rem}
+  header .header-actions #accountBtn.account-btn{min-height:31px;padding:.3rem .5rem;font-size:.8rem}
+}
+@media(max-width:640px){
+  /* Feedback solo stella su telefono: con etichetta non ci sta tutto */
+  .feedback-btn-mobile{width:34px;flex:0 0 34px;padding:0;justify-content:center}
+  .feedback-btn-mobile span{display:none}
+  .feedback-btn-mobile svg{width:17px;height:17px}
+}
+@media(max-width:380px){.feedback-btn-mobile{width:31px;flex-basis:31px}}

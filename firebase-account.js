@@ -88,7 +88,7 @@ export function writeLocalState(state, storage = localStorage) {
   return s;
 }
 
-let servicesPromise, currentUser = null, unsubscribeDoc = null;
+let servicesPromise, services = null, currentUser = null, unsubscribeDoc = null;
 const FIRST_SCREEN_LOGIN = new URLSearchParams(location.search).get("accesso") === "1";
 let firstScreenDone = false, pendingDeleteAfterReauth = false, authKnown = false;
 function closeAccountOverlay() {
@@ -111,7 +111,14 @@ async function loadFirebase() {
       import(`${SDK}/firebase-firestore.js`)
     ]);
     const app = appMod.initializeApp(GIROVENTI_FIREBASE.config);
-    return { app, auth: authMod.getAuth(app), db: fsMod.getFirestore(app), authMod, fsMod };
+    // Persistenza esplicita: sessione salvata sul dispositivo (IndexedDB,
+    // fallback localStorage), così l'accesso resta anche chiudendo il browser.
+    const auth = authMod.initializeAuth(app, {
+      persistence: [authMod.indexedDBLocalPersistence, authMod.browserLocalPersistence],
+      popupRedirectResolver: authMod.browserPopupRedirectResolver
+    });
+    services = { app, auth, db: fsMod.getFirestore(app), authMod, fsMod };
+    return services;
   })();
   return servicesPromise;
 }
@@ -211,24 +218,33 @@ async function startSync(user) {
   }, () => setStatus("Sincronizzazione in pausa: controlla la connessione."));
 }
 
-async function signInGoogle() {
+function signInGoogle() {
   setStatus("Apro l'accesso Google…");
   // APK: Google vieta OAuth dentro WebView. Se il bridge nativo esiste lo usiamo;
   // altrimenti in app resta disponibile email/password finché il login nativo non è pronto.
   if (window.GiroventiNative?.signInWithGoogle) {
     window.GiroventiNative.signInWithGoogle();
     setStatus("Completa l'accesso Google sul telefono…");
-    return;
+    return Promise.resolve();
   }
   if (window.GiroventiNative) {
     setStatus("Nell'app usa per ora email e password: l'accesso Google nativo è in preparazione.");
-    return;
+    return Promise.resolve();
   }
-  const { auth, authMod } = await loadFirebase();
-  const provider = new authMod.GoogleAuthProvider();
-  provider.setCustomParameters({ prompt: "select_account" });
-  // Redirect (non popup): i browser bloccano spesso le finestre popup.
-  await authMod.signInWithRedirect(auth, provider);
+  // Popup, NON redirect: con authDomain diverso da giroventi.it il redirect
+  // perde il risultato su Chrome mobile (storage di terze parti partizionato),
+  // quindi l'utente tornava sempre ad "Accedi". Il popup comunica via
+  // postMessage e funziona cross-domain. Va aperto in modo SINCRONO dal tocco:
+  // l'SDK è precaricato all'avvio pagina, così qui non c'è attesa prima
+  // dell'apertura (era l'attesa del download a far bloccare il popup).
+  const start = ({ auth, authMod }) => {
+    const provider = new authMod.GoogleAuthProvider();
+    provider.setCustomParameters({ prompt: "select_account" });
+    return authMod.signInWithPopup(auth, provider)
+      .then(() => setStatus("Accesso riuscito ✓"));
+  };
+  if (services) return start(services);
+  return loadFirebase().then(start);
 }
 
 // Bridge APK futuro: Android Credential Manager restituisce qui l'ID token Google.
@@ -391,7 +407,7 @@ async function deleteAccount() {
       window.GiroventiNative.signInWithGoogle();
       return;
     } else if (providerId === "google.com") {
-      await authMod.reauthenticateWithRedirect(currentUser, new authMod.GoogleAuthProvider());
+      await authMod.reauthenticateWithPopup(currentUser, new authMod.GoogleAuthProvider());
     } else if (providerId === "password") {
       const password = window.prompt("Per sicurezza scrivi la password attuale") || "";
       if (!password) return;
@@ -422,6 +438,9 @@ function bindUi() {
     catch (e) {
       const messages = {
         "auth/popup-closed-by-user": "Accesso annullato.",
+        "auth/popup-blocked": "Il browser ha bloccato la finestra Google: tocca di nuovo Continua con Google.",
+        "auth/cancelled-popup-request": "Accesso annullato: tocca di nuovo Continua con Google.",
+        "auth/operation-not-supported-in-this-environment": "Accesso Google non supportato qui: usa email e password.",
         "auth/invalid-credential": "Email o password non corretti.",
         "auth/wrong-password": "Email o password non corretti.",
         "auth/user-not-found": "Email o password non corretti.",
@@ -481,7 +500,7 @@ window.addEventListener("giroventi-consent-changed", () => syncAnalyticsConsent(
 
 loadFirebase().then(async ({ auth, authMod }) => {
   try { await authMod.getRedirectResult(auth); }
-  catch { setStatus("Accesso Google non riuscito. Riprova o usa email e password.");
+  catch (e) { setStatus(`Accesso Google non riuscito (${e?.code || "errore"}). Riprova o usa email e password.`);
     document.getElementById("accountOverlay")?.removeAttribute("hidden"); }
   authMod.onAuthStateChanged(auth, async user => {
     authKnown = true;
