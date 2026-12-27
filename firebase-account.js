@@ -148,9 +148,10 @@ function renderAccount(user) {
   const signedOut = document.getElementById("accountSignedOut");
   const signedIn = document.getElementById("accountSignedIn");
   const email = document.getElementById("accountEmail");
-  if (btn) { btn.querySelector("span").textContent = "Accedi"; btn.hidden = !!user; }
+  document.documentElement.classList.toggle("giroventi-logged-in", !!user);
+  if (btn) { btn.querySelector("span").textContent = "Accedi"; btn.hidden = !!user; btn.style.display = user ? "none" : ""; }
   const burger = document.getElementById("burgerBtn");
-  if (burger) burger.hidden = !user;
+  if (burger) { burger.hidden = !user; burger.style.display = user ? "" : "none"; }
   if (!user && window.giroventiCloseBurger) window.giroventiCloseBurger();
   if (signedOut) signedOut.hidden = !!user;
   if (signedIn) signedIn.hidden = !user;

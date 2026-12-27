@@ -737,3 +737,8 @@ html[data-theme="dark"] .burger-account:hover{background:#157347}
 .faq details p{margin:0 0 16px}
 .faq .info-card{border:1px solid var(--border);border-radius:20px;padding:20px;margin:16px 0;background:var(--bg-soft,#f7f7f7)}
 html[data-theme="dark"] .faq details,html[data-theme="dark"] .faq .info-card{background:#1e1e1e}
+
+/* Accedi nascosto da loggati: display inline-flex batteva [hidden] */
+#accountBtn[hidden],.account-btn[hidden]{display:none!important}
+html.giroventi-logged-in #accountBtn{display:none!important}
+html:not(.giroventi-logged-in) #burgerBtn{display:none!important}
