@@ -23,7 +23,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=56">
+<script>(function(){try{var q=new URLSearchParams(location.search);if(q.has("app")||q.get("accesso")==="1"||window.GiroventiNative)document.documentElement.classList.add("giroventi-app");}catch(e){}})();</script>
+<link rel="stylesheet" href="style.css?v=57">
 <style id="critical-desktop">
 #accountBtn[hidden]{display:none!important}html.giroventi-logged-in #accountBtn{display:none!important}html:not(.giroventi-logged-in) #burgerBtn{display:none!important}html:not(.giroventi-logged-in) .header-fav,html:not(.giroventi-logged-in) .header-add{display:none!important}html.giroventi-logged-in .header-collabora{display:none!important}header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
 html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
