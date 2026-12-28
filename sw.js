@@ -1,6 +1,6 @@
 "use strict";
 /* Giroventi service worker: shell in cache, eventi sempre freschi se c'è rete. */
-const CACHE = "giroventi-v82";
+const CACHE = "giroventi-v83";
 const SHELL = ["./", "index.html", "style.css", "app.js", "firebase-account.js", "firebase-config.js", "elimina-account.html", "favicon.ico", "icon-48.png", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
                "manifest.webmanifest", "privacy.html", "cookie.html", "termini.html"];
 

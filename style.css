@@ -863,3 +863,48 @@ html[data-theme="dark"] body{background-color:#062025;background-image:linear-gr
 @media(max-width:899px){.map-latest{grid-template-columns:1fr}.map-box #map{min-height:46vh;height:46vh}.latest-box{max-height:360px}}
 html[data-theme="dark"] .latest-box{background:#14201d}
 html[data-theme="dark"] .date-picker input{background:#14201d}
+
+/* Filtri mobile riordinati (Manuel screenshot APK 28/12/2026): solo <900px,
+   card pulita compatta, desktop invariato. */
+@media(max-width:899px){
+  main .controls{margin:12px;padding:14px;background:var(--card);border:1px solid var(--border);
+    border-radius:20px;box-shadow:var(--shadow);display:grid;gap:14px}
+  main .controls::before{content:"Filtra gli eventi";font-size:1rem;font-weight:800;letter-spacing:-.01em}
+  main .controls .filters{display:grid;gap:14px;width:auto;margin:0}
+  /* Entro km: una riga, segmentati uguali */
+  main .controls .radius-row{display:grid;grid-template-columns:auto 1fr;align-items:center;
+    gap:6px 10px;width:auto;margin:0;flex-wrap:nowrap}
+  main .controls .radius-row[hidden]{display:none}
+  main .controls .radius-row>span{font-size:.78rem;font-weight:800;letter-spacing:.07em;
+    text-transform:uppercase;color:var(--muted)}
+  main .controls #radiusChips{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;
+    padding:4px;overflow:visible}
+  main .controls #radiusChips .chip{padding:7px 2px;font-size:.88rem;text-align:center;min-height:36px}
+  main .controls #clearPos{grid-column:1/-1;justify-self:end;font-size:.85rem;padding:0}
+  /* Quando: Tutti/Oggi/Weekend segmentati uguali, niente wrap */
+  main .controls #dateChips{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;
+    padding:4px;background:var(--bg-soft);border-radius:999px;overflow:visible}
+  main .controls #dateChips .chip{border:0;background:transparent;box-shadow:none;
+    padding:8px 4px;font-size:.92rem;font-weight:700;color:var(--muted);text-align:center;min-height:38px}
+  main .controls #dateChips .chip[aria-pressed="true"]{background:#fff;color:var(--text);box-shadow:var(--shadow)}
+  /* Date: Singola a tutta larghezza, Dal/Al in griglia 2 colonne */
+  main .controls .date-picker{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0}
+  main .controls .date-picker-label{grid-column:1/-1;font-size:.78rem;font-weight:800;
+    letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+  main .controls .date-picker label{display:grid;gap:4px;font-size:.82rem;font-weight:700;color:var(--muted)}
+  main .controls .date-picker label:first-of-type{grid-column:1/-1}
+  main .controls .date-picker input{width:100%;min-width:0;min-height:42px;padding:8px 10px;
+    font-size:.95rem;border-radius:12px}
+  main .controls #dateClear{grid-column:1/-1;justify-self:start;padding:0;font-size:.88rem}
+  main .controls .date-note{grid-column:1/-1;font-size:.85rem}
+  main .controls .date-note:empty{display:none}
+  /* Categorie: scroll orizzontale, chip compatti */
+  main .controls #catChips{display:flex;flex-wrap:nowrap;overflow-x:auto;gap:8px;
+    padding:2px 0;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  main .controls #catChips::-webkit-scrollbar{display:none}
+  main .controls #catChips .chip{flex:0 0 auto;padding:8px 13px;font-size:.9rem;min-height:40px}
+  html[data-theme="dark"] main .controls{background:#14201d}
+  html[data-theme="dark"] main .controls #dateChips{background:#0d1714}
+  html[data-theme="dark"] main .controls #dateChips .chip{background:transparent;color:var(--muted)}
+  html[data-theme="dark"] main .controls #dateChips .chip[aria-pressed="true"]{background:#f2f2f2;color:#121212}
+}
