@@ -7,6 +7,7 @@
 <title>Giroventi — Test restyling B (anteprima privata)</title>
 <link rel="icon" href="../favicon.ico">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#f7f3e8;color:#12261b}
 body.dark{background:#071a1e;color:#eef7f0}
@@ -44,6 +45,8 @@ body.dark .card{background:#123038}
 .badge{display:inline-block;background:#e7f6ec;color:#087f4d;padding:4px 9px;border-radius:999px;font-size:12px;font-weight:900;margin-top:8px}
 body.dark .badge{background:#0b3a2a;color:#9be7bd}
 .bottombar{display:none}
+.cluster-pin{background:#087f4d;color:#fff;border:3px solid #fff;border-radius:50%;display:grid;place-items:center;font-weight:900;box-shadow:0 8px 22px #0004}
+.event-pin{background:#fff;border:2px solid #f97316;border-radius:50%;display:grid;place-items:center;font-size:17px;box-shadow:0 6px 16px #0003}
 dialog{border:0;border-radius:26px;max-width:min(680px,92vw);padding:0;overflow:hidden}
 dialog::backdrop{background:#0008}
 .dbody{padding:22px}.dbody img{width:100%;max-height:300px;object-fit:cover;border-radius:18px}
@@ -69,7 +72,7 @@ dialog::backdrop{background:#0008}
 </header>
 <main>
  <section class="hero">
-  <h1>La mappa degli eventi vicino a te.</h1>
+  <h1 id="heroTitle">La mappa degli eventi vicino a te.</h1>
   <p>Cerca una città, guarda i pin, apri la scheda con date chiare, fonte diretta e parcheggi consigliati.</p>
   <form class="search" id="searchForm">
    <input id="q" placeholder="Cerca città, evento o zona… es. Milano" autocomplete="off">
@@ -95,12 +98,37 @@ dialog::backdrop{background:#0008}
 </nav>
 <dialog id="detail"><div class="dbody" id="dbody"></div></dialog>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 const $=s=>document.querySelector(s);
 let ALL=[],VIEW=[],WHEN='all';
 const map=L.map('map',{scrollWheelZoom:true}).setView([42.8,12.8],6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'Leaflet | © OpenStreetMap contributors'}).addTo(map);
-let layer=L.layerGroup().addTo(map);
+let layer=null;
+function makeLayer(){
+ return L.markerClusterGroup({
+  showCoverageOnHover:false,zoomToBoundsOnClick:true,spiderfyOnMaxZoom:true,maxClusterRadius:55,
+  iconCreateFunction:c=>{
+   const n=c.getChildCount(),s=n>=100?54:n>=20?46:38;
+   return L.divIcon({className:'',html:`<div class="cluster-pin" style="width:${s}px;height:${s}px;font-size:${n>=100?15:16}px">${n}</div>`,iconSize:[s,s],iconAnchor:[s/2,s/2]});
+  }
+ });
+}
+const CAT_ICON=[[/music|concert/i,'🎵'],[/teatr|spettacol/i,'🎭'],[/bambin|famigli/i,'🧸'],[/mostr|arte|museo/i,'🖼️'],[/mercat|shopping/i,'🛍️'],[/sport/i,'⚽'],[/cinema|film/i,'🎬'],[/cibo|sagra|enogastronom/i,'🍝'],[/festa|natale|presepe/i,'🎉'],[/cultura|storia/i,'🏛️']];
+const catIcon=e=>{const c=String(e.category||'');for(const[re,i]of CAT_ICON)if(re.test(c))return i;return '📍'};
+const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
+function findCity(q,submit){
+ if(!q)return null;
+ const counts={};ALL.forEach(e=>{if(e.city)counts[e.city]=(counts[e.city]||0)+1});
+ const cities=Object.keys(counts);
+ const exact=cities.find(c=>norm(c)===q);
+ if(exact)return exact;
+ if(!submit)return null;
+ const starts=cities.filter(c=>norm(c).startsWith(q));
+ if(!starts.length)return null;
+ starts.sort((a,b)=>counts[b]-counts[a]||a.length-b.length);
+ return starts[0];
+}
 const fmt=d=>{if(!d)return'';const x=new Date(d+'T12:00:00');return x.toLocaleDateString('it-IT',{day:'numeric',month:'long',year:'numeric'})};
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function dates(e){return e.startDate&&e.endDate&&e.startDate!==e.endDate?`Dal ${fmt(e.startDate)} al ${fmt(e.endDate)}`:fmt(e.startDate||e.endDate)}
@@ -113,21 +141,32 @@ function inWhen(e){
  if(WHEN==='free')return /gratis|gratuito|ingresso libero/i.test(e.price||'');
  return true;
 }
-function render(){
- const q=$('#q').value.trim().toLowerCase();
- VIEW=ALL.filter(e=>inWhen(e)&&(!q||[e.title,e.city,e.zone,e.venue,e.category].join(' ').toLowerCase().includes(q)));
+function render(submit=false){
+ const raw=$('#q').value.trim(), q=norm(raw);
+ const city=findCity(q,submit);
+ if(city){
+  VIEW=ALL.filter(e=>inWhen(e)&&e.city===city);
+  $('#heroTitle').textContent=`Eventi a ${city}`;
+  $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi a ${city}`;
+ }else{
+  VIEW=ALL.filter(e=>inWhen(e)&&(!q||norm([e.title,e.city,e.zone,e.venue,e.category].join(' ')).includes(q)));
+  $('#heroTitle').textContent=q?`Risultati per “${raw}”`:'La mappa degli eventi vicino a te.';
+  $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi veri · ${new Set(VIEW.map(e=>e.city)).size} città`;
+ }
  VIEW.sort((a,b)=>(a.startDate||'').localeCompare(b.startDate||''));
- $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi veri · ${new Set(VIEW.map(e=>e.city)).size} città`;
- layer.clearLayers();
+ if(layer)map.removeLayer(layer);
+ layer=makeLayer();map.addLayer(layer);
  const pts=[];
- VIEW.slice(0,900).forEach(e=>{
+ VIEW.forEach(e=>{
   if(!e.lat||!e.lng)return;pts.push([e.lat,e.lng]);
-  L.circleMarker([e.lat,e.lng],{radius:7,color:'#fff',weight:2,fillColor:'#f97316',fillOpacity:.95})
+  const m=L.marker([e.lat,e.lng],{icon:L.divIcon({className:'',html:`<div class="event-pin" style="width:34px;height:34px">${catIcon(e)}</div>`,iconSize:[34,34],iconAnchor:[17,17]})})
    .bindPopup(`<b>${esc(e.title)}</b><br>${esc(e.city)} · ${esc(dates(e))}`)
-   .on('click',()=>openDetail(e)).addTo(layer);
+   .on('click',()=>openDetail(e));
+  layer.addLayer(m);
  });
- if(pts.length&&q)map.fitBounds(pts,{padding:[30,30],maxZoom:12});
- $('#cards').innerHTML=VIEW.slice(0,60).map((e,i)=>`
+ if(pts.length&&q)map.fitBounds(pts,{padding:[35,35],maxZoom:city?12:11});
+ if(!q)map.setView([42.8,12.8],6);
+ $('#cards').innerHTML=VIEW.slice(0,250).map((e,i)=>`
   <article class="card" data-i="${i}">
    ${img(e)?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(img(e))}" alt="">`:`<div class="noimg">Foto non disponibile</div>`}
    <h3>${esc(e.title)}</h3>
@@ -147,9 +186,9 @@ function openDetail(e){
  <p>Fonte: ${esc(e.sourceName||'fonte ufficiale')} · <a style="color:#087f4d;font-weight:900" target="_blank" rel="noopener" href="${esc(e.sourceUrl||'#')}">Clicca qui per vedere la fonte</a></p>`;
  $('#detail').showModal();
 }
-$('#searchForm').onsubmit=e=>{e.preventDefault();render()};
+$('#searchForm').onsubmit=e=>{e.preventDefault();render(true)};
 $('#q').oninput=()=>render();
-document.querySelectorAll('#when .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#when .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');WHEN=b.dataset.w;render()});
+document.querySelectorAll('#when .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#when .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');WHEN=b.dataset.w;render(true)});
 $('#theme').onclick=()=>{document.body.classList.toggle('dark');$('#theme').textContent=document.body.classList.contains('dark')?'☀️':'🌙'};
 (async()=>{
  const names=['events.json',...Array.from({length:25},(_,i)=>`events-${i+2}.json`)];
