@@ -9,8 +9,54 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css">
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#f7f3e8;color:#12261b}
-body.dark{background:#071a1e;color:#eef7f0}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:#12261b;min-height:100vh;position:relative;
+ background:
+  radial-gradient(900px 520px at 88% -8%,rgba(249,115,22,.34),transparent 62%),
+  radial-gradient(820px 560px at -10% 4%,rgba(8,127,77,.34),transparent 60%),
+  radial-gradient(700px 500px at 55% 108%,rgba(45,212,191,.26),transparent 62%),
+  linear-gradient(160deg,#fff7df 0%,#f3ecd4 34%,#dff0dc 68%,#cde9d8 100%);
+ background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.55;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520'%3E%3Cg fill='none' stroke='%23087f4d' stroke-opacity='.20' stroke-width='2'%3E%3Cpath d='M-40 120 C90 40 190 190 330 110 S520 60 580 130'/%3E%3Cpath d='M-40 190 C90 110 200 260 340 180 S520 130 580 200'/%3E%3Cpath d='M-40 400 C110 320 220 470 370 390 S520 340 580 410'/%3E%3Cpath d='M60 -40 C130 90 40 220 120 340 S190 520 130 580' stroke='%23f97316' stroke-opacity='.16'/%3E%3Cpath d='M420 -40 C480 90 390 230 470 350 S540 520 480 580' stroke='%23f97316' stroke-opacity='.14'/%3E%3C/g%3E%3Cg fill='%23087f4d' fill-opacity='.28'%3E%3Ccircle cx='92' cy='96' r='5'/%3E%3Ccircle cx='338' cy='118' r='5'/%3E%3Ccircle cx='452' cy='392' r='5'/%3E%3Ccircle cx='150' cy='438' r='5'/%3E%3C/g%3E%3Cg fill='%23f97316' fill-opacity='.45'%3E%3Cpath d='M250 250c-14 0-24 10-24 23 0 17 24 39 24 39s24-22 24-39c0-13-10-23-24-23zm0 32a9 9 0 1 1 0-18 9 9 0 0 1 0 18z'/%3E%3C/g%3E%3C/svg%3E");
+ background-size:520px 520px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+ background:radial-gradient(620px 340px at 78% 18%,rgba(255,255,255,.42),transparent 65%),radial-gradient(520px 320px at 12% 72%,rgba(255,214,140,.30),transparent 65%)}
+.testbar,header,main,.bottombar{position:relative;z-index:1}
+body.dark{color:#eef7f0;
+ background:
+  radial-gradient(900px 540px at 90% -10%,rgba(249,115,22,.30),transparent 62%),
+  radial-gradient(860px 580px at -12% 2%,rgba(16,185,129,.34),transparent 60%),
+  radial-gradient(760px 520px at 52% 112%,rgba(13,148,136,.34),transparent 62%),
+  linear-gradient(160deg,#06231f 0%,#071a1e 42%,#0a2a2e 72%,#06231f 100%);
+ background-attachment:fixed}
+body.dark::before{opacity:.75;filter:invert(1) hue-rotate(120deg) saturate(.7)}
+body.dark::after{background:radial-gradient(620px 340px at 78% 14%,rgba(52,211,153,.18),transparent 65%),radial-gradient(520px 320px at 10% 76%,rgba(249,115,22,.16),transparent 65%)}
+/* Variante 2: tramonto locale, più calda */
+body.bg2{background:
+  radial-gradient(880px 520px at 92% -6%,rgba(244,114,182,.26),transparent 60%),
+  radial-gradient(820px 560px at -8% 8%,rgba(249,115,22,.38),transparent 60%),
+  radial-gradient(720px 520px at 50% 110%,rgba(8,127,77,.30),transparent 62%),
+  linear-gradient(165deg,#fff1d6 0%,#ffe3bd 36%,#f7e8c8 62%,#dcefd2 100%);background-attachment:fixed}
+body.bg2.dark{background:
+  radial-gradient(880px 540px at 92% -8%,rgba(249,115,22,.34),transparent 60%),
+  radial-gradient(820px 560px at -10% 6%,rgba(190,24,93,.26),transparent 60%),
+  radial-gradient(720px 520px at 50% 112%,rgba(8,127,77,.36),transparent 62%),
+  linear-gradient(165deg,#241016 0%,#160f1e 45%,#0a2420 100%);background-attachment:fixed}
+/* Variante 3: onde verdi, più fresca */
+body.bg3{background:
+  radial-gradient(760px 460px at 84% 0%,rgba(56,189,248,.30),transparent 60%),
+  radial-gradient(860px 560px at -10% 10%,rgba(8,127,77,.40),transparent 60%),
+  radial-gradient(700px 500px at 58% 112%,rgba(249,115,22,.24),transparent 62%),
+  linear-gradient(155deg,#eafff2 0%,#d8f3df 38%,#c9ecd9 66%,#f7ecd2 100%);background-attachment:fixed}
+body.bg3.dark{background:
+  radial-gradient(760px 480px at 86% -6%,rgba(14,165,233,.30),transparent 60%),
+  radial-gradient(860px 580px at -12% 8%,rgba(16,185,129,.38),transparent 60%),
+  radial-gradient(700px 520px at 56% 114%,rgba(249,115,22,.22),transparent 62%),
+  linear-gradient(155deg,#04231c 0%,#062a33 48%,#07301f 100%);background-attachment:fixed}
+.bgsel{display:inline-flex;gap:4px;margin-left:10px;vertical-align:middle}
+.bgsel button{border:1px solid #fff6;background:transparent;color:#fff;border-radius:999px;padding:3px 10px;font-weight:800;font-size:12px;cursor:pointer}
+.bgsel button.on{background:#fff;color:#12261b}
 a{color:inherit;text-decoration:none}
 .testbar{background:#12261b;color:#fff;text-align:center;padding:8px 12px;font-size:13px;font-weight:700}
 .testbar a{text-decoration:underline}
@@ -90,7 +136,12 @@ dialog::backdrop{background:#0008}
 </style>
 </head>
 <body>
-<div class="testbar">Anteprima test restyling B — non è il sito ufficiale · <a href="../">Torna a Giroventi</a></div>
+<div class="testbar">Anteprima test restyling B — non è il sito ufficiale · <a href="../">Torna a Giroventi</a>
+ <span class="bgsel" aria-label="Prova sfondo">
+  <button type="button" class="on" data-bg="bg1">Sfondo 1 · Mappa viva</button>
+  <button type="button" data-bg="bg2">2 · Tramonto</button>
+  <button type="button" data-bg="bg3">3 · Onde verdi</button>
+ </span></div>
 <header>
  <img src="../icon-192.png" alt="Giroventi">
  <div><div class="brand">Giroventi</div><div class="tag">Eventi vicino a te, in tutta Italia</div></div>
@@ -266,6 +317,9 @@ const rangeChange=()=>{DFROM=$('#dFrom').value;DTO=$('#dTo').value;if(DFROM||DTO
 $('#dFrom').onchange=rangeChange;$('#dTo').onchange=rangeChange;
 $('#dReset').onclick=()=>{DSINGLE=DFROM=DTO='';$('#dSingle').value='';$('#dFrom').value='';$('#dTo').value='';dateNote();render(true)};
 $('#theme').onclick=()=>{document.body.classList.toggle('dark');$('#theme').textContent=document.body.classList.contains('dark')?'☀️':'🌙'};
+document.querySelectorAll('.bgsel button').forEach(b=>b.onclick=()=>{document.body.classList.remove('bg2','bg3');if(b.dataset.bg!=='bg1')document.body.classList.add(b.dataset.bg);document.querySelectorAll('.bgsel button').forEach(x=>x.classList.toggle('on',x===b))});
+const _bg=new URLSearchParams(location.search).get('sfondo');if(_bg==='2'||_bg==='3')document.querySelector(`.bgsel button[data-bg="bg${_bg}"]`)?.click();
+if(new URLSearchParams(location.search).get('tema')==='scuro')$('#theme').click();
 (async()=>{
  const names=['events.json',...Array.from({length:25},(_,i)=>`events-${i+2}.json`)];
  const parts=await Promise.all(names.map(n=>fetch('../'+n).then(r=>r.ok?r.json():[]).catch(()=>[])));
