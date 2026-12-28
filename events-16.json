@@ -9,7 +9,7 @@
    "endDate": "2026-12-30",
    "hours": "Finale 30 dicembre dalle 21:00 in Piazza IV Novembre",
    "id": 2000,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 39.36,
    "lng": 16.041,
@@ -169,7 +169,7 @@
    "endDate": "2027-01-06",
    "hours": "Orari sulla fonte",
    "id": 2148,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 38.139744,
    "lng": 14.968527,
@@ -295,7 +295,7 @@
    "endDate": "2027-01-10",
    "hours": "Visite accompagnate ogni domenica 10:00-16:00 senza prenotazione; altri giorni prenotazione obbligatoria al 320 3368440",
    "id": 1279,
-   "imageUrl": null,
+   "imageUrl": "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fcastel-pergine-inverno%2F207370-1-ita-IT%2FCastel-Pergine-inverno_reference.jpg",
    "images": [
     "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fcastel-pergine-inverno%2F207370-1-ita-IT%2FCastel-Pergine-inverno_reference.jpg"
    ],
@@ -389,7 +389,7 @@
    "endDate": "2026-12-28",
    "hours": "21:00",
    "id": 1277,
-   "imageUrl": null,
+   "imageUrl": "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsextet-quartet-dixie-band%2F208912-1-ita-IT%2FSextet-Quartet-Dixie-Band_reference.jpg",
    "images": [
     "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsextet-quartet-dixie-band%2F208912-1-ita-IT%2FSextet-Quartet-Dixie-Band_reference.jpg"
    ],
@@ -436,7 +436,7 @@
    "endDate": "2027-01-01",
    "hours": "22:00-01:00",
    "id": 1278,
-   "imageUrl": null,
+   "imageUrl": "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsupersonicband%2F209567-1-ita-IT%2FSupersonicband_reference.jpg",
    "images": [
     "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fcomuneperginepnrr%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fsupersonicband%2F209567-1-ita-IT%2FSupersonicband_reference.jpg"
    ],
@@ -483,7 +483,7 @@
    "endDate": "2027-01-04",
    "hours": "20:30-22:30",
    "id": 1281,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/concertodicapodanno2.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/concertodicapodanno2.jpg"
    ],
@@ -530,7 +530,7 @@
    "endDate": "2027-01-05",
    "hours": "20:30-22:10",
    "id": 1282,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Danza/cosmos1.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Danza/cosmos1.jpg"
    ],
@@ -577,7 +577,7 @@
    "endDate": "2027-01-07",
    "hours": "20:30",
    "id": 1283,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/nelblu1.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/nelblu1.jpg"
    ],
@@ -624,7 +624,7 @@
    "endDate": "2027-01-08",
    "hours": "18:30, foyer del teatro",
    "id": 1284,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/eliasnardi.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/eliasnardi.jpg"
    ],
@@ -671,7 +671,7 @@
    "endDate": "2027-01-13",
    "hours": "20:30-22:00",
    "id": 1285,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/closer1.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/closer1.jpg"
    ],
@@ -718,7 +718,7 @@
    "endDate": "2027-01-14",
    "hours": "20:30, Teatro Ridotto",
    "id": 1286,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/fragranciadetango2.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/fragranciadetango2.jpg"
    ],
@@ -765,7 +765,7 @@
    "endDate": "2027-01-17",
    "hours": "16:00; laboratorio gratuito in foyer alle 15:00 su prenotazione",
    "id": 1287,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/TeatroRagazzi/tempomatto1.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/TeatroRagazzi/tempomatto1.jpg"
    ],
@@ -812,7 +812,7 @@
    "endDate": "2027-01-21",
    "hours": "20 e 21 gennaio ore 20:30",
    "id": 1288,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/tape2.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Teatro/tape2.jpg"
    ],
@@ -859,7 +859,7 @@
    "endDate": "2027-01-23",
    "hours": "21:00",
    "id": 1289,
-   "imageUrl": null,
+   "imageUrl": "https://www.rockstarvascotributeband.com/wp-content/uploads/2026/10/IMG_1914-MOD-scaled.jpg",
    "images": [
     "https://www.rockstarvascotributeband.com/wp-content/uploads/2026/10/IMG_1914-MOD-scaled.jpg"
    ],
@@ -906,7 +906,7 @@
    "endDate": "2027-01-30",
    "hours": "20:30",
    "id": 1290,
-   "imageUrl": null,
+   "imageUrl": "https://spettacolo.periodicodaily.com/wp-content/uploads/2026/11/Kohlhaas2_phLuca-Deravignone-09800-vert.jpg",
    "images": [
     "https://spettacolo.periodicodaily.com/wp-content/uploads/2026/11/Kohlhaas2_phLuca-Deravignone-09800-vert.jpg"
    ],
@@ -1000,7 +1000,7 @@
    "endDate": "2027-02-04",
    "hours": "3 e 4 febbraio ore 20:30, Teatro Ridotto",
    "id": 1292,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodimeano.it/wp-content/uploads/2025/11/Stagione-professionale-Il-santo-bevitore_Foto-Elisa-Vettori-per-Pergine-Festival-scaled.jpg",
    "images": [
     "https://www.teatrodimeano.it/wp-content/uploads/2025/11/Stagione-professionale-Il-santo-bevitore_Foto-Elisa-Vettori-per-Pergine-Festival-scaled.jpg"
    ],
@@ -1047,7 +1047,7 @@
    "endDate": "2027-02-11",
    "hours": "20:30",
    "id": 1293,
-   "imageUrl": null,
+   "imageUrl": "https://eorateatro.com/wp-content/uploads/2026/01/misurare-il-salto-delle-rane_carrozzeriaorfeo_ph.-s.infantino.jpg?w=1024",
    "images": [
     "https://eorateatro.com/wp-content/uploads/2026/01/misurare-il-salto-delle-rane_carrozzeriaorfeo_ph.-s.infantino.jpg?w=1024"
    ],
@@ -1094,7 +1094,7 @@
    "endDate": "2027-02-14",
    "hours": "16:00",
    "id": 1294,
-   "imageUrl": null,
+   "imageUrl": "https://www.iltrentinodeibambini.it/wp-content/uploads/2025/09/c-era-due-volte-cuore-teatro-pergine.jpg",
    "images": [
     "https://www.iltrentinodeibambini.it/wp-content/uploads/2025/09/c-era-due-volte-cuore-teatro-pergine.jpg"
    ],
@@ -1141,7 +1141,7 @@
    "endDate": "2027-02-17",
    "hours": "20:30",
    "id": 1295,
-   "imageUrl": null,
+   "imageUrl": "https://teatroverdipordenone.it/wp-content/uploads/2026/06/whiteout_2-1024x1024.jpg",
    "images": [
     "https://teatroverdipordenone.it/wp-content/uploads/2026/06/whiteout_2-1024x1024.jpg"
    ],
@@ -1188,7 +1188,7 @@
    "endDate": "2027-02-20",
    "hours": "20:30",
    "id": 1296,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/bandaroncone1.jpeg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Eventi/bandaroncone1.jpeg"
    ],
@@ -1235,7 +1235,7 @@
    "endDate": "2027-02-24",
    "hours": "20:30",
    "id": 1297,
-   "imageUrl": null,
+   "imageUrl": "https://www.liveticket.it/dati_flexa/Productions/00306979.jpg",
    "images": [
     "https://www.liveticket.it/dati_flexa/Productions/00306979.jpg"
    ],
@@ -1282,7 +1282,7 @@
    "endDate": "2027-02-25",
    "hours": "20:30",
    "id": 1298,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/paesaggioargentino1.jpg",
    "images": [
     "https://www.teatrodipergine.it/images/articoli/2026-2027/Musica/paesaggioargentino1.jpg"
    ],
@@ -1329,7 +1329,7 @@
    "endDate": "2027-02-28",
    "hours": "11:00 e 16:30, sul palco, massimo 60 spettatori",
    "id": 1299,
-   "imageUrl": null,
+   "imageUrl": "https://www.cultura.trentino.it/var/001/storage/images/media/images/la-bottega/25156549-1-ita-IT/la-bottega_imagefullwide.jpg",
    "images": [
     "https://www.cultura.trentino.it/var/001/storage/images/media/images/la-bottega/25156549-1-ita-IT/la-bottega_imagefullwide.jpg"
    ],
@@ -1611,7 +1611,7 @@
    "endDate": "2027-01-06",
    "hours": null,
    "id": 156,
-   "imageUrl": null,
+   "imageUrl": "https://www.ladolcevita.tv/wp-content/uploads/2026/11/Presepe-abruzzese-di-Cupido-760x600.jpg",
    "images": [
     "https://www.ladolcevita.tv/wp-content/uploads/2026/11/Presepe-abruzzese-di-Cupido-760x600.jpg"
    ],
@@ -1658,7 +1658,7 @@
    "endDate": "2027-01-04",
    "hours": "09:00-20:00 nelle giornate indicate",
    "id": 158,
-   "imageUrl": null,
+   "imageUrl": "https://www.abruzzopopolare.com/wp/wp-content/uploads/2026/12/pe-6.jpg",
    "images": [
     "https://www.abruzzopopolare.com/wp/wp-content/uploads/2026/12/pe-6.jpg"
    ],
@@ -1705,10 +1705,8 @@
    "endDate": "2026-12-31",
    "hours": null,
    "id": 159,
-   "imageUrl": null,
-   "images": [
-    "https://www.abruzzonews.eu/wp-content/uploads/2026/12/Frah-Quintale.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 42.46,
    "lng": 14.21,
    "parking": [
@@ -1752,7 +1750,7 @@
    "endDate": "2026-12-29",
    "hours": "19:00",
    "id": 1981,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 41.945,
    "lng": 16.011,
@@ -1783,7 +1781,7 @@
    "endDate": "2026-12-31",
    "hours": "23:00",
    "id": 1982,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 41.945,
    "lng": 16.011,
@@ -1814,7 +1812,7 @@
    "endDate": "2027-01-03",
    "hours": "18:30 (zampognari itineranti dalle 18:00)",
    "id": 1983,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 41.945,
    "lng": 16.011,
@@ -1845,7 +1843,7 @@
    "endDate": "2027-01-10",
    "hours": "Vedi programma Natale a Peschiera",
    "id": 1888,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 45.43853,
    "lng": 10.69535,
@@ -1876,7 +1874,7 @@
    "endDate": "2027-01-10",
    "hours": "Visibile continuativamente, illuminato la sera",
    "id": 1889,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 45.4395,
    "lng": 10.6935,
@@ -1907,7 +1905,7 @@
    "endDate": "2027-01-01",
    "hours": "15:30",
    "id": 1890,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 45.438,
    "lng": 10.694,
@@ -1938,7 +1936,7 @@
    "endDate": "2027-01-03",
    "hours": "21:00",
    "id": 2107,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 41.889083,
    "lng": 14.064861,
@@ -1954,8 +1952,8 @@
    "price": null,
    "region": "Abruzzo",
    "scope": "pescocostanzo",
-   "sourceName": "AbruzzoNews",
-   "sourceUrl": "https://www.abruzzonews.eu/natale-pescocostanzo-2026-2027-eventi-699404.html",
+   "sourceName": "Comune di Pescocostanzo (Facebook)",
+   "sourceUrl": "https://www.facebook.com/comunedipescocostanzo/posts/pfbid02JDRGceU9eieTSTujQ3kwsHWtDuJPFtaZzKYU2mvQccS5fnJD4o4MA9HjYYY6Mfw5l",
    "startDate": "2027-01-03",
    "title": "Concerto gospel nella Basilica di Pescocostanzo",
    "venue": "Basilica di Santa Maria del Colle",
@@ -1969,10 +1967,8 @@
    "endDate": "2027-01-06",
    "hours": "16:00-19:30; anche 10:00-12:30 il 20, 26, 27 e 31 dicembre e l'1, 2, 3 e 6 gennaio",
    "id": 2149,
-   "imageUrl": "https://www.lemadonie.it/_astro/luna-su-petralia-soprana.D4jDc_tC_1RkUps.webp",
-   "images": [
-    "https://www.lemadonie.it/_astro/luna-su-petralia-soprana.D4jDc_tC_1RkUps.webp"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 37.797236,
    "lng": 14.106897,
    "parking": [
@@ -1987,8 +1983,8 @@
    "price": "5 €; 3 € dagli 8 ai 12 anni; gratuito fino a 7 anni; 4 € gruppi da 15",
    "region": "Sicilia",
    "scope": "petralia-soprana",
-   "sourceName": "Le Madonie",
-   "sourceUrl": "https://www.lemadonie.it/eventi/presepe-d-incanto-petralia-soprana/",
+   "sourceName": "Presepe d'InCanto (sito ufficiale organizzatore)",
+   "sourceUrl": "https://presepedincanto.it/",
    "startDate": "2026-12-19",
    "title": "Presepe d'InCanto all'Aula Polifunzionale",
    "venue": "Aula Polifunzionale (ex chiesa di Sant'Antonio)",
@@ -2035,7 +2031,7 @@
    "endDate": "2027-01-01",
    "hours": "Sera del 31 dicembre, dalle 21:00 circa fino a notte",
    "id": 1322,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 45.05235,
    "lng": 9.69307,
@@ -2132,7 +2128,7 @@
    "endDate": "2027-01-06",
    "hours": "Dalle 10:30",
    "id": 1325,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 45.05235,
    "lng": 9.69307,
@@ -2163,7 +2159,7 @@
    "endDate": "2027-01-06",
    "hours": "Tutti i giorni 18:30–20:30",
    "id": 2026,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 37.389,
    "lng": 14.365,
@@ -2194,7 +2190,7 @@
    "endDate": "2026-12-30",
    "hours": "19:00",
    "id": 2027,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 37.389,
    "lng": 14.365,
@@ -2225,7 +2221,7 @@
    "endDate": "2026-12-31",
    "hours": "Dalle 23:30",
    "id": 2028,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 37.389,
    "lng": 14.365,
@@ -2256,7 +2252,7 @@
    "endDate": "2026-12-30",
    "hours": "orari degli incontri da verificare con la Pro Loco",
    "id": 2108,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 43.07652901,
    "lng": 11.6789118,
@@ -2287,7 +2283,7 @@
    "endDate": "2027-01-01",
    "hours": "dalle 22:30",
    "id": 2233,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 44.15,
    "lng": 8.285,
@@ -2318,7 +2314,7 @@
    "endDate": "2027-01-10",
    "hours": "Dal 21 dicembre tutti i giorni 10:00–24:00",
    "id": 1955,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 43.9578,
    "lng": 10.2325,

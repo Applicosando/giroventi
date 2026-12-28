@@ -9,7 +9,7 @@
    "endDate": "2026-12-28",
    "hours": "ore 21:00",
    "id": 703,
-   "imageUrl": null,
+   "imageUrl": "https://www.liveofficialrome.it/wp-content/uploads/2026/12/raffaella-carra-hologram-concert-atlantico-roma-28-dicembre-2026.jpg",
    "images": [
     "https://www.liveofficialrome.it/wp-content/uploads/2026/12/raffaella-carra-hologram-concert-atlantico-roma-28-dicembre-2026.jpg"
    ],
@@ -96,7 +96,7 @@
    "endDate": "2026-12-29",
    "hours": "ore 10:00 (replica 5 gennaio ore 10:00)",
    "id": 904,
-   "imageUrl": null,
+   "imageUrl": "https://www.museocasaldepazzi.it/sites/default/files/f_didattica/Immagine%20tombola_1050_0.jpg",
    "images": [
     "https://www.museocasaldepazzi.it/sites/default/files/f_didattica/Immagine%20tombola_1050_0.jpg"
    ],
@@ -168,8 +168,8 @@
    "price": "Intero 8,50 euro; ridotto 6,50 euro",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "Roma Racconta",
-   "sourceUrl": "https://www.romaracconta.it/roma-planetario-aurora-boreale-29-dicembre-3-gennaio/",
+   "sourceName": "Turismo Roma (DMO ufficiale Roma Capitale)",
+   "sourceUrl": "https://www.turismoroma.it/it/eventi/la-magia-dellaurora-boreale-11",
    "startDate": "2026-12-29",
    "title": "La magia dell'aurora boreale al Planetario di Roma",
    "venue": "Planetario di Roma",
@@ -183,7 +183,7 @@
    "endDate": "2026-12-29",
    "hours": "Ore 16:00 e ore 20:30",
    "id": 961,
-   "imageUrl": null,
+   "imageUrl": "https://culture.roma.it/wp-content/uploads/2026/12/MHPLA_AA_.jpg",
    "images": [
     "https://culture.roma.it/wp-content/uploads/2026/12/MHPLA_AA_.jpg"
    ],
@@ -293,8 +293,8 @@
    "price": "Ingresso gratuito",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "GuidaRoma",
-   "sourceUrl": "https://www.guidaroma.com/cosa-fare/a-christmas-carol-teatro-tor-bella-monaca-roma",
+   "sourceName": "Roma Capitale – Cultura",
+   "sourceUrl": "https://culture.roma.it/tag/tags-spettacoli-teatrali/",
    "startDate": "2026-12-30",
    "title": "A Christmas Carol al Teatro Tor Bella Monaca",
    "venue": "Teatro Tor Bella Monaca, Sala Grande",
@@ -308,7 +308,7 @@
    "endDate": "2026-12-30",
    "hours": "dalle 18:00",
    "id": 862,
-   "imageUrl": null,
+   "imageUrl": "https://www.comune.roma.it/web-resources/cms/images/mun04_Natale_in_Festa_2026_d0.png",
    "images": [
     "https://www.comune.roma.it/web-resources/cms/images/mun04_Natale_in_Festa_2026_d0.png"
    ],
@@ -388,7 +388,7 @@
    "endDate": "2026-12-31",
    "hours": "dalle 18:00, 12 ore di festa",
    "id": 1167,
-   "imageUrl": null,
+   "imageUrl": "https://www.cinecittaworld.it/Content/Media/Eventi/36.jpg",
    "images": [
     "https://www.cinecittaworld.it/Content/Media/Eventi/36.jpg"
    ],
@@ -428,7 +428,7 @@
    "endDate": "2026-12-31",
    "hours": "Orario di inizio non ancora annunciato",
    "id": 644,
-   "imageUrl": null,
+   "imageUrl": "https://www.recnews.it/wp-content/uploads/2026/12/Roma-svelati-gli-artisti-del-concerto-di-Capodanno-al-Circo-Massimo-Mannoia-Noemi-Mannarino-e-DAgostino-1000x514.jpg",
    "images": [
     "https://www.recnews.it/wp-content/uploads/2026/12/Roma-svelati-gli-artisti-del-concerto-di-Capodanno-al-Circo-Massimo-Mannoia-Noemi-Mannarino-e-DAgostino-1000x514.jpg"
    ],
@@ -475,7 +475,7 @@
    "endDate": "2026-12-31",
    "hours": "19:00-01:00",
    "id": 981,
-   "imageUrl": null,
+   "imageUrl": "https://www.liveofficialrome.it/wp-content/uploads/2026/12/capodanno-mercato-centrale-roma-31-dicembre-2026.jpg",
    "images": [
     "https://www.liveofficialrome.it/wp-content/uploads/2026/12/capodanno-mercato-centrale-roma-31-dicembre-2026.jpg"
    ],
@@ -522,7 +522,7 @@
    "endDate": "2026-12-31",
    "hours": null,
    "id": 994,
-   "imageUrl": null,
+   "imageUrl": "https://2night.s3.eu-west-1.amazonaws.com/pics/articles/original/000/69afef0a2c96c018a15455e6.jpg",
    "images": [
     "https://2night.s3.eu-west-1.amazonaws.com/pics/articles/original/000/69afef0a2c96c018a15455e6.jpg"
    ],
@@ -569,10 +569,8 @@
    "endDate": "2027-01-01",
    "hours": "31 dicembre 21:45 – 1 gennaio 1:30",
    "id": 883,
-   "imageUrl": null,
-   "images": [
-    "https://www.romaracconta.it/wp-content/uploads/2026/12/maurizio-battista-capodanno-2026-teatro-olimpico-850x560.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.92638,
    "lng": 12.46181,
    "parking": [
@@ -616,7 +614,7 @@
    "endDate": "2027-01-01",
    "hours": "31 dicembre ore 21:30; 1 gennaio ore 18:00",
    "id": 884,
-   "imageUrl": null,
+   "imageUrl": "https://s1.ticketm.net/dam/a/bd1/e65b5bed-6b71-49b2-a7ff-66702d77cbd1_1835351_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "images": [
     "https://s1.ticketm.net/dam/a/bd1/e65b5bed-6b71-49b2-a7ff-66702d77cbd1_1835351_TABLET_LANDSCAPE_LARGE_16_9.jpg"
    ],
@@ -1204,10 +1202,8 @@
    "endDate": "2027-01-01",
    "hours": "11:00-18:30",
    "id": 1172,
-   "imageUrl": "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg",
-   "images": [
-    "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.93559,
    "lng": 12.53532,
    "parking": [
@@ -1236,8 +1232,8 @@
    "price": "Ingresso gratuito",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "RomaPop",
-   "sourceUrl": "https://www.romapop.it/eventi-roma/roma-capodarte-2027/",
+   "sourceName": "Culture Roma Capitale",
+   "sourceUrl": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/",
    "startDate": "2027-01-01",
    "title": "Roma Capodarte a Piazza Sempione",
    "venue": "Piazza Sempione",
@@ -1251,10 +1247,8 @@
    "endDate": "2027-01-01",
    "hours": "14:00-18:30",
    "id": 1175,
-   "imageUrl": "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg",
-   "images": [
-    "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.78281,
    "lng": 12.36563,
    "parking": [
@@ -1276,8 +1270,8 @@
    "price": "Ingresso gratuito",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "RomaPop",
-   "sourceUrl": "https://www.romapop.it/eventi-roma/roma-capodarte-2027/",
+   "sourceName": "Culture Roma - Roma Capitale",
+   "sourceUrl": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/",
    "startDate": "2027-01-01",
    "title": "Roma Capodarte ad Acilia, Piazza San Leonardo da Porto Maurizio",
    "venue": "Piazza San Leonardo da Porto Maurizio",
@@ -1291,10 +1285,8 @@
    "endDate": "2027-01-01",
    "hours": "16:00-20:00",
    "id": 1173,
-   "imageUrl": "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg",
-   "images": [
-    "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.86341,
    "lng": 12.62289,
    "parking": [
@@ -1323,8 +1315,8 @@
    "price": "Ingresso gratuito",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "RomaPop",
-   "sourceUrl": "https://www.romapop.it/eventi-roma/roma-capodarte-2027/",
+   "sourceName": "Municipio Roma IV",
+   "sourceUrl": "https://www.facebook.com/MunicipioRomaIV/posts/pfbid0tJtTxozauk6WU7pyDM5hRCp5cGMUXAqkwM6h6L6PxgRQirNcM8fMn1xBAkcc4oZWl",
    "startDate": "2027-01-01",
    "title": "Roma Capodarte al Parco del Casale di Torraccia",
    "venue": "Parco del Casale di Torraccia",
@@ -1338,10 +1330,8 @@
    "endDate": "2027-01-01",
    "hours": "19:00",
    "id": 1174,
-   "imageUrl": "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg",
-   "images": [
-    "https://www.romapop.it/wp-content/uploads/2026/12/roma-capodarte-2027.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.89135,
    "lng": 12.57591,
    "parking": [
@@ -1370,8 +1360,8 @@
    "price": "Ingresso gratuito",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "RomaPop",
-   "sourceUrl": "https://www.romapop.it/eventi-roma/roma-capodarte-2027/",
+   "sourceName": "Culture Roma Capitale",
+   "sourceUrl": "https://culture.roma.it/1-gennaio-roma-capodarte-2027-nel-segno-di-nicolini-per-i-50-anni-dellestate-romana/",
    "startDate": "2027-01-01",
    "title": "Roma Capodarte: Boom al Teatro Biblioteca Quarticciolo",
    "venue": "Teatro Biblioteca Quarticciolo",
@@ -1458,7 +1448,7 @@
    "endDate": "2027-01-02",
    "hours": "ore 10:30",
    "id": 1088,
-   "imageUrl": null,
+   "imageUrl": "https://www.comune.roma.it/web-resources/cms/images/Natale_in_festa_card_progetti_d2.png",
    "images": [
     "https://www.comune.roma.it/web-resources/cms/images/Natale_in_festa_card_progetti_d2.png"
    ],
@@ -1505,7 +1495,7 @@
    "endDate": "2027-01-03",
    "hours": "ore 10:30",
    "id": 1089,
-   "imageUrl": null,
+   "imageUrl": "https://www.comune.roma.it/web-resources/cms/images/Natale_in_festa_card_progetti_d2.png",
    "images": [
     "https://www.comune.roma.it/web-resources/cms/images/Natale_in_festa_card_progetti_d2.png"
    ],
@@ -1552,7 +1542,7 @@
    "endDate": "2027-01-03",
    "hours": "ore 17:30",
    "id": 905,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrodiroma.net/app/uploads/2024/05/officina-prometeo.jpeg",
    "images": [
     "https://www.teatrodiroma.net/app/uploads/2024/05/officina-prometeo.jpeg"
    ],
@@ -1629,8 +1619,8 @@
    "price": null,
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "GuidaRoma",
-   "sourceUrl": "https://www.guidaroma.com/cosa-fare/fiori-di-cactus-teatro-tor-bella-monaca-roma",
+   "sourceName": "Teatro Tor Bella Monaca (Facebook ufficiale)",
+   "sourceUrl": "https://www.facebook.com/teatrotbm/posts/pfbid0hr1DfwTH5onoWWo7mx24cF6PVXDsDSQFAF4tzXNzWjNRTFuEoukzfFMUg9s69Mt6l",
    "startDate": "2027-01-05",
    "title": "Fiori di cactus",
    "venue": "Teatro Tor Bella Monaca",
@@ -1644,7 +1634,7 @@
    "endDate": "2027-01-05",
    "hours": "ore 10:30",
    "id": 1228,
-   "imageUrl": null,
+   "imageUrl": "",
    "images": [],
    "lat": 41.96463,
    "lng": 12.52251,
@@ -1689,10 +1679,8 @@
    "endDate": "2027-01-05",
    "hours": "21:30",
    "id": 1099,
-   "imageUrl": null,
-   "images": [
-    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/958103907_18651625321038610_4070681493504417616_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=41POZnnZPCEQ7kNvwFWSdss&_nc_oc=Adp95CsbdPI6BnrU08_0WD1iyoNqyhywakzioHwV1lmxeUHEfpv8uTD6L9GmHRI4FLvz24iZA8LEpZjSK5trIZhD&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=RuRsLl4GmOkC621VdhOdxQ&_nc_ct=FQQlAhUILDwVChUCAAAA&oh=00_AQZ8D14OgDOeZVllp26a-HJxt73ucyr8Yq03NSQMoVs-IQ&oe=6B3707D0"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.90352,
    "lng": 12.53897,
    "parking": [
@@ -1736,7 +1724,7 @@
    "endDate": "2027-01-05",
    "hours": "10:00",
    "id": 1036,
-   "imageUrl": null,
+   "imageUrl": "https://www.museocasaldepazzi.it/sites/default/files/f_didattica/Immagine%20tombola_1050_0.jpg",
    "images": [
     "https://www.museocasaldepazzi.it/sites/default/files/f_didattica/Immagine%20tombola_1050_0.jpg"
    ],
@@ -1877,7 +1865,7 @@
    "endDate": "2027-01-06",
    "hours": "18:30",
    "id": 692,
-   "imageUrl": null,
+   "imageUrl": "https://www.comune.roma.it/web-resources/cms/images/A_gran_voce_rassegna_corale_del_Municipio_Roma_III_card_progetti_d2.png",
    "images": [
     "https://www.comune.roma.it/web-resources/cms/images/A_gran_voce_rassegna_corale_del_Municipio_Roma_III_card_progetti_d2.png"
    ],
@@ -1924,7 +1912,7 @@
    "endDate": "2027-01-06",
    "hours": "Mercoledì 6 gennaio 2027, 16:30-19:00",
    "id": 799,
-   "imageUrl": null,
+   "imageUrl": "https://fusolab.net/images/LABBEFANA_2027xweb.jpg",
    "images": [
     "https://fusolab.net/images/LABBEFANA_2027xweb.jpg",
     "https://fusolab.net/media/k2/items/cache/9605ffdc190be4afe69ab1386e9adcb5_Generic.jpg",
@@ -1973,7 +1961,7 @@
    "endDate": "2027-01-06",
    "hours": "Ore 17:30",
    "id": 1052,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrinodeifondi.it/wp-content/uploads/2025/02/Frecciazzurra-3-scaled.jpg",
    "images": [
     "https://www.teatrinodeifondi.it/wp-content/uploads/2025/02/Frecciazzurra-3-scaled.jpg"
    ],
@@ -2020,7 +2008,7 @@
    "endDate": "2027-01-06",
    "hours": "ore 17:30",
    "id": 906,
-   "imageUrl": null,
+   "imageUrl": "https://www.teatrinodeifondi.it/wp-content/uploads/2025/02/Frecciazzurra-3-scaled.jpg",
    "images": [
     "https://www.teatrinodeifondi.it/wp-content/uploads/2025/02/Frecciazzurra-3-scaled.jpg"
    ],
@@ -2149,7 +2137,7 @@
    "endDate": "2027-01-09",
    "hours": null,
    "id": 907,
-   "imageUrl": null,
+   "imageUrl": "https://culture.roma.it/wp-content/uploads/2025/06/1-5.jpg",
    "images": [
     "https://culture.roma.it/wp-content/uploads/2025/06/1-5.jpg"
    ],
@@ -2196,7 +2184,7 @@
    "endDate": "2027-01-31",
    "hours": "mar-gio 9:00-13:00, ven-dom 9:00-19:00, lunedì chiuso",
    "id": 1259,
-   "imageUrl": null,
+   "imageUrl": "https://www.arte.it/foto/600x450/73/162157-Copia_di_qu_africano_K25_0854_ligh.jpg",
    "images": [
     "https://www.arte.it/foto/600x450/73/162157-Copia_di_qu_africano_K25_0854_ligh.jpg"
    ],
@@ -2367,8 +2355,8 @@
    "price": null,
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "GuidaRoma",
-   "sourceUrl": "https://www.guidaroma.com/cosa-fare/partita-roma-milan-stadio-olimpico-roma",
+   "sourceName": "AS Roma",
+   "sourceUrl": "https://www.asroma.com/it/biglietti/maschile",
    "startDate": "2027-01-09",
    "title": "Roma–Milan, Serie A",
    "venue": "Stadio Olimpico",
@@ -2382,7 +2370,7 @@
    "endDate": "2027-01-10",
    "hours": null,
    "id": 1103,
-   "imageUrl": null,
+   "imageUrl": "https://cinecitta.com/wp-content/uploads/2026/01/miac_22-febbraio-768x512.webp",
    "images": [
     "https://cinecitta.com/wp-content/uploads/2026/01/miac_22-febbraio-768x512.webp"
    ],
@@ -2429,7 +2417,7 @@
    "endDate": "2027-01-10",
    "hours": "17:00",
    "id": 1038,
-   "imageUrl": null,
+   "imageUrl": "https://www.estateromana.com/wp-content/uploads/2026/12/un-natale-monaca-2027-1-800x450.jpg",
    "images": [
     "https://www.estateromana.com/wp-content/uploads/2026/12/un-natale-monaca-2027-1-800x450.jpg"
    ],
@@ -2476,10 +2464,8 @@
    "endDate": "2027-01-26",
    "hours": "tutti i concerti iniziano alle 21:00",
    "id": 2305,
-   "imageUrl": null,
-   "images": [
-    "https://scontent-iad3-2.cdninstagram.com/v/t51.82787-15/918032849_18649017196041954_3964759033995876185_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=103&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiRkVFRC5iZXN0X2ltYWdlX3VybGdlbi5DMiJ9&_nc_ohc=4RvuUIiK6TAQ7kNvwEaIInU&_nc_oc=AdpZEgEyIbsB4Xi5IDiIQMT3bq9GTaIu8QFFpK_pRz86ZI15KiquHmhGNTEftif6a_mFHr8429JYcKaMnEOLuZRp&_nc_zt=23&_nc_ht=scontent-iad3-2.cdninstagram.com&_nc_gid=H_4Nz0uf0X1oWz1RZLcmMw&_nc_ct=FQQlAhUILDwVChUCAAAA&oh=00_AQa21HAHJl_v-4sEAb8Cdafnx8YC1sIWj0zuPzOJGOBu6g&oe=6B36F353"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.82526,
    "lng": 12.46654,
    "parking": [
@@ -2502,7 +2488,7 @@
    "region": "Lazio",
    "scope": "roma",
    "sourceName": "Vivo Concerti (Instagram)",
-   "sourceUrl": "https://www.guidaroma.com/cosa-fare/concerto-max-pezzali-palazzo-dello-sport-roma-2",
+   "sourceUrl": "https://www.instagram.com/p/DaAhJkgNQwG/",
    "startDate": "2027-01-13",
    "title": "Max Pezzali – Max Forever al Palazzo dello Sport",
    "venue": "Palazzo dello Sport",
