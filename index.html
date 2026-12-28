@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script>(function(){try{var q=new URLSearchParams(location.search);if(q.has("app")||q.get("accesso")==="1"||window.GiroventiNative)document.documentElement.classList.add("giroventi-app");}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=59">
+<link rel="stylesheet" href="style.css?v=60">
 <style id="critical-desktop">
 #accountBtn[hidden]{display:none!important}html.giroventi-logged-in #accountBtn{display:none!important}html:not(.giroventi-logged-in) #burgerBtn{display:none!important}html:not(.giroventi-logged-in) .header-fav,html:not(.giroventi-logged-in) .header-add{display:none!important}html.giroventi-logged-in .header-collabora{display:none!important}header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
 html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
@@ -62,7 +62,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
       <button type="button" class="report-btn report-btn-desktop header-fav" data-fav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6.2a5 5 0 1 1 7.5 6.4Z"/></svg> Preferiti</button>
       <a href="#segnala" class="report-btn report-btn-desktop header-add" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
-      <a href="/collabora/" class="report-btn header-collabora" aria-label="Collabora con noi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span class="collabora-full">Collabora con noi</span><span class="collabora-short">Collabora</span></a>
+      <a href="/collabora/" class="report-btn header-collabora" aria-label="Collabora con noi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span class="collabora-full">Collabora con noi</span></a>
       <button type="button" id="accountBtn" class="account-btn" aria-label="Accedi a Giroventi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>Accedi</span></button>
       <button type="button" id="burgerBtn" class="burger-btn" aria-label="Apri menu" aria-haspopup="true" aria-expanded="false" aria-controls="burgerMenu" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>
@@ -96,7 +96,13 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
     </label>
     <button id="nearBtn" class="near-btn" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> Vicino a me</button>
   </div>
-    <div id="map"></div>
+    <div class="map-latest">
+      <div class="map-box"><div id="map"></div></div>
+      <aside class="latest-box" aria-label="Ultimi eventi pubblicati">
+        <div class="latest-head"><h2>Ultimi pubblicati</h2><p>Appena aggiunti su Giroventi</p></div>
+        <div id="latestList" class="latest-list"></div>
+      </aside>
+    </div>
     <p class="map-hint">Tocca un pin sulla mappa per aprire la scheda dell'evento.</p>
   </section>
 
@@ -108,6 +114,14 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
   </div>
   <nav class="filters" aria-label="Filtri eventi">
     <div class="chip-group" id="dateChips"></div>
+    <div class="date-picker" aria-label="Scegli una data o un periodo">
+      <span class="date-picker-label">📅 Data</span>
+      <label>Singola <input id="dateSingle" type="date"></label>
+      <label>Dal <input id="dateFrom" type="date"></label>
+      <label>Al <input id="dateTo" type="date"></label>
+      <button id="dateClear" class="link-btn" type="button" hidden>Azzera date</button>
+      <span id="dateNote" class="date-note" role="status"></span>
+    </div>
     <div class="chip-group" id="catChips"></div>
   </nav>
   </section>
@@ -432,7 +446,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=61"></script>
+<script src="app.js?v=62"></script>
 <script type="module" src="firebase-account.js?v=8"></script>
 </body>
 </html>

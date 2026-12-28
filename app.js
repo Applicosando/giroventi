@@ -192,7 +192,7 @@ function isCapLike(text) {
 
 const state = {
   events: [], updatedAt: null,
-  query: "", category: "tutti", dateFilter: "tutti",
+  query: "", category: "tutti", dateFilter: "tutti", customDate: null, customFrom: null, customTo: null,
   area: null,            // {kind:"city"|"region", name}
   cap: null,             // {code,name,lat,lng} oppure {code,unresolved:true}
   userPos: null,         // {lat,lng}
@@ -204,7 +204,7 @@ const state = {
 const $ = (id) => document.getElementById(id);
 const els = {};
 ["metaLine","searchInput","clearSearch","nearBtn","radiusRow","radiusChips","clearPos",
- "dateChips","catChips","map","listTitle","listSub","emptyState","eventList",
+ "dateChips","catChips","dateSingle","dateFrom","dateTo","dateClear","dateNote","latestList","map","listTitle","listSub","emptyState","eventList",
  "shortcutChips","regionSelect","citySelect","resetArea","favAlert",
  "detailOverlay","detailContent","detailClose",
  "geoOverlay","geoConfirm","geoCancel","geoMsg",
@@ -550,6 +550,12 @@ function overlaps(e, from, to) {
   return true;
 }
 function dateOk(e) {
+  if (state.customDate) { const d=parseDate(state.customDate); return d ? overlaps(e,d,d) : true; }
+  if (state.customFrom || state.customTo) {
+    let a=parseDate(state.customFrom), b=parseDate(state.customTo);
+    if (a && b && a>b) { const t=a;a=b;b=t; }
+    return overlaps(e, a||new Date(0), b||new Date(8640000000000000));
+  }
   if (state.dateFilter === "tutti") return true;
   const today = new Date(); today.setHours(0, 0, 0, 0);
   if (state.dateFilter === "oggi") return overlaps(e, today, today);
@@ -565,9 +571,8 @@ function dateOk(e) {
 function queryOk(e) {
   const q = norm(state.query);
   if (!q) return true;
-  const hay = norm([e.title, e.zone, e.city, e.region, e.venue, e.address,
-                    catOf(e).label, e.category].join(" "));
-  const words = hay.split(/[^a-z0-9]+/); return q.split(/\s+/).every((w) => w.length <= 3 ? words.includes(w) : words.some((x) => x.startsWith(w)));
+  const words = e._words || norm([e.title, e.zone, e.city, e.region, e.venue, e.address, catOf(e).label, e.category].join(" ")).split(/[^a-z0-9]+/);
+  return q.split(/\s+/).every((w) => w.length <= 3 ? words.includes(w) : words.some((x) => x.startsWith(w)));
 }
 function areaOk(e) {
   if (!state.area) return true;
@@ -580,7 +585,7 @@ function areaOk(e) {
 function filteredEvents() {
   if (state.view === "preferiti") {
     let list = state.events.filter((e) =>
-      queryOk(e) && (state.category === "tutti" || e.category === state.category) &&
+      queryOk(e) && dateOk(e) && (state.category === "tutti" || e.category === state.category) &&
       isFav(e));
     list = list.slice().sort((a,b) =>
       String(a.endDate || a.startDate || "9999").localeCompare(String(b.endDate || b.startDate || "9999")));
@@ -862,7 +867,20 @@ function startChunkedList(list) {
   }, { rootMargin: "1000px 0px" });
   listObserver.observe(sentinel);
 }
+function renderLatest() {
+  if (!els.latestList || els.latestList.childElementCount) return;
+  const latest = state.events.slice().sort((a,b)=>(Number(b.id)||0)-(Number(a.id)||0)).slice(0,12);
+  latest.forEach((e)=>{
+    const b=el("button","latest-item"); b.type="button";
+    const photos=photosOf(e);
+    if (photos.length) { const img=el("img","latest-thumb"); img.src=photos[0]; img.alt=""; img.loading="lazy"; img.decoding="async"; img.referrerPolicy="no-referrer"; img.addEventListener("error",()=>{const sp=el("span","latest-thumb",catOf(e).icon); img.replaceWith(sp);}); b.appendChild(img); }
+    else b.appendChild(el("span","latest-thumb",catOf(e).icon));
+    const body=el("span"); body.append(el("h3",null,e.title),el("p",null,"📍 "+[e.city,e.zone].filter(Boolean).join(" · ")),el("p",null,"🗓️ "+dateRange(e)));
+    b.appendChild(body); b.addEventListener("click",()=>openDetail(e)); els.latestList.appendChild(b);
+  });
+}
 function render() {
+  renderLatest();
   const list = filteredEvents();
   const areaLabel = state.area ? state.area.name : null;
   els.listTitle.textContent = state.view === "preferiti" ? "❤️ I tuoi preferiti"
@@ -1028,6 +1046,13 @@ function chip(label, pressed, onClick) {
   b.addEventListener("click", onClick);
   return b;
 }
+function clearCustomDates(doRender=true) {
+  state.customDate=null; state.customFrom=null; state.customTo=null;
+  ["dateSingle","dateFrom","dateTo"].forEach((id)=>{ if(els[id]) els[id].value=""; });
+  if (els.dateClear) els.dateClear.hidden=true;
+  if (els.dateNote) els.dateNote.textContent="";
+  if (doRender) render();
+}
 function syncChips() {
   const favCount = state.events.filter(isFav).length;
   const favBadge = document.getElementById("favNavBadge");
@@ -1035,11 +1060,11 @@ function syncChips() {
   document.querySelector('[data-nav="preferiti"]')?.classList.toggle("active", state.view === "preferiti");
   els.dateChips.replaceChildren(
     chip("Tutti", state.view === "tutti" && state.dateFilter === "tutti",
-      () => { state.view = "tutti"; state.dateFilter = "tutti"; render(); }),
+      () => { state.view = "tutti"; state.dateFilter = "tutti"; clearCustomDates(false); render(); }),
     chip("Oggi", state.view === "tutti" && state.dateFilter === "oggi",
-      () => { state.view = "tutti"; state.dateFilter = "oggi"; render(); }),
+      () => { state.view = "tutti"; state.dateFilter = "oggi"; clearCustomDates(false); render(); }),
     chip("Weekend", state.view === "tutti" && state.dateFilter === "weekend",
-      () => { state.view = "tutti"; state.dateFilter = "weekend"; render(); })
+      () => { state.view = "tutti"; state.dateFilter = "weekend"; clearCustomDates(false); render(); })
   );
   const cats = [chip("Tutte le categorie", state.category === "tutti",
     () => { state.category = "tutti"; render(); })];
@@ -1166,7 +1191,7 @@ function bindEvents() {
     // azzerando categoria, data e raggio "vicino a me".
     state.cap = null;
     state.category = "tutti";
-    state.dateFilter = "tutti";
+    state.dateFilter = "tutti"; clearCustomDates(false);
     state.query = "";
     state.area = REGIONS.some((r) => norm(r) === norm(name))
       ? { kind: "region", name } : { kind: "city", name };
@@ -1195,7 +1220,7 @@ function bindEvents() {
   const goToCap = async (code) => {
     const seq = ++capSeq;
     state.category = "tutti";
-    state.dateFilter = "tutti";
+    state.dateFilter = "tutti"; clearCustomDates(false);
     state.query = "";
     state.area = null;
     state.userPos = null;
@@ -1235,6 +1260,21 @@ function bindEvents() {
     els.clearSearch.hidden = false;
     state.query = cittaParam;
   }
+  const onCustomDate = () => {
+    state.customDate = els.dateSingle.value || null;
+    state.customFrom = els.dateFrom.value || null;
+    state.customTo = els.dateTo.value || null;
+    if (state.customDate) { state.customFrom=null; state.customTo=null; els.dateFrom.value=""; els.dateTo.value=""; }
+    const active = !!(state.customDate || state.customFrom || state.customTo);
+    els.dateClear.hidden = !active;
+    els.dateNote.textContent = state.customDate ? "Eventi attivi il " + fmtDate(state.customDate)
+      : active ? "Eventi attivi " + (state.customFrom ? "dal " + fmtDate(state.customFrom) : "") + (state.customTo ? " al " + fmtDate(state.customTo) : "") : "";
+    if (active) state.dateFilter = "tutti";
+    render();
+  };
+  ["dateSingle","dateFrom","dateTo"].forEach((id)=>els[id]?.addEventListener("change", onCustomDate));
+  els.dateClear?.addEventListener("click", ()=>clearCustomDates(true));
+  let searchTimer = null;
   els.searchInput.addEventListener("input", () => {
     els.clearSearch.hidden = !els.searchInput.value;
     const cap = parseCap(els.searchInput.value);
@@ -1251,11 +1291,14 @@ function bindEvents() {
       els.regionSelect.value = "";
       els.citySelect.value = "";
     }
-    render();
+    // Input fluido: render dopo 140ms di pausa, Invio resta immediato.
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(render, 140);
   });
   els.searchInput.addEventListener("keydown", (ev) => {
     if (ev.key !== "Enter") return;
     ev.preventDefault();
+    clearTimeout(searchTimer);
     const cap = parseCap(els.searchInput.value);
     if (cap) {
       goToCap(cap);
@@ -1325,6 +1368,7 @@ async function load() {
         return res.json();
       }));
     state.events = parts.flatMap((d) => Array.isArray(d) ? d : (d.events || []));
+    state.events.forEach((e)=>{ e._words = norm([e.title,e.zone,e.city,e.region,e.venue,e.address,catOf(e).label,e.category].join(" ")).split(/[^a-z0-9]+/); });
     state.updatedAt = parts[0].updatedAt || null;
   } catch (err) {
     els.metaLine.textContent = "Eventi non caricati: controlla la connessione e ricarica la pagina.";
@@ -1343,7 +1387,7 @@ async function load() {
   render();
   try { const q=new URLSearchParams(location.search); if(q.has("preferiti")) openFavorites(); const ev=state.events.find(x=>String(x.id)===q.get("evento")); if(ev) openDetail(ev); } catch (_) {}
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=59",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=60",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
