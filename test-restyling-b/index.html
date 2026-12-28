@@ -164,7 +164,13 @@ function render(submit=false){
    .on('click',()=>openDetail(e));
   layer.addLayer(m);
  });
- if(pts.length&&q)map.fitBounds(pts,{padding:[35,35],maxZoom:city?12:11});
+ if(pts.length&&city){
+  const med=a=>{const s=[...a].sort((x,y)=>x-y);return s[Math.floor(s.length/2)]};
+  const lats=pts.map(p=>p[0]),lngs=pts.map(p=>p[1]);
+  const spread=Math.max(Math.max(...lats)-Math.min(...lats),Math.max(...lngs)-Math.min(...lngs));
+  const zoom=spread>0.25?11:spread>0.08?12:13;
+  map.setView([med(lats),med(lngs)],zoom,{animate:true});
+ }else if(pts.length&&q)map.fitBounds(pts,{padding:[35,35],maxZoom:11});
  if(!q)map.setView([42.8,12.8],6);
  $('#cards').innerHTML=VIEW.slice(0,250).map((e,i)=>`
   <article class="card" data-i="${i}">
