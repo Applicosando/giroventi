@@ -23,9 +23,9 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=55">
+<link rel="stylesheet" href="style.css?v=56">
 <style id="critical-desktop">
-#accountBtn[hidden]{display:none!important}html.giroventi-logged-in #accountBtn{display:none!important}html:not(.giroventi-logged-in) #burgerBtn{display:none!important}header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
+#accountBtn[hidden]{display:none!important}html.giroventi-logged-in #accountBtn{display:none!important}html:not(.giroventi-logged-in) #burgerBtn{display:none!important}html:not(.giroventi-logged-in) .header-fav,html:not(.giroventi-logged-in) .header-add{display:none!important}html.giroventi-logged-in .header-collabora{display:none!important}header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
 html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
 @media(min-width:900px){
  main .controls{margin:16px 0 0;padding:18px 20px;background:var(--card,#fff);border:1px solid var(--border,#ddd);border-radius:20px;box-shadow:var(--shadow);display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px}
@@ -59,8 +59,9 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
     </div>
     <div class="header-actions">
       <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg></button>
-      <button type="button" class="report-btn report-btn-desktop" data-fav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6.2a5 5 0 1 1 7.5 6.4Z"/></svg> Preferiti</button>
-      <a href="#segnala" class="report-btn report-btn-desktop" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
+      <button type="button" class="report-btn report-btn-desktop header-fav" data-fav-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19.5 12.6 12 20l-7.5-7.4A5 5 0 1 1 12 6.2a5 5 0 1 1 7.5 6.4Z"/></svg> Preferiti</button>
+      <a href="#segnala" class="report-btn report-btn-desktop header-add" data-report-open><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Aggiungi un evento</a>
+      <a href="/collabora/" class="report-btn header-collabora" aria-label="Collabora con noi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></svg><span class="collabora-full">Collabora con noi</span><span class="collabora-short">Collabora</span></a>
       <button type="button" id="accountBtn" class="account-btn" aria-label="Accedi a Giroventi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.5 2 8 6"/></svg><span>Accedi</span></button>
       <button type="button" id="burgerBtn" class="burger-btn" aria-label="Apri menu" aria-haspopup="true" aria-expanded="false" aria-controls="burgerMenu" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     </div>

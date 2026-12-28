@@ -787,3 +787,28 @@ html[data-theme="dark"] .account-sheet .account-card input:focus{background:#242
   .account-hero h2{font-size:1.5rem}
   .account-card{border-radius:28px;padding:22px 18px 16px}
 }
+
+/* Header 28/12/2026 (Manuel): da non loggati Collabora in alto con Accedi,
+   niente Preferiti/Aggiungi in alto; da loggati Collabora nel burger,
+   Preferiti/Aggiungi tornano in alto desktop. Barra inferiore invariata. */
+.header-collabora{display:inline-flex;align-items:center;gap:6px;flex:0 0 auto;min-height:46px;padding:0 18px;border-radius:999px;font-weight:700;font-size:.95rem;white-space:nowrap;transition:box-shadow .15s ease,transform .15s ease}
+.header-collabora svg{width:18px;height:18px;flex:0 0 auto}
+.header-collabora:hover{box-shadow:var(--shadow-lg);transform:translateY(-1px)}
+.header-collabora:focus-visible{outline:3px solid #ffd8a8;outline-offset:2px}
+.collabora-short{display:none}
+html:not(.giroventi-logged-in) .header-fav,
+html:not(.giroventi-logged-in) .header-add{display:none!important}
+html.giroventi-logged-in .header-collabora{display:none!important}
+@media(max-width:820px){
+  .header-collabora{min-height:38px;padding:0 12px;font-size:.86rem}
+  .collabora-full{display:none}
+  .collabora-short{display:inline}
+}
+@media(max-width:640px){
+  .header-collabora{min-height:34px;padding:0 9px;gap:4px;font-size:.8rem}
+  .header-collabora svg{width:15px;height:15px}
+}
+@media(max-width:380px){
+  .header-collabora{min-height:31px;padding:0 7px;font-size:.74rem}
+  .header-collabora svg{display:none}
+}
