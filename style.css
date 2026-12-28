@@ -816,3 +816,22 @@ html.giroventi-logged-in .header-collabora{display:none!important}
   .header-collabora{min-height:31px;padding:0 7px;font-size:.74rem}
   .header-collabora svg{display:none}
 }
+
+/* Texture J · Gradiente calmo (Manuel, 28/12/2026): solo sfondo pagina,
+   card/header/modali/login restano solidi e leggibili. */
+html{background:#fffaf0}
+body{
+  background-color:#fffaf0;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E"),
+    linear-gradient(180deg,#fffaf0 0%,#e8f6ec 100%);
+  background-attachment:fixed;
+}
+html[data-theme="dark"]{background:#041417}
+html[data-theme="dark"] body{
+  background-color:#041417;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='0.05'/%3E%3C/svg%3E"),
+    linear-gradient(180deg,#041417 0%,#0b2f2a 100%);
+  background-attachment:fixed;
+}
