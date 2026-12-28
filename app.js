@@ -742,19 +742,17 @@ function renderMap(list) {
 }
 
 /* ---------- elenco ---------- */
-function photosOf(e) {
-  const list = Array.isArray(e.images) ? e.images : (e.imageUrl ? [e.imageUrl] : []);
-  return list.filter((u) => typeof u === "string" && /^https?:\/\//.test(u));
-}
 function isPortaleEventiUrl(u) {
   try { const h = new URL(u).hostname.toLowerCase(); return h === "portaleventi.it" || h.endsWith(".portaleventi.it"); }
   catch (_) { return false; }
 }
-function imageReferrerPolicy(u) {
-  // Portale Eventi ci ha chiesto di riconoscere il traffico Giroventi sulle sue foto:
-  // inviamo solo l'origine (https://giroventi.it), mai URL completo/query. Altre fonti: no-referrer.
-  return isPortaleEventiUrl(u) ? "strict-origin-when-cross-origin" : "no-referrer";
+function photosOf(e) {
+  const list = Array.isArray(e.images) ? e.images : (e.imageUrl ? [e.imageUrl] : []);
+  // I termini Portale Eventi vietano l'hotlink delle loro immagini: mai caricarle,
+  // anche se un aggiornamento futuro le reintroducesse nei dati.
+  return list.filter((u) => typeof u === "string" && /^https?:\/\//.test(u) && !isPortaleEventiUrl(u));
 }
+function imageReferrerPolicy(u) { return "no-referrer"; }
 function sourceLabel(e) {
   if (isPortaleEventiUrl(e.sourceUrl)) return "Portale Eventi";
   return e.sourceName || "";
@@ -777,6 +775,7 @@ function heroBlock(e, big) {
     hero.appendChild(img);
   } else {
     hero.appendChild(el("span", "hero-icon", c.icon));
+    if (big) hero.appendChild(el("span", "cat", "Foto non disponibile"));
   }
   hero.appendChild(el("span", "cat", c.label));
   return hero;
@@ -797,7 +796,7 @@ function galleryBlock(e) {
     img.addEventListener("error", () => img.remove());
     wrap.appendChild(img);
   });
-  const credit = photos.some(isPortaleEventiUrl) ? "Portale Eventi" : e.sourceName;
+  const credit = e.imageCredit || e.sourceName;
   if (credit) wrap.appendChild(el("span", "gallery-credit", "Foto: " + credit));
   return wrap;
 }
