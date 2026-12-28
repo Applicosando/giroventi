@@ -754,7 +754,8 @@ function photosOf(e) {
 }
 function imageReferrerPolicy(u) { return "no-referrer"; }
 function sourceLabel(e) {
-  if (isPortaleEventiUrl(e.sourceUrl)) return "Portale Eventi";
+  // Competitor: mai rimandare a Portale Eventi, anche se un aggiornamento lo reintroducesse.
+  if (isPortaleEventiUrl(e.sourceUrl)) return "";
   return e.sourceName || "";
 }
 function heroBlock(e, big) {
