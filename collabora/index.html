@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Collabora con noi — Giroventi</title>
+<meta name="description" content="Organizzi eventi o hai un'attività locale? Collabora con Giroventi: segnala i tuoi eventi, proponi una partnership o lascia il tuo interesse per le future evidenze.">
+<link rel="canonical" href="https://giroventi.it/collabora/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Collabora con noi — Giroventi">
+<meta property="og:description" content="Organizzi eventi o hai un'attività locale? Segnala i tuoi eventi o proponi una partnership con Giroventi.">
+<meta property="og:url" content="https://giroventi.it/collabora/">
+<meta property="og:image" content="https://giroventi.it/icon-512.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+<script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
+<style>
+/* Tema G "Pulita tipo grandi app" — stesse variabili di style.css del sito */
+:root{
+  --green:#0f5132; --green-2:#157347; --bg:#ffffff; --bg-soft:#f7f7f7;
+  --card:#fff; --text:#222222; --muted:#6a6a6a; --border:#e3e3e3; --radius:20px;
+  --shadow:0 2px 12px rgba(0,0,0,.08); --input-bg:#fff; --cream:#fdf6d8; --cream-text:#7a5b00;
+}
+html[data-theme="dark"]{
+  --bg:#121212; --bg-soft:#1a1a1a; --card:#1e1e1e; --text:#f2f2f2; --muted:#b5b5b5;
+  --border:#333333; --shadow:0 2px 12px rgba(0,0,0,.45); --input-bg:#1e1e1e;
+  --cream:#3d340f; --cream-text:#ffd970;
+}
+*{box-sizing:border-box}
+body{margin:0;overflow-x:hidden;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.45}
+a{color:var(--green-2)}
+html[data-theme="dark"] a{color:#7fd6a8}
+button{font:inherit;cursor:pointer}
+.app-header{background:var(--bg);padding:16px 16px 12px;border-bottom:1px solid var(--border)}
+.header-top{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:980px;margin:0 auto}
+.brand{display:flex;gap:12px;align-items:center;min-width:0}
+.brand-icon{width:44px;height:44px;border-radius:14px;background:#fdf6d8}
+.brand h1{margin:0;font-size:1.7rem;letter-spacing:-.02em;color:var(--green)}
+html[data-theme="dark"] .brand h1{color:#7fd6a8}
+.tagline{margin:1px 0 0;color:var(--muted);font-size:.95rem}
+.header-actions{display:flex;gap:10px;align-items:center}
+.theme-toggle{width:44px;height:44px;border-radius:50%;border:1px solid var(--border);background:var(--card);color:var(--text);display:inline-flex;align-items:center;justify-content:center}
+.home-link{text-decoration:none;font-weight:700;border:1px solid var(--border);border-radius:999px;padding:11px 18px;background:var(--card);color:var(--text);box-shadow:var(--shadow)}
+main{max-width:980px;margin:0 auto;padding:0 16px 24px}
+.hero{padding:30px 0 6px}
+.eyebrow{display:inline-block;background:var(--cream);color:var(--cream-text);font-weight:800;border-radius:999px;padding:5px 14px;font-size:.85rem}
+.hero h2{font-size:clamp(1.9rem,5vw,2.9rem);line-height:1.12;margin:14px 0 10px;letter-spacing:-.02em;color:var(--green);max-width:20ch}
+html[data-theme="dark"] .hero h2{color:#7fd6a8}
+.hero p{font-size:1.08rem;color:var(--muted);max-width:62ch;margin:0 0 14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:11px 22px;font-weight:700;text-decoration:none}
+.btn.primary{background:var(--green);border-color:var(--green);color:#fff}
+html[data-theme="dark"] .btn.primary{background:var(--green-2);border-color:var(--green-2)}
+.hero-cta{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 4px}
+section.block{margin-top:38px}
+section.block>h2{font-size:1.55rem;margin:0 0 6px;letter-spacing:-.01em}
+section.block>.sub{color:var(--muted);margin:0 0 18px;max-width:68ch}
+.cards{display:grid;gap:16px}
+@media(min-width:820px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;display:flex;flex-direction:column}
+.card .icon{width:52px;height:52px;border-radius:16px;background:var(--bg-soft);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;color:var(--green-2);margin-bottom:14px}
+html[data-theme="dark"] .card .icon{color:#7fd6a8}
+.card h3{margin:0 0 6px;font-size:1.2rem}
+.card .who{color:var(--muted);font-size:.92rem;margin:0 0 10px;font-weight:700}
+.card p{margin:0 0 14px;color:var(--muted)}
+.card .btn{margin-top:auto}
+.steps{display:grid;gap:12px}
+@media(min-width:820px){.steps{grid-template-columns:repeat(3,1fr)}}
+.step{background:var(--bg-soft);border:1px solid var(--border);border-radius:var(--radius);padding:18px}
+.step strong{display:block;margin-bottom:6px}
+.step p{margin:0;color:var(--muted)}
+.note{color:var(--muted);font-size:.92rem}
+.faq details{border:1px solid var(--border);border-radius:16px;padding:14px 18px;margin:10px 0;background:var(--card)}
+.faq summary{font-weight:700;cursor:pointer}
+.faq p{color:var(--muted);margin:10px 0 2px}
+.form-card{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px;max-width:720px}
+form{display:grid;gap:12px}
+label{font-weight:700;font-size:.95rem;display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px 14px;border:1px solid var(--border);border-radius:14px;background:var(--input-bg);color:var(--text);width:100%}
+textarea{min-height:110px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--green-2);outline-offset:1px}
+.consent-row{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.consent-row input{width:22px;height:22px;flex:0 0 auto;margin-top:2px;accent-color:var(--green-2)}
+.honeypot{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.form-msg{margin:0;min-height:1.2em}
+.form-msg.is-success{color:var(--green-2);font-weight:700}
+html[data-theme="dark"] .form-msg.is-success{color:#7fd6a8}
+.form-msg.is-error{color:#c92a2a;font-weight:700}
+html[data-theme="dark"] .form-msg.is-error{color:#ff8787}
+footer{max-width:980px;margin:0 auto;padding:18px 16px 60px;color:var(--muted);font-size:.92rem;border-top:1px solid var(--border)}
+footer nav{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+@media(max-width:560px){.tagline{display:none}.brand h1{font-size:1.3rem}.brand-icon{width:38px;height:38px}.home-link{display:none}.hero{padding-top:20px}.card,.form-card{padding:18px}}
+</style>
+</head>
+<body>
+<header class="app-header">
+  <div class="header-top">
+    <div class="brand">
+      <img class="brand-icon" src="../icon-192.png" alt="Logo Giroventi" width="44" height="44">
+      <div>
+        <h1>Giroventi</h1>
+        <p class="tagline">Eventi vicino a te, in tutta la città</p>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Attiva modalità scura" title="Modalità scura"></button>
+      <a class="home-link" href="../">Vedi gli eventi</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-label="Collabora con Giroventi">
+    <span class="eyebrow">Per organizzatori, Pro Loco e attività locali</span>
+    <h2>Collabora con noi: facciamo conoscere gli eventi della tua zona</h2>
+    <p>Giroventi raccoglie eventi in tutta Italia su mappa, con date complete, foto, link alla fonte ufficiale e parcheggio consigliato. Se organizzi eventi o hai un'attività vicino a dove la gente esce, qui puoi farti conoscere senza complicazioni.</p>
+    <p>Si parte gratis e senza impegno: segnalaci i tuoi eventi o lasciaci un contatto. Ti rispondiamo da <a href="mailto:info@giroventi.it">info@giroventi.it</a>.</p>
+    <div class="hero-cta">
+      <a class="btn primary" href="#contatto">Lasciaci un contatto</a>
+      <a class="btn" href="#modi">Come collaborare</a>
+    </div>
+  </section>
+
+  <section class="block" id="modi" aria-label="Modi per collaborare">
+    <h2>Tre modi per collaborare</h2>
+    <p class="sub">Scegli quello più vicino a te: nel modulo qui sotto ci dici chi sei e cosa hai in mente, al resto pensiamo noi.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div>
+        <h3>Segnala i tuoi eventi</h3>
+        <p class="who">Organizzatori, Pro Loco, Comuni, associazioni</p>
+        <p>Mandaci gli eventi che organizzi: li verifichiamo dalla fonte ufficiale e li pubblichiamo gratis con foto, date complete e parcheggio consigliato. Correzioni e aggiornamenti sempre gratuiti.</p>
+        <a class="btn" href="#contatto" data-tipo="Segnalare i miei eventi">Segnala i tuoi eventi</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3>Partnership locali</h3>
+        <p class="who">Attività, hotel, B&amp;B, locali, uffici turistici</p>
+        <p>Sei vicino a sagre, concerti o mercatini? Proponici un'idea: link o QR con gli eventi della zona per i tuoi ospiti e clienti, scambio di visibilità, iniziative insieme sul territorio.</p>
+        <a class="btn" href="#contatto" data-tipo="Partnership locale">Proponi una partnership</a>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.5 6 .9-4.3 4.2 1 6-5.4-2.8-5.4 2.8 1-6L3.3 9.4l6-.9Z"/></svg></div>
+        <h3>Evento in evidenza, in futuro</h3>
+        <p class="who">Chi vorrà più visibilità nella propria città</p>
+        <p>Stiamo preparando la possibilità di mettere in evidenza un evento nella sua città, sempre con etichetta trasparente. Se ti interessa, lascia il contatto: ti avvisiamo noi quando sarà pronta, senza impegno.</p>
+        <a class="btn" href="#contatto" data-tipo="Interesse futuro: evento in evidenza">Avvisatemi quando è pronto</a>
+      </article>
+    </div>
+    <p class="note">Gli eventi gratuiti restano sempre visibili: nessuna collaborazione nasconde gli altri eventi né cambia date o distanze. Non promettiamo partecipanti o clienti: promettiamo schede curate, fonti ufficiali e numeri veri.</p>
+  </section>
+
+  <section class="block" aria-label="Come funziona">
+    <h2>Come funziona</h2>
+    <p class="sub">Tre passi semplici, tutto via email.</p>
+    <div class="steps">
+      <div class="step"><strong>1. Lasciaci un contatto</strong><p>Compila il modulo: chi sei, la tua città e che tipo di collaborazione hai in mente.</p></div>
+      <div class="step"><strong>2. Ti rispondiamo noi</strong><p>Ti scriviamo da info@giroventi.it per capire insieme cosa serve: eventi da pubblicare, idea di partnership o interesse per le evidenze.</p></div>
+      <div class="step"><strong>3. Andiamo online insieme</strong><p>Eventi verificati e pubblicati con foto e parcheggi; per le partnership concordiamo prima ogni dettaglio, senza sorprese.</p></div>
+    </div>
+  </section>
+
+  <section class="block faq" aria-label="Domande frequenti">
+    <h2>Domande frequenti</h2>
+    <details><summary>Quanto costa segnalare un evento?</summary><p>Niente: l'inserimento verificato degli eventi da fonti ufficiali è gratuito, come le correzioni. Se in futuro vorrai un'evidenza in più, te lo proporremo noi con condizioni chiare prima di qualsiasi accordo.</p></details>
+    <details><summary>Serve un account?</summary><p>No. Per collaborare basta il modulo qui sotto o una email a info@giroventi.it: l'account Giroventi serve solo a chi salva i preferiti.</p></details>
+    <details><summary>La mia città è piccola, ha senso?</summary><p>Sì, spesso è proprio lì che serve: gli eventi dei borghi sono sparsi tra Comune, Pro Loco e social, e Giroventi li raccoglie in un unico posto con mappa e parcheggi.</p></details>
+    <details><summary>Garantite partecipanti o clienti?</summary><p>No, e diffida di chi lo promette. Possiamo mostrarti numeri veri e datati e curare bene la scheda del tuo evento o della tua attività.</p></details>
+  </section>
+
+  <section class="block" id="contatto" aria-label="Modulo di contatto">
+    <h2>Lasciaci un contatto</h2>
+    <p class="sub">Il modulo arriva direttamente a <strong>info@giroventi.it</strong>, senza aprire la tua app email. Usiamo i dati solo per risponderti su questa richiesta: dettagli nella <a href="../privacy.html">Privacy Policy</a>.</p>
+    <div class="form-card">
+      <form id="collaboraForm" novalidate>
+        <label>Nome e organizzazione *
+          <input id="coName" type="text" autocomplete="organization" placeholder="Es. Maria — Pro Loco di… / Ristorante…" required>
+        </label>
+        <label>Città *
+          <input id="coCity" type="text" autocomplete="address-level2" placeholder="Città degli eventi o dell'attività" required>
+        </label>
+        <label>Tipo di collaborazione *
+          <select id="coType" required>
+            <option value="">Scegli…</option>
+            <option>Segnalare i miei eventi</option>
+            <option>Partnership locale</option>
+            <option>Interesse futuro: evento in evidenza</option>
+            <option>Altro / voglio informazioni</option>
+          </select>
+        </label>
+        <label>Email o telefono per risponderti *
+          <input id="coContact" type="text" autocomplete="email" placeholder="Dove possiamo ricontattarti" required>
+        </label>
+        <label>Messaggio
+          <textarea id="coNotes" placeholder="Raccontaci in due righe: che eventi organizzi, che idea hai, link utili…"></textarea>
+        </label>
+        <input id="coBotcheck" class="honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <label class="consent-row">
+          <input id="coPrivacy" type="checkbox" required>
+          <span>Ho letto la <a href="../privacy.html" target="_blank" rel="noopener">Privacy Policy</a> e acconsento a essere ricontattato su questa richiesta. *</span>
+        </label>
+        <button class="btn primary" id="coSend" type="submit">Invia richiesta</button>
+        <p class="form-msg" id="coMsg" role="status" aria-live="polite"></p>
+        <p class="note" id="coFallback" hidden>Se l'invio non funziona, scrivici direttamente a <a href="mailto:info@giroventi.it?subject=Collabora%20con%20Giroventi">info@giroventi.it</a>.</p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p><strong>Giroventi</strong> — eventi da fonti pubbliche, con link alla fonte in ogni scheda. Date e orari possono cambiare: verifica sempre sul sito ufficiale prima di partire.</p>
+  <nav aria-label="Collegamenti">
+    <a href="../">Home eventi</a>
+    <a href="../eventi/">Eventi per città</a>
+    <a href="../weekend/">Eventi del weekend</a>
+    <a href="../faq/">FAQ</a>
+    <a href="../privacy.html">Privacy Policy</a>
+    <a href="../cookie.html">Cookie Policy</a>
+    <a href="../termini.html">Termini d'uso</a>
+    <a href="mailto:info@giroventi.it">info@giroventi.it</a>
+  </nav>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  /* Tema chiaro/scuro: stessa scelta ricordata della home */
+  var btn=document.getElementById("themeToggle");
+  var MOON='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8Z"/></svg>';
+  var SUN='<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>';
+  function syncTheme(){
+    var dark=document.documentElement.dataset.theme==="dark";
+    btn.innerHTML=dark?SUN:MOON;
+    btn.setAttribute("aria-label",dark?"Attiva modalità chiara":"Attiva modalità scura");
+    btn.title=dark?"Modalità chiara":"Modalità scura";
+  }
+  btn.addEventListener("click",function(){
+    var next=document.documentElement.dataset.theme==="dark"?"light":"dark";
+    document.documentElement.dataset.theme=next;
+    try{localStorage.setItem("giroventi-theme",next);}catch(e){}
+    syncTheme();
+  });
+  syncTheme();
+
+  /* Le tre card preselezionano il tipo di collaborazione nel modulo */
+  document.querySelectorAll("[data-tipo]").forEach(function(a){
+    a.addEventListener("click",function(){
+      document.getElementById("coType").value=a.getAttribute("data-tipo");
+    });
+  });
+
+  /* Invio diretto in pagina via Web3Forms esistente, senza app email:
+     oggetto "Collabora con Giroventi", solo campo italiano "Messaggio",
+     nessuna informazione tecnica. */
+  var WEB3FORMS_KEY="9e309ecc-f9f5-4084-a23e-bc170899e0a8";
+  /* Statistiche anonime GoatCounter, solo con consenso Statistiche */
+  function analyticsAllowed(){try{var c=JSON.parse(localStorage.getItem("giroventi-consent"));return !!(c&&c.analytics);}catch(e){return false;}}
+  function trackCollabora(){
+    if(!analyticsAllowed())return;
+    if(window.goatcounter&&window.goatcounter.count){try{window.goatcounter.count({path:"/modulo/collabora-inviato",event:true});}catch(e){}}
+  }
+  if(analyticsAllowed()){
+    var gc=document.createElement("script");gc.async=true;
+    gc.dataset.goatcounter="https://giroventi.goatcounter.com/count";
+    gc.src="https://gc.zgo.at/count.js";document.head.appendChild(gc);
+  }
+  var form=document.getElementById("collaboraForm");
+  form.addEventListener("submit",function(ev){
+    ev.preventDefault();
+    var v=function(id){return document.getElementById(id).value.trim();};
+    var msg=document.getElementById("coMsg");
+    var btn=document.getElementById("coSend");
+    function fail(text){msg.className="form-msg is-error";msg.textContent=text;}
+    if(document.getElementById("coBotcheck").value){ /* bot: finto successo */
+      msg.className="form-msg is-success";
+      msg.textContent="Grazie! Richiesta inviata ✅ Ti rispondiamo da info@giroventi.it.";
+      return;
+    }
+    if(!v("coName")||!v("coCity")||!v("coType")||!v("coContact")){
+      fail("Compila i campi con *: nome e organizzazione, città, tipo di collaborazione e recapito per risponderti.");
+      return;
+    }
+    var contact=v("coContact");
+    var looksEmail=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(contact);
+    var looksPhone=/^[+0-9][0-9\s().-]{6,}$/.test(contact);
+    if(!looksEmail&&!looksPhone){
+      fail("Il recapito non sembra un'email o un numero di telefono valido: ricontrollalo.");
+      return;
+    }
+    if(!document.getElementById("coPrivacy").checked){
+      fail("Per inviare, conferma di aver letto la Privacy Policy.");
+      return;
+    }
+    var body=["Richiesta di collaborazione Giroventi","",
+      "Nome e organizzazione: "+v("coName"),
+      "Città: "+v("coCity"),
+      "Tipo di collaborazione: "+v("coType"),
+      "Recapito per rispondere: "+contact,
+      "Messaggio: "+(v("coNotes")||"-")].join("\n");
+    btn.disabled=true;btn.textContent="Invio in corso…";
+    msg.className="form-msg";msg.textContent="Invio in corso…";
+    fetch("https://api.web3forms.com/submit",{
+      method:"POST",
+      headers:{"Content-Type":"application/json",Accept:"application/json"},
+      body:JSON.stringify({access_key:WEB3FORMS_KEY,subject:"Collabora con Giroventi",
+        from_name:"Giroventi",botcheck:false,Messaggio:body})
+    }).then(function(r){return r.json().catch(function(){return {};}).then(function(j){return{ok:r.ok,json:j};});})
+    .then(function(res){
+      if(!res.ok||res.json.success!==true)throw new Error("send failed");
+      msg.className="form-msg is-success";
+      msg.textContent="Grazie! Richiesta inviata ✅ Ti rispondiamo da info@giroventi.it.";
+      btn.textContent="Inviato ✓";trackCollabora();
+    }).catch(function(){
+      msg.className="form-msg is-error";
+      msg.textContent="Invio non riuscito. Riprova, oppure scrivici direttamente qui sotto.";
+      document.getElementById("coFallback").hidden=false;
+      btn.disabled=false;btn.textContent="Invia richiesta";
+    });
+  });
+})();
+</script>
+</body>
+</html>
