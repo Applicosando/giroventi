@@ -204,7 +204,7 @@ const state = {
 const $ = (id) => document.getElementById(id);
 const els = {};
 ["metaLine","searchInput","clearSearch","nearBtn","radiusRow","radiusChips","clearPos",
- "dateChips","catChips","dateSingle","dateFrom","dateTo","dateClear","dateNote","latestList","map","listTitle","listSub","emptyState","eventList",
+ "dateChips","catChips","dateSingle","dateFrom","dateTo","dateClear","dateNote","latestList","latestTitle","latestSub","map","listTitle","listSub","emptyState","eventList",
  "shortcutChips","regionSelect","citySelect","resetArea","favAlert",
  "detailOverlay","detailContent","detailClose",
  "geoOverlay","geoConfirm","geoCancel","geoMsg",
@@ -867,21 +867,54 @@ function startChunkedList(list) {
   }, { rootMargin: "1000px 0px" });
   listObserver.observe(sentinel);
 }
-function renderLatest() {
-  if (!els.latestList || els.latestList.childElementCount) return;
-  const latest = state.events.slice().sort((a,b)=>(Number(b.id)||0)-(Number(a.id)||0)).slice(0,12);
+function latestContext() {
+  if (state.view === "preferiti") return { title: "Ultimi pubblicati tra i preferiti", empty: "Nessun preferito con questi filtri." };
+  if (state.cap) {
+    const capLabel = "CAP " + state.cap.code + (state.cap.name ? " (" + state.cap.name + ")" : "");
+    return state.cap.unresolved
+      ? { title: "Ultimi pubblicati vicino al " + capLabel, empty: "CAP non riconosciuto: controlla le 5 cifre." }
+      : { title: "Ultimi pubblicati vicino al " + capLabel, empty: "Nessun evento pubblicato entro " + state.radius + " km da questo CAP con questi filtri." };
+  }
+  if (state.area) return {
+    title: state.area.kind === "city" ? "Ultimi pubblicati a " + state.area.name : "Ultimi pubblicati · " + state.area.name,
+    empty: "Nessun evento pubblicato in questa zona con questi filtri."
+  };
+  if (state.userPos && !norm(state.query)) return { title: "Ultimi pubblicati vicino a te", empty: "Nessun evento pubblicato entro " + state.radius + " km da te con questi filtri." };
+  if (norm(state.query)) return { title: "Ultimi pubblicati per \u201c" + state.query.trim() + "\u201d", empty: "Nessun evento pubblicato per questa ricerca con questi filtri." };
+  return { title: "Ultimi pubblicati", empty: "Nessun evento pubblicato con questi filtri." };
+}
+function renderLatest(list) {
+  if (!els.latestList) return;
+  const context = latestContext();
+  const latest = (list || []).slice().sort((a,b)=>(Number(b.id)||0)-(Number(a.id)||0)).slice(0,12);
+  if (els.latestTitle) els.latestTitle.textContent = context.title;
+  if (els.latestSub) {
+    const total = (list || []).length;
+    els.latestSub.textContent = !total ? "Nessun evento in questa zona o con questi filtri"
+      : total <= 12 ? (total === 1 ? "1 evento in questa zona o con questi filtri" : total + " eventi in questa zona o con questi filtri")
+      : "I 12 più recenti tra " + total + " eventi";
+  }
+  els.latestList.replaceChildren();
+  if (!latest.length) {
+    const empty = el("p", "latest-empty", context.empty);
+    els.latestList.appendChild(empty);
+    return;
+  }
   latest.forEach((e)=>{
     const b=el("button","latest-item"); b.type="button";
     const photos=photosOf(e);
     if (photos.length) { const img=el("img","latest-thumb"); img.src=photos[0]; img.alt=""; img.loading="lazy"; img.decoding="async"; img.referrerPolicy="no-referrer"; img.addEventListener("error",()=>{const sp=el("span","latest-thumb",catOf(e).icon); img.replaceWith(sp);}); b.appendChild(img); }
     else b.appendChild(el("span","latest-thumb",catOf(e).icon));
-    const body=el("span"); body.append(el("h3",null,e.title),el("p",null,"📍 "+[e.city,e.zone].filter(Boolean).join(" · ")),el("p",null,"🗓️ "+dateRange(e)));
+    const body=el("span");
+    const distance = typeof e._capKm === "number" ? " · a " + fmtKm(e._capKm) + " dal CAP"
+      : typeof e._km === "number" ? " · a " + fmtKm(e._km) + " da te" : "";
+    body.append(el("h3",null,e.title),el("p",null,"📍 "+[e.city,e.zone].filter(Boolean).join(" · ")+distance),el("p",null,"🗓️ "+dateRange(e)));
     b.appendChild(body); b.addEventListener("click",()=>openDetail(e)); els.latestList.appendChild(b);
   });
 }
 function render() {
-  renderLatest();
   const list = filteredEvents();
+  renderLatest(list);
   const areaLabel = state.area ? state.area.name : null;
   els.listTitle.textContent = state.view === "preferiti" ? "❤️ I tuoi preferiti"
     : state.cap
