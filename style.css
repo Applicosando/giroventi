@@ -944,3 +944,5 @@ html[data-theme="dark"] .zone-box{background:#14201d}
   html body main .controls .date-picker{order:4!important}
   html body main .controls #catChips{order:5!important}
 }
+
+.badge.big-event{background:#fff1c2;color:#7a4b00;border:1px solid #e8b93e;font-weight:800}

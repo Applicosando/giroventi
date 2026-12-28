@@ -823,6 +823,7 @@ function cardFor(e) {
     body.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
   if (typeof e._capKm === "number")
     body.appendChild(el("span", "badge", "A " + fmtKm(e._capKm) + " dal CAP"));
+  if (e.bigEvent) body.appendChild(el("span", "badge big-event", "⭐ Grande evento"));
   if (e.price)
     body.appendChild(el("span", "badge price", "🎟️ " + e.price));
   if (e.parking && e.parking.length)
@@ -1042,6 +1043,7 @@ function openDetail(e) {
   box.appendChild(h);
   box.appendChild(favButton(e, true));
   const pc=participationControls(e); if(pc) box.appendChild(pc);
+  if (e.bigEvent) box.appendChild(el("span", "badge big-event", "⭐ Grande evento · riferimento ufficiale"));
   if (isClosing(e)) box.appendChild(el("span", "badge closing", closingLabel(e)));
   if (typeof e._km === "number")
     box.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
