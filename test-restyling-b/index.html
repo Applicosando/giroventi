@@ -21,6 +21,7 @@ header img{width:50px;height:50px;border-radius:14px}
 .btn{padding:11px 18px;border-radius:999px;font-weight:800;border:1px solid #0002;background:#fff;color:#12261b;cursor:pointer}
 body.dark .btn{background:#123038;color:#eef7f0;border-color:#fff3}
 .btn.green{background:#087f4d;color:#fff;border:0}
+.btn.collab{white-space:nowrap}
 main{padding:0 5vw 90px;max-width:1500px;margin:auto}
 .hero h1{font-size:clamp(34px,5vw,64px);line-height:.98;letter-spacing:-.05em;margin:10px 0}
 .hero p{font-size:18px;opacity:.8;max-width:720px}
@@ -74,7 +75,7 @@ dialog::backdrop{background:#0008}
 .dbody{padding:22px}.dbody img{width:100%;max-height:300px;object-fit:cover;border-radius:18px}
 .close{float:right;border:0;background:#eee;width:38px;height:38px;border-radius:50%;font-size:18px;cursor:pointer}
 @media(max-width:900px){
- header{padding:12px 16px}.tag{display:none}.brand{font-size:24px}
+ header{padding:12px 12px;gap:7px}.tag{display:none}.brand{font-size:21px}header img{width:40px;height:40px}.btn{padding:9px 11px;font-size:13px}.btn.collab{padding:9px 10px}
  main{padding:0 16px 96px}.layout{grid-template-columns:1fr}
  #map{height:46vh;min-height:320px}
  .cards-all{grid-template-columns:1fr}
@@ -90,7 +91,7 @@ dialog::backdrop{background:#0008}
  <img src="../icon-192.png" alt="Giroventi">
  <div><div class="brand">Giroventi</div><div class="tag">Eventi vicino a te, in tutta Italia</div></div>
  <div class="sp"></div>
- <a class="btn" href="../collabora/">Collabora</a>
+ <a class="btn collab" href="../collabora/">Collabora con noi</a>
  <button class="btn" id="theme" aria-label="Tema chiaro/scuro">🌙</button>
  <a class="btn green" href="../">Accedi</a>
 </header>
