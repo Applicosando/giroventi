@@ -32,10 +32,32 @@ body.dark .search{background:#123038}
 .chip{border:1px solid #0002;background:#fff;padding:9px 14px;border-radius:999px;font-weight:800;cursor:pointer;color:#12261b}
 body.dark .chip{background:#123038;color:#eef7f0;border-color:#fff3}
 .chip.on{background:#087f4d;color:#fff;border-color:#087f4d}
-.layout{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:start}
+.layout{display:grid;grid-template-columns:1.6fr .85fr;gap:18px;align-items:start}
 #map{height:62vh;min-height:420px;border-radius:28px;box-shadow:0 18px 45px #0002;z-index:0}
 .count{font-weight:900;margin:4px 0 12px}
-.cards{display:grid;gap:14px;max-height:62vh;overflow:auto;padding-right:4px}
+.latest{background:#fff;border-radius:24px;padding:16px;box-shadow:0 12px 32px #0001}
+body.dark .latest{background:#123038}
+.latest h2{margin:0 0 4px;font-size:20px;letter-spacing:-.02em}
+.latest .sub{opacity:.7;font-size:13px;margin-bottom:12px}
+.latest .cards{display:grid;gap:10px}
+.mini{display:flex;gap:10px;align-items:center;cursor:pointer;border-radius:16px;padding:8px}
+.mini:hover{background:#087f4d14}
+.mini img,.mini .noimg{width:64px;height:64px;flex:0 0 64px;border-radius:12px;object-fit:cover}
+.mini .noimg{display:grid;place-items:center;font-size:22px}
+.mini h3{margin:0 0 3px;font-size:15px;line-height:1.2}
+.mini .meta{font-size:12.5px}
+.all-events{margin-top:34px}
+.all-events h2{font-size:clamp(24px,3vw,36px);letter-spacing:-.03em;margin:0 0 4px}
+.all-events .count{opacity:.8;font-weight:700;margin-bottom:16px}
+.cards-all{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px}
+.datebar{display:flex;gap:10px;flex-wrap:wrap;align-items:end;margin:0 0 18px;background:#fff;border-radius:20px;padding:12px 14px;box-shadow:0 10px 28px #0001}
+body.dark .datebar{background:#123038}
+.datebar label{display:grid;gap:4px;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;opacity:.85}
+.datebar input{border:1px solid #0002;border-radius:12px;padding:9px 10px;font:inherit;font-size:14px;background:transparent;color:inherit}
+body.dark .datebar input{border-color:#fff3;color-scheme:dark}
+.datebar .sep{align-self:center;opacity:.5;font-weight:900}
+.datebar button{border:1px solid #0002;background:transparent;color:inherit;border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer}
+.datebar .active-note{font-size:13px;font-weight:800;color:#087f4d;align-self:center}
 .card{background:#fff;border-radius:22px;padding:14px;box-shadow:0 12px 32px #0001;cursor:pointer}
 body.dark .card{background:#123038}
 .card img{width:100%;height:150px;object-fit:cover;border-radius:16px;background:#e8f2e9}
@@ -54,7 +76,9 @@ dialog::backdrop{background:#0008}
 @media(max-width:900px){
  header{padding:12px 16px}.tag{display:none}.brand{font-size:24px}
  main{padding:0 16px 96px}.layout{grid-template-columns:1fr}
- #map{height:46vh;min-height:320px}.cards{max-height:none;overflow:visible}
+ #map{height:46vh;min-height:320px}
+ .cards-all{grid-template-columns:1fr}
+ .datebar label{flex:1 1 42%}.datebar input{width:100%}
  .bottombar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;background:#12261b;color:#fff;border-radius:24px;padding:10px;justify-content:space-around;z-index:1000;box-shadow:0 16px 40px #0005}
  .bottombar a{font-size:12px;font-weight:800;text-align:center}
 }
@@ -84,24 +108,38 @@ dialog::backdrop{background:#0008}
    <button class="chip" data-w="weekend">Weekend</button>
    <button class="chip" data-w="free">Gratis</button>
   </div>
+  <div class="datebar" aria-label="Filtro per data">
+   <label>Data singola<input type="date" id="dSingle"></label>
+   <span class="sep">oppure</span>
+   <label>Dal<input type="date" id="dFrom"></label>
+   <label>Al<input type="date" id="dTo"></label>
+   <button type="button" id="dReset">Azzera date</button>
+   <span class="active-note" id="dNote"></span>
+  </div>
  </section>
  <section class="layout">
   <div id="map" aria-label="Mappa eventi"></div>
-  <div>
-   <div class="count" id="count">Carico eventi veri…</div>
-   <div class="cards" id="cards"></div>
-  </div>
+  <aside class="latest">
+   <h2>Ultimi pubblicati</h2>
+   <div class="sub">Gli eventi aggiunti più di recente su Giroventi</div>
+   <div class="cards" id="latest"></div>
+  </aside>
+ </section>
+ <section class="all-events" id="elenco">
+  <h2 id="listTitle">Tutti gli eventi</h2>
+  <div class="count" id="count">Carico eventi veri…</div>
+  <div class="cards-all" id="cards"></div>
  </section>
 </main>
 <nav class="bottombar">
- <a href="#map">🗺️<br>Mappa</a><a href="#cards">🎟️<br>Eventi</a><a href="../">📍<br>Vicino a me</a><a href="../">❤️<br>Preferiti</a><a href="../collabora/">＋<br>Aggiungi</a>
+ <a href="#map">🗺️<br>Mappa</a><a href="#elenco">🎟️<br>Eventi</a><a href="../">📍<br>Vicino a me</a><a href="../">❤️<br>Preferiti</a><a href="../collabora/">＋<br>Aggiungi</a>
 </nav>
 <dialog id="detail"><div class="dbody" id="dbody"></div></dialog>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 const $=s=>document.querySelector(s);
-let ALL=[],VIEW=[],WHEN='all';
+let ALL=[],VIEW=[],WHEN='all',DSINGLE='',DFROM='',DTO='';
 const map=L.map('map',{scrollWheelZoom:true}).setView([42.8,12.8],6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'Leaflet | © OpenStreetMap contributors'}).addTo(map);
 let layer=null;
@@ -133,7 +171,16 @@ const fmt=d=>{if(!d)return'';const x=new Date(d+'T12:00:00');return x.toLocaleDa
 const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function dates(e){return e.startDate&&e.endDate&&e.startDate!==e.endDate?`Dal ${fmt(e.startDate)} al ${fmt(e.endDate)}`:fmt(e.startDate||e.endDate)}
 function img(e){return (e.images&&e.images[0])||e.imageUrl||''}
+function inDates(e){
+ if(!DSINGLE&&!DFROM&&!DTO)return true;
+ const s=e.startDate||e.endDate, en=e.endDate||e.startDate;
+ if(!s)return false;
+ if(DSINGLE)return s<=DSINGLE&&en>=DSINGLE;
+ const from=DFROM||'0000-01-01', to=DTO||'9999-12-31';
+ return s<=to&&en>=from;
+}
 function inWhen(e){
+ if(!inDates(e))return false;
  const today=new Date();today.setHours(0,0,0,0);
  const s=new Date((e.startDate||e.endDate)+'T00:00:00'), en=new Date((e.endDate||e.startDate)+'T23:59:59');
  if(WHEN==='today')return s<=today&&en>=today;
@@ -148,10 +195,12 @@ function render(submit=false){
   VIEW=ALL.filter(e=>inWhen(e)&&e.city===city);
   $('#heroTitle').textContent=`Eventi a ${city}`;
   $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi a ${city}`;
+  $('#listTitle').textContent=`Tutti gli eventi a ${city}`;
  }else{
   VIEW=ALL.filter(e=>inWhen(e)&&(!q||norm([e.title,e.city,e.zone,e.venue,e.category].join(' ')).includes(q)));
   $('#heroTitle').textContent=q?`Risultati per “${raw}”`:'La mappa degli eventi vicino a te.';
   $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi veri · ${new Set(VIEW.map(e=>e.city)).size} città`;
+  $('#listTitle').textContent=q?'Tutti i risultati':'Tutti gli eventi';
  }
  VIEW.sort((a,b)=>(a.startDate||'').localeCompare(b.startDate||''));
  if(layer)map.removeLayer(layer);
@@ -172,14 +221,14 @@ function render(submit=false){
   map.setView([med(lats),med(lngs)],zoom,{animate:true});
  }else if(pts.length&&q)map.fitBounds(pts,{padding:[35,35],maxZoom:11});
  if(!q)map.setView([42.8,12.8],6);
- $('#cards').innerHTML=VIEW.slice(0,250).map((e,i)=>`
+ $('#cards').innerHTML=VIEW.map((e,i)=>`
   <article class="card" data-i="${i}">
    ${img(e)?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(img(e))}" alt="">`:`<div class="noimg">Foto non disponibile</div>`}
    <h3>${esc(e.title)}</h3>
    <div class="meta">📍 ${esc(e.city)}${e.venue?' · '+esc(e.venue):''}<br>🗓️ ${esc(dates(e))}${e.hours?' · '+esc(e.hours):''}<br>🅿️ ${e.parking&&e.parking.length?esc(e.parking[0].name):'Parcheggio da verificare'}</div>
    <span class="badge">${esc(e.category||'evento')}</span>
   </article>`).join('')||'<p>Nessun evento trovato. Prova un’altra città.</p>';
- document.querySelectorAll('.card').forEach(c=>c.onclick=()=>openDetail(VIEW[+c.dataset.i]));
+ document.querySelectorAll('#cards .card').forEach(c=>c.onclick=()=>openDetail(VIEW[+c.dataset.i]));
 }
 function openDetail(e){
  $('#dbody').innerHTML=`<button class="close" onclick="document.querySelector('#detail').close()">×</button>
@@ -195,12 +244,28 @@ function openDetail(e){
 $('#searchForm').onsubmit=e=>{e.preventDefault();render(true)};
 $('#q').oninput=()=>render();
 document.querySelectorAll('#when .chip').forEach(b=>b.onclick=()=>{document.querySelectorAll('#when .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');WHEN=b.dataset.w;render(true)});
+function renderLatest(){
+ const latest=[...ALL].sort((a,b)=>(b.id||0)-(a.id||0)).slice(0,6);
+ $('#latest').innerHTML=latest.map(e=>`
+  <article class="mini" data-id="${e.id}">
+   ${img(e)?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(img(e))}" alt="">`:`<div class="noimg">${catIcon(e)}</div>`}
+   <div><h3>${esc(e.title)}</h3><div class="meta">📍 ${esc(e.city)}<br>🗓️ ${esc(dates(e))}</div></div>
+  </article>`).join('');
+ document.querySelectorAll('#latest .mini').forEach(c=>c.onclick=()=>{const e=ALL.find(x=>x.id==c.dataset.id);if(e)openDetail(e)});
+}
+function dateNote(){
+ $('#dNote').textContent=DSINGLE?`Eventi attivi il ${fmt(DSINGLE)}`:(DFROM||DTO)?`Eventi attivi ${DFROM?'dal '+fmt(DFROM):''}${DFROM&&DTO?' ':''}${DTO?'al '+fmt(DTO):''}`:'';
+}
+$('#dSingle').onchange=e=>{DSINGLE=e.target.value;if(DSINGLE){DFROM=DTO='';$('#dFrom').value='';$('#dTo').value=''}dateNote();render(true)};
+const rangeChange=()=>{DFROM=$('#dFrom').value;DTO=$('#dTo').value;if(DFROM||DTO){DSINGLE='';$('#dSingle').value=''}if(DFROM&&DTO&&DFROM>DTO){[DFROM,DTO]=[DTO,DFROM];$('#dFrom').value=DFROM;$('#dTo').value=DTO}dateNote();render(true)};
+$('#dFrom').onchange=rangeChange;$('#dTo').onchange=rangeChange;
+$('#dReset').onclick=()=>{DSINGLE=DFROM=DTO='';$('#dSingle').value='';$('#dFrom').value='';$('#dTo').value='';dateNote();render(true)};
 $('#theme').onclick=()=>{document.body.classList.toggle('dark');$('#theme').textContent=document.body.classList.contains('dark')?'☀️':'🌙'};
 (async()=>{
  const names=['events.json',...Array.from({length:25},(_,i)=>`events-${i+2}.json`)];
  const parts=await Promise.all(names.map(n=>fetch('../'+n).then(r=>r.ok?r.json():[]).catch(()=>[])));
  ALL=parts.flatMap(d=>Array.isArray(d)?d:(d.events||[]));
- render();
+ renderLatest();render();
 })();
 </script>
 </body>
