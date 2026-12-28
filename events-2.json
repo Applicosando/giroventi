@@ -557,10 +557,8 @@
    "endDate": "2027-01-06",
    "hours": "da giovedì a domenica fino al 20 dic, poi tutti i giorni; orari variabili per giornata",
    "id": 459,
-   "imageUrl": "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-di-Natale-Arezzo-Toscana.jpg",
-   "images": [
-    "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-di-Natale-Arezzo-Toscana.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 43.465179,
    "lng": 11.88728,
    "parking": [
@@ -589,8 +587,8 @@
    "price": "10 euro alla cassa",
    "region": "Toscana",
    "scope": "arezzo",
-   "sourceName": "DoveVado",
-   "sourceUrl": "https://dovevado.net/mercatini-di-natale-arezzo/",
+   "sourceName": "Arezzo Città del Natale",
+   "sourceUrl": "https://www.arezzocittadelnatale.it/",
    "startDate": "2026-11-14",
    "title": "Fortezza del Natale e Casa di Babbo Natale",
    "venue": "Fortezza Medicea",
@@ -604,12 +602,8 @@
    "endDate": "2027-01-06",
    "hours": "10:00-21:00 da giovedì a domenica, tutti i giorni dal 22 dic; 24 e 31 dic fino alle 18:00, 1 e 4-6 gen dalle 12:00",
    "id": 458,
-   "imageUrl": "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-di-Natale-Arezzo-Toscana.jpg",
-   "images": [
-    "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-di-Natale-Arezzo-Toscana.jpg",
-    "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-natale-Arezzo-Eurochocolate.jpeg",
-    "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-di-Natale-Arezzo-Piazza-grande.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 43.466847,
    "lng": 11.884144,
    "parking": [
@@ -638,8 +632,8 @@
    "price": "gratis",
    "region": "Toscana",
    "scope": "arezzo",
-   "sourceName": "DoveVado",
-   "sourceUrl": "https://dovevado.net/mercatini-di-natale-arezzo/",
+   "sourceName": "Arezzo Città del Natale",
+   "sourceUrl": "https://www.arezzocittadelnatale.it/",
    "startDate": "2026-11-14",
    "title": "Grande Mercatino ed Eurochocolate",
    "venue": "Parco Il Prato",
@@ -653,10 +647,8 @@
    "endDate": "2027-01-06",
    "hours": "giovedì e venerdì 14:30-18:30, sabato e domenica 10:00-19:00, poi tutti i giorni tranne Natale",
    "id": 460,
-   "imageUrl": "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-di-Natale-Arezzo-Toscana.jpg",
-   "images": [
-    "https://dovevado.net/wp-content/uploads/2026/12/Mercatini-di-Natale-Arezzo-Toscana.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 43.466552,
    "lng": 11.882771,
    "parking": [
@@ -685,8 +677,8 @@
    "price": "7 euro, ridotto 5 euro",
    "region": "Toscana",
    "scope": "arezzo",
-   "sourceName": "DoveVado",
-   "sourceUrl": "https://dovevado.net/mercatini-di-natale-arezzo/",
+   "sourceName": "Arezzo Città del Natale",
+   "sourceUrl": "https://www.arezzocittadelnatale.it/",
    "startDate": "2026-11-20",
    "title": "Estra Terrestre",
    "venue": "Palazzo della Provincia",

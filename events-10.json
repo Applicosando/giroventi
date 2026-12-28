@@ -193,8 +193,8 @@
    "price": null,
    "region": "Sicilia",
    "scope": "gela",
-   "sourceName": "Buzz Event Map",
-   "sourceUrl": "https://buzzeventmap.com/eventi/caltanissetta/gela",
+   "sourceName": "LiveTicket – Teatro Antidoto, Gela",
+   "sourceUrl": "https://lb.liveticket.it/evento.aspx?Id=707829&InstantBuy=1&CallingPageUrl=http%3a%2f%2fwww.liveticket.it%2fteatroantidoto",
    "startDate": "2027-01-19",
    "title": "Non è vero ma ci credo – Gino Astorina",
    "venue": "Teatro Antidoto",
@@ -374,11 +374,8 @@
    "endDate": "2027-01-10",
    "hours": null,
    "id": 90,
-   "imageUrl": "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg",
-   "images": [
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg",
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg?v=1795878107"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 44.40845,
    "lng": 8.923135,
    "parking": [
@@ -422,12 +419,8 @@
    "endDate": "2027-01-17",
    "hours": "Feriali 15:00-24:00; festivi 10:30-24:00; dal 23 dicembre al 6 gennaio orario festivo",
    "id": 91,
-   "imageUrl": "https://www.mentelocale.it/repository/contenuti/horizontal/148992.jpg?v=1796032502",
-   "images": [
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148992.jpg?v=1796032502",
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg",
-    "https://www.mentelocale.it/repository/contenuti/horizontal/148960.jpg?v=1795878107"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 44.413356,
    "lng": 8.922274,
    "parking": [

@@ -183,8 +183,8 @@
    "price": "Non indicato",
    "region": "Sicilia",
    "scope": "monreale",
-   "sourceName": "Buzz Event Map",
-   "sourceUrl": "https://buzzeventmap.com/event/d8b2fef1-a16c-436a-8927-cbe6fbf7fb13",
+   "sourceName": "Monreale Città degli Eventi",
+   "sourceUrl": "https://www.facebook.com/monrealeventi/posts/pfbid04UWMN1C9VhZrWmfN99ZMhTrkL86krtoCRGi1H5kziGhxHeLYmPknXHbFVkCoknorl",
    "startDate": "2026-12-18",
    "title": "Monreale celebra Elisa Messina",
    "venue": "Complesso monumentale Guglielmo II",
@@ -408,8 +408,8 @@
    "price": null,
    "region": "Umbria",
    "scope": "montefalco",
-   "sourceName": "EventiOK",
-   "sourceUrl": "https://eventiok.it/eventi/magia-del-natale-montefalco/",
+   "sourceName": "Comune di Montefalco (Instagram)",
+   "sourceUrl": "https://www.instagram.com/p/DgcmAUUgCpz/",
    "startDate": "2026-12-26",
    "title": "Magia del Natale a Montefalco",
    "venue": "Piazza del Comune",
@@ -1038,11 +1038,8 @@
    "endDate": "2027-01-10",
    "hours": null,
    "id": 54,
-   "imageUrl": "https://www.trovanapoli.it/img/condivisione/san-gregorio-armeno.jpg",
-   "images": [
-    "https://www.trovanapoli.it/img/condivisione/san-gregorio-armeno.jpg",
-    "https://www.trovanapoli.it/img/foto/san-gregorio-armeno-960.webp"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.84940438,
    "lng": 14.25813326,
    "parking": [
@@ -1766,9 +1763,7 @@
    "hours": "tutti i giorni dalle 11:30 fino a sera; street food e negozio di Natale 11:30-21:30",
    "id": 1116,
    "imageUrl": null,
-   "images": [
-    "https://www.santiesagre.com/img/eventi/nemi-borghi-di-natale/nemi-borghi-di-natale-locandina-2026-b53654b4-1080.webp"
-   ],
+   "images": [],
    "lat": 41.7202,
    "lng": 12.71333,
    "parking": [
@@ -1783,8 +1778,8 @@
    "price": "Ingresso gratuito",
    "region": "Lazio",
    "scope": "roma",
-   "sourceName": "Santi e Sagre",
-   "sourceUrl": "https://www.santiesagre.com/it/lazio/nemi/borghi-di-natale-a-nemi/",
+   "sourceName": "Comune di Nemi",
+   "sourceUrl": "https://comune.nemi.rm.it/notizie/3688693/borghi-natale-nemi-5-dicembre-6-gennaio-villaggio",
    "startDate": "2026-12-04",
    "title": "Borghi di Natale a Nemi",
    "venue": "Centro storico, Palazzo Ruspoli e Piazza Umberto I",

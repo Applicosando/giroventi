@@ -263,10 +263,8 @@
    "endDate": "2027-01-01",
    "hours": "partite ogni giorno; orari da verificare con gli organizzatori",
    "id": 1222,
-   "imageUrl": "https://www.guidaroma.com/api/condividi/scheda/memorial-mario-di-bello-torneo-giovanile-roma?v=f4d6aba78e",
-   "images": [
-    "https://www.guidaroma.com/api/condividi/scheda/memorial-mario-di-bello-torneo-giovanile-roma?v=f4d6aba78e"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.87102,
    "lng": 12.54988,
    "parking": [
@@ -310,10 +308,8 @@
    "endDate": "2027-01-31",
    "hours": "galleria tutti i giorni 10:00-22:00; orari pista da verificare",
    "id": 1232,
-   "imageUrl": "https://www.guidaroma.com/api/condividi/scheda/pattini-piedi-porta-roma?v=6e4d099439",
-   "images": [
-    "https://www.guidaroma.com/api/condividi/scheda/pattini-piedi-porta-roma?v=6e4d099439"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.97172,
    "lng": 12.53929,
    "parking": [
@@ -1810,9 +1806,7 @@
    "hours": "21:00 il 22, 23 e 29 dicembre e 2, 7, 9 gennaio; 19:30 il 30 dicembre e 5, 8 gennaio; 18:00 il 26 dicembre e 6 gennaio; 17:00 il 27 dicembre e 3, 10 gennaio; 31 dicembre 21:45",
    "id": 954,
    "imageUrl": null,
-   "images": [
-    "https://www.guidaroma.com/api/condividi/scheda/spettacolo-ruoli-secondari-ambra-jovinelli-roma?v=12e85836db"
-   ],
+   "images": [],
    "lat": 41.89575,
    "lng": 12.50795,
    "parking": [

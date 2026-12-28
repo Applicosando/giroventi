@@ -1420,10 +1420,8 @@
    "endDate": "2027-01-01",
    "hours": "20:30 Capodanno dei bambini alla Serra; dalle 23:00 Giuliano Palma e dj set; pista di ghiaccio fino alle 3:00",
    "id": 1864,
-   "imageUrl": "https://www.santiesagre.com/img/eventi/bellaria-igea-marina-natale/bellaria-igea-marina-natale-locandina-2026-1891dbda-1200x630-intera.jpg",
-   "images": [
-    "https://www.santiesagre.com/img/eventi/bellaria-igea-marina-natale/bellaria-igea-marina-natale-locandina-2026-1891dbda-1200x630-intera.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 44.1435,
    "lng": 12.4715,
    "parking": [
@@ -1438,8 +1436,8 @@
    "price": null,
    "region": "Emilia-Romagna",
    "scope": "bellaria-igea-marina",
-   "sourceName": "Santi e Sagre / BIM Christmas",
-   "sourceUrl": "https://www.santiesagre.com/it/emilia-romagna/bellaria-igea-marina/natale-a-bellaria-igea-marina/",
+   "sourceName": "Comune di Bellaria Igea Marina",
+   "sourceUrl": "https://pagamentipa.comune.bellaria-igea-marina.rn.it/it/eventi/73607/capodanno-diffuso",
    "startDate": "2026-12-31",
    "title": "Capodanno Diffuso con Giuliano Palma",
    "venue": "Viale Paolo Guidi, cinque palchi",

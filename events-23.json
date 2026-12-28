@@ -85,10 +85,8 @@
    "endDate": "2027-01-06",
    "hours": "28 e 30 dicembre, 5 e 6 gennaio (orari da programma comunale)",
    "id": 1567,
-   "imageUrl": "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg",
-   "images": [
-    "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.6262,
    "lng": 14.3768,
    "parking": [
@@ -125,10 +123,8 @@
    "endDate": "2027-01-01",
    "hours": "dalle 18:30; dj set 23:00, fuochi 01:00",
    "id": 1570,
-   "imageUrl": "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg",
-   "images": [
-    "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.6263,
    "lng": 14.3757,
    "parking": [
@@ -203,10 +199,8 @@
    "endDate": "2026-12-31",
    "hours": "11:30",
    "id": 1569,
-   "imageUrl": "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg",
-   "images": [
-    "https://www.trovanapoli.it/img/condivisione/sorrento-piazza-tasso-fauno-bar.jpg"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.627,
    "lng": 14.372,
    "parking": [
@@ -1565,8 +1559,8 @@
    "price": null,
    "region": "Sardegna",
    "scope": "tempio-pausania",
-   "sourceName": "ANDIAMO Eventi",
-   "sourceUrl": "https://andiamoeventi.it/eventi/tempio-pausania",
+   "sourceName": "Città di Tempio Pausania (Facebook)",
+   "sourceUrl": "https://www.facebook.com/tempiopausania/posts/pfbid035V3j8iXXqD3X4ikjkShLhyo4dtqZjBh4MSPR7y5Xtvzbhc9ZEPrzBXjCr4td6fGUl",
    "startDate": "2026-12-28",
    "title": "Movin' On Up Gospel Choir - concerto di fine anno",
    "venue": "Teatro del Carmine",

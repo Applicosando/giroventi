@@ -786,9 +786,7 @@
    "hours": "lun, gio, sab, dom 9:00-13:00 e 16:00-18:30; mar, mer, ven 9:00-13:00",
    "id": 893,
    "imageUrl": null,
-   "images": [
-    "https://lazioeventi.com/wp-content/uploads/2025/11/907-albano-in-presepe-1024x678-1.jpg"
-   ],
+   "images": [],
    "lat": 41.72689,
    "lng": 12.66141,
    "parking": [
@@ -1414,10 +1412,8 @@
    "endDate": "2027-01-06",
    "hours": "orari da programma comunale",
    "id": 1562,
-   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
-   "images": [
-    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.6345,
    "lng": 14.6028,
    "parking": [
@@ -1454,10 +1450,8 @@
    "endDate": "2026-12-28",
    "hours": "19:00",
    "id": 1559,
-   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
-   "images": [
-    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.6336,
    "lng": 14.6018,
    "parking": [
@@ -1494,10 +1488,8 @@
    "endDate": "2027-01-01",
    "hours": "dalle 15:00; festa in Piazza Flavio Gioia dalle 23:00, fuochi a mezzanotte",
    "id": 1560,
-   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
-   "images": [
-    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.6342,
    "lng": 14.6025,
    "parking": [
@@ -1534,10 +1526,8 @@
    "endDate": "2027-01-01",
    "hours": "12:00",
    "id": 1561,
-   "imageUrl": "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp",
-   "images": [
-    "https://www.trovanapoli.it/img/foto/amalfi-duomo-sant-andrea-960.webp"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 40.6336,
    "lng": 14.6018,
    "parking": [

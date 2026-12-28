@@ -263,10 +263,8 @@
    "endDate": "2026-12-30",
    "hours": null,
    "id": 1169,
-   "imageUrl": "https://www.guidaroma.com/api/condividi/scheda/a-christmas-carol-teatro-tor-bella-monaca-roma?v=e6b7cc9312",
-   "images": [
-    "https://www.guidaroma.com/api/condividi/scheda/a-christmas-carol-teatro-tor-bella-monaca-roma?v=e6b7cc9312"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.86842,
    "lng": 12.63175,
    "parking": [
@@ -1601,10 +1599,8 @@
    "endDate": "2027-01-06",
    "hours": "5 gennaio 21:00; 6 gennaio 17:30",
    "id": 1098,
-   "imageUrl": "https://www.guidaroma.com/api/condividi/scheda/fiori-di-cactus-teatro-tor-bella-monaca-roma?v=53dffa9819",
-   "images": [
-    "https://www.guidaroma.com/api/condividi/scheda/fiori-di-cactus-teatro-tor-bella-monaca-roma?v=53dffa9819"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.86842,
    "lng": 12.63175,
    "parking": [
@@ -2341,10 +2337,8 @@
    "endDate": "2027-01-09",
    "hours": "calcio d'inizio ore 18:00",
    "id": 983,
-   "imageUrl": "https://www.guidaroma.com/api/condividi/scheda/partita-roma-milan-stadio-olimpico-roma?v=355b1f2125",
-   "images": [
-    "https://www.guidaroma.com/api/condividi/scheda/partita-roma-milan-stadio-olimpico-roma?v=355b1f2125"
-   ],
+   "imageUrl": "",
+   "images": [],
    "lat": 41.934,
    "lng": 12.45482,
    "parking": [
