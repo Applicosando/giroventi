@@ -203,7 +203,7 @@ const state = {
 
 const $ = (id) => document.getElementById(id);
 const els = {};
-["metaLine","searchInput","clearSearch","nearBtn","radiusRow","radiusChips","clearPos",
+["metaLine","searchInput","clearSearch","zoneInput","clearZone","zoneClear","zoneNote","nearBtn","radiusRow","radiusChips","clearPos",
  "dateChips","catChips","dateSingle","dateFrom","dateTo","dateClear","dateNote","latestList","latestTitle","latestSub","map","listTitle","listSub","emptyState","eventList",
  "shortcutChips","regionSelect","citySelect","resetArea","favAlert",
  "detailOverlay","detailContent","detailClose",
@@ -912,6 +912,32 @@ function renderLatest(list) {
     b.appendChild(body); b.addEventListener("click",()=>openDetail(e)); els.latestList.appendChild(b);
   });
 }
+function syncZoneInputs(force) {
+  const canonical = state.area ? state.area.name
+    : state.cap ? state.cap.code
+    : state.query || "";
+  const zoneValue = canonical || (state.userPos ? "Vicino a me" : "");
+  [[els.searchInput, canonical], [els.zoneInput, zoneValue]].forEach(([input, value]) => {
+    if (!input) return;
+    // Non riscrivere il campo mentre Manuel sta scrivendo: l'altro campo
+    // si sincronizza subito, questo si allinea alla forma canonica al blur/Invio.
+    if (!force && document.activeElement === input && input.value) return;
+    if (input.value !== value) input.value = value;
+  });
+  const active = !!(state.area || state.cap || norm(state.query) || state.userPos);
+  if (els.clearSearch) els.clearSearch.hidden = !(els.searchInput && els.searchInput.value);
+  if (els.clearZone) els.clearZone.hidden = !active;
+  if (els.zoneClear) els.zoneClear.hidden = !active;
+  if (els.zoneNote) {
+    els.zoneNote.textContent = state.area
+      ? (state.area.kind === "city" ? "Zona attiva: " + state.area.name : "Regione attiva: " + state.area.name)
+      : state.cap
+        ? (state.cap.unresolved ? "CAP " + state.cap.code + " non riconosciuto"
+          : "Entro " + state.radius + " km dal CAP " + state.cap.code + (state.cap.name ? " (" + state.cap.name + ")" : ""))
+        : state.userPos && !norm(state.query) ? "Entro " + state.radius + " km da te"
+        : norm(state.query) ? "Ricerca attiva: " + state.query.trim() : "";
+  }
+}
 function render() {
   const list = filteredEvents();
   renderLatest(list);
@@ -981,6 +1007,7 @@ function render() {
   }
   els.radiusRow.hidden = state.view !== "tutti" || !(state.userPos || (state.cap && !state.cap.unresolved));
   els.clearPos.hidden = !state.userPos;
+  syncZoneInputs(false);
   renderMap(list);
   syncChips();
 }
@@ -1117,6 +1144,8 @@ function syncChips() {
 function setArea(name) {
   state.view = "tutti";
   state.cap = null;
+  state.query = "";
+  state.userPos = null;
   if (!name) { state.area = null; }
   else if (REGIONS.some((r) => norm(r) === norm(name))) state.area = { kind: "region", name };
   else state.area = { kind: "city", name };
@@ -1241,14 +1270,23 @@ function bindEvents() {
     if (exact) return exact;
     if (!allowPrefix || q.length < 3) return null;
     const pref = places.filter((p) => norm(p).startsWith(q));
-    return pref.length === 1 ? pref[0] : null;
+    if (!pref.length) return null;
+    if (pref.length === 1) return pref[0];
+    // Parziale + Invio: apre la città/regione che inizia così con più eventi.
+    const counts = {};
+    state.events.forEach((e) => {
+      counts[norm(e.city)] = (counts[norm(e.city)] || 0) + 1;
+      counts[norm(e.region)] = (counts[norm(e.region)] || 0) + 1;
+    });
+    return pref.slice().sort((a, b) =>
+      (counts[norm(b)] || 0) - (counts[norm(a)] || 0) || a.length - b.length)[0];
   };
   const goToPlace = (name) => {
-    // Città/regione cercata per nome: mostra TUTTI i suoi eventi,
-    // azzerando categoria, data e raggio "vicino a me".
+    // Città/regione cercata per nome: solo i suoi eventi, ma data,
+    // periodo e categoria già scelti restano attivi (zona + data insieme).
+    state.view = "tutti";
     state.cap = null;
-    state.category = "tutti";
-    state.dateFilter = "tutti"; clearCustomDates(false);
+    state.userPos = null;
     state.query = "";
     state.area = REGIONS.some((r) => norm(r) === norm(name))
       ? { kind: "region", name } : { kind: "city", name };
@@ -1276,8 +1314,8 @@ function bindEvents() {
   };
   const goToCap = async (code) => {
     const seq = ++capSeq;
-    state.category = "tutti";
-    state.dateFilter = "tutti"; clearCustomDates(false);
+    // Anche col CAP: data/periodo e categoria già scelti restano attivi.
+    state.view = "tutti";
     state.query = "";
     state.area = null;
     state.userPos = null;
@@ -1332,54 +1370,72 @@ function bindEvents() {
   ["dateSingle","dateFrom","dateTo"].forEach((id)=>els[id]?.addEventListener("change", onCustomDate));
   els.dateClear?.addEventListener("click", ()=>clearCustomDates(true));
   let searchTimer = null;
-  els.searchInput.addEventListener("input", () => {
-    els.clearSearch.hidden = !els.searchInput.value;
-    const cap = parseCap(els.searchInput.value);
-    if (cap) { goToCap(cap); return; }
-    if (isCapLike(els.searchInput.value)) return; // CAP incompleto: aspetta le 5 cifre
+  const clearZoneFilter = (focusEl) => {
     capSeq++;
-    state.cap = null;
-    state.query = els.searchInput.value;
-    const place = resolvePlace(state.query, false);
-    if (place) { goToPlace(place); return; }
-    if (norm(state.query)) {
-      // La ricerca con la lente vince su area scelta dai menu.
-      state.area = null;
-      els.regionSelect.value = "";
-      els.citySelect.value = "";
-    }
-    // Input fluido: render dopo 140ms di pausa, Invio resta immediato.
     clearTimeout(searchTimer);
-    searchTimer = setTimeout(render, 140);
-  });
-  els.searchInput.addEventListener("keydown", (ev) => {
-    if (ev.key !== "Enter") return;
-    ev.preventDefault();
-    clearTimeout(searchTimer);
-    const cap = parseCap(els.searchInput.value);
-    if (cap) {
-      goToCap(cap);
-      els.searchInput.blur();
-      document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
-      return;
-    }
-    const place = resolvePlace(els.searchInput.value, true);
-    if (place) {
-      els.searchInput.value = place;
-      els.clearSearch.hidden = false;
-      goToPlace(place);
-    }
-    els.searchInput.blur();
-    // Porta l'utente sulla mappa della città cercata; sotto c'è l'elenco.
-    // L'header non è più fisso: basta il piccolo scroll-margin da CSS.
-    document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
-  });
-  els.clearSearch.addEventListener("click", () => {
-    capSeq++;
-    els.searchInput.value = ""; state.query = ""; state.area = null; state.cap = null;
+    state.query = ""; state.area = null; state.cap = null; state.userPos = null;
     els.regionSelect.value = ""; els.citySelect.value = "";
-    els.clearSearch.hidden = true; render(); els.searchInput.focus();
-  });
+    if (els.searchInput) els.searchInput.value = "";
+    if (els.zoneInput) els.zoneInput.value = "";
+    render();
+    syncZoneInputs(true);
+    if (focusEl) focusEl.focus();
+  };
+  const bindZoneSearch = (input, isFilterField) => {
+    if (!input) return;
+    input.addEventListener("input", () => {
+      // Sincronizza subito l'altro campo, senza perdere il cursore qui.
+      const other = isFilterField ? els.searchInput : els.zoneInput;
+      if (other && other.value !== input.value) other.value = input.value;
+      if (els.clearSearch) els.clearSearch.hidden = !(els.searchInput && els.searchInput.value);
+      if (els.clearZone) els.clearZone.hidden = !input.value;
+      if (els.zoneClear) els.zoneClear.hidden = !input.value;
+      const cap = parseCap(input.value);
+      if (cap) { goToCap(cap); return; }
+      if (isCapLike(input.value)) return; // CAP incompleto: aspetta le 5 cifre
+      capSeq++;
+      state.cap = null;
+      state.query = input.value;
+      const place = resolvePlace(state.query, false);
+      if (place) { goToPlace(place); return; }
+      if (norm(state.query)) {
+        // La ricerca testuale vince su area scelta dai menu.
+        state.area = null;
+        els.regionSelect.value = "";
+        els.citySelect.value = "";
+      }
+      // Input fluido: render dopo 140ms di pausa, Invio resta immediato.
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(render, 140);
+    });
+    input.addEventListener("keydown", (ev) => {
+      if (ev.key !== "Enter") return;
+      ev.preventDefault();
+      clearTimeout(searchTimer);
+      const cap = parseCap(input.value);
+      if (cap) {
+        goToCap(cap);
+        input.blur();
+        syncZoneInputs(true);
+        if (!isFilterField) document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
+        return;
+      }
+      const place = resolvePlace(input.value, true);
+      if (place) goToPlace(place);
+      else render();
+      input.blur();
+      syncZoneInputs(true);
+      // Dalla ricerca principale porta sulla mappa della città cercata;
+      // dal campo nella card resta lì, così Manuel può subito mettere la data.
+      if (!isFilterField) document.querySelector(".map-wrap").scrollIntoView({ behavior: "smooth" });
+    });
+    input.addEventListener("blur", () => syncZoneInputs(true));
+  };
+  bindZoneSearch(els.searchInput, false);
+  bindZoneSearch(els.zoneInput, true);
+  els.clearSearch.addEventListener("click", () => clearZoneFilter(els.searchInput));
+  els.clearZone?.addEventListener("click", () => clearZoneFilter(els.zoneInput));
+  els.zoneClear?.addEventListener("click", () => clearZoneFilter(els.zoneInput));
   els.nearBtn.addEventListener("click", () => { els.geoOverlay.hidden = false; });
   els.geoConfirm.addEventListener("click", askPosition);
   els.geoCancel.addEventListener("click", () => {

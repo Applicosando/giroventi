@@ -24,7 +24,7 @@
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
 <script>(function(){try{var t=localStorage.getItem("giroventi-theme");if(t!=="dark"&&t!=="light")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";document.documentElement.dataset.theme=t;}catch(e){}})();</script>
 <script>(function(){try{var q=new URLSearchParams(location.search);if(q.has("app")||q.get("accesso")==="1"||window.GiroventiNative)document.documentElement.classList.add("giroventi-app");}catch(e){}})();</script>
-<link rel="stylesheet" href="style.css?v=63">
+<link rel="stylesheet" href="style.css?v=64">
 <style id="critical-desktop">
 #accountBtn[hidden]{display:none!important}html.giroventi-logged-in #accountBtn{display:none!important}html:not(.giroventi-logged-in) #burgerBtn{display:none!important}html:not(.giroventi-logged-in) .header-fav,html:not(.giroventi-logged-in) .header-add{display:none!important}html.giroventi-logged-in .header-collabora{display:none!important}header .header-actions #accountBtn.account-btn{background:#157347!important;border-color:#157347!important;color:#fff!important;min-height:44px;padding:.55rem 1rem;font-weight:800}
 html[data-theme="dark"] header .header-actions #accountBtn.account-btn{background:#1d9d63!important;border-color:#1d9d63!important;color:#fff!important}
@@ -114,6 +114,17 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
   </div>
   <nav class="filters" aria-label="Filtri eventi">
     <div class="chip-group" id="dateChips"></div>
+    <div class="zone-picker" aria-label="Scegli città, zona o CAP">
+      <span class="zone-picker-label">📍 Città / Zona / CAP</span>
+      <label class="zone-box">
+        <span class="sr-only">Città, zona o CAP</span>
+        <input id="zoneInput" type="search" inputmode="search" autocomplete="off"
+               placeholder="Es. Roma, Ostia, 00100…" aria-label="Città, zona o CAP">
+        <button id="clearZone" class="clear-btn" type="button" aria-label="Azzera zona" hidden>×</button>
+      </label>
+      <button id="zoneClear" class="link-btn" type="button" hidden>Azzera zona</button>
+      <span id="zoneNote" class="zone-note" role="status"></span>
+    </div>
     <div class="date-picker" aria-label="Scegli una data o un periodo">
       <span class="date-picker-label">📅 Data</span>
       <label>Singola <input id="dateSingle" type="date"></label>
@@ -446,7 +457,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=64"></script>
+<script src="app.js?v=65"></script>
 <script type="module" src="firebase-account.js?v=8"></script>
 </body>
 </html>
