@@ -82,6 +82,12 @@ body.dark .search{background:#123038}
 .chip{border:1px solid #0002;background:#fff;padding:9px 14px;border-radius:999px;font-weight:800;cursor:pointer;color:#12261b}
 body.dark .chip{background:#123038;color:#eef7f0;border-color:#fff3}
 .chip.on{background:#087f4d;color:#fff;border-color:#087f4d}
+.cats{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 18px}
+.cats::before{content:"Categoria";margin-right:2px;font-size:12px;font-weight:900;letter-spacing:.07em;text-transform:uppercase;opacity:.65}
+.cats .chip{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.cats .n{font-size:11.5px;font-weight:900;background:#087f4d1c;color:#087f4d;border-radius:999px;padding:2px 7px}
+body.dark .cats .n{background:#ffffff1f;color:#9be7bd}
+.cats .chip.on .n{background:#ffffff30;color:#fff}
 .layout{display:grid;grid-template-columns:1.6fr .85fr;gap:18px;align-items:stretch;height:62vh;min-height:520px}
 #map{height:100%;min-height:0;border-radius:28px;box-shadow:0 18px 45px #0002;z-index:0}
 .count{font-weight:900;margin:4px 0 12px}
@@ -132,6 +138,10 @@ dialog::backdrop{background:#0008}
  #map{height:46vh;min-height:320px}
  .latest{height:auto;max-height:360px}
  .cards-all{grid-template-columns:1fr}
+ .cats{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-x:contain;padding:2px 2px 10px;margin:0 -16px 8px;padding-left:16px;padding-right:16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .cats::-webkit-scrollbar{display:none}
+ .cats::before{flex:0 0 auto}
+ .cats .chip{flex:0 0 auto;min-height:44px}
  .datebar label{flex:1 1 42%}.datebar input{width:100%}
  .bottombar{display:flex;position:fixed;left:10px;right:10px;bottom:10px;background:#12261b;color:#fff;border-radius:24px;padding:10px;justify-content:space-around;z-index:1000;box-shadow:0 16px 40px #0005}
  .bottombar a{font-size:12px;font-weight:800;text-align:center}
@@ -174,6 +184,7 @@ dialog::backdrop{background:#0008}
    <button class="chip" data-w="weekend">Weekend</button>
    <button class="chip" data-w="free">Gratis</button>
   </div>
+  <div class="cats" id="cats" aria-label="Filtro per categoria"></div>
   <div class="datebar" aria-label="Filtro per data">
    <label>Data singola<input type="date" id="dSingle"></label>
    <span class="sep">oppure</span>
@@ -205,7 +216,20 @@ dialog::backdrop{background:#0008}
 <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
 <script>
 const $=s=>document.querySelector(s);
-let ALL=[],VIEW=[],WHEN='all',DSINGLE='',DFROM='',DTO='';
+let ALL=[],VIEW=[],WHEN='all',DSINGLE='',DFROM='',DTO='',CAT='all';
+const CATEGORIES={
+ mercatino:{label:'Mercatini',icon:'🛍️'},
+ festa:{label:'Feste',icon:'🎉'},
+ musica:{label:'Musica',icon:'🎵'},
+ mostra:{label:'Mostre',icon:'🖼️'},
+ teatro:{label:'Teatro',icon:'🎭'},
+ cibo:{label:'Cibo',icon:'🍝'},
+ bambini:{label:'Bambini',icon:'🧸'},
+ sport:{label:'Sport',icon:'🏃'},
+ altro:{label:'Altro',icon:'✨'}
+};
+const catKey=e=>{const c=String(e.category||'').toLowerCase().trim();return CATEGORIES[c]?c:'altro'};
+const inCat=e=>CAT==='all'||catKey(e)===CAT;
 const map=L.map('map',{scrollWheelZoom:true}).setView([42.8,12.8],6);
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'Leaflet | © OpenStreetMap contributors'}).addTo(map);
 let layer=null;
@@ -219,7 +243,7 @@ function makeLayer(){
  });
 }
 const CAT_ICON=[[/music|concert/i,'🎵'],[/teatr|spettacol/i,'🎭'],[/bambin|famigli/i,'🧸'],[/mostr|arte|museo/i,'🖼️'],[/mercat|shopping/i,'🛍️'],[/sport/i,'⚽'],[/cinema|film/i,'🎬'],[/cibo|sagra|enogastronom/i,'🍝'],[/festa|natale|presepe/i,'🎉'],[/cultura|storia/i,'🏛️']];
-const catIcon=e=>{const c=String(e.category||'');for(const[re,i]of CAT_ICON)if(re.test(c))return i;return '📍'};
+const catIcon=e=>CATEGORIES[catKey(e)].icon;
 const norm=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,' ').replace(/[^a-z0-9]+/g,' ').trim();
 function findCity(q,submit){
  if(!q)return null;
@@ -254,18 +278,29 @@ function inWhen(e){
  if(WHEN==='free')return /gratis|gratuito|ingresso libero/i.test(e.price||'');
  return true;
 }
+function renderCats(base){
+ const counts={};base.forEach(e=>{const k=catKey(e);counts[k]=(counts[k]||0)+1});
+ const chip=(key,label,icon,n)=>`<button type="button" class="chip${CAT===key?' on':''}" data-cat="${key}" aria-pressed="${CAT===key}">${icon} ${label}<span class="n">${n.toLocaleString('it-IT')}</span></button>`;
+ $('#cats').innerHTML=chip('all','Tutte','🎟️',base.length)
+  +Object.keys(CATEGORIES).filter(k=>counts[k]||CAT===k)
+    .map(k=>chip(k,CATEGORIES[k].label,CATEGORIES[k].icon,counts[k]||0)).join('');
+ document.querySelectorAll('#cats .chip').forEach(b=>b.onclick=()=>{CAT=b.dataset.cat;render(true)});
+}
 function render(submit=false){
  const raw=$('#q').value.trim(), q=norm(raw);
  const city=findCity(q,submit);
+ const base=city?ALL.filter(e=>inWhen(e)&&e.city===city)
+  :ALL.filter(e=>inWhen(e)&&(!q||norm([e.title,e.city,e.zone,e.venue,e.category].join(' ')).includes(q)));
+ renderCats(base);
+ VIEW=base.filter(inCat);
+ const catNote=CAT==='all'?'':` · ${CATEGORIES[CAT].icon} ${CATEGORIES[CAT].label}`;
  if(city){
-  VIEW=ALL.filter(e=>inWhen(e)&&e.city===city);
   $('#heroTitle').textContent=`Eventi a ${city}`;
-  $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi a ${city}`;
+  $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi a ${city}${catNote}`;
   $('#listTitle').textContent=`Tutti gli eventi a ${city}`;
  }else{
-  VIEW=ALL.filter(e=>inWhen(e)&&(!q||norm([e.title,e.city,e.zone,e.venue,e.category].join(' ')).includes(q)));
   $('#heroTitle').textContent=q?`Risultati per “${raw}”`:'La mappa degli eventi vicino a te.';
-  $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi veri · ${new Set(VIEW.map(e=>e.city)).size} città`;
+  $('#count').textContent=`${VIEW.length.toLocaleString('it-IT')} eventi veri · ${new Set(VIEW.map(e=>e.city)).size} città${catNote}`;
   $('#listTitle').textContent=q?'Tutti i risultati':'Tutti gli eventi';
  }
  VIEW.sort((a,b)=>(a.startDate||'').localeCompare(b.startDate||''));
@@ -292,7 +327,7 @@ function render(submit=false){
    ${img(e)?`<img loading="lazy" referrerpolicy="no-referrer" src="${esc(img(e))}" alt="">`:`<div class="noimg">Foto non disponibile</div>`}
    <h3>${esc(e.title)}</h3>
    <div class="meta">📍 ${esc(e.city)}${e.venue?' · '+esc(e.venue):''}<br>🗓️ ${esc(dates(e))}${e.hours?' · '+esc(e.hours):''}<br>🅿️ ${e.parking&&e.parking.length?esc(e.parking[0].name):'Parcheggio da verificare'}</div>
-   <span class="badge">${esc(e.category||'evento')}</span>
+   <span class="badge">${CATEGORIES[catKey(e)].icon} ${CATEGORIES[catKey(e)].label}</span>
   </article>`).join('')||'<p>Nessun evento trovato. Prova un’altra città.</p>';
  document.querySelectorAll('#cards .card').forEach(c=>c.onclick=()=>openDetail(VIEW[+c.dataset.i]));
 }
