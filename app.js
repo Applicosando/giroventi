@@ -1117,17 +1117,18 @@ function setConsent(analytics, marketing) {
 function initCookies() {
   if (!getConsent()) els.cookieBanner.hidden = false;
   if (analyticsAllowed()) loadGoatCounter();
-  els.cookieAccept.addEventListener("click", () => setConsent(true, true));
+  els.cookieAccept.addEventListener("click", () => setConsent(true, false));
   els.cookieReject.addEventListener("click", () => setConsent(false, false));
   els.cookieCustomize.addEventListener("click", openCookiePrefs);
   els.cookiePrefsBtn.addEventListener("click", openCookiePrefs);
   els.cookieSave.addEventListener("click", () =>
-    setConsent(els.prefAnalytics.checked, els.prefMarketing.checked));
+    setConsent(els.prefAnalytics.checked, false));
   els.cookieClose.addEventListener("click", () => { els.cookieOverlay.hidden = true; });
 }
 function openCookiePrefs() {
   const c = getConsent() || {};
   els.prefAnalytics.checked = !!c.analytics;
+  if (els.prefMarketing) { els.prefMarketing.checked = false; els.prefMarketing.disabled = true; }
   els.prefMarketing.checked = !!c.marketing;
   els.cookieOverlay.hidden = false;
 }

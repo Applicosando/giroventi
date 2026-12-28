@@ -272,7 +272,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
     <button id="repCopy" class="btn form-fallback" type="button" hidden>Copia il testo</button>
     <button id="repEmail" class="btn form-fallback" type="button" hidden>Invia via email</button></div>
     <p id="repMsg" class="report-msg" role="status" aria-live="polite"></p>
-    <p class="bug-note">Premendo Invia, la segnalazione arriva direttamente a <strong>info@giroventi.it</strong>. Nessun account necessario.</p>
+    <p class="bug-note">Premendo Invia, la segnalazione arriva direttamente a <strong>info@giroventi.it</strong>. Nessun account necessario. Invia solo eventi con fonte pubblica/ufficiale e non inserire dati personali di terzi. Dettagli nella <a href="privacy.html">Privacy Policy</a>.</p>
   </div>
   </div>
 </div>
@@ -328,7 +328,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
         <button id="bugEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
       </div>
       <p id="bugMsg" class="report-msg" role="status" aria-live="polite"></p>
-      <p class="bug-note">La segnalazione arriva a <strong>info@giroventi.it</strong>.</p>
+      <p class="bug-note">La segnalazione arriva a <strong>info@giroventi.it</strong> e viene usata solo per correggere il problema. Non allegare schermate con password, documenti o dati personali non necessari. Dettagli nella <a href="privacy.html">Privacy Policy</a>.</p>
     </div>
   </div>
 </div>
@@ -371,7 +371,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
         <button id="feedbackEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
       </div>
       <p id="feedbackMsg" class="report-msg" role="status" aria-live="polite"></p>
-      <p class="bug-note">Premendo Invia, il feedback arriva direttamente a <strong>info@giroventi.it</strong>. Per un problema tecnico usa invece “Segnala un bug”, per un evento mancante “Aggiungi un evento”.</p>
+      <p class="bug-note">Premendo Invia, il feedback arriva direttamente a <strong>info@giroventi.it</strong> e viene usato solo per migliorare Giroventi. Per un problema tecnico usa invece “Segnala un bug”, per un evento mancante “Aggiungi un evento”. Dettagli nella <a href="privacy.html">Privacy Policy</a>.</p>
     </div>
   </div>
 </div>
@@ -414,7 +414,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
     </label>
     <label class="pref-row">
       <span><strong>Marketing</strong><br><small>Giroventi non usa cookie di marketing né pubblicità invasiva. Giroventi non usa cookie di profilazione.</small></span>
-      <input type="checkbox" id="prefMarketing">
+      <input type="checkbox" id="prefMarketing" disabled aria-disabled="true">
     </label>
     <div class="btn-row">
       <button id="cookieSave" class="btn primary" type="button">Salva preferenze</button>
@@ -432,7 +432,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=57"></script>
+<script src="app.js?v=58"></script>
 <script type="module" src="firebase-account.js?v=8"></script>
 </body>
 </html>
