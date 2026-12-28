@@ -746,6 +746,19 @@ function photosOf(e) {
   const list = Array.isArray(e.images) ? e.images : (e.imageUrl ? [e.imageUrl] : []);
   return list.filter((u) => typeof u === "string" && /^https?:\/\//.test(u));
 }
+function isPortaleEventiUrl(u) {
+  try { const h = new URL(u).hostname.toLowerCase(); return h === "portaleventi.it" || h.endsWith(".portaleventi.it"); }
+  catch (_) { return false; }
+}
+function imageReferrerPolicy(u) {
+  // Portale Eventi ci ha chiesto di riconoscere il traffico Giroventi sulle sue foto:
+  // inviamo solo l'origine (https://giroventi.it), mai URL completo/query. Altre fonti: no-referrer.
+  return isPortaleEventiUrl(u) ? "strict-origin-when-cross-origin" : "no-referrer";
+}
+function sourceLabel(e) {
+  if (isPortaleEventiUrl(e.sourceUrl)) return "Portale Eventi";
+  return e.sourceName || "";
+}
 function heroBlock(e, big) {
   const c = catOf(e);
   const hero = el("div", big ? "detail-hero" : "card-hero");
@@ -753,13 +766,13 @@ function heroBlock(e, big) {
   const photos = photosOf(e);
   if (photos.length) {
     const img = el("img", "hero-photo");
+    img.referrerPolicy = imageReferrerPolicy(photos[0]);
     img.src = photos[0];
     img.alt = "Foto: " + e.title;
     img.loading = "lazy";
     img.decoding = "async";
     img.fetchPriority = big ? "auto" : "low";
     img.width = 800; img.height = 450;
-    img.referrerPolicy = "no-referrer";
     img.addEventListener("error", () => img.remove());
     hero.appendChild(img);
   } else {
@@ -774,17 +787,18 @@ function galleryBlock(e) {
   const wrap = el("div", "gallery");
   photos.forEach((u, i) => {
     const img = el("img", "gallery-photo");
+    img.referrerPolicy = imageReferrerPolicy(u);
     img.src = u;
     img.alt = "Foto " + (i + 1) + " di " + photos.length + ": " + e.title;
     img.loading = "lazy";
     img.decoding = "async";
     img.fetchPriority = "low";
     img.width = 840; img.height = 440;
-    img.referrerPolicy = "no-referrer";
     img.addEventListener("error", () => img.remove());
     wrap.appendChild(img);
   });
-  if (e.sourceName) wrap.appendChild(el("span", "gallery-credit", "Foto: " + e.sourceName));
+  const credit = photos.some(isPortaleEventiUrl) ? "Portale Eventi" : e.sourceName;
+  if (credit) wrap.appendChild(el("span", "gallery-credit", "Foto: " + credit));
   return wrap;
 }
 function cardFor(e) {
@@ -990,6 +1004,8 @@ function openDetail(e) {
 
   if (e.sourceUrl) {
     const p = el("p", "fact");
+    const label = sourceLabel(e);
+    if (label) p.appendChild(el("span", "source-name", "Fonte: " + label + " · "));
     const a = el("a", "source-link", "Clicca qui per vedere la fonte");
     a.href = e.sourceUrl; a.target = "_blank"; a.rel = "noopener";
     p.appendChild(a);
