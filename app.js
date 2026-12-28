@@ -1143,28 +1143,52 @@ function fillPickers() {
 /* ---------- geolocalizzazione ---------- */
 function askPosition() {
   els.geoMsg.textContent = "";
-  if (!("geolocation" in navigator)) {
-    els.geoMsg.textContent = "Questo dispositivo non supporta la geolocalizzazione: cerca a mano una zona o una città.";
-    return;
-  }
   els.geoConfirm.disabled = true;
   els.geoConfirm.textContent = "Ti sto localizzando…";
-  navigator.geolocation.getCurrentPosition(
-    (pos) => {
-      state.userPos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
-      els.radiusRow.hidden = false;
-      els.clearPos.hidden = false;
-      els.geoOverlay.hidden = true;
-      resetGeoBtn();
-      trackAnalytics("/vicino-a-me");
-      render();
-    },
-    () => {
-      els.geoMsg.textContent = "Posizione non disponibile o permesso negato. Nessun problema: cerca a mano una zona, una città o una regione con la lente.";
-      resetGeoBtn();
-    },
-    { enableHighAccuracy: false, timeout: 12000, maximumAge: 300000 }
-  );
+  const done = (lat, lng) => {
+    state.userPos = { lat, lng };
+    els.radiusRow.hidden = false;
+    els.clearPos.hidden = false;
+    els.geoOverlay.hidden = true;
+    resetGeoBtn();
+    trackAnalytics("/vicino-a-me");
+    render();
+  };
+  const fail = (code) => {
+    els.geoMsg.textContent = code === 1
+      ? "Permesso posizione negato. Attivalo da Impostazioni > App > Giroventi > Autorizzazioni > Posizione, oppure cerca a mano una città."
+      : code === 3
+        ? "Posizione lenta da trovare. Riprova vicino a una finestra, oppure cerca a mano una città."
+        : "Posizione non disponibile. Controlla che la posizione del telefono sia attiva, oppure cerca a mano una città.";
+    resetGeoBtn();
+  };
+  const webPosition = () => {
+    if (!("geolocation" in navigator)) { fail(2); return; }
+    navigator.geolocation.getCurrentPosition(
+      (pos) => done(pos.coords.latitude, pos.coords.longitude),
+      (err) => fail(err && err.code),
+      { enableHighAccuracy: true, timeout: 20000, maximumAge: 300000 }
+    );
+  };
+  // In APK la geolocalizzazione WebView su alcuni Xiaomi/HyperOS fallisce
+  // anche con permesso concesso: usa la posizione nativa Android (rete/GPS/
+  // fused, anche approssimativa) e ripiega sul Web solo se il nativo non va.
+  if (window.GiroventiNative && typeof window.GiroventiNative.requestLocation === "function") {
+    let settled = false;
+    window.__giroventiNativeLocation = (lat, lng, err) => {
+      if (settled) return;
+      settled = true;
+      if (typeof lat === "number" && typeof lng === "number") done(lat, lng);
+      else if (err === "denied") fail(1);
+      else webPosition();
+    };
+    setTimeout(() => {
+      if (!settled) { settled = true; webPosition(); }
+    }, 25000);
+    try { window.GiroventiNative.requestLocation(); return; }
+    catch (_) { settled = true; }
+  }
+  webPosition();
 }
 function resetGeoBtn() {
   els.geoConfirm.disabled = false;
