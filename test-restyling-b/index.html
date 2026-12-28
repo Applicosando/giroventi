@@ -54,6 +54,9 @@ body.bg3.dark{background:
   radial-gradient(860px 580px at -12% 8%,rgba(16,185,129,.38),transparent 60%),
   radial-gradient(700px 520px at 56% 114%,rgba(249,115,22,.22),transparent 62%),
   linear-gradient(155deg,#04231c 0%,#062a33 48%,#07301f 100%);background-attachment:fixed}
+body.bg2::before{filter:hue-rotate(-38deg) saturate(1.25);opacity:.62}
+body.bg3::before{filter:hue-rotate(28deg) saturate(1.15);opacity:.62}
+body.bg2.dark::before,body.bg3.dark::before{filter:invert(1) hue-rotate(90deg) saturate(.8)}
 .bgsel{display:inline-flex;gap:4px;margin-left:10px;vertical-align:middle}
 .bgsel button{border:1px solid #fff6;background:transparent;color:#fff;border-radius:999px;padding:3px 10px;font-weight:800;font-size:12px;cursor:pointer}
 .bgsel button.on{background:#fff;color:#12261b}
@@ -142,6 +145,13 @@ dialog::backdrop{background:#0008}
   <button type="button" data-bg="bg2">2 · Tramonto</button>
   <button type="button" data-bg="bg3">3 · Onde verdi</button>
  </span></div>
+<script>
+(function(){var p=new URLSearchParams(location.search),bg=p.get('sfondo');
+ if(bg==='2'||bg==='3'){document.body.classList.add('bg'+bg);document.querySelectorAll('.bgsel button').forEach(function(x){x.classList.toggle('on',x.dataset.bg==='bg'+bg)})}
+ if(p.get('tema')==='scuro')document.body.classList.add('dark');
+ document.querySelectorAll('.bgsel button').forEach(function(b){b.onclick=function(){document.body.classList.remove('bg2','bg3');if(b.dataset.bg!=='bg1')document.body.classList.add(b.dataset.bg);document.querySelectorAll('.bgsel button').forEach(function(x){x.classList.toggle('on',x===b)})}});
+})();
+</script>
 <header>
  <img src="../icon-192.png" alt="Giroventi">
  <div><div class="brand">Giroventi</div><div class="tag">Eventi vicino a te, in tutta Italia</div></div>
@@ -317,9 +327,7 @@ const rangeChange=()=>{DFROM=$('#dFrom').value;DTO=$('#dTo').value;if(DFROM||DTO
 $('#dFrom').onchange=rangeChange;$('#dTo').onchange=rangeChange;
 $('#dReset').onclick=()=>{DSINGLE=DFROM=DTO='';$('#dSingle').value='';$('#dFrom').value='';$('#dTo').value='';dateNote();render(true)};
 $('#theme').onclick=()=>{document.body.classList.toggle('dark');$('#theme').textContent=document.body.classList.contains('dark')?'☀️':'🌙'};
-document.querySelectorAll('.bgsel button').forEach(b=>b.onclick=()=>{document.body.classList.remove('bg2','bg3');if(b.dataset.bg!=='bg1')document.body.classList.add(b.dataset.bg);document.querySelectorAll('.bgsel button').forEach(x=>x.classList.toggle('on',x===b))});
-const _bg=new URLSearchParams(location.search).get('sfondo');if(_bg==='2'||_bg==='3')document.querySelector(`.bgsel button[data-bg="bg${_bg}"]`)?.click();
-if(new URLSearchParams(location.search).get('tema')==='scuro')$('#theme').click();
+if(document.body.classList.contains('dark'))$('#theme').textContent='☀️';
 (async()=>{
  const names=['events.json',...Array.from({length:25},(_,i)=>`events-${i+2}.json`)];
  const parts=await Promise.all(names.map(n=>fetch('../'+n).then(r=>r.ok?r.json():[]).catch(()=>[])));
