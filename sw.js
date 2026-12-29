@@ -1,6 +1,6 @@
 "use strict";
 /* Giroventi service worker: shell in cache, eventi sempre freschi se c'è rete. */
-const CACHE = "giroventi-v90";
+const CACHE = "giroventi-v91";
 const SHELL = ["./", "index.html", "style.css", "app.js", "firebase-account.js", "firebase-config.js", "elimina-account.html", "favicon.ico", "icon-48.png", "icon-192.png", "icon-512.png", "apple-touch-icon.png",
                "manifest.webmanifest", "privacy.html", "cookie.html", "termini.html"];
 
@@ -22,8 +22,11 @@ self.addEventListener("fetch", (ev) => {
     ev.respondWith(
       fetch(ev.request)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE).then((c) => c.put(ev.request, copy));
+          // Mai mettere in cache errori (404/500): resterebbero serviti offline.
+          if (res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE).then((c) => c.put(ev.request, copy));
+          }
           return res;
         })
         .catch(() => caches.match(ev.request))

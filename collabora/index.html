@@ -2,6 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Collabora con noi — Giroventi</title>
 <meta name="description" content="Organizzi eventi o hai un'attività locale? Collabora con Giroventi: segnala i tuoi eventi, proponi una partnership o lascia il tuo interesse per le future evidenze.">
@@ -196,10 +197,10 @@ html[data-theme="dark"] body{
     <div class="form-card">
       <form id="collaboraForm" novalidate>
         <label>Nome e organizzazione *
-          <input id="coName" type="text" autocomplete="organization" placeholder="Es. Maria — Pro Loco di… / Ristorante…" required>
+          <input id="coName" type="text" maxlength="200" autocomplete="organization" placeholder="Es. Maria — Pro Loco di… / Ristorante…" required>
         </label>
         <label>Città *
-          <input id="coCity" type="text" autocomplete="address-level2" placeholder="Città degli eventi o dell'attività" required>
+          <input id="coCity" type="text" maxlength="100" autocomplete="address-level2" placeholder="Città degli eventi o dell'attività" required>
         </label>
         <label>Tipo di collaborazione *
           <select id="coType" required>
@@ -211,12 +212,12 @@ html[data-theme="dark"] body{
           </select>
         </label>
         <label>Email o telefono per risponderti *
-          <input id="coContact" type="text" autocomplete="email" placeholder="Dove possiamo ricontattarti" required>
+          <input id="coContact" type="text" maxlength="254" autocomplete="email" placeholder="Dove possiamo ricontattarti" required>
         </label>
         <label>Messaggio
-          <textarea id="coNotes" placeholder="Raccontaci in due righe: che eventi organizzi, che idea hai, link utili…"></textarea>
+          <textarea id="coNotes" maxlength="4000" placeholder="Raccontaci in due righe: che eventi organizzi, che idea hai, link utili…"></textarea>
         </label>
-        <input id="coBotcheck" class="honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input id="coBotcheck" class="honeypot" type="text" maxlength="100" tabindex="-1" autocomplete="off" aria-hidden="true">
         <label class="consent-row">
           <input id="coPrivacy" type="checkbox" required>
           <span>Ho letto la <a href="../privacy.html" target="_blank" rel="noopener">Privacy Policy</a> e chiedo di essere ricontattato solo su questa richiesta. Nessun invio promozionale automatico. *</span>

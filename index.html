@@ -2,6 +2,7 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Giroventi — Eventi vicino a te in tutta Italia: mappa, date e parcheggi</title>
 <meta name="description" content="Giroventi raccoglie eventi in tutta Italia su una mappa: mercatini, concerti, mostre e teatro con date complete, fonte ufficiale e parcheggio consigliato. Cerca per città, zona o CAP e scopri cosa fare vicino a te e nel weekend.">
@@ -92,7 +93,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
   <div class="search-row">
     <label class="search-box">
       <span class="search-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></span>
-      <input id="searchInput" type="search" inputmode="search" autocomplete="off"
+      <input id="searchInput" type="search" maxlength="120" inputmode="search" autocomplete="off"
              placeholder="Cerca evento, zona, città, CAP o regione…" aria-label="Cerca evento, zona, città, CAP o regione">
       <button id="clearSearch" class="clear-btn" type="button" aria-label="Cancella ricerca" hidden>×</button>
     </label>
@@ -120,7 +121,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
       <span class="zone-picker-label">📍 Città / Zona / CAP</span>
       <label class="zone-box">
         <span class="sr-only">Città, zona o CAP</span>
-        <input id="zoneInput" type="search" inputmode="search" autocomplete="off"
+        <input id="zoneInput" type="search" maxlength="80" inputmode="search" autocomplete="off"
                placeholder="Es. Roma, Ostia, 00100…" aria-label="Città, zona o CAP">
         <button id="clearZone" class="clear-btn" type="button" aria-label="Azzera zona" hidden>×</button>
       </label>
@@ -218,12 +219,12 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
       <button id="accountGoogleBtn" class="btn account-google account-wide" type="button"><svg class="g-logo" viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.9 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.7-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.9 1.2 8 3l5.7-5.7C34.3 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C36.9 39.2 44 34 44 24c0-1.3-.1-2.7-.4-3.9z"/></svg>Continua con Google</button>
       <p class="account-or"><span>oppure</span></p>
       <label class="sr-only" for="accountEmailInput">Email</label>
-      <input id="accountEmailInput" type="email" autocomplete="email" inputmode="email" placeholder="✉  Email">
+      <input id="accountEmailInput" type="email" maxlength="254" autocomplete="email" inputmode="email" placeholder="✉  Email">
       <label class="sr-only" for="accountPasswordInput">Password</label>
-      <input id="accountPasswordInput" type="password" autocomplete="current-password" placeholder="🔒  Password">
+      <input id="accountPasswordInput" type="password" maxlength="128" autocomplete="current-password" placeholder="🔒  Password">
       <div id="accountConfirmWrap" hidden>
         <label class="sr-only" for="accountPasswordConfirmInput">Ripeti password</label>
-        <input id="accountPasswordConfirmInput" type="password" autocomplete="new-password" placeholder="🔒  Ripeti password">
+        <input id="accountPasswordConfirmInput" type="password" maxlength="128" autocomplete="new-password" placeholder="🔒  Ripeti password">
         <p class="bug-note">Almeno 8 caratteri. Ti invieremo un'email per verificare l'indirizzo.</p>
       </div>
       <button id="accountResetBtn" class="link-btn account-reset" type="button">Password dimenticata?</button>
@@ -289,12 +290,12 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
   <h2 id="reportTitle">Aggiungi un evento</h2>
   <p>Conosci un evento che non c'è in Giroventi? Aggiungilo: lo verifichiamo da una fonte pubblica e, se è reale, lo aggiungiamo con mappa e parcheggi. Usa il modulo qui sotto: arriva direttamente a <strong>info@giroventi.it</strong>, senza aprire la tua app email.</p>
   <div class="report-form">
-    <input id="repTitle" type="text" placeholder="Nome dell'evento *" autocomplete="off">
-    <input id="repCity" type="text" placeholder="Città *" autocomplete="off">
-    <input id="repWhen" type="text" placeholder="Data e orario" autocomplete="off">
-    <input id="repWhere" type="text" placeholder="Luogo / indirizzo" autocomplete="off">
-    <input id="repLink" type="url" placeholder="Link alla fonte (sito, pagina social...)" autocomplete="off">
-    <input id="repBotcheck" class="form-honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <input id="repTitle" type="text" maxlength="200" placeholder="Nome dell'evento *" autocomplete="off">
+    <input id="repCity" type="text" maxlength="100" placeholder="Città *" autocomplete="off">
+    <input id="repWhen" type="text" maxlength="100" placeholder="Data e orario" autocomplete="off">
+    <input id="repWhere" type="text" maxlength="200" placeholder="Luogo / indirizzo" autocomplete="off">
+    <input id="repLink" type="url" maxlength="2048" placeholder="Link alla fonte (sito, pagina social...)" autocomplete="off">
+    <input id="repBotcheck" class="form-honeypot" type="text" maxlength="100" tabindex="-1" autocomplete="off" aria-hidden="true">
     <div class="bug-actions"><button id="repSend" class="btn primary" type="button">Invia l'evento</button>
     <button id="repCopy" class="btn form-fallback" type="button" hidden>Copia il testo</button>
     <button id="repEmail" class="btn form-fallback" type="button" hidden>Invia via email</button></div>
@@ -312,9 +313,9 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
     <p>Hai trovato un problema provando Giroventi? Raccontalo qui: la segnalazione arriva direttamente a info@giroventi.it, senza account e senza aprire la tua app email. Per un evento mancante usa invece “Aggiungi un evento”.</p>
     <div class="report-form bug-form">
       <label for="bugWhat">Cosa succede? *</label>
-      <textarea id="bugWhat" rows="4" placeholder="Es. Toccando un pin la scheda resta bianca…" autocomplete="off"></textarea>
+      <textarea id="bugWhat" rows="4" maxlength="4000" placeholder="Es. Toccando un pin la scheda resta bianca…" autocomplete="off"></textarea>
       <label for="bugSteps">Passi per riprodurlo</label>
-      <textarea id="bugSteps" rows="4" placeholder="1. Apro…&#10;2. Tocco…&#10;3. Succede…" autocomplete="off"></textarea>
+      <textarea id="bugSteps" rows="4" maxlength="4000" placeholder="1. Apro…&#10;2. Tocco…&#10;3. Succede…" autocomplete="off"></textarea>
       <div class="bug-grid">
         <div>
           <label for="bugSection">Schermata / sezione</label>
@@ -336,20 +337,20 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
       </div>
       <label for="bugFiles">Foto o video del problema <span>(facoltativo)</span></label>
       <div class="bug-files">
-        <input id="bugFiles" class="bug-file-input" type="file" accept="image/*,video/*" multiple>
+        <input id="bugFiles" class="bug-file-input" type="file" accept="image/jpeg,image/png,image/webp,video/mp4,video/webm" multiple>
         <label class="bug-file-picker" for="bugFiles">
           <span class="bug-file-picker-btn">📎 Scegli foto o video</span>
           <span id="bugFileStatus" class="bug-file-status">Nessun allegato selezionato</span>
         </label>
-        <p class="bug-files-hint">Massimo 3 allegati, 10 MB totali dopo l'ottimizzazione. Le foto vengono alleggerite automaticamente; per un invio rapido usa video brevi, meglio sotto 5 MB.</p>
+        <p class="bug-files-hint">Massimo 3 allegati, 10 MB totali. Formati accettati: foto JPEG, PNG o WebP e video MP4 o WebM. Le foto vengono ri-codificate sul dispositivo (via anche i dati EXIF/posizione) e alleggerite; per un invio rapido usa video brevi, meglio sotto 5 MB.</p>
         <div id="bugUploadProgress" class="bug-upload-progress" hidden><div class="bug-upload-track"><div id="bugUploadBar" class="bug-upload-bar"></div></div><span id="bugUploadText" class="bug-upload-text"></span></div>
         <p id="bugFileMsg" class="bug-file-msg" role="status" aria-live="polite"></p>
         <ul id="bugFileList" class="bug-file-list" aria-live="polite"></ul>
       </div>
       <label for="bugContact">Contatto per eventuali domande <span>(facoltativo)</span></label>
-      <input id="bugContact" type="text" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
+      <input id="bugContact" type="text" maxlength="254" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
       <div class="bug-actions">
-        <input id="bugBotcheck" class="form-honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input id="bugBotcheck" class="form-honeypot" type="text" maxlength="100" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button id="bugSend" class="btn primary" type="button">Invia segnalazione</button>
         <button id="bugCopy" class="btn form-fallback" type="button" hidden>Copia il testo</button>
         <button id="bugEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
@@ -379,9 +380,9 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
         <div class="rating-scale"><span>Poco utile</span><span>Molto utile</span></div>
       </fieldset>
       <label for="fbLike">Cosa ti piace?</label>
-      <textarea id="fbLike" rows="3" placeholder="Es. Mappa, parcheggi, date chiare…" autocomplete="off"></textarea>
+      <textarea id="fbLike" rows="3" maxlength="2000" placeholder="Es. Mappa, parcheggi, date chiare…" autocomplete="off"></textarea>
       <label for="fbMissing">Cosa manca? Città da aggiungere?</label>
-      <textarea id="fbMissing" rows="3" placeholder="Es. Più eventi vicino a… / manca la città di…" autocomplete="off"></textarea>
+      <textarea id="fbMissing" rows="3" maxlength="2000" placeholder="Es. Più eventi vicino a… / manca la città di…" autocomplete="off"></textarea>
       <fieldset class="feedback-weekend">
         <legend>La useresti per decidere cosa fare nel weekend?</legend>
         <div class="yesno-row">
@@ -390,9 +391,9 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
         </div>
       </fieldset>
       <label for="fbContact">Contatto <span>(facoltativo)</span></label>
-      <input id="fbContact" type="text" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
+      <input id="fbContact" type="text" maxlength="254" placeholder="Email o nome, solo se vuoi essere ricontattato" autocomplete="email">
       <div class="bug-actions">
-        <input id="fbBotcheck" class="form-honeypot" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input id="fbBotcheck" class="form-honeypot" type="text" maxlength="100" tabindex="-1" autocomplete="off" aria-hidden="true">
         <button id="feedbackSend" class="btn primary" type="button">Invia feedback</button>
         <button id="feedbackCopy" class="btn form-fallback" type="button" hidden>Copia il testo</button>
         <button id="feedbackEmail" class="btn form-fallback" type="button" hidden>Invia via email</button>
@@ -459,7 +460,7 @@ html[data-theme="dark"] header .header-actions #accountBtn.account-btn{backgroun
 </nav>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script src="app.js?v=66"></script>
-<script type="module" src="firebase-account.js?v=10"></script>
+<script src="app.js?v=67"></script>
+<script type="module" src="firebase-account.js?v=11"></script>
 </body>
 </html>

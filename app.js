@@ -344,7 +344,7 @@ if (!Array.isArray(historyAttended)) historyAttended=[];
 let migrated=false;
 Object.entries(participations).forEach(([id,v])=>{if(v?.status==="not"||v?.status==="missed"){delete participations[id];favorites.delete(String(id));historyAttended=historyAttended.filter(x=>String(x.id)!==String(id));migrated=true;}});
 if(migrated){try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){}}
-function eventSnapshot(e){return {id:String(e.id),title:e.title||"",city:e.city||"",zone:e.zone||"",venue:e.venue||"",category:e.category||"",startDate:e.startDate||"",endDate:e.endDate||e.startDate||"",sourceUrl:e.sourceUrl||"",images:photosOf(e).slice(0,1)};}
+function eventSnapshot(e){return {id:String(e.id),title:e.title||"",city:e.city||"",zone:e.zone||"",venue:e.venue||"",category:e.category||"",startDate:e.startDate||"",endDate:e.endDate||e.startDate||"",sourceUrl:safeExternalUrl(e.sourceUrl),images:photosOf(e).slice(0,1)};}
 function saveParticipation(){try{localStorage.setItem(PART_KEY,JSON.stringify(participations));localStorage.setItem(HISTORY_KEY,JSON.stringify(historyAttended));}catch(_){} window.GiroventiAccount?.queueSave();}
 function partStatus(e){return participations[String(e.id)]?.status||"";}
 function setParticipation(e,status){
@@ -479,7 +479,7 @@ function renderHistory(){
  if(sub) sub.textContent=historyAttended.length?historyAttended.length+" eventi a cui hai partecipato, salvati nel tuo account":"Nessun evento partecipato nello storico";
  list.replaceChildren();
  if(!historyAttended.length){const e=el("div","empty");e.append(el("strong",null,"Storico vuoto"),el("p",null,"Quando confermi di aver partecipato a un preferito in scadenza, lo ritrovi qui se lo rifanno."));list.appendChild(e);return;}
- historyAttended.forEach(snap=>{const item=el("article","history-item"); const photos=photosOf(snap); if(photos.length){const img=el("img","history-photo");img.src=photos[0];img.alt="";img.loading="lazy";item.appendChild(img);} const body=el("div");body.append(el("h3",null,snap.title),el("p","card-meta","📍 "+[snap.venue,snap.zone,snap.city].filter(Boolean).join(" · ")),el("p","card-meta","🗓️ "+dateRange(snap))); const again=el("button","part-btn","Cerca se lo rifanno");again.type="button";again.onclick=()=>{closeFavorites(false);els.searchInput.value=snap.title;state.query=snap.title;els.clearSearch.hidden=false;render();document.querySelector(".list-wrap")?.scrollIntoView({behavior:"smooth"});};body.appendChild(again);item.appendChild(body);list.appendChild(item);});
+ historyAttended.forEach(snap=>{const item=el("article","history-item"); const photos=photosOf(snap); if(photos.length){const img=el("img","history-photo");img.src=photos[0];img.alt="";img.loading="lazy";img.referrerPolicy="no-referrer";item.appendChild(img);} const body=el("div");body.append(el("h3",null,snap.title),el("p","card-meta","📍 "+[snap.venue,snap.zone,snap.city].filter(Boolean).join(" · ")),el("p","card-meta","🗓️ "+dateRange(snap))); const again=el("button","part-btn","Cerca se lo rifanno");again.type="button";again.onclick=()=>{closeFavorites(false);els.searchInput.value=snap.title;state.query=snap.title;els.clearSearch.hidden=false;render();document.querySelector(".list-wrap")?.scrollIntoView({behavior:"smooth"});};body.appendChild(again);item.appendChild(body);list.appendChild(item);});
 }
 async function openFavorites() {
   if (!(await requireLoginForFavorites())) return;
@@ -747,6 +747,13 @@ function renderMap(list) {
 }
 
 /* ---------- elenco ---------- */
+/* Link esterni (fonte evento, foto): solo https. javascript:, data:,
+   http: e URL malformati vengono scartati, mai messi in href/src. */
+function safeExternalUrl(u) {
+  if (typeof u !== "string" || !u) return "";
+  try { const url = new URL(u); return url.protocol === "https:" ? url.href : ""; }
+  catch (_) { return ""; }
+}
 function isPortaleEventiUrl(u) {
   try { const h = new URL(u).hostname.toLowerCase(); return h === "portaleventi.it" || h.endsWith(".portaleventi.it"); }
   catch (_) { return false; }
@@ -755,7 +762,7 @@ function photosOf(e) {
   const list = Array.isArray(e.images) ? e.images : (e.imageUrl ? [e.imageUrl] : []);
   // I termini Portale Eventi vietano l'hotlink delle loro immagini: mai caricarle,
   // anche se un aggiornamento futuro le reintroducesse nei dati.
-  return list.filter((u) => typeof u === "string" && /^https?:\/\//.test(u) && !isPortaleEventiUrl(u));
+  return list.map(safeExternalUrl).filter((u) => u && !isPortaleEventiUrl(u));
 }
 function imageReferrerPolicy(u) { return "no-referrer"; }
 function sourceLabel(e) {
@@ -1073,7 +1080,7 @@ function openDetail(e) {
         : encodeURIComponent([p.name, p.address, e.city].filter(Boolean).join(", "));
       const go = el("a", "go-btn", "Vai");
       go.href = "https://www.google.com/maps/dir/?api=1&destination=" + dest;
-      go.target = "_blank"; go.rel = "noopener";
+      go.target = "_blank"; go.rel = "noopener noreferrer";
       item.appendChild(go);
       park.appendChild(item);
     });
@@ -1082,12 +1089,13 @@ function openDetail(e) {
   }
   box.appendChild(park);
 
-  if (e.sourceUrl) {
+  const safeSource = safeExternalUrl(e.sourceUrl);
+  if (safeSource && !isPortaleEventiUrl(safeSource)) {
     const p = el("p", "fact");
     const label = sourceLabel(e);
     if (label) p.appendChild(el("span", "source-name", "Fonte: " + label + " · "));
     const a = el("a", "source-link", "Clicca qui per vedere la fonte");
-    a.href = e.sourceUrl; a.target = "_blank"; a.rel = "noopener";
+    a.href = safeSource; a.target = "_blank"; a.rel = "noopener noreferrer";
     p.appendChild(a);
     p.appendChild(document.createTextNode(" — verifica orari e biglietti prima di partire."));
     box.appendChild(p);
@@ -1502,7 +1510,7 @@ async function load() {
   render();
   try { const q=new URLSearchParams(location.search); if(q.has("preferiti")) openFavorites(); const ev=state.events.find(x=>String(x.id)===q.get("evento")); if(ev) openDetail(ev); } catch (_) {}
   if ("serviceWorker" in navigator) {
-    navigator.serviceWorker.register("sw.js?v=60",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
+    navigator.serviceWorker.register("sw.js?v=61",{updateViaCache:"none"}).catch(() => { /* PWA opzionale */ });
   }
 }
 
@@ -1773,35 +1781,36 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     return (n / 1024 / 1024).toFixed(1).replace(".", ",") + " MB";
   }
   function totalSize() { return bugFiles.reduce(function (a, f) { return a + f.size; }, 0); }
-  function isMediaFile(f) {
-    if (/^(image|video)\//i.test(f.type || "")) return true;
-    /* Alcuni selettori Android/WebView restituiscono MIME vuoto: in quel
-       caso accettiamo le estensioni foto/video dichiarate in accept. */
-    return /\.(jpe?g|png|webp|heic|heif|mp4|mov|webm)$/i.test(f.name || "");
-  }
+  /* Allowlist allegati: solo JPEG/PNG/WebP e MP4/WebM. Niente SVG
+     (può contenere script), GIF, HEIC o MOV. Se il selettore Android/
+     WebView restituisce MIME vuoto valgono solo queste estensioni. */
+  var ALLOWED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp"];
+  var ALLOWED_VIDEO_TYPES = ["video/mp4", "video/webm"];
   function isImageFile(f) {
-    return /^image\//i.test(f.type || "") || /\.(jpe?g|png|webp|heic|heif)$/i.test(f.name || "");
+    if (f.type) return ALLOWED_IMAGE_TYPES.indexOf(f.type.toLowerCase()) !== -1;
+    return /\.(jpe?g|png|webp)$/i.test(f.name || "");
   }
   function isVideoFile(f) {
-    return /^video\//i.test(f.type || "") || /\.(mp4|mov|webm)$/i.test(f.name || "");
+    if (f.type) return ALLOWED_VIDEO_TYPES.indexOf(f.type.toLowerCase()) !== -1;
+    return /\.(mp4|webm)$/i.test(f.name || "");
   }
+  function isMediaFile(f) { return isImageFile(f) || isVideoFile(f); }
   function estSeconds(bytes) { return Math.max(1, Math.round(bytes / (0.8 * 1024 * 1024))); }
-  /* Compressione foto sul dispositivo: lato massimo 1600px, JPEG 0.8.
-     Screenshot e foto restano leggibili ma pesano molto meno (tipico
-     -60/85%). Se non riesce o non conviene, resta l'originale. I video
-     non vengono ricodificati nel browser: lento e inaffidabile, meglio
-     progresso reale, stima tempo e video brevi sotto 5 MB. */
+  /* OGNI immagine viene ri-codificata via canvas in JPEG (lato max
+     1600px, qualità 0.8): così EXIF/GPS e altri metadati non partono
+     mai con la segnalazione, anche per foto piccole. Se la ri-codifica
+     non riesce l'allegato viene rifiutato, mai inviato l'originale.
+     I video non vengono ricodificati nel browser: lento e inaffidabile,
+     meglio progresso reale, stima tempo e video brevi sotto 5 MB. */
   function compressImage(file) {
     return new Promise(function (resolve) {
-      if (!isImageFile(file) || /gif/i.test(file.type || "")) { resolve(file); return; }
+      if (!isImageFile(file)) { resolve(file); return; }
       var url = URL.createObjectURL(file);
       var img = new Image();
       img.onload = function () {
         try {
           var w = img.naturalWidth, h = img.naturalHeight;
-          if (!w || !h || (Math.max(w, h) <= 1600 && file.size <= 400 * 1024)) {
-            URL.revokeObjectURL(url); resolve(file); return;
-          }
+          if (!w || !h) { URL.revokeObjectURL(url); resolve(null); return; }
           var scale = Math.min(1, 1600 / Math.max(w, h));
           var canvas = document.createElement("canvas");
           canvas.width = Math.max(1, Math.round(w * scale));
@@ -1811,17 +1820,17 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
           ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
           URL.revokeObjectURL(url);
           canvas.toBlob(function (blob) {
-            if (!blob || blob.size >= file.size) { resolve(file); return; }
+            if (!blob) { resolve(null); return; }
             var name = (file.name || "foto").replace(/\.[^.]+$/, "") + ".jpg";
             var out;
             try { out = new File([blob], name, { type: "image/jpeg" }); }
             catch (e) { out = blob; out.name = name; }
-            out._origSize = file.size;
+            if (blob.size !== file.size) out._origSize = file.size;
             resolve(out);
           }, "image/jpeg", 0.8);
-        } catch (e) { URL.revokeObjectURL(url); resolve(file); }
+        } catch (e) { URL.revokeObjectURL(url); resolve(null); }
       };
-      img.onerror = function () { URL.revokeObjectURL(url); resolve(file); };
+      img.onerror = function () { URL.revokeObjectURL(url); resolve(null); };
       img.src = url;
     });
   }
@@ -1840,7 +1849,7 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     fileList.innerHTML = "";
     bugFiles.forEach(function (f, i) {
       var li = document.createElement("li");
-      if (/^image\//i.test(f.type || "") || /\.(jpe?g|png|webp|heic|heif)$/i.test(f.name || "")) {
+      if (isImageFile(f)) {
         var img = document.createElement("img"); img.alt = "Anteprima " + f.name;
         img.src = URL.createObjectURL(f);
         img.onload = function () { URL.revokeObjectURL(img.src); };
@@ -1886,9 +1895,10 @@ document.querySelectorAll(".bottom-nav button").forEach((btn) => {
     var chain = Promise.resolve();
     chosen.forEach(function (f) {
       chain = chain.then(function () {
-        if (!isMediaFile(f)) { errors.push(f.name + " non e' una foto o un video riconosciuto"); return; }
+        if (!isMediaFile(f)) { errors.push(f.name + " non e' un formato accettato (solo foto JPEG/PNG/WebP o video MP4/WebM)"); return; }
         if (bugFiles.length >= MAX_FILES) { errors.push("massimo 3 file per segnalazione"); return; }
         return compressImage(f).then(function (ready) {
+          if (!ready) { errors.push(f.name + " non leggibile: prova con un'altra foto JPEG, PNG o WebP"); return; }
           if (totalSize() + ready.size > MAX_TOTAL) {
             errors.push(ready.name + " (" + fmtSize(ready.size) + ") supera il limite di 10 MB totali" +
               (isVideoFile(ready) ? ": usa un video piu' breve, meglio sotto 5 MB" : ""));

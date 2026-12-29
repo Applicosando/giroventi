@@ -88,6 +88,19 @@ export function writeLocalState(state, storage = localStorage) {
   return s;
 }
 
+/* A logout/eliminazione non restano sul dispositivo il backup locale
+   (istantanea preferiti/storico) né le decisioni di importazione. */
+function clearAccountLocalTraces() {
+  try {
+    localStorage.removeItem(KEYS.backup);
+    const prefix = `${KEYS.importDecision}:`;
+    for (let i = localStorage.length - 1; i >= 0; i--) {
+      const k = localStorage.key(i);
+      if (k && k.startsWith(prefix)) localStorage.removeItem(k);
+    }
+  } catch {}
+}
+
 let servicesPromise, services = null, currentUser = null, unsubscribeDoc = null;
 const FIRST_SCREEN_LOGIN = new URLSearchParams(location.search).get("accesso") === "1";
 let firstScreenDone = false, pendingDeleteAfterReauth = false, authKnown = false;
@@ -458,7 +471,7 @@ async function deleteAccount() {
     }
     await fsMod.deleteDoc(fsMod.doc(db, "users", currentUser.uid));
     await authMod.deleteUser(currentUser);
-    localStorage.removeItem(`${KEYS.importDecision}:${currentUser.uid}`);
+    clearAccountLocalTraces();
     setStatus("Account eliminato. I dati solo su questo dispositivo restano sotto il tuo controllo.");
   } catch (e) {
     if (e?.code === "auth/requires-recent-login")
@@ -516,6 +529,7 @@ function bindUi() {
     const { auth, authMod } = await loadFirebase();
     unsubscribeDoc?.(); unsubscribeDoc = null;
     await authMod.signOut(auth);
+    clearAccountLocalTraces();
     setStatus("Uscito. I preferiti restano su questo dispositivo.");
   });
   document.getElementById("accountSignOutBtn")?.addEventListener("click", signOut);
@@ -558,6 +572,7 @@ loadFirebase().then(async ({ auth, authMod }) => {
       // Uscito dall'account: i preferiti di quell'account non restano
       // visibili sul dispositivo; rientrando si ricaricano da Firestore.
       localStorage.removeItem(KEYS.owner);
+      clearAccountLocalTraces();
       writeLocalState(normalizeState({}));
     }
     if (FIRST_SCREEN_LOGIN) {
