@@ -510,12 +510,16 @@ function bindUi() {
   setAccountMode("login");
   document.getElementById("accountExportBtn")?.addEventListener("click", guard(exportData));
   document.getElementById("accountDeleteBtn")?.addEventListener("click", guard(deleteAccount));
-  document.getElementById("accountSignOutBtn")?.addEventListener("click", guard(async () => {
+  const signOut = guard(async () => {
+    window.giroventiCloseBurger?.();
+    close();
     const { auth, authMod } = await loadFirebase();
     unsubscribeDoc?.(); unsubscribeDoc = null;
     await authMod.signOut(auth);
     setStatus("Uscito. I preferiti restano su questo dispositivo.");
-  }));
+  });
+  document.getElementById("accountSignOutBtn")?.addEventListener("click", signOut);
+  document.getElementById("menuSignOutBtn")?.addEventListener("click", signOut);
   document.getElementById("accountSkipBtn")?.addEventListener("click", () => {
     close(); loginGateReady();
   });
