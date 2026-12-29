@@ -91,9 +91,23 @@ export function writeLocalState(state, storage = localStorage) {
 let servicesPromise, services = null, currentUser = null, unsubscribeDoc = null;
 const FIRST_SCREEN_LOGIN = new URLSearchParams(location.search).get("accesso") === "1";
 let firstScreenDone = false, pendingDeleteAfterReauth = false, authKnown = false;
+// true solo mentre l'utente sta facendo login dal popup (Google/email):
+// appena l'accesso riesce il popup si chiude da solo e si torna alla mappa,
+// senza dover toccare la ×. Se invece l'utente loggato apre Account dal
+// menu burger, il pannello resta aperto (esporta dati, elimina, esci).
+let closeAfterLogin = false;
 function closeAccountOverlay() {
   const overlay = document.getElementById("accountOverlay");
   if (overlay) overlay.hidden = true;
+}
+function finishLogin() {
+  closeAfterLogin = false;
+  closeAccountOverlay();
+  loginGateReady();
+  // Torna alla home/mappa: chiudere il popup rivela la pagina sotto, ma se
+  // l'utente era sceso ai filtri riportiamolo in alto dove c'è la mappa.
+  try { document.getElementById("map")?.scrollIntoView({ block: "start" }); }
+  catch { window.scrollTo(0, 0); }
 }
 function loginGateReady() {
   if (firstScreenDone) return;
@@ -163,7 +177,7 @@ function renderAccount(user) {
   const verifyBtn = document.getElementById("accountVerifyBtn");
   if (verifyNote) verifyNote.hidden = !needsVerify;
   if (verifyBtn) verifyBtn.hidden = !needsVerify;
-  if (user && FIRST_SCREEN_LOGIN) closeAccountOverlay();
+  if (user && (FIRST_SCREEN_LOGIN || closeAfterLogin)) finishLogin();
 }
 
 async function saveCloudNow() {
@@ -225,6 +239,7 @@ async function startSync(user) {
 }
 
 function signInGoogle() {
+  closeAfterLogin = true;
   setStatus("Apro l'accesso Google…");
   // APK: Google vieta OAuth dentro WebView. Se il bridge nativo esiste lo usiamo;
   // altrimenti in app resta disponibile email/password finché il login nativo non è pronto.
@@ -251,7 +266,7 @@ function signInGoogle() {
     const provider = new authMod.GoogleAuthProvider();
     provider.setCustomParameters({ prompt: "select_account" });
     return authMod.signInWithPopup(auth, provider)
-      .then(() => setStatus("Accesso riuscito ✓"));
+      .then(() => { setStatus("Accesso riuscito ✓"); finishLogin(); });
   };
   if (services) return start(services);
   return loadFirebase().then(start);
@@ -272,12 +287,13 @@ window.GiroventiNativeAuthResult = async (idToken) => {
     }
     await authMod.signInWithCredential(auth, credential);
     setStatus("Accesso riuscito ✓");
-    if (FIRST_SCREEN_LOGIN) closeAccountOverlay();
-  } catch { setStatus("Accesso Google non riuscito. Riprova o usa email e password."); }
+    finishLogin();
+  } catch { closeAfterLogin = false; setStatus("Accesso Google non riuscito. Riprova o usa email e password."); }
 };
 window.GiroventiNativeAuthError = (message) => {
   clearTimeout(window.__giroventiNativeAuthTimer);
   pendingDeleteAfterReauth = false;
+  closeAfterLogin = false;
   setStatus(message || "Accesso Google annullato.");
 };
 
@@ -347,6 +363,7 @@ async function emailPasswordSubmit() {
     }
   }
   setStatus(accountMode === "register" ? "Creo l'account…" : "Accesso in corso…");
+  closeAfterLogin = true;
   try {
     const { auth, authMod } = await loadFirebase();
     if (accountMode === "register") {
@@ -363,6 +380,10 @@ async function emailPasswordSubmit() {
       await authMod.signInWithEmailAndPassword(auth, email, password);
       setStatus("Accesso riuscito ✓");
     }
+    finishLogin();
+  } catch (e) {
+    closeAfterLogin = false;
+    throw e;
   } finally {
     clearPasswordFields();
   }
@@ -458,6 +479,7 @@ function bindUi() {
   const guard = fn => async () => {
     try { await fn(); }
     catch (e) {
+      closeAfterLogin = false;
       const messages = {
         "auth/popup-closed-by-user": "Accesso annullato.",
         "auth/popup-blocked": "Il browser ha bloccato la finestra Google: tocca di nuovo Continua con Google.",
@@ -535,8 +557,10 @@ loadFirebase().then(async ({ auth, authMod }) => {
       writeLocalState(normalizeState({}));
     }
     if (FIRST_SCREEN_LOGIN) {
-      if (user) closeAccountOverlay();
+      if (user) finishLogin();
       loginGateReady();
+    } else if (user && closeAfterLogin) {
+      finishLogin();
     }
     renderAccount(user);
     if (user) {
