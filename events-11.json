@@ -1439,9 +1439,8 @@
    "endDate": "2027-01-06",
    "hours": "proiezioni ogni giorno dalle 17 alle 23.30 fino al 6 gennaio",
    "id": 302,
-   "imageUrl": "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/lecco/storage/images/media/images/banner-lecco-magico-natale-2026/185209-1-ita-IT/Banner-Lecco-Magico-Natale-2026_large.jpg",
+   "imageUrl": "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Flecco%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fbanner-lecco-magico-natale-2026%2F185209-1-ita-IT%2FBanner-Lecco-Magico-Natale-2026_reference.jpg",
    "images": [
-    "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/lecco/storage/images/media/images/banner-lecco-magico-natale-2026/185209-1-ita-IT/Banner-Lecco-Magico-Natale-2026_large.jpg",
     "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Flecco%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fbanner-lecco-magico-natale-2026%2F185209-1-ita-IT%2FBanner-Lecco-Magico-Natale-2026_reference.jpg"
    ],
    "lat": 45.854292,

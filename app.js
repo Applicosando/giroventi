@@ -758,11 +758,28 @@ function isPortaleEventiUrl(u) {
   try { const h = new URL(u).hostname.toLowerCase(); return h === "portaleventi.it" || h.endsWith(".portaleventi.it"); }
   catch (_) { return false; }
 }
+function photoKey(u) {
+  // Stessa foto in varianti (resize/crop/query/suffissi dimensione): una sola.
+  try {
+    const url = new URL(u);
+    let path = decodeURIComponent(url.pathname).toLowerCase();
+    path = path.replace(/-(\d{2,4})x(\d{2,4})(?=\.[a-z]+$)/, "")
+               .replace(/_(large|reference|scaled)(?=\.[a-z]+$)/, "")
+               .replace(/\.(jpe?g|png|webp|avif)$/, "");
+    return url.hostname.toLowerCase() + path;
+  } catch (_) { return u; }
+}
 function photosOf(e) {
   const list = Array.isArray(e.images) ? e.images : (e.imageUrl ? [e.imageUrl] : []);
   // I termini Portale Eventi vietano l'hotlink delle loro immagini: mai caricarle,
   // anche se un aggiornamento futuro le reintroducesse nei dati.
-  return list.map(safeExternalUrl).filter((u) => u && !isPortaleEventiUrl(u));
+  const seen = new Set();
+  return list.map(safeExternalUrl).filter((u) => {
+    if (!u || isPortaleEventiUrl(u)) return false;
+    const k = photoKey(u);
+    if (seen.has(k)) return false;
+    seen.add(k); return true;
+  });
 }
 function imageReferrerPolicy(u) { return "no-referrer"; }
 function sourceLabel(e) {

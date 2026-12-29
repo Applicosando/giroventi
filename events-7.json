@@ -1093,10 +1093,10 @@
    "endDate": "2027-01-06",
    "hours": "Fino al 21 dicembre lunedì-giovedì 14:30-21:00, venerdì-domenica e festivi 10:30-23:00; dal 22 dicembre tutti i giorni 10:30-23:00",
    "id": 85,
-   "imageUrl": "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp",
+   "imageUrl": "https://www.nataleacomo.it/img/pista-ghiaccio-26.png",
    "images": [
-    "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp",
-    "https://www.nataleacomo.it/img/pista-ghiaccio-26.png"
+    "https://www.nataleacomo.it/img/pista-ghiaccio-26.png",
+    "https://www.nataleacomo.it/system/modules/it.como.natale/resources/img/natale-a-como.webp"
    ],
    "lat": 45.813228,
    "lng": 9.080829,
@@ -1647,9 +1647,8 @@
    "endDate": "2027-01-01",
    "hours": "18:00 e 21:00",
    "id": 194,
-   "imageUrl": "https://www.studio54network.it/54news/foto.php?k=3d0fc50fc07ca302ee7c971adf1794a7b459731e58cc1a27&mini=1",
+   "imageUrl": "https://www.studio54network.it/54news/foto-articolo.php?k=3d0fc50fc07ca302ee7c971adf1794a7b459731e58cc1a27",
    "images": [
-    "https://www.studio54network.it/54news/foto.php?k=3d0fc50fc07ca302ee7c971adf1794a7b459731e58cc1a27&mini=1",
     "https://www.studio54network.it/54news/foto-articolo.php?k=3d0fc50fc07ca302ee7c971adf1794a7b459731e58cc1a27"
    ],
    "lat": 39.286206,

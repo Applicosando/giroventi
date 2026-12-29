@@ -1927,9 +1927,7 @@
    "id": 406,
    "imageUrl": "https://www.ticket.it/Attachment/2026/7/chagall-vercelli_20954.jpg",
    "images": [
-    "https://www.ticket.it/Attachment/2026/7/chagall-vercelli_20954.jpg",
-    "https://www.ticket.it/Attachment/2026/7/chagall-vercelli_21112.jpg",
-    "https://www.ticket.it/Attachment/2026/7/chagall-vercelli_21108.jpg"
+    "https://www.ticket.it/Attachment/2026/7/chagall-vercelli_20954.jpg"
    ],
    "lat": 45.325156,
    "lng": 8.422767,
@@ -1976,8 +1974,7 @@
    "id": 407,
    "imageUrl": "https://www.binove.eu/wp-content/uploads/2026/11/30.11_07.01_Presepe_PiazzaCavour.jpg",
    "images": [
-    "https://www.binove.eu/wp-content/uploads/2026/11/30.11_07.01_Presepe_PiazzaCavour.jpg",
-    "https://www.binove.eu/wp-content/uploads/2026/11/30.11_07.01_Presepe_PiazzaCavour-1.jpg"
+    "https://www.binove.eu/wp-content/uploads/2026/11/30.11_07.01_Presepe_PiazzaCavour.jpg"
    ],
    "lat": 45.325156,
    "lng": 8.422767,
@@ -2022,11 +2019,10 @@
    "endDate": "2027-01-17",
    "hours": "Tutti i giorni 9:00-20:00, festivi compresi",
    "id": 105,
-   "imageUrl": "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/verona/storage/images/media/images/ufficio-web/presepi/331963-2-ita-IT/Presepi_large.png",
+   "imageUrl": "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fverona%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fufficio-web%2Fpresepi%2F331963-2-ita-IT%2FPresepi_reference.png",
    "images": [
-    "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/verona/storage/images/media/images/ufficio-web/presepi/331963-2-ita-IT/Presepi_large.png",
-    "https://flyimg.opencityitalia.it/upload/o_auto/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fverona%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fufficio-web%2Fanfiteatro-arena%2F327119-1-ita-IT%2FAnfiteatro-Arena_reference.png",
-    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fverona%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fufficio-web%2Fpresepi%2F331963-2-ita-IT%2FPresepi_reference.png"
+    "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fverona%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fufficio-web%2Fpresepi%2F331963-2-ita-IT%2FPresepi_reference.png",
+    "https://flyimg.opencityitalia.it/upload/o_auto/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fverona%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fufficio-web%2Fanfiteatro-arena%2F327119-1-ita-IT%2FAnfiteatro-Arena_reference.png"
    ],
    "lat": 45.439011,
    "lng": 10.994377,
@@ -2071,9 +2067,8 @@
    "endDate": "2027-01-06",
    "hours": null,
    "id": 106,
-   "imageUrl": "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/verona/storage/images/media/images/ufficio-web/pista-di-pattinaggio-arsenale/336323-4-ita-IT/Pista-di-pattinaggio-Arsenale_large.png",
+   "imageUrl": "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fverona%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fufficio-web%2Fpista-di-pattinaggio-arsenale%2F336323-4-ita-IT%2FPista-di-pattinaggio-Arsenale_reference.png",
    "images": [
-    "https://s3-eu-west-1.amazonaws.com/static.opencity.opencontent.it/var/verona/storage/images/media/images/ufficio-web/pista-di-pattinaggio-arsenale/336323-4-ita-IT/Pista-di-pattinaggio-Arsenale_large.png",
     "https://flyimg.opencityitalia.it/upload/o_auto,w_2500,h_2500/https%3A%2F%2Fs3-eu-west-1.amazonaws.com%2Fstatic.opencity.opencontent.it%2Fvar%2Fverona%2Fstorage%2Fimages%2Fmedia%2Fimages%2Fufficio-web%2Fpista-di-pattinaggio-arsenale%2F336323-4-ita-IT%2FPista-di-pattinaggio-Arsenale_reference.png"
    ],
    "lat": 45.44308,
