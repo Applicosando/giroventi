@@ -946,3 +946,22 @@ html[data-theme="dark"] .zone-box{background:#14201d}
 }
 
 .badge.big-event{background:#fff1c2;color:#7a4b00;border:1px solid #e8b93e;font-weight:800}
+
+/* Input filtri bianchi più visibili (Manuel 29/12/2026): Città/Zona/CAP e date,
+   sfondo bianco e testo scuro in tema chiaro e scuro, mobile e desktop. */
+main .controls .zone-box,
+html[data-theme="dark"] main .controls .zone-box{
+  background:#fff;color:#14201d;border-color:#c9d6cf;
+}
+main .controls .zone-box input,
+html[data-theme="dark"] main .controls .zone-box input{
+  background:transparent;color:#14201d;caret-color:#0f7a4d;
+}
+main .controls .zone-box input::placeholder{color:#5f7168;opacity:1}
+main .controls .date-picker input,
+html[data-theme="dark"] main .controls .date-picker input{
+  background:#fff;color:#14201d;border-color:#c9d6cf;color-scheme:light;
+}
+main .controls .date-picker input::-webkit-calendar-picker-indicator{
+  opacity:.75;cursor:pointer;
+}
