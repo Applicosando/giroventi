@@ -153,8 +153,10 @@
    "endDate": "2027-01-03",
    "hours": "feriali 21:00, festivi 17:30; 31 dicembre 21:45",
    "id": 2375,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://assets.culturabologna.it/5d33b84c-4468-4c27-aa72-fd6e02821948-vito-cele-1200x500-1.png/658e92357ddaf83a37526e47323880e7e339b4c0.jpg",
+   "images": [
+    "https://assets.culturabologna.it/5d33b84c-4468-4c27-aa72-fd6e02821948-vito-cele-1200x500-1.png/658e92357ddaf83a37526e47323880e7e339b4c0.jpg"
+   ],
    "lat": 44.486,
    "lng": 11.313,
    "parking": [
@@ -188,7 +190,8 @@
    "startDate": "2026-12-29",
    "title": "Classescion - Vito",
    "venue": "Teatro Celebrazioni",
-   "zone": "Mazzini"
+   "zone": "Mazzini",
+   "imageCredit": "Cultura Bologna"
   },
   {
    "address": "Via dell'Indipendenza 44, Bologna",
@@ -294,8 +297,10 @@
    "endDate": "2027-01-01",
    "hours": "accesso dalle 21:00, serata 22:15-02:30",
    "id": 2380,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.comune.bologna.it/novita/comunicati-stampa/sites/default/files/styles/gallery_thumb/public/2026-12/Albert%20Marzinotto.jpg?h=57024e64",
+   "images": [
+    "https://www.comune.bologna.it/novita/comunicati-stampa/sites/default/files/styles/gallery_thumb/public/2026-12/Albert%20Marzinotto.jpg?h=57024e64"
+   ],
    "lat": 44.501,
    "lng": 11.345,
    "parking": [
@@ -330,7 +335,8 @@
    "title": "Capodanno in Piazza VIII Agosto",
    "venue": "Piazza VIII Agosto",
    "zone": "Centro storico",
-   "bigEvent": true
+   "bigEvent": true,
+   "imageCredit": "Comune di Bologna"
   },
   {
    "address": "Via de' Monari 1/2, Bologna",

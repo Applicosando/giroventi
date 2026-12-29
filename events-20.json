@@ -569,8 +569,10 @@
    "endDate": "2027-01-01",
    "hours": "31 dicembre 21:45 – 1 gennaio 1:30",
    "id": 883,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.teatroolimpico.it/wp-content/uploads/2026/06/BATTISTA_CAPODANNO2627-scaled.jpg",
+   "images": [
+    "https://www.teatroolimpico.it/wp-content/uploads/2026/06/BATTISTA_CAPODANNO2627-scaled.jpg"
+   ],
    "lat": 41.92638,
    "lng": 12.46181,
    "parking": [
@@ -604,7 +606,8 @@
    "startDate": "2026-12-31",
    "title": "Maurizio Battista – Speciale Capodanno",
    "venue": "Teatro Olimpico",
-   "zone": "Flaminio"
+   "zone": "Flaminio",
+   "imageCredit": "Teatro Olimpico"
   },
   {
    "address": null,

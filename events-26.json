@@ -240,8 +240,10 @@
    "endDate": "2027-01-29",
    "hours": "20:00",
    "id": 2436,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.arena.it/site/assets/files/203752/1_brahms_628x628.jpg",
+   "images": [
+    "https://www.arena.it/site/assets/files/203752/1_brahms_628x628.jpg"
+   ],
    "lat": 45.43845,
    "lng": 10.99031,
    "parking": [
@@ -268,7 +270,8 @@
    "startDate": "2027-01-29",
    "title": "Brahms – Un Requiem tedesco",
    "venue": "Teatro Filarmonico",
-   "zone": "Verona"
+   "zone": "Verona",
+   "imageCredit": "Fondazione Arena di Verona"
   },
   {
    "address": "Piazza Chanoux, Verrès",
@@ -1447,8 +1450,10 @@
    "endDate": "2027-01-01",
    "hours": "31 dicembre sera; 1 gennaio concerto",
    "id": 1461,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://static-www.comune.volterra.pi.it/wp-content/uploads/2026/12/31-Dicembre-storiavolterra.jpg",
+   "images": [
+    "https://static-www.comune.volterra.pi.it/wp-content/uploads/2026/12/31-Dicembre-storiavolterra.jpg"
+   ],
    "lat": 43.40204,
    "lng": 10.85944,
    "parking": [
@@ -1468,7 +1473,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno e Concerto di Capodanno a Volterra",
    "venue": "Piazza dei Priori / Teatro Persio Flacco",
-   "zone": "Val di Cecina"
+   "zone": "Val di Cecina",
+   "imageCredit": "Comune di Volterra"
   },
   {
    "address": "Piazza Umberto I, Zafferana Etnea",

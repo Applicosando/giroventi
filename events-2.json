@@ -1623,8 +1623,10 @@
    "endDate": "2027-01-01",
    "hours": "cenone serale, party fino alle 4:00",
    "id": 2205,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.in-lombardia.it/sites/default/files/styles/gallery_small_w/public/focus/gallery/428028/232362/09%20-%20Capodanno-in-Maniva-2027%20-%20600x400.jpeg?itok=emPSn-z_",
+   "images": [
+    "https://www.in-lombardia.it/sites/default/files/styles/gallery_small_w/public/focus/gallery/428028/232362/09%20-%20Capodanno-in-Maniva-2027%20-%20600x400.jpeg?itok=emPSn-z_"
+   ],
    "lat": 45.852,
    "lng": 10.425,
    "parking": [
@@ -1644,7 +1646,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno in Maniva 2027",
    "venue": "Chalet Maniva",
-   "zone": "Valle Sabbia"
+   "zone": "Valle Sabbia",
+   "imageCredit": "in-Lombardia – Turismo Regione Lombardia"
   },
   {
    "address": "Piazza Mercato, Barcellona Pozzo di Gotto",

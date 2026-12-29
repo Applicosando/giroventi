@@ -154,8 +154,10 @@
    "endDate": "2027-01-28",
    "hours": null,
    "id": 2426,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://dynamicmedia.livenationinternational.com/s/p/s/9e46772c-32ad-40ca-983f-010a5ff53865.jpg",
+   "images": [
+    "https://dynamicmedia.livenationinternational.com/s/p/s/9e46772c-32ad-40ca-983f-010a5ff53865.jpg"
+   ],
    "lat": 41.82526,
    "lng": 12.46654,
    "parking": [
@@ -182,7 +184,8 @@
    "startDate": "2027-01-28",
    "title": "Tedua – Palasport 2027",
    "venue": "Palazzo dello Sport",
-   "zone": "EUR"
+   "zone": "EUR",
+   "imageCredit": "Live Nation"
   },
   {
    "address": "Viale del Galoppatoio, Roma",
@@ -1752,8 +1755,10 @@
    "endDate": "2027-01-01",
    "hours": "dalle 22:00; DJ set dalle 00:15",
    "id": 2153,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://visitsantantioco.info/wp-content/uploads/2026/12/natale-santantioco-2026-banner-1024x389.jpeg",
+   "images": [
+    "https://visitsantantioco.info/wp-content/uploads/2026/12/natale-santantioco-2026-banner-1024x389.jpeg"
+   ],
    "lat": 39.067337,
    "lng": 8.458363,
    "parking": [
@@ -1773,7 +1778,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno in Piazza Ferralasco con Alfa",
    "venue": "Piazza Ferralasco",
-   "zone": "Sulcis"
+   "zone": "Sulcis",
+   "imageCredit": "Visit Sant'Antioco"
   },
   {
    "address": "Località Pintarei 62, 38050 Sant'Orsola Terme TN",

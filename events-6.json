@@ -192,8 +192,10 @@
    "endDate": "2026-12-31",
    "hours": "Dalle 21:00",
    "id": 2418,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://cmsphoto.ww-cdn.com/resizeapi/49d9b947acd252ea68b689e990262e3b00f01c8f/3200/-1/",
+   "images": [
+    "https://cmsphoto.ww-cdn.com/resizeapi/49d9b947acd252ea68b689e990262e3b00f01c8f/3200/-1/"
+   ],
    "lat": 37.5022,
    "lng": 15.0873,
    "parking": [
@@ -228,7 +230,8 @@
    "title": "Capodanno 2027 di musica elettronica in piazza Duomo",
    "venue": "Piazza Duomo",
    "zone": "Centro storico",
-   "bigEvent": true
+   "bigEvent": true,
+   "imageCredit": "Comune di Catania"
   },
   {
    "address": "Via Sant'Euplio 21, Catania",
@@ -329,8 +332,10 @@
    "endDate": "2027-02-21",
    "hours": "2027-02-14 20:30; 2027-02-16 17:30; 2027-02-17 20:30; 2027-02-18 17:30; 2027-02-19 17:30; 2027-02-20 17:30; 2027-02-21 17:30",
    "id": 2447,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.teatromassimobellini.it/media/2025/07/carmen26.jpg",
+   "images": [
+    "https://www.teatromassimobellini.it/media/2025/07/carmen26.jpg"
+   ],
    "lat": 37.50987,
    "lng": 15.08463,
    "parking": [
@@ -357,7 +362,8 @@
    "startDate": "2027-02-14",
    "title": "Carmen – Georges Bizet",
    "venue": "Teatro Metropolitan",
-   "zone": "Catania"
+   "zone": "Catania",
+   "imageCredit": "Teatro Massimo Bellini"
   },
   {
    "address": "Via Giuseppe Perrotta, 12",
@@ -368,8 +374,10 @@
    "endDate": "2027-03-14",
    "hours": "2027-03-06 20:30; 2027-03-07 17:30; 2027-03-09 20:30; 2027-03-10 17:30; 2027-03-12 17:30; 2027-03-13 17:30; 2027-03-14 17:30",
    "id": 2448,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.teatromassimobellini.it/media/2024/11/news2-e1747737309260.jpg",
+   "images": [
+    "https://www.teatromassimobellini.it/media/2024/11/news2-e1747737309260.jpg"
+   ],
    "lat": 37.50439,
    "lng": 15.09034,
    "parking": [
@@ -396,7 +404,8 @@
    "startDate": "2027-03-06",
    "title": "Nabucco – Giuseppe Verdi",
    "venue": "Teatro Massimo Bellini",
-   "zone": "Catania"
+   "zone": "Catania",
+   "imageCredit": "Teatro Massimo Bellini"
   },
   {
    "address": null,
@@ -779,8 +788,10 @@
    "endDate": "2027-01-01",
    "hours": "Corteo 17:30; Capodanno dalle 23:00 con I Barracuda e dj set Big Reunion",
    "id": 1584,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://cmsphoto.ww-cdn.com/resizeapi/a2977fd312e0db3f23ee673c2901127b77065ceb/3200/-1/",
+   "images": [
+    "https://cmsphoto.ww-cdn.com/resizeapi/a2977fd312e0db3f23ee673c2901127b77065ceb/3200/-1/"
+   ],
    "lat": 38.0396,
    "lng": 14.0225,
    "parking": [
@@ -807,7 +818,8 @@
    "startDate": "2026-12-31",
    "title": "Corteo della Vecchia Strina e Capodanno in Piazza Duomo",
    "venue": "Piazza Duomo - Largo Di Giorgio",
-   "zone": "Madonie - costa tirrenica"
+   "zone": "Madonie - costa tirrenica",
+   "imageCredit": "Comune di Cefalù"
   },
   {
    "address": "Piazza Duomo, Cefalù",
@@ -1198,8 +1210,10 @@
    "endDate": "2027-01-02",
    "hours": "21:00",
    "id": 1856,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.turismo.comunecervia.it/it/eventi/manifestazioni-e-iniziative/musica/concerto-di-capodanno-con-lorchestra-la-corelli/@@images/leadImage",
+   "images": [
+    "https://www.turismo.comunecervia.it/it/eventi/manifestazioni-e-iniziative/musica/concerto-di-capodanno-con-lorchestra-la-corelli/@@images/leadImage"
+   ],
    "lat": 44.2625,
    "lng": 12.3505,
    "parking": [
@@ -1219,7 +1233,8 @@
    "startDate": "2027-01-02",
    "title": "Concerto di Capodanno con l'Orchestra La Corelli",
    "venue": "Teatro Comunale di Cervia",
-   "zone": "Riviera romagnola"
+   "zone": "Riviera romagnola",
+   "imageCredit": "Turismo Comune di Cervia"
   },
   {
    "address": null,

@@ -1197,8 +1197,10 @@
    "endDate": "2027-01-01",
    "hours": "Dalle 22:30; fuochi a mezzanotte",
    "id": 1893,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.visitmalcesine.com/files/anteprima/1920/photo-2026-11-19-12-41-08,66667.jpg?WebbinsCacheCounter=1",
+   "images": [
+    "https://www.visitmalcesine.com/files/anteprima/1920/photo-2026-11-19-12-41-08,66667.jpg?WebbinsCacheCounter=1"
+   ],
    "lat": 45.76369,
    "lng": 10.80823,
    "parking": [
@@ -1218,7 +1220,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno in piazza Statuto con fuochi sul lago",
    "venue": "Piazza Statuto e porto",
-   "zone": "Lago di Garda"
+   "zone": "Lago di Garda",
+   "imageCredit": "Visit Malcesine"
   },
   {
    "address": "Via Belvedere, Manarola (Riomaggiore)",
@@ -1876,8 +1879,10 @@
    "endDate": "2027-01-01",
    "hours": "Serata di San Silvestro",
    "id": 1350,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.eventicomunemarsala.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-1.06.48-PM.jpeg",
+   "images": [
+    "https://www.eventicomunemarsala.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-18-at-1.06.48-PM.jpeg"
+   ],
    "lat": 37.7985,
    "lng": 12.434,
    "parking": [
@@ -1904,7 +1909,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno a Marsala - Mario Venuti in concerto",
    "venue": "Piazza della Repubblica",
-   "zone": "Sicilia occidentale"
+   "zone": "Sicilia occidentale",
+   "imageCredit": "Eventi Comune di Marsala"
   },
   {
    "address": "Piazza della Repubblica, Marsala",

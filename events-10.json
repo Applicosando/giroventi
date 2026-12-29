@@ -1229,8 +1229,10 @@
    "endDate": "2027-01-01",
    "hours": "17:30",
    "id": 1663,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://grado.it/it/img/asset/YXNzZXRzL3BhZ2luZS1zaXRvL2Z1b2NoaS1pbi1wb3J0by0tLW5pY29sYS1vbGVvdHRvLmpwZw/fuochi-in-porto---nicola-oleotto.jpg?p=horizonatal_card&s=83778e4d2753300d441dff02b863312e",
+   "images": [
+    "https://grado.it/it/img/asset/YXNzZXRzL3BhZ2luZS1zaXRvL2Z1b2NoaS1pbi1wb3J0by0tLW5pY29sYS1vbGVvdHRvLmpwZw/fuochi-in-porto---nicola-oleotto.jpg?p=horizonatal_card&s=83778e4d2753300d441dff02b863312e"
+   ],
    "lat": 45.6782,
    "lng": 13.3932,
    "parking": [
@@ -1250,7 +1252,8 @@
    "startDate": "2027-01-01",
    "title": "Concerto di Capodanno al Palazzo dei Congressi",
    "venue": "Palazzo Regionale dei Congressi",
-   "zone": "Laguna di Grado"
+   "zone": "Laguna di Grado",
+   "imageCredit": "Grado Turismo / Comune di Grado"
   },
   {
    "address": "Porto Mandracchio, Grado",

@@ -1777,8 +1777,10 @@
    "endDate": "2026-12-31",
    "hours": "Dalle 22:00",
    "id": 1730,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.comune.termoli.cb.it/wp-content/uploads/2026/11/nat.jpg",
+   "images": [
+    "https://www.comune.termoli.cb.it/wp-content/uploads/2026/11/nat.jpg"
+   ],
    "lat": 42.00135,
    "lng": 14.99513,
    "parking": [
@@ -1798,7 +1800,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno in Piazza 2027 - Notti Selvagge Party '90",
    "venue": "Piazza Vittorio Veneto",
-   "zone": "Centro / costa"
+   "zone": "Centro / costa",
+   "imageCredit": "Comune di Termoli - Natale a Termoli 2026"
   },
   {
    "address": "Piazza Vittorio Veneto, 86039 Termoli CB",
@@ -1884,8 +1887,10 @@
    "endDate": "2026-12-31",
    "hours": "dalle circa ore 22:00",
    "id": 488,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://turismo.comune.terni.it/sites/default/files/2026-12/cover_capodanno.jpg",
+   "images": [
+    "https://turismo.comune.terni.it/sites/default/files/2026-12/cover_capodanno.jpg"
+   ],
    "lat": 42.558205,
    "lng": 12.647654,
    "parking": [
@@ -1919,7 +1924,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno con spettacolo di 300 droni",
    "venue": "Largo Frankl",
-   "zone": "centro storico"
+   "zone": "centro storico",
+   "imageCredit": "Vivi Terni - Turismo Comune di Terni"
   },
   {
    "address": "Via Guglielmo Marconi, Terracina",

@@ -211,8 +211,10 @@
    "endDate": "2026-12-31",
    "hours": "21:30",
    "id": 1627,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.comune.pinerolo.to.it/sites/default/files/styles/immagine_subheader_focal_point/public/2026-12/Bunna%20e%20Madaski%40SabrinaFerro.jpeg.webp?itok=cBdCD8Ja",
+   "images": [
+    "https://www.comune.pinerolo.to.it/sites/default/files/styles/immagine_subheader_focal_point/public/2026-12/Bunna%20e%20Madaski%40SabrinaFerro.jpeg.webp?itok=cBdCD8Ja"
+   ],
    "lat": 44.8871,
    "lng": 7.3322,
    "parking": [
@@ -239,7 +241,8 @@
    "startDate": "2026-12-31",
    "title": "Sawa Sawa - Capodanno a teatro",
    "venue": "Teatro Sociale",
-   "zone": "Pinerolese"
+   "zone": "Pinerolese",
+   "imageCredit": "Comune di Pinerolo"
   },
   {
    "address": "Piazza Brenta Alta, Madonna di Campiglio, Pinzolo",
@@ -1624,8 +1627,10 @@
    "endDate": "2027-01-01",
    "hours": "Ritrovo 10:30; tuffo 11:50",
    "id": 2058,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://comune.porto-torres.ss.it/.galleries/img-eventi/tuffo-2.jpg",
+   "images": [
+    "https://comune.porto-torres.ss.it/.galleries/img-eventi/tuffo-2.jpg"
+   ],
    "lat": 40.8403,
    "lng": 8.4169,
    "parking": [
@@ -1645,7 +1650,8 @@
    "startDate": "2027-01-01",
    "title": "22° Tuffo di Capodanno",
    "venue": "Spiaggia di Balai",
-   "zone": "Nurra"
+   "zone": "Nurra",
+   "imageCredit": "Comune di Porto Torres"
   },
   {
    "address": "Via della Misericordia, Portoferraio",

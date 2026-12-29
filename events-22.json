@@ -1025,8 +1025,10 @@
    "endDate": "2027-01-01",
    "hours": "21:00–22:45 (droni 21:45–22:00)",
    "id": 1685,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://servizi.comune.selvadivalgardena.bz.it/system/web/GetImage.ashx?fileid=1562716&mode=T&width=640&height=480&cropping=CENTER&cts=1789524836",
+   "images": [
+    "https://servizi.comune.selvadivalgardena.bz.it/system/web/GetImage.ashx?fileid=1562716&mode=T&width=640&height=480&cropping=CENTER&cts=1789524836"
+   ],
    "lat": 46.5502,
    "lng": 11.7532,
    "parking": [
@@ -1046,7 +1048,8 @@
    "startDate": "2027-01-01",
    "title": "Skishow di Capodanno e show di droni",
    "venue": "Campo Frëina – Ciampinoi",
-   "zone": "Val Gardena"
+   "zone": "Val Gardena",
+   "imageCredit": "Comune di Selva di Val Gardena – calendario manifestazioni"
   },
   {
    "address": "Pra da Nives, Selva di Val Gardena",

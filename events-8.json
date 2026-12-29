@@ -9,8 +9,10 @@
    "endDate": "2026-12-31",
    "hours": "22:30",
    "id": 251,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.regione.calabria.it/wp-content/uploads/2026/12/Tutto_Capodanno_minuto_per_minuto-1024x768.jpeg",
+   "images": [
+    "https://www.regione.calabria.it/wp-content/uploads/2026/12/Tutto_Capodanno_minuto_per_minuto-1024x768.jpeg"
+   ],
    "lat": 39.080722,
    "lng": 17.127088,
    "parking": [
@@ -44,7 +46,8 @@
    "startDate": "2026-12-31",
    "title": "Tutto il Capodanno minuto per minuto con Rai Radio 2",
    "venue": "Piazza Pitagora",
-   "zone": "centro"
+   "zone": "centro",
+   "imageCredit": "Regione Calabria"
   },
   {
    "address": "Via Vittorio Veneto",

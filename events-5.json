@@ -954,8 +954,10 @@
    "endDate": "2027-01-01",
    "hours": "Dalle 23:00, DJ set fino alle 02:00",
    "id": 1368,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://carpilab.org/media/eventi/specifiche-20261123/invasioni-lunari.jpg",
+   "images": [
+    "https://carpilab.org/media/eventi/specifiche-20261123/invasioni-lunari.jpg"
+   ],
    "lat": 44.784,
    "lng": 10.885,
    "parking": [
@@ -982,7 +984,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno in Piazza Martiri con Radio Bruno",
    "venue": "Piazza Martiri",
-   "zone": "Emilia-Romagna"
+   "zone": "Emilia-Romagna",
+   "imageCredit": "CarpiLab"
   },
   {
    "address": "Piazza dei Martiri, Carpi",
@@ -1740,8 +1743,10 @@
    "endDate": "2027-01-01",
    "hours": null,
    "id": 1803,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.sardegnaturismo.it/sites/default/files/styles/griglia_3/public/2026-12/NCCastelsardo27.jpg?h=7d90d5e1&itok=Wqty_t90&ci=4e7fe660",
+   "images": [
+    "https://www.sardegnaturismo.it/sites/default/files/styles/griglia_3/public/2026-12/NCCastelsardo27.jpg?h=7d90d5e1&itok=Wqty_t90&ci=4e7fe660"
+   ],
    "lat": 40.9125,
    "lng": 8.7165,
    "parking": [
@@ -1761,7 +1766,8 @@
    "startDate": "2026-12-31",
    "title": "Capodanno in Piazza con Tommaso Paradiso",
    "venue": "Piazza Nuova",
-   "zone": "Anglona"
+   "zone": "Anglona",
+   "imageCredit": "Sardegna Turismo"
   },
   {
    "address": "Via Belvedere, Castiglione del Lago",
@@ -1866,8 +1872,10 @@
    "endDate": "2027-03-31",
    "hours": "Martedi-venerdì 10:00-19:00; sabato e domenica 10:00-20:00; lunedì chiuso",
    "id": 2424,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://gnamc.cultura.gov.it/wp-content/uploads/2026/10/metafisica.jpg-1.webp",
+   "images": [
+    "https://gnamc.cultura.gov.it/wp-content/uploads/2026/10/metafisica.jpg-1.webp"
+   ],
    "lat": 37.5025,
    "lng": 15.0848,
    "parking": [
@@ -1901,7 +1909,8 @@
    "startDate": "2026-10-25",
    "title": "Balla, Fontana e l'astrattismo italiano",
    "venue": "Palazzo Valle - Fondazione Puglisi Cosentino",
-   "zone": "Centro storico"
+   "zone": "Centro storico",
+   "imageCredit": "Galleria Nazionale d'Arte Moderna e Contemporanea"
   },
   {
    "address": "Via Castello Ursino 32, Catania",
@@ -1911,8 +1920,10 @@
    "endDate": "2027-01-06",
    "hours": "Lunedì-sabato 10:00-13:00 e 16:00-19:00",
    "id": 2423,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://cmsphoto.ww-cdn.com/resizeapi/87e0876226cf26d8fdd2f32a11f855c53037456a/3200/-1/",
+   "images": [
+    "https://cmsphoto.ww-cdn.com/resizeapi/87e0876226cf26d8fdd2f32a11f855c53037456a/3200/-1/"
+   ],
    "lat": 37.5035,
    "lng": 15.0825,
    "parking": [
@@ -1946,7 +1957,8 @@
    "startDate": "2026-11-08",
    "title": "Italia Donna - L'iconografia di una nazione nella storia",
    "venue": "Galleria d'Arte Moderna",
-   "zone": "Centro storico"
+   "zone": "Centro storico",
+   "imageCredit": "Comune di Catania"
   },
   {
    "address": "Viale Africa 12",

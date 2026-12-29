@@ -1300,8 +1300,10 @@
    "endDate": "2027-03-08",
    "hours": "10:00-18:00, chiuso mercoledì",
    "id": 2351,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://palazzorealedinapoli.org/wp-content/uploads/2026/12/post-sito.webp",
+   "images": [
+    "https://palazzorealedinapoli.org/wp-content/uploads/2026/12/post-sito.webp"
+   ],
    "lat": 40.8365,
    "lng": 14.2495,
    "parking": [
@@ -1335,7 +1337,8 @@
    "startDate": "2026-12-05",
    "title": "Laura di Sirignano. La gioia di vedere a Palazzo Reale",
    "venue": "Palazzo Reale di Napoli",
-   "zone": "Centro"
+   "zone": "Centro",
+   "imageCredit": "Palazzo Reale di Napoli"
   },
   {
    "address": "Piazza Museo 19, Napoli",
@@ -1345,8 +1348,10 @@
    "endDate": "2027-03-08",
    "hours": "9:00-19:30, chiuso martedì",
    "id": 2348,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.unior.it/sites/default/files/2026-12/2026-12-11_il-fuoco-e-la-luce_per-il-sito_locandina.jpg",
+   "images": [
+    "https://www.unior.it/sites/default/files/2026-12/2026-12-11_il-fuoco-e-la-luce_per-il-sito_locandina.jpg"
+   ],
    "lat": 40.8535,
    "lng": 14.2505,
    "parking": [
@@ -1380,7 +1385,8 @@
    "startDate": "2026-12-09",
    "title": "Il fuoco e la luce. Bronzi dal Museo Nazionale della Cina al MANN",
    "venue": "Museo Archeologico Nazionale di Napoli (MANN)",
-   "zone": "Centro storico"
+   "zone": "Centro storico",
+   "imageCredit": "Università L'Orientale / MANN"
   },
   {
    "address": "Via San Carlo 98/F, Napoli",
@@ -1672,8 +1678,10 @@
    "endDate": "2027-04-25",
    "hours": "2027-04-22 21:00",
    "id": 2441,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://palapartenope.it/wp-content/uploads/2025/03/490655033_1065681348922504_9153326995357237135_n-e1758896665374.jpg",
+   "images": [
+    "https://palapartenope.it/wp-content/uploads/2025/03/490655033_1065681348922504_9153326995357237135_n-e1758896665374.jpg"
+   ],
    "lat": 40.82114,
    "lng": 14.178,
    "parking": [
@@ -1700,7 +1708,8 @@
    "startDate": "2027-04-22",
    "title": "Notre Dame de Paris",
    "venue": "Teatro Palapartenope",
-   "zone": "Napoli"
+   "zone": "Napoli",
+   "imageCredit": "Teatro Palapartenope"
   },
   {
    "address": "Via Corrado Barbagallo, 115",

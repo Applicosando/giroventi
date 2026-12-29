@@ -2060,8 +2060,10 @@
    "endDate": "2027-01-01",
    "hours": "11:00",
    "id": 1545,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://www.comune.bisceglie.bt.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.12.18-scaled.jpeg",
+   "images": [
+    "https://www.comune.bisceglie.bt.it/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-11-at-10.12.18-scaled.jpeg"
+   ],
    "lat": 41.24235,
    "lng": 16.50287,
    "parking": [
@@ -2081,7 +2083,8 @@
    "startDate": "2027-01-01",
    "title": "Concerto di Capodanno a Palazzo Tupputi",
    "venue": "Palazzo Tupputi",
-   "zone": "Centro"
+   "zone": "Centro",
+   "imageCredit": "Comune di Bisceglie"
   },
   {
    "address": "Teatro Politeama Italia, Bisceglie",
@@ -2298,8 +2301,10 @@
    "endDate": "2027-03-29",
    "hours": "tutti i giorni 10:00-20:00 (31 dicembre 10:00-17:00, 1 gennaio 12:00-20:00)",
    "id": 2376,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://assets.culturabologna.it/e3b02572-33c1-4da7-b565-7ba4c9ddffd8-01-togores-renee-et-le-chat-salapares.jpg/658e92357ddaf83a37526e47323880e7e339b4c0.jpg",
+   "images": [
+    "https://assets.culturabologna.it/e3b02572-33c1-4da7-b565-7ba4c9ddffd8-01-togores-renee-et-le-chat-salapares.jpg/658e92357ddaf83a37526e47323880e7e339b4c0.jpg"
+   ],
    "lat": 44.4935,
    "lng": 11.3345,
    "parking": [
@@ -2333,7 +2338,8 @@
    "startDate": "2026-10-09",
    "title": "Da Gaudì a Picasso - Collezione Carmen Thyssen",
    "venue": "Palazzo Albergati",
-   "zone": "Centro storico"
+   "zone": "Centro storico",
+   "imageCredit": "Cultura Bologna"
   }
  ],
  "updatedAt": "2026-12-29T11:15:00+01:00"

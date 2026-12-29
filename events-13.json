@@ -1537,8 +1537,10 @@
    "endDate": "2027-01-24",
    "hours": null,
    "id": 2427,
-   "imageUrl": "",
-   "images": [],
+   "imageUrl": "https://dynamicmedia.livenationinternational.com/q/s/y/96b4462a-715c-4e40-93e5-6bea849bc004.jpg",
+   "images": [
+    "https://dynamicmedia.livenationinternational.com/q/s/y/96b4462a-715c-4e40-93e5-6bea849bc004.jpg"
+   ],
    "lat": 45.40141,
    "lng": 9.14229,
    "parking": [
@@ -1565,7 +1567,8 @@
    "startDate": "2027-01-24",
    "title": "Nothing But Thieves – The Stray Dogs World Tour",
    "venue": "Unipol Forum",
-   "zone": "Milano"
+   "zone": "Milano",
+   "imageCredit": "Live Nation Italia"
   },
   {
    "address": "Via G. Di Vittorio 6, Assago",
