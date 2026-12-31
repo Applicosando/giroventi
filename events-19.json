@@ -1,1 +1,2334 @@
-{"count":1358,"events":[{"address":"Via di Centocelle 195, Roma","category":"sport","city":"Roma","description":"Torneo di calcio per le categorie della scuola calcio dedicato alla memoria di Mario Di Bello, con decine di società e circa mille giovani atleti attesi. Accanto ai campi anche un villaggio di Natale e un'area ristoro per le famiglie.","endDate":"2027-01-01","hours":"partite ogni giorno; orari da verificare con gli organizzatori","id":1222,"imageUrl":"","images":[],"lat":41.87102,"lng":12.54988,"parking":[{"address":"Via Casilina, 700","lat":41.875,"lng":12.55438,"name":"L.G.P. Camper Parking","note":"Circa 580 m a piedi"},{"address":"Viale della Primavera, Roma","lat":41.88263,"lng":12.56033,"name":"Parcheggio coperto Centro Commerciale Primavera","note":"Circa 1,6 km a piedi"},{"address":"Viale della Primavera","lat":41.88261,"lng":12.56079,"name":"Parcheggio Primavera","note":"Circa 1,6 km a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"ASD Atletico 2000 (Facebook ufficiale organizzatore)","sourceUrl":"https://www.facebook.com/asdatletico2000/posts/pfbid034B8seDdkTxv4YHt4A8bDhvYbcg97QahVmKgBynNzVyE3dqDzuUkFcAJsTmzQAqX5l","startDate":"2026-12-01","title":"Memorial Mario Di Bello – Torneo giovanile","venue":"Impianto sportivo Via di Centocelle 195","zone":"Centocelle"},{"address":"Via Alberto Lionello 201, Roma","category":"sport","city":"Roma","description":"Pista di pattinaggio invernale alla Galleria Porta di Roma, alla Bufalotta, da abbinare a negozi e ristoranti del centro commerciale. La scheda segnala la chiusura del centro il 25 e 26 dicembre e il 1° gennaio.","endDate":"2027-01-31","hours":"galleria tutti i giorni 10:00-22:00; orari pista da verificare","id":1232,"imageUrl":"","images":[],"lat":41.97172,"lng":12.53929,"parking":[{"address":"Via Alberto Lionello 201, Roma","lat":41.97172,"lng":12.53929,"name":"Parcheggio Galleria Porta di Roma","note":"Parcheggio del centro commerciale"},{"address":"Via Alberto Lionello","lat":41.97493,"lng":12.53674,"name":"Parcheggio Porta di Roma","note":"Circa 410 m a piedi"},{"address":"Via Franco Sacchetti 18","lat":41.95011,"lng":12.5464,"name":"Parcheggio in Via Franco Sacchetti","note":"Circa 2,5 km a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Roma Capitale – 060608","sourceUrl":"https://060608.comune.roma.it/eventi/manifestazioni/pista-di-pattinaggio-alla-galleria-commerciale-porta-di-roma-1869961","startDate":"2026-12-01","title":"Pattini ai piedi a Porta di Roma","venue":"Galleria Commerciale Porta di Roma","zone":"Bufalotta"},{"address":"Piazza Giovanni Agnelli 10","category":"altro","city":"Roma","description":"Sotto la cupola del Planetario all'EUR spettacoli per famiglie e appassionati tra pianeti, aurore boreali e stelle. Il calendario cambia di giorno in giorno, con più proiezioni tra mattina e pomeriggio.","endDate":"2027-01-03","hours":"Spettacoli a orari variabili secondo il programma giornaliero","id":1044,"imageUrl":"https://www.museiincomuneroma.it/sites/default/files/f_mostraevento/notte%20stellata%20planetario_1050x545.jpg","images":["https://www.museiincomuneroma.it/sites/default/files/f_mostraevento/notte%20stellata%20planetario_1050x545.jpg"],"lat":41.83125,"lng":12.47766,"parking":[{"address":"Via delle Tre Fontane 100, Roma","lat":41.838517,"lng":12.476471,"name":"Parcheggio Luneur Park","note":"Circa 810 m a piedi"},{"address":"Via Liszt, 21, Roma","lat":41.83384116,"lng":12.46794332,"name":"Parcheggio Via Liszt","note":"Circa 860 m a piedi"},{"address":"Via della Chimica, 10","lat":41.8337,"lng":12.46582,"name":"Eur Garage","note":"Circa 1,0 km a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Culture Roma","sourceUrl":"http://culture.roma.it/appuntamento/programmazione-del-planetario-dal-1dicembre-al-3-gennaio-2027/","startDate":"2026-12-01","title":"Programmazione del Planetario di Roma per le feste","venue":"Planetario di Roma","zone":"EUR"},{"address":null,"category":"altro","city":"Roma","description":"Visita guidata al set realizzato nel 2004 per la serie Rome, con Basilica Giulia, Curia, Tribuna dei Rostri e Tempio di Venere. Solo con guida del Dipartimento educativo, prenotazione consigliata; date anche il 27 e 31 dicembre e nel weekend 16-17 gennaio.","endDate":"2027-01-31","hours":"visite in date elencate (27-31 dicembre; 2-6, 9, 10, 16, 17 gennaio) alle 10:30, 12:00 e 15:00","id":2288,"imageUrl":"https://cinecitta.com/wp-content/uploads/2024/06/Set-Roma_081-marzo-2024-768x356.webp","images":["https://cinecitta.com/wp-content/uploads/2024/06/Set-Roma_081-marzo-2024-768x356.webp"],"lat":41.84954,"lng":12.57442,"parking":[{"address":"Via Tuscolana, 1570/1580","lat":41.84953,"lng":12.57348,"name":"Parcheggio ATAC Cinecittà","note":"circa 1 min a piedi dall'evento"},{"address":"Via Vincenzo Lamaro, 51","lat":41.85251,"lng":12.57421,"name":"Area di parcheggio","note":"circa 5 min a piedi dall'evento"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Cinecittà","sourceUrl":"https://cinecitta.com/visita/eventi/visite-guidate-al-set-di-roma-antica/","startDate":"2026-12-01","title":"Visite guidate al set di Roma antica – Cinecittà si Mostra","venue":"Cinecittà si Mostra – set di Roma antica","zone":"Cinecittà"},{"address":"Via del Commercio 9/11, Roma","category":"mostra","city":"Roma","description":"Parco d'arte immersivo intorno al Gazometro con oltre 60 opere di light art e pista di pattinaggio multimediale.","endDate":"2027-01-09","hours":"Tutti i giorni 17:00-24:00, ultimo ingresso 23:00","id":653,"imageUrl":"https://turismoroma.it/sites/default/files/art%20is%20light.jpeg","images":["https://turismoroma.it/sites/default/files/art%20is%20light.jpeg"],"lat":41.870523,"lng":12.478337,"parking":[{"address":"Via del Commercio 8, Roma","lat":41.870457,"lng":12.478711,"name":"Parcheggio Via del Commercio","note":"Di fronte all'ingresso, posti limitati"},{"address":"Piazzale 12 Ottobre 1492, Roma","lat":41.870825,"lng":12.488824,"name":"Parcheggio Eataly Ostiense","note":"Circa 900 m a piedi; verificare orari serali"},{"address":"Via Galvani 57, Roma","lat":41.877267,"lng":12.475321,"name":"MuoviAmo Testaccio","note":"Circa 800 m a piedi"}],"price":"Intero 18-22 euro secondo giorno","region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://turismoroma.it/en/node/179600","startDate":"2026-12-04","title":"Art is Light","venue":"Gazometro Ostiense","zone":"Ostiense"},{"address":"Via Valle Corteno 75, Roma","category":"musica","city":"Roma","description":"Visita guidata di circa 90 minuti alla Casa Museo Wunderkammer Artificialia, tra opere neogotiche e romantiche, seguita da un concerto di pianoforte di Marco Lo Muscio. Un'esperienza insolita a Montesacro.","endDate":"2027-01-03","hours":"dal venerdì alla domenica alle ore 18:30","id":596,"imageUrl":"https://78c878eef4.clvaw-cdnwnd.com/132933594b87bda19298bc04c3770ff7/200001954-528cb528cc/DIC1_page-0001.jpeg","images":["https://78c878eef4.clvaw-cdnwnd.com/132933594b87bda19298bc04c3770ff7/200001954-528cb528cc/DIC1_page-0001.jpeg"],"lat":41.93675,"lng":12.52768,"parking":[{"address":"Piazza Conca d'Oro 37, Roma","lat":41.93906,"lng":12.52835,"name":"Parcheggio Conca d'Oro","note":"Circa 250 m a piedi"},{"address":"Viale Tirreno 176","lat":41.94148788,"lng":12.52906276,"name":"Parcheggio Viale Tirreno","note":"Circa 550 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/180492","startDate":"2026-12-04","title":"Concerto di pianoforte nella Casa Museo Wunderkammer","venue":"Casa Museo Wunderkammer Artificialia","zone":"Montesacro"},{"address":"Via Giovanni Giolitti, 36","category":"cibo","city":"Roma","description":"Il Mercato Centrale alla Stazione Termini celebra le feste con appuntamenti dedicati a gusto, creatività e convivialità tra le sue botteghe. Il clou è il Capodanno del 31 dicembre, dalle 19:00 all'1:00, con due formule: festa al piano terra tra DJ set e brindisi, o cena servita al primo piano. Tavolo riservato per tutta la serata in entrambe le opzioni.","endDate":"2026-12-31","hours":"Capodanno 31/12 19:00-01:00","id":1198,"imageUrl":"https://www.mercatocentrale.it/wp-content/uploads/2026/12/MC26_EV_Orari-Natale_slider-1440x709-2-1024x503.png","images":["https://www.mercatocentrale.it/wp-content/uploads/2026/12/MC26_EV_Orari-Natale_slider-1440x709-2-1024x503.png"],"lat":41.89869,"lng":12.50355,"parking":[{"address":"Via Marsala, Roma","lat":41.90199,"lng":12.50297,"name":"Parcheggio Termini","note":"A circa 370 m, fuori dalla ZTL"},{"address":"Via Modena, Roma","lat":41.90194,"lng":12.49381,"name":"Garage Esedra","note":"Alternativa custodita verso Piazza della Repubblica"},{"address":"Via Marsala, 29, 00185 Roma","lat":41.90172,"lng":12.50302,"name":"Parcheggio Roma Termini","note":"Circa 340 m a piedi"}],"price":"Capodanno: festa piano terra 40 € adulti, 20 € bambini 6-12 anni; cena primo piano 50 € adulti, 20 € bambini 6-12 anni","region":"Lazio","scope":"roma","sourceName":"Mercato Centrale","sourceUrl":"https://www.mercatocentrale.it/news/le-feste-hanno-piu-gusto-al-mercato-centrale-roma/","startDate":"2026-12-04","title":"Dicembre al Mercato Centrale Roma","venue":"Mercato Centrale Roma","zone":"Esquilino"},{"address":"Via Guido Reni 4, Roma","category":"mostra","city":"Roma","description":"Nuovo allestimento della collezione del MAXXI con opere di 17 artisti italiani e stranieri intorno ai temi rivedere, riconoscere e ricucire. Il percorso non ha un ordine fisso e si visita liberamente.","endDate":"2027-09-05","hours":"Martedì-domenica 11:00-19:00, lunedì chiuso","id":1078,"imageUrl":"https://www.maxxi.art/wp-content/uploads/2026/11/ritrovarsivg.jpg","images":["https://www.maxxi.art/wp-content/uploads/2026/11/ritrovarsivg.jpg"],"lat":41.92837,"lng":12.46734,"parking":[{"address":"Piazza Antonio Mancini 19, Roma","lat":41.92998,"lng":12.46382,"name":"Parcheggio Piazza Antonio Mancini","note":"Circa 340 m a piedi"},{"address":"Viale Pinturicchio, 180/182, Roma","lat":41.92961465,"lng":12.46322389,"name":"Parcheggio Viale Pinturicchio","note":"Circa 370 m a piedi"},{"address":"Viale Pinturicchio, 180/182","lat":41.92961,"lng":12.46322,"name":"Parcheggio Viale Pinturicchio","note":"Circa 370 m a piedi"}],"price":"Intero 15 € in biglietteria, 14 € online","region":"Lazio","scope":"roma","sourceName":"MAXXI","sourceUrl":"https://www.maxxi.art/events/collezione-maxxi-ritrovarsi/","startDate":"2026-12-04","title":"Ritrovarsi. Opere dalla Collezione del MAXXI","venue":"MAXXI - Museo nazionale delle arti del XXI secolo","zone":"Flaminio"},{"address":"Piazza Navona, Roma","category":"mercatino","city":"Roma","description":"Il tradizionale mercatino natalizio con 63 stand di presepi, decorazioni fatte a mano, libri antichi e Befane. In piazza anche albero, presepe, teatro dei burattini, spettacoli e giochi per bambini.","endDate":"2027-01-06","hours":null,"id":583,"imageUrl":"https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_presepe_gualtieri_baglio_d0.jpeg","images":["https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_presepe_gualtieri_baglio_d0.jpeg","https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_gualtieri_baglio_d0.jpeg","https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_card_d0.jpeg"],"lat":41.89781,"lng":12.47319,"parking":[{"address":"Via Ludovisi 60, Roma","lat":41.90621,"lng":12.48619,"name":"Parking Ludovisi","note":"Garage fuori dal cuore della piazza; attenzione alla ZTL del centro storico, proseguire a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Roma Capitale","sourceUrl":"https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page","startDate":"2026-12-05","title":"Festa di Piazza Navona 2026","venue":"Piazza Navona","zone":"Centro storico"},{"address":"Piazza dei Re di Roma, Roma","category":"sport","city":"Roma","description":"Pista di pattinaggio sul ghiaccio coperta in Piazza Re di Roma, con pattinaggio libero, corsi e lezioni.","endDate":"2027-01-10","hours":"Tutti i giorni 10:00-24:00","id":654,"imageUrl":"https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-8.jpg","images":["https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-8.jpg","https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-7.jpg","https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-56.jpg"],"lat":41.882448,"lng":12.513762,"parking":[{"address":"Largo Vercelli 9bis, Roma","lat":41.881981,"lng":12.515499,"name":"Parking Re di Roma","note":"Circa 200 m a piedi, fuori ZTL"},{"address":"Via Alba 44, Roma","lat":41.88014,"lng":12.52016,"name":"Parcheggio San Giovanni - Re di Roma","note":"Circa 700 m a piedi, fuori ZTL"},{"address":"Via Concordia 44, Roma","lat":41.87673,"lng":12.50934,"name":"Garage Concordia","note":"Circa 900 m a piedi, garage coperto h24"}],"price":"12 euro con pattini e 1 ora in pista","region":"Lazio","scope":"roma","sourceName":"IcePark (operatore)","sourceUrl":"https://www.iceparkweb.it/villaggi/piazza-re-di-roma/","startDate":"2026-12-05","title":"Ice Park Piazza Re di Roma","venue":"Piazza dei Re di Roma","zone":"San Giovanni / Appio Latino"},{"address":"Viale Pietro De Coubertin 30","category":"musica","city":"Roma","description":"Rassegna natalizia con concerti nelle sale dell'Auditorium: Bollani e Rava il 23 dicembre, Giovanni Allevi e Max Gazzè dal 26 dicembre, Fabio Concato, Fabrizio Bosso, Luca Barbarossa e Nicola Piovani a gennaio. Torna il Roma Gospel Festival, con Harlem Gospel Choir il 25 dicembre, e ci sono concerti gratuiti in Cavea, teatro e circo contemporaneo. Chiusura il 5 e 6 gennaio con La ChiaraStella di Ambrogio Sparagna.","endDate":"2027-01-06","hours":"Orari variabili secondo l'appuntamento","id":1133,"imageUrl":"https://www.spettacolo.eu/wp-content/uploads/2026/12/natale-auditorium-roma-2026-cavea.webp","images":["https://www.spettacolo.eu/wp-content/uploads/2026/12/natale-auditorium-roma-2026-cavea.webp"],"lat":41.92967,"lng":12.47419,"parking":[{"address":"Viale Tiziano 104","lat":41.93296,"lng":12.46833,"name":"Parcheggio in Viale Tiziano","note":"Vicino all'Auditorium, fuori dalla ZTL"},{"address":"Via Germania 13","lat":41.93314,"lng":12.473,"name":"Parcheggio stadio","note":"Verso lo Stadio Olimpico"},{"address":"Viale Pietro De Coubertin 30, Roma","lat":41.92967,"lng":12.47419,"name":"Parcheggio Auditorium Parco della Musica","note":"Circa 0 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Spettacolo.eu","sourceUrl":"https://www.spettacolo.eu/natale-auditorium-2026-programma/","startDate":"2026-12-05","title":"Natale all'Auditorium Parco della Musica","venue":"Auditorium Parco della Musica Ennio Morricone","zone":"Flaminio"},{"address":"Largo Ascianghi 5, Roma","category":"mostra","city":"Roma","description":"Mostra fotografica di Bryan Adams con circa 130 opere in quattro sezioni al WeGil di Trastevere.","endDate":"2027-01-24","hours":"Tutti i giorni 10:00-19:00","id":658,"imageUrl":"https://wegil.it/app/uploads/2026/11/%C2%A9-Bryan-Adams-Bryan-Adams-Driving-Vancouver-2021-Kopie.jpg","images":["https://wegil.it/app/uploads/2026/11/%C2%A9-Bryan-Adams-Bryan-Adams-Driving-Vancouver-2021-Kopie.jpg"],"lat":41.884513,"lng":12.472447,"parking":[{"address":"Viale di Trastevere 183, Roma","lat":41.8831,"lng":12.46927,"name":"Garage Trastevere","note":"Circa 350 m a piedi, h24, fuori ZTL"},{"address":"Via degli Orti di Trastevere 15, Roma","lat":41.88232,"lng":12.47044,"name":"Garage Ripa","note":"Circa 400 m a piedi, fuori ZTL"},{"address":"Via dell'Arco de' Tolomei 26, Roma","lat":41.88907,"lng":12.47647,"name":"Parcheggio Trastevere","note":"Circa 750 m a piedi; dentro ZTL Trastevere, verificare varchi"}],"price":"15 euro","region":"Lazio","scope":"roma","sourceName":"WeGil / LAZIOcrea","sourceUrl":"https://wegil.it/attivita/bryan-adams-mostra-shotbyadams/","startDate":"2026-12-06","title":"Bryan Adams. #SHOTBYADAMS","venue":"WeGil","zone":"Trastevere"},{"address":"Lungomare Duca degli Abruzzi 84, Ostia, Roma","category":"mostra","city":"Roma","description":"Prima edizione della mostra di presepi al Porto Turistico di Roma, tra tradizione e fede, con concerti corali nel periodo delle feste. Appuntamenti musicali il 27 dicembre e il 3 gennaio alle 17:00.","endDate":"2027-01-10","hours":"Concerti alle 17:00 il 27 dicembre e il 3 gennaio","id":613,"imageCredit":"Porto Turistico di Roma","imageUrl":"https://portoturisticodiroma.it/api/public/media/e2474a07-ed62-461e-9565-9940d0bf1672","images":["https://portoturisticodiroma.it/api/public/media/e2474a07-ed62-461e-9565-9940d0bf1672"],"lat":41.73749,"lng":12.24971,"parking":[{"address":"Piazza Marco Vipsanio Agrippa, Ostia, Roma","lat":41.73614,"lng":12.26576,"name":"Parcheggio Piazza Marco Vipsanio Agrippa","note":"Alternativa in centro a Ostia, poi lungomare a piedi"}],"price":"Ingresso gratuito","region":"Lazio","scope":"roma","sourceName":"Porto Turistico di Roma","sourceUrl":"https://portoturisticodiroma.it/offerte/4d7b0f37-6798-4dd7-aaae-304bc4035df1","startDate":"2026-12-08","title":"Mostra internazionale dei Presepi a Ostia","venue":"Porto Turistico di Roma","zone":"Ostia"},{"address":"Piazza San Pietro, Roma","category":"mostra","city":"Roma","description":"Mostra internazionale con 126 presepi da 26 Paesi sotto il Colonnato del Bernini in Piazza San Pietro.","endDate":"2027-01-08","hours":"Tutti i giorni 10:00-19:00; 24 e 31 dicembre fino alle 17:00","id":647,"imageUrl":"https://www.turismoroma.it/sites/default/files/Piazza%20del%20Popolo%20Natale%202025_1.jpg","images":["https://www.turismoroma.it/sites/default/files/Piazza%20del%20Popolo%20Natale%202025_1.jpg"],"lat":41.902357,"lng":12.457291,"parking":[{"address":"Via Urbano VIII 16/C, Roma","lat":41.90022,"lng":12.45932,"name":"Terminal Vaticano / Terminal Gianicolo","note":"5-10 minuti a piedi tramite gallerie pedonali"},{"address":"Piazza Cavour, Roma","lat":41.90601,"lng":12.47072,"name":"Parcheggio Piazza Cavour","note":"Circa 1,2 km a piedi"},{"address":"Via del Gianicolo 2, Roma","lat":41.89892,"lng":12.46132,"name":"Parking Gran Meliá","note":"Circa 600 m a piedi"}],"price":"Gratuito","region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/179690","startDate":"2026-12-09","title":"100 Presepi in Vaticano","venue":"Colonnato di Piazza San Pietro","zone":"Vaticano / Borgo"},{"address":"Via Policastro, 24","category":"altro","city":"Roma","description":"Tor Pignattara celebra i cento anni dall'ingresso nel comune chiuso di Roma con 100 eventi e progetti culturali diffusi tra strade, piazze, scuole, parchi e siti archeologici del quartiere. Il programma, promosso dall'Ecomuseo Casilino e dalle realtà locali, mescola mostre, concerti, visite guidate, passeggiate patrimoniali e attività per le scuole. Si prosegue fino all'estate 2027, con appuntamenti in tutto il territorio tra Marranella, Villa Certosa e Vigne Alessandrine.","endDate":"2027-07-17","hours":null,"id":1199,"imageUrl":"","images":[],"lat":41.88255,"lng":12.54409,"parking":[{"address":"Piazzale della Stazione Tuscolana, Roma","lat":41.87946,"lng":12.52333,"name":"Parcheggio Roma Tuscolana","note":"A circa 1,8 km, poi tram verso Tor Pignattara"},{"address":"Viale Giorgio Morandi, Roma","lat":41.89753,"lng":12.58328,"name":"Parcheggio Viale Giorgio Morandi","note":"A nord-est, fuori dal quartiere"},{"address":"Via Casilina, 700","lat":41.875,"lng":12.55438,"name":"L.G.P. Camper Parking","note":"Circa 1,2 km a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/180914","startDate":"2026-12-12","title":"100 Volte Tor Pigna: 100 eventi per i 100 anni di Tor Pignattara","venue":"Tor Pignattara (luoghi vari del quartiere)","zone":"Tor Pignattara"},{"address":null,"category":"teatro","city":"Roma","description":"Giallo interattivo del Teatro Stabile del Giallo ambientato in una grande villa, tra ospiti stravaganti, indizi e colpi di scena. Il pubblico è chiamato a osservare e a provare a individuare il colpevole.","endDate":"2027-01-10","hours":null,"id":834,"imageUrl":"","images":[],"lat":41.96434,"lng":12.44547,"parking":[{"address":"Via Cassia 692, Roma","lat":41.96434,"lng":12.44547,"name":"Parcheggio privato gratuito Teatro Ciak","note":"Circa 0 m a piedi; parcheggio del teatro"},{"address":"Via di Grottarossa 290, Roma","lat":41.972724,"lng":12.448988,"name":"Studio7 Parking","note":"Circa 980 m a piedi"},{"address":"Via Santa Giovanna Elisabetta 34D, Roma","lat":41.960591,"lng":12.455841,"name":"Mani da Cielo (parcheggio privato)","note":"Circa 950 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Laura Scarpellini","sourceUrl":"https://scarpellinilaura.it/2026/12/11/natale-con-delitto-teatro-ciak-roma/","startDate":"2026-12-12","title":"Natale con Delitto al Teatro Ciak","venue":"Teatro Ciak","zone":"Cassia"},{"address":"Piazza del Risorgimento, Roma","category":"sport","city":"Roma","description":"Pista di ghiaccio coperta in Piazza Risorgimento, a due passi da San Pietro.","endDate":"2027-01-10","hours":"Tutti i giorni 10:00-24:00","id":655,"imageUrl":"https://www.iceparkweb.it/wp-content/uploads/2026/11/Piazza-Risorgimento-ghiaccio-e-luci-natalizie.webp","images":["https://www.iceparkweb.it/wp-content/uploads/2026/11/Piazza-Risorgimento-ghiaccio-e-luci-natalizie.webp"],"lat":41.906457,"lng":12.457801,"parking":[{"address":"Via Vespasiano 22b, Roma","lat":41.90708,"lng":12.45663,"name":"Parking Risorgimento","note":"Circa 150 m a piedi, fuori ZTL"},{"address":"Via dei Mocenigo 9, Roma","lat":41.9081,"lng":12.45141,"name":"Autorimessa Roma Prati Vaticano","note":"Circa 700 m a piedi, fuori ZTL"},{"address":"Via dei Gracchi 140, Roma","lat":41.90887,"lng":12.46565,"name":"G.Au.to Parking Gracchi","note":"Circa 800-900 m a piedi, fuori ZTL"}],"price":"12 euro con pattini e 1 ora in pista","region":"Lazio","scope":"roma","sourceName":"IcePark (operatore)","sourceUrl":"https://www.iceparkweb.it/villaggi/piazza-risorgimento/","startDate":"2026-12-13","title":"Ice Park Piazza Risorgimento","venue":"Piazza del Risorgimento","zone":"Prati / Borgo"},{"address":"Viale Pietro de Coubertin 30, Roma","category":"musica","city":"Roma","description":"Festival gospel dell'Auditorium con cori internazionali, parte di Natale all'Auditorium.","endDate":"2027-01-01","hours":"Concerti alle 18:00 o 20:00 secondo la data","id":659,"imageUrl":"https://www.auditorium.com/wp-content/uploads/2026/09/GOSPEL-SITO-700x394.png","images":["https://www.auditorium.com/wp-content/uploads/2026/09/GOSPEL-SITO-700x394.png"],"lat":41.929618,"lng":12.474582,"parking":[{"address":"Viale Pietro de Coubertin 30, Roma","lat":41.92967,"lng":12.47419,"name":"Parcheggio a raso Auditorium","note":"Di fronte all'ingresso, a pagamento"},{"address":"Via Giulio Gaudini 5, Roma","lat":41.928924,"lng":12.477202,"name":"Parcheggio coperto Auditorium PARKIT","note":"Circa 300 m a piedi, a pagamento"},{"address":"Via Donatello 67, Roma","lat":41.92421,"lng":12.46838,"name":"Garage Service Parking Olimpico","note":"Circa 950 m a piedi"}],"price":"A pagamento, da circa 25 euro","region":"Lazio","scope":"roma","sourceName":"Auditorium Parco della Musica","sourceUrl":"https://www.auditorium.com/it/festival/roma-gospel-festival-2026/","startDate":"2026-12-13","title":"Roma Gospel Festival 2026","venue":"Auditorium Parco della Musica - Sala Sinopoli","zone":"Flaminio"},{"address":"Via Ostiense 106, Roma","category":"mostra","city":"Roma","description":"Mostra appena aperta alla Centrale Montemartini con oltre 100 opere tra quadri, disegni, costumi, grafica e bozzetti per teatro e cinema. Un percorso su sessant'anni di ricerca dell'artista romano.","endDate":"2027-05-02","hours":"dal martedì alla domenica 09:00-19:00, ultimo ingresso 18:00; chiuso lunedì e 25 dicembre","id":587,"imageUrl":"https://www.centralemontemartini.org/sites/default/files/f_mostraevento/Ecce%20Homo_Renzo%20Vespignani_1050x545.jpg","images":["https://www.centralemontemartini.org/sites/default/files/f_mostraevento/Ecce%20Homo_Renzo%20Vespignani_1050x545.jpg"],"lat":41.86685,"lng":12.47804,"parking":[{"address":"Via Pellegrino Matteucci, 10","lat":41.8722,"lng":12.48082,"name":"Garage Matteucci","note":"Circa 650 m a piedi"},{"address":"Piazzale 12 Ottobre 1492","lat":41.87035,"lng":12.48769,"name":"Parking Ostiense","note":"Circa 900 m a piedi"},{"address":"Via Galvani, 57","lat":41.87765,"lng":12.4761,"name":"MUOVIAMO Testaccio","note":"Circa 1,2 km a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/180755","startDate":"2026-12-15","title":"Ecce Homo. Renzo Vespignani","venue":"Centrale Montemartini","zone":"Ostiense"},{"address":"Viale Fiorello La Guardia 6, Roma","category":"bambini","city":"Roma","description":"Attività del programma Natale nei Musei civici al Museo Carlo Bilotti, all'Aranciera di Villa Borghese, per tutto il periodo delle feste. Visite guidate, laboratori creativi, percorsi interattivi e giochi per grandi e piccini, con prenotazioni allo 060608.","endDate":"2027-01-06","hours":"Mar-ven 10:00-16:00; sab-dom 10:00-19:00; 24 e 31 dicembre 10:00-14:00","id":810,"imageUrl":"","images":[],"lat":41.91329,"lng":12.4836,"parking":[{"address":"Viale del Galoppatoio 33, Roma","lat":41.90942,"lng":12.48313,"name":"Parcheggio Saba Villa Borghese","note":"Dentro Villa Borghese, vicino al museo"},{"address":"Viale del Galoppatoio 33, Roma","lat":41.9094,"lng":12.48692,"name":"Saba Villa Borghese","note":"Circa 510 m a piedi"},{"address":"Via Ludovisi 60, Roma","lat":41.90621,"lng":12.48619,"name":"Parking Ludovisi","note":"Circa 820 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Culture Roma","sourceUrl":"https://culture.roma.it/appuntamento/natale-nei-musei-2026/","startDate":"2026-12-15","title":"Natale nei Musei 2026 – Diventa un'opera pop!","venue":"Museo Carlo Bilotti Aranciera di Villa Borghese","zone":"Villa Borghese"},{"address":"Via di Sant'Apollinare, 46","category":"mostra","city":"Roma","description":"A Palazzo Altemps una mostra celebra i cento anni di Nino Migliori e i suoi oltre settant'anni di sperimentazione fotografica. Il percorso ruota attorno al ciclo dei Muri e a cinque installazioni fotografiche raramente riallestite. Fotografia come indagine su materia, tempo, memoria e gesto, in dialogo con le sale e le sculture antiche del museo.","endDate":"2027-02-28","hours":"dal martedì alla domenica, dalle 9:00 alle 19:00","id":1185,"imageUrl":"https://www.turismoroma.it/sites/default/files/nino%20migliori%20codice%20tempo.jpg","images":["https://www.turismoroma.it/sites/default/files/nino%20migliori%20codice%20tempo.jpg"],"lat":41.90113,"lng":12.47316,"parking":[{"address":"Viale del Galoppatoio, 33, Roma","lat":41.90942,"lng":12.48313,"name":"Parcheggio Saba Villa Borghese","note":"Fuori dalla ZTL, poi passeggiata in centro"},{"address":"Via Ludovisi, 60, Roma","lat":41.90621,"lng":12.48619,"name":"Parking Ludovisi","note":"Garage custodito; attenzione alla ZTL"},{"address":"Piazza Cavour, Roma","lat":41.90601,"lng":12.47072,"name":"Parcheggio Piazza Cavour","note":"Circa 580 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/eventi/nino-migliori-codice-tempo","startDate":"2026-12-15","title":"Nino Migliori. Codice Tempo","venue":"Palazzo Altemps","zone":"Centro storico"},{"address":"Via della Conciliazione, 4","category":"teatro","city":"Roma","description":"Musical originale costruito su 21 canzoni di Umberto Tozzi, tra cui Gloria, Ti amo e Stella stai. Racconta una giovane aspirante cantante che lascia il futuro già scritto dalla famiglia per seguire la propria strada.","endDate":"2027-01-10","hours":"25 e 26 dic ore 18:00; 27 dic ore 17:00; 29 e 30 dic ore 21:00; 1 gen ore 18:00; 2 gen ore 21:00; 3 gen ore 17:00; 5 gen ore 21:00; 6 gen ore 18:00; 7-9 gen ore 21:00; 10 gen ore 17:00","id":975,"imageUrl":"https://www.turismoroma.it/sites/default/files/GLORIA%20%E2%80%93%20Il%20Musical.jpg","images":["https://www.turismoroma.it/sites/default/files/GLORIA%20%E2%80%93%20Il%20Musical.jpg"],"lat":41.90253,"lng":12.46356,"parking":[{"address":"Via Orazio, 23","lat":41.90703,"lng":12.46656,"name":"Garage Via Orazio 23","note":"circa 550 m a piedi; attenzione alla ZTL"},{"address":"Via Orazio, 23","lat":41.90707,"lng":12.46654,"name":"Orazio Parking","note":"circa 550 m a piedi; attenzione alla ZTL"},{"address":"Via del Gianicolo, 2, Roma","lat":41.899462,"lng":12.461136,"name":"Parcheggio Via del Gianicolo","note":"Circa 400 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/en/node/175002","startDate":"2026-12-16","title":"GLORIA – Il Musical","venue":"Auditorium Conciliazione","zone":"Prati"},{"address":"Viale del Monte Oppio, Roma","category":"sport","city":"Roma","description":"Pista di pattinaggio e curling gratuite nel Parco del Colle Oppio, con vista sul Colosseo, progetto Sport Illumina.","endDate":"2027-02-28","hours":"Tutti i giorni 10:00-13:40 e 15:00-20:00","id":657,"imageUrl":"https://www.sportesalute.eu/images/IMG_0074.jpeg#joomlaImage://local-images/IMG_0074.jpeg?width=1206&height=673","images":["https://www.sportesalute.eu/images/IMG_0074.jpeg#joomlaImage://local-images/IMG_0074.jpeg?width=1206&height=673"],"lat":41.891874,"lng":12.496093,"parking":[{"address":"Via Angelo Poliziano 67/A, Roma","lat":41.8913,"lng":12.5003,"name":"T. Parkolosseum","note":"Circa 450 m a piedi; a ridosso ZTL Monti, verificare varchi"},{"address":"Via Capo d'Africa 29c, Roma","lat":41.88859,"lng":12.4959,"name":"Park Services Colosseum","note":"Circa 450 m a piedi; dentro ZTL, verificare orari varchi"},{"address":"Via Ostilia 48, Roma","lat":41.88798,"lng":12.49491,"name":"Park Colosseo","note":"Circa 550 m a piedi, fuori ZTL da Colombo/Appia"}],"price":"Gratuito, pattini inclusi, prenotazione online","region":"Lazio","scope":"roma","sourceName":"Sport e Salute","sourceUrl":"https://www.sportesalute.eu/illumina/ghiaccio-a-colle-oppio.html","startDate":"2026-12-16","title":"Spazio Illumina - Pattinaggio e curling al Colle Oppio","venue":"Parco del Colle Oppio","zone":"Monti / Colosseo"},{"address":"Piazza Beniamino Gigli 7, Roma","category":"teatro","city":"Roma","description":"Il balletto di Čajkovskij torna al Teatro Costanzi con la coreografia di Benjamin Pech e l'orchestra del Teatro dell'Opera di Roma. Odette, Odile e il principe Siegfried sono i protagonisti della fiaba.","endDate":"2026-12-31","hours":"17, 18, 22, 23, 29 dicembre ore 20:00; 19 e 30 dicembre ore 15:00 e 20:30; 20 e 27 dicembre ore 16:30; 24 dicembre ore 11:00; 31 dicembre ore 18:00","id":589,"imageUrl":"https://www.turismoroma.it/sites/default/files/Il%20lago%20dei%20cigni%20courtesy%20of%20Teatro%20dell%27Opera%20di%20Roma%20630x473.jpg","images":["https://www.turismoroma.it/sites/default/files/Il%20lago%20dei%20cigni%20courtesy%20of%20Teatro%20dell%27Opera%20di%20Roma%20630x473.jpg"],"lat":41.90071,"lng":12.49579,"parking":[{"address":"Via Ludovisi 60, Roma","lat":41.90621,"lng":12.48619,"name":"Parking Ludovisi","note":"Garage in zona centrale, poi a piedi o con i mezzi; attenzione alla ZTL"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/es/node/179806","startDate":"2026-12-17","title":"Il lago dei cigni","venue":"Teatro Costanzi - Teatro dell'Opera di Roma","zone":"Esquilino"},{"address":"Via Lazzaro Spallanzani 1A, Roma","category":"bambini","city":"Roma","description":"Spettacolo per bambini dai 5 anni tratto dal libro del Premio Nobel Giorgio Parisi. Un nonno inventore racconta ai nipotini storie tra scienza, formule, animali parlanti e immaginazione.","endDate":"2027-01-06","hours":"Dal 26 al 30 dicembre ore 17:00; dal 2 al 6 gennaio ore 17:00","id":1080,"imageUrl":"https://www.teatrodiroma.net/app/uploads/2026/07/la-mosca-verdolina.png","images":["https://www.teatrodiroma.net/app/uploads/2026/07/la-mosca-verdolina.png"],"lat":41.91339,"lng":12.50977,"parking":[{"address":"Via Marsala, 29, 00185 Roma","lat":41.90172,"lng":12.50302,"name":"Parcheggio Roma Termini","note":"Circa 1,4 km a piedi"},{"address":"Via Parigi, 19, 00185 Roma","lat":41.90445,"lng":12.49633,"name":"International Garage","note":"Circa 1,5 km a piedi"},{"address":"Via dei Sardi 25, Roma","lat":41.8983254,"lng":12.51537983,"name":"Parcheggio Tek","note":"Circa 1,7 km a piedi"}],"price":"Intero 10 €, ridotto 7 €","region":"Lazio","scope":"roma","sourceName":"Teatrionline","sourceUrl":"https://www.teatrionline.it/2026/12/teatro-torlonia-la-mosca-verdolina/","startDate":"2026-12-17","title":"La mosca Verdolina al Teatro Torlonia","venue":"Teatro Torlonia","zone":"Trieste/Salario"},{"address":"Via Sistina 129, Roma","category":"teatro","city":"Roma","description":"Il musical con 24 hit degli ABBA torna al Teatro Sistina nella versione italiana di Massimo Romeo Piparo. La storia di Sophie e dei tre possibili padri si svolge su un'isoletta greca ricreata con acqua vera in scena.","endDate":"2027-01-17","hours":null,"id":588,"imageUrl":"https://www.turismoroma.it/sites/default/files/Mamma%20Mia%21%20ph.%20Antonio%20Agostini%20630x473.jpg","images":["https://www.turismoroma.it/sites/default/files/Mamma%20Mia%21%20ph.%20Antonio%20Agostini%20630x473.jpg"],"lat":41.90419,"lng":12.48683,"parking":[{"address":"Via Ludovisi 60, Roma","lat":41.90621,"lng":12.48619,"name":"Parking Ludovisi","note":"Garage a pochi minuti a piedi; attenzione alla ZTL del centro storico"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/174098","startDate":"2026-12-17","title":"Mamma Mia!","venue":"Teatro Sistina","zone":"Centro storico"},{"address":"Piazza del Campidoglio 1","category":"mostra","city":"Roma","description":"Ai Musei Capitolini 37 opere da Tiepolo a Sartorio raccontano quattro secoli di pittura di paesaggio, da scenario ideale a specchio dell'interiorità umana.","endDate":"2027-02-21","hours":"tutti i giorni 9:30-19:30, ultimo ingresso 18:30; chiuso 25 dicembre","id":908,"imageUrl":"https://www.solomente.it/wp-content/uploads/2026/12/Annibale-Carracci-scuola-Paesaggio-con-la-Maddalena-penitente-Roma-Musei-Capitolini-Pinacoteca-700x540.jpg","images":["https://www.solomente.it/wp-content/uploads/2026/12/Annibale-Carracci-scuola-Paesaggio-con-la-Maddalena-penitente-Roma-Musei-Capitolini-Pinacoteca-700x540.jpg"],"lat":41.892692,"lng":12.483342,"parking":[{"address":"Via della Consolazione 4, Roma","lat":41.89193974,"lng":12.48373345,"name":"Parcheggio Via della Consolazione","note":"Circa 90 m a piedi; attenzione alla ZTL, verifica varchi e orari"},{"address":"Lungotevere Ripa 3, Roma","lat":41.886929,"lng":12.47849903,"name":"Parcheggio Lungotevere Ripa","note":"Circa 760 m a piedi; attenzione alla ZTL, verifica varchi e orari"},{"address":"Largo Carlo Azeglio Ciampi 6, Roma","lat":41.88596308,"lng":12.47958456,"name":"Parcheggio Largo Carlo Azeglio Ciampi","note":"Circa 810 m a piedi; attenzione alla ZTL, verifica varchi e orari"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://turismoroma.it/en/node/181146","startDate":"2026-12-17","title":"Paesaggi dell'anima. Tra Rinascimento e Novecento","venue":"Musei Capitolini","zone":"Centro storico"},{"address":"Viale di Porta Ardeatina 55, Roma","category":"musica","city":"Roma","description":"Rassegna natalizia alla Casa del Jazz: dodici concerti dal dixieland e swing fino al bebop.","endDate":"2027-01-06","hours":"Dodici concerti alle 18:00 o 19:30 secondo la data","id":660,"imageUrl":"https://www.casadeljazz.com/wp-content/uploads/2025/11/CHRISTMAS_IN_JAZZ-SITO.png","images":["https://www.casadeljazz.com/wp-content/uploads/2025/11/CHRISTMAS_IN_JAZZ-SITO.png"],"lat":41.873739,"lng":12.494591,"parking":[{"address":"Viale di Porta Ardeatina 51, Roma","lat":41.87355,"lng":12.4953,"name":"Parcheggio adiacente Casa del Jazz","note":"Adiacente alla villa, circa 100 m"},{"address":"Viale delle Terme di Caracalla 28, Roma","lat":41.88014,"lng":12.49501,"name":"Parcheggio Viale delle Terme di Caracalla 28","note":"Circa 850 m a piedi"},{"address":"Via dei Conciatori 17, Roma","lat":41.87449,"lng":12.47847,"name":"Piramide Parking","note":"Circa 1,5 km o bus 714"}],"price":"20 euro biglietto unico","region":"Lazio","scope":"roma","sourceName":"Casa del Jazz","sourceUrl":"https://www.casadeljazz.com/rassegna/christmas-in-jazz-2026-2027/","startDate":"2026-12-18","title":"Christmas in Jazz 2026-2027","venue":"Casa del Jazz","zone":"Aventino / Porta Ardeatina"},{"address":"Via Guido Reni, 4A","category":"mostra","city":"Roma","description":"Mostra MAXXI sui legami tra progettazione, conflitti e trasformazioni politiche. Mappe e installazioni su crisi e spazi collettivi.","endDate":null,"hours":null,"id":678,"imageUrl":"https://www.maxxi.art/wp-content/uploads/2026/12/frontiere_cover-scaled.png","images":["https://www.maxxi.art/wp-content/uploads/2026/12/frontiere_cover-scaled.png"],"lat":41.92837,"lng":12.46734,"parking":[{"address":"Viale Pietro De Coubertin, 30, Roma","lat":41.92967,"lng":12.47419,"name":"Parcheggio Auditorium Parco della Musica","note":"Fuori ZTL, a piedi verso MAXXI"},{"address":"Piazza Antonio Mancini 19, Roma","lat":41.92998,"lng":12.46382,"name":"Parcheggio Piazza Antonio Mancini","note":"Circa 340 m a piedi"},{"address":"Via Donatello 67, Roma","lat":41.92421,"lng":12.46838,"name":"Garage Service Parking Olimpico","note":"Circa 470 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"inITALY","sourceUrl":"https://www.initaly.it/it/articolo/a-natale-roma-esplora-larte-contemporanea-al-maxxi-46658","startDate":"2026-12-18","title":"FRONTIERE. La Geopolitica dell'Architettura — MAXXI","venue":"MAXXI","zone":"Flaminio"},{"address":"Via delle Sirene 22, Ostia, Roma","category":"mostra","city":"Roma","description":"Piccoli teatrini di marionette e brevi composizioni musicali accessibili tramite QR code nel foyer del teatro. Percorso tra archetipi e suggestioni dadaiste, a ingresso libero.","endDate":"2027-01-10","hours":"venerdì-domenica 17:00-20:00 e un'ora prima degli spettacoli","id":615,"imageUrl":"https://culture.roma.it/wp-content/uploads/2026/11/teatri-minuti.jpg","images":["https://culture.roma.it/wp-content/uploads/2026/11/teatri-minuti.jpg"],"lat":41.73276,"lng":12.2709,"parking":[{"address":"Piazza Marco Vipsanio Agrippa, Ostia, Roma","lat":41.73614,"lng":12.26576,"name":"Parcheggio Piazza Marco Vipsanio Agrippa","note":"Vicino al centro di Ostia"}],"price":"Ingresso gratuito","region":"Lazio","scope":"roma","sourceName":"ViviRoma","sourceUrl":"https://www.viviroma.it/index.php?option=com_community&view=groups&task=viewbulletin&groupid=208&bulletinid=22913&Itemid=188","startDate":"2026-12-18","title":"Teatri Minuti – mostra-installazione al Teatro del Lido","venue":"Teatro del Lido di Ostia","zone":"Ostia"},{"address":"Viale dell'Oceano Atlantico 271, Roma","category":"bambini","city":"Roma","description":"Circo contemporaneo con teatro, danza e acqua vera in scena sotto il tendone all'EUR. Spettacolo per bambini e famiglie, con gran galà di Capodanno il 31 dicembre.","endDate":"2027-02-14","hours":"Weekend 16:00 e 18:30; in settimana 18:30; matinée 11:30 nei giorni di festa; 31 dicembre dalle 21:30","id":610,"imageUrl":"https://aquacirco.com/cartel-completo.webp","images":["https://aquacirco.com/cartel-completo.webp"],"lat":41.81831,"lng":12.46422,"parking":[{"address":"Viale dell'Oceano Pacifico 83, Roma","lat":41.81705,"lng":12.45928,"name":"Parcheggio Euroma2","note":"Di fronte all'area del tendone"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/180339","startDate":"2026-12-20","title":"AQUA – Circo acquatico di Le Cirque Zoppis","venue":"Tendone AQUA fronte Euroma2","zone":"EUR"},{"address":"Via di Santa Dorotea, 23","category":"altro","city":"Roma","description":"Ogni sera fino a San Silvestro la facciata barocca della Chiesa di Santa Dorotea a Trastevere si trasforma in uno schermo luminoso. Il progetto del filmmaker Armondo Linus Acosta, con il parroco Fra Michele Pellegrini, propone a rotazione il film sulla Natività, immagini dal backstage e riflessioni su fede e arte. Un appuntamento serale suggestivo nel cuore di Trastevere, anche la vigilia di Natale.","endDate":"2026-12-31","hours":"Tutti i giorni 18:00-24:00","id":1190,"imageUrl":"","images":[],"lat":41.89206,"lng":12.46824,"parking":[{"address":"Via Urbano VIII, Roma","lat":41.8987,"lng":12.45995,"name":"Parcheggio Gianicolo","note":"A circa 1 km, fuori dalla ZTL di Trastevere"},{"address":"Viale del Galoppatoio, 33, Roma","lat":41.90942,"lng":12.48313,"name":"Parcheggio Saba Villa Borghese","note":"Alternativa custodita, poi bus"},{"address":"Vicolo di Santa Maria in Trastevere, 18, Roma","lat":41.889411,"lng":12.47052,"name":"Parcheggio Vicolo di Santa Maria in Trastevere","note":"Circa 350 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma (DMO ufficiale Roma Capitale)","sourceUrl":"https://www.turismoroma.it/it/node/181464","startDate":"2026-12-20","title":"Christ + Mass","venue":"Chiesa di Santa Dorotea","zone":"Trastevere"},{"address":"Viale Lincoln 3","category":"mostra","city":"Roma","description":"Grande mostra diffusa sull'economia e i commerci del mondo romano: al MUCIV-Museo delle Civiltà all'EUR un percorso in 14 tappe con oltre 300 opere sulle origini dell'economia romana, le filiere produttive e i mestieri. La visita segna anche la riapertura delle sale dell'ex Museo dell'Alto Medioevo. L'accesso alla mostra è compreso nel biglietto del museo.","endDate":"2027-04-15","hours":null,"id":1140,"imageUrl":"https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg","images":["https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg"],"lat":41.83304,"lng":12.47222,"parking":[{"address":"Via Liszt 21","lat":41.83384,"lng":12.46794,"name":"Parcheggio in Via Liszt","note":"A due passi dal museo, fuori dalla ZTL"},{"address":"Via Woolf","lat":41.81076,"lng":12.48121,"name":"Parcheggio in Via Woolf","note":"Alternativa verso il Maximo"},{"address":"Via Liszt, 21, Roma","lat":41.83384116,"lng":12.46794332,"name":"Parcheggio Via Liszt","note":"Circa 370 m a piedi"}],"price":"Compresa nel biglietto d'ingresso del museo; combinato MUCIV + Castel Sant'Angelo €26, con Ostia antica €40","region":"Lazio","scope":"roma","sourceName":"EZ Rome","sourceUrl":"https://www.ezrome.it/eventi-a-roma/mostre-a-roma/117887-negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-e-ostia","startDate":"2026-12-22","title":"NEGOTIVM. Roma e il mercato del mondo – Museo delle Civiltà, EUR","venue":"MUCIV – Museo delle Civiltà, ingresso ex Museo dell'Alto Medioevo","zone":"EUR"},{"address":"Viale dei Romagnoli 717","category":"mostra","city":"Roma","description":"Tappa ostiense della mostra diffusa sui commerci dell'antica Roma: il Parco archeologico di Ostia antica diventa una mostra a cielo aperto in 23 tappe, dal Piazzale delle Corporazioni ai Grandi Horrea, fino al Museo Ostiense. Si visitano i luoghi originali del commercio dell'antico porto di Roma. L'accesso è compreso nel biglietto del parco.","endDate":"2027-04-15","hours":null,"id":1112,"imageUrl":"https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg","images":["https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg"],"lat":41.75939,"lng":12.30048,"parking":[{"address":"Viale degli Scavi 1","lat":41.75878,"lng":12.2992,"name":"Parcheggio Area Archeologica di Ostia Antica","note":"All'ingresso degli scavi"},{"address":"Via Giovanni Patroni","lat":41.75983,"lng":12.30042,"name":"Parcheggio sterrato Parco d'affaccio Ostia Antica","note":"Alternativa tranquilla"}],"price":"Compresa nel biglietto d'ingresso del parco; combinato MUCIV + Castel Sant'Angelo + Ostia antica €40","region":"Lazio","scope":"roma","sourceName":"EZ Rome","sourceUrl":"https://www.ezrome.it/eventi-a-roma/mostre-a-roma/117887-negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-e-ostia","startDate":"2026-12-22","title":"NEGOTIVM. Roma e il mercato del mondo – Parco archeologico di Ostia antica","venue":"Parco archeologico di Ostia antica","zone":"Ostia Antica"},{"address":"Via Guglielmo Pepe, 43, 00185 Roma","category":"teatro","city":"Roma","description":"Ferzan Özpetek firma il nuovo spettacolo all'Ambra Jovinelli, con Tosca D'Aquino, Luciano Scarpa, Erik Tonelli e Serra Yılmaz come ospite. Sette attori per una commedia dedicata a chi di solito sta ai margini della scena. Replica speciale di Capodanno il 31 dicembre alle 21:45.","endDate":"2027-01-10","hours":"21:00 il 22, 23 e 29 dicembre e 2, 7, 9 gennaio; 19:30 il 30 dicembre e 5, 8 gennaio; 18:00 il 26 dicembre e 6 gennaio; 17:00 il 27 dicembre e 3, 10 gennaio; 31 dicembre 21:45","id":954,"imageCredit":"Nuovo Teatro","imageUrl":"https://www.nuovoteatro.com/assets/img/ruoli-secondari/hero.jpg","images":["https://www.nuovoteatro.com/assets/img/ruoli-secondari/hero.jpg"],"lat":41.89575,"lng":12.50795,"parking":[{"address":"Via Parigi, 19, 00185 Roma","lat":41.90445,"lng":12.49633,"name":"International Garage","note":"Garage custodito zona Termini, poi metro A; attenzione alla ZTL"},{"address":"Via Marsala, 29, 00185 Roma","lat":41.90172,"lng":12.50302,"name":"Parcheggio Roma Termini","note":"Parcheggio in struttura presso la stazione, poi metro A"},{"address":"Via dei Sardi 25, Roma","lat":41.8983254,"lng":12.51537983,"name":"Parcheggio Tek","note":"Circa 680 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Nuovo Teatro (produzione)","sourceUrl":"https://www.nuovoteatro.com/en/shows/ruoli-secondari.html","startDate":"2026-12-22","title":"Ruoli secondari – Ferzan Özpetek","venue":"Teatro Ambra Jovinelli","zone":"Esquilino"},{"address":"Via Flaminia, 82","category":"bambini","city":"Roma","description":"Laboratori natalizi nel museo dei bambini, inclusi nel biglietto: renne da creare per i 3-5 e 6-11 anni fino al 31 dicembre, poi scopette della Befana dal 2 al 6 gennaio. In giardino anche un Christmas Quiz con QR code.","endDate":"2027-01-06","hours":"turni 10:00, 12:00, 15:00 e 17:00; 24 e 31 dic turni 10:00, 12:00, 15:00; chiuso 21 e 25 dic e 1 gen","id":979,"imageUrl":"https://mdbr.it/wp-content/uploads/2026/11/laboratori-di-natale-768x1024-1.jpg","images":["https://mdbr.it/wp-content/uploads/2026/11/laboratori-di-natale-768x1024-1.jpg"],"lat":41.9151,"lng":12.47475,"parking":[{"address":"Via Luigi Luciani, 47","lat":41.92252,"lng":12.48083,"name":"Parking Luciani","note":"circa 950 m a piedi; attenzione alla ZTL"},{"address":"Viale del Galoppatoio 33, Roma","lat":41.90942,"lng":12.48313,"name":"Parcheggio Saba Villa Borghese","note":"sotto Villa Borghese, fuori dalla ZTL"},{"address":"Via degli Scipioni, 256/F","lat":41.91026,"lng":12.46524,"name":"Garage Scipioni","note":"Circa 950 m a piedi"}],"price":"attività comprese nel biglietto d'ingresso","region":"Lazio","scope":"roma","sourceName":"Explora","sourceUrl":"https://mdbr.it/gioca-nel-museo/attivita-ed-eventi/laboratori-delle-feste-4/","startDate":"2026-12-23","title":"Laboratori delle Feste a Explora","venue":"Explora – Il museo dei bambini di Roma","zone":"Flaminio"},{"address":"Lungotevere Vittorio Gassman","category":"bambini","city":"Roma","description":"Letture sotto l'albero per grandi e piccini da testi di Rodari, Friot e Valente, con storie diverse ogni giorno e improvvisazioni con il pubblico.","endDate":"2027-01-06","hours":null,"id":903,"imageUrl":"https://www.globalgames.it/wp-content/uploads/sites/23/2026/12/storie-di-natale-teatro-india-768x512.jpg","images":["https://www.globalgames.it/wp-content/uploads/sites/23/2026/12/storie-di-natale-teatro-india-768x512.jpg"],"lat":41.86872,"lng":12.47251,"parking":[{"address":"Via Pietro Blaserna, Roma","lat":41.86614,"lng":12.47144,"name":"Parcheggio Via Pietro Blaserna","note":"Circa 300 m a piedi"},{"address":"Lungotevere di Pietra Papa, 161, Roma","lat":41.86603344,"lng":12.47129676,"name":"Parcheggio Lungotevere di Pietra Papa","note":"Circa 320 m a piedi"},{"address":"Lungotevere di Pietra Papa, 161, Portuense","lat":41.86603344,"lng":12.47129676,"name":"Parcheggio","note":"Circa 320 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Culture Roma","sourceUrl":"https://culture.roma.it/appuntamento/storie-di-natale-6/","startDate":"2026-12-23","title":"Storie di Natale al Teatro India","venue":"Teatro India","zone":"Portuense"},{"address":"Via delle Fornaci, 37","category":"teatro","city":"Roma","description":"A cento anni dalla scomparsa di Houdini, torna lo show di illusionismo dei Disguido, che festeggia dieci anni con un cast internazionale di otto fuoriclasse della magia. Tra manipolazione, grandi illusioni, trasformismo e comicità visuale, lo spettacolo attraversa tutte le feste, Capodanno compreso. Parte del ricavato sostiene N.A.M.O. Aps e Fondazione Telethon.","endDate":"2027-01-10","hours":"26/12 16:30 e 20:30; 27/12 16:30; 28/12 17:30; 29/12 16:30 e 20:30; 30/12 16:30; 31/12 18:30 e 22:30; 1/1 17:30; 2/1 16:30 e 20:30; 3/1 16:30; 5/1 16:30 e 20:30; 6/1 16:30; 7-8/1 20:30; 9/1 16:30 e 20:30; 10/1 16:30","id":1194,"imageUrl":"https://www.teatroghione.it/wp-content/uploads/2026/10/DSC_5321-1-1024x684.webp","images":["https://www.teatroghione.it/wp-content/uploads/2026/10/DSC_5321-1-1024x684.webp"],"lat":41.8988,"lng":12.45637,"parking":[{"address":"Via Urbano VIII, Roma","lat":41.8987,"lng":12.45995,"name":"Parcheggio Gianicolo","note":"A circa 300 m dal teatro"},{"address":"Via Gregorio VII, 58, Roma","lat":41.89496,"lng":12.43005,"name":"Parcheggio zona Stazione San Pietro","note":"A ovest, comodo per uscire verso l'Aurelia"},{"address":"Via Urbano VIII 16/C, Roma","lat":41.90022,"lng":12.45932,"name":"Terminal Vaticano / Terminal Gianicolo","note":"Circa 290 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Teatro Ghione","sourceUrl":"https://www.teatroghione.it/spettacoli/abracadabra-2026/","startDate":"2026-12-26","title":"Abracadabra, la notte dei miracoli al Teatro Ghione","venue":"Teatro Ghione","zone":"Aurelio"},{"address":"Piazzale del Giardino Zoologico, 1","category":"bambini","city":"Roma","description":"Da Santo Stefano all'Epifania attività per famiglie per conoscere gli animali giocando: visite guidate, pasti degli animali e laboratori didattici. Il 26 dicembre Tombola degli animali e il 6 gennaio caccia al tesoro della Befana.","endDate":"2027-01-06","hours":"attività 11:00-15:15; pasti animali 11:00 giraffe, 11:30 lemuri, 12:00 elefanti, 14:00 scimpanzé, 15:00 otarie, 15:30 pinguini","id":978,"imageUrl":"https://petnews24.it/wp-content/uploads/2026/12/MDG_2500-SURICATI-e-il-NATALE_ok-850x491.jpg","images":["https://petnews24.it/wp-content/uploads/2026/12/MDG_2500-SURICATI-e-il-NATALE_ok-850x491.jpg"],"lat":41.91688,"lng":12.48779,"parking":[{"address":"Via Luigi Luciani, 47","lat":41.92252,"lng":12.48083,"name":"Parking Luciani","note":"circa 850 m a piedi; attenzione alla ZTL"},{"address":"Viale del Galoppatoio 33, Roma","lat":41.90942,"lng":12.48313,"name":"Parcheggio Saba Villa Borghese","note":"sotto Villa Borghese, fuori dalla ZTL"},{"address":"Via Ludovisi 60, Roma","lat":41.90621,"lng":12.48619,"name":"Parking Ludovisi","note":"Circa 1,2 km a piedi; limite ZTL Tridente"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/181246","startDate":"2026-12-26","title":"Festività Natalizie al Bioparco di Roma","venue":"Bioparco di Roma","zone":"Flaminio"},{"address":"Via Giuseppe De Santis, 29","category":"teatro","city":"Roma","description":"Commedia di Francis Veber scelta come spettacolo delle feste dal teatro di quartiere di Montesacro, con regia di Flavio De Paola e la Compagnia degli Audaci. Un Capodanno a teatro a prezzo contenuto, senza attraversare la città.","endDate":"2027-01-24","hours":"giovedì, venerdì e sabato 21:00, domenica 17:30","id":2289,"imageUrl":"https://www.teatrodegliaudaci.it/wp-content/uploads/2026/08/Il-rompiballe-locandina-1080x1080-1-930x620.jpg","images":["https://www.teatrodegliaudaci.it/wp-content/uploads/2026/08/Il-rompiballe-locandina-1080x1080-1-930x620.jpg"],"lat":41.9659,"lng":12.53843,"parking":[{"address":null,"lat":41.9655,"lng":12.53659,"name":"Parcheggio","note":"circa 3 min a piedi dall'evento"},{"address":"Via Franco Fabrizi, 74","lat":41.96802,"lng":12.53649,"name":"Parking Via Franco Fabrizi 74","note":"circa 5 min a piedi dall'evento"}],"price":"Biglietto intero 20 € (riduzioni 18 €, under 14 12 €)","region":"Lazio","scope":"roma","sourceName":"Estate Romana","sourceUrl":"https://www.estateromana.com/proposte/teatro-degli-audaci-stagione-2026-2027-teatro-degli-audaci/","startDate":"2026-12-26","title":"Il rompiballe – Teatro degli Audaci","venue":"Teatro degli Audaci","zone":"Montesacro"},{"address":"Via Tirso, 89","category":"bambini","city":"Roma","description":"Spettacolo per famiglie della compagnia GattaNera ispirato alla storia di Charlie Bucket e del biglietto d'oro per la fabbrica di Willy Wonka. Repliche quasi quotidiane per tutte le feste, in mattinata e in alcuni giorni anche il pomeriggio. Molte date risultano già esaurite: conviene prenotare presto.","endDate":"2027-01-10","hours":"Tutti i giorni 11:15; repliche aggiuntive 28/12 15:00, 29/12 17:30, 5-6/1 15:00","id":1196,"imageUrl":"","images":[],"lat":41.91715,"lng":12.50019,"parking":[{"address":"Viale del Galoppatoio, 33, Roma","lat":41.90942,"lng":12.48313,"name":"Parcheggio Saba Villa Borghese","note":"A circa 1,7 km, poi bus verso il Salario"},{"address":"Via Ludovisi, 60, Roma","lat":41.90621,"lng":12.48619,"name":"Parking Ludovisi","note":"Garage custodito a sud"},{"address":"Viale del Galoppatoio 33, Roma","lat":41.9094,"lng":12.48692,"name":"Saba Villa Borghese","note":"Circa 1,4 km a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"GattaNera Teatro","sourceUrl":"https://www.instagram.com/p/DhV9FgBqZzP/","startDate":"2026-12-26","title":"La fabbrica di cioccolata - Wonka is back","venue":"Teatro Tirso","zone":"Regina Margherita"},{"address":"Via Nazionale, 183","category":"teatro","city":"Roma","description":"Violante Placido veste i panni di Marilyn Monroe in un monologo con musica dal vivo, tra recitazione e canto, della durata di 70 minuti senza intervallo. Lo spettacolo è in cartellone per tutte le feste al Teatro Eliseo. La sera del 31 dicembre replica speciale alle 22:00, con brindisi di mezzanotte insieme alla compagnia.","endDate":"2027-01-03","hours":"26/12 20:30; 27/12 16:00; 28-29/12 20:30; 31/12 22:00 (speciale Capodanno); 1/1 18:00; 2/1 20:30; 3/1 16:00","id":1195,"imageUrl":"https://eliseoteatro.it/wp-content/uploads/2026/12/MARILYN-1080X1080.jpg","images":["https://eliseoteatro.it/wp-content/uploads/2026/12/MARILYN-1080X1080.jpg"],"lat":41.89828,"lng":12.48935,"parking":[{"address":"Via Modena, Roma","lat":41.90194,"lng":12.49381,"name":"Garage Esedra","note":"A circa 550 m; attenzione alla ZTL"},{"address":"Via Marsala, Roma","lat":41.90199,"lng":12.50297,"name":"Parcheggio Termini","note":"Fuori dalla ZTL, poi metro o passeggiata"},{"address":"Via Urbana, 172","lat":41.89947,"lng":12.4968,"name":"Autorimessa-via Urbana","note":"Circa 630 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Teatro Eliseo","sourceUrl":"https://eliseoteatro.it/spettacoli/stagione-2026-2027/speciale-capodanno-marilyn/","startDate":"2026-12-26","title":"Marilyn","venue":"Teatro Eliseo","zone":"Centro storico"},{"address":"Piazzale dello Sport, 1","category":"teatro","city":"Roma","description":"Il musical con musiche di Riccardo Cocciante torna a Roma per le feste, nella storia di Quasimodo, Esmeralda, Febo e Frollo tratta da Victor Hugo. Repliche pomeridiane e serali tra Santo Stefano e l'11 gennaio. Nel 2027 lo spettacolo celebra il venticinquesimo anniversario.","endDate":"2027-01-11","hours":"repliche ore 16:00, 17:00 o 21:00 secondo il giorno; porte 2 ore prima","id":1165,"imageUrl":"https://www.turismoroma.it/sites/default/files/NDP%20630x473.jpg","images":["https://www.turismoroma.it/sites/default/files/NDP%20630x473.jpg"],"lat":41.82447,"lng":12.46614,"parking":[{"address":"Viale Oscar Sinigaglia, Roma","lat":41.82147,"lng":12.48361,"name":"Parcheggio Viale Oscar Sinigaglia","note":"A circa 1,5 km, evita l'uscita di massa dal piazzale"},{"address":"Via Achille Campanile, 85, Roma","lat":41.81611,"lng":12.47906,"name":"Parcheggio Via Achille Campanile","note":"Alternativa verso sud"},{"address":"Piazzale dello Sport 1, Roma","lat":41.82447,"lng":12.46614,"name":"Parcheggio Palazzo dello Sport","note":"Circa 0 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/171420","startDate":"2026-12-26","title":"Notre Dame de Paris al Palazzo dello Sport","venue":"Palazzo dello Sport","zone":"EUR"},{"address":"Viale Pietro de Coubertin 30, Roma","category":"teatro","city":"Roma","description":"Rassegna di circo contemporaneo all'Auditorium tra acrobazia, magia, teatro e musica dal vivo, fino al 9 gennaio.","endDate":"2027-01-09","hours":"Spettacoli alle 18:00 o 20:00 secondo la data","id":661,"imageUrl":"https://www.auditorium.com/wp-content/uploads/2026/11/OPS26-1920x1080-2-scaled.jpg","images":["https://www.auditorium.com/wp-content/uploads/2026/11/OPS26-1920x1080-2-scaled.jpg"],"lat":41.929618,"lng":12.474582,"parking":[{"address":"Viale Pietro de Coubertin 30, Roma","lat":41.92967,"lng":12.47419,"name":"Parcheggio a raso Auditorium","note":"Di fronte all'ingresso, a pagamento"},{"address":"Via Giulio Gaudini 5, Roma","lat":41.928924,"lng":12.477202,"name":"Parcheggio coperto Auditorium PARKIT","note":"Circa 300 m a piedi"},{"address":"Via Donatello 67, Roma","lat":41.92421,"lng":12.46838,"name":"Garage Service Parking Olimpico","note":"Circa 950 m a piedi"}],"price":"A pagamento, da 18 euro","region":"Lazio","scope":"roma","sourceName":"Auditorium Parco della Musica","sourceUrl":"https://www.auditorium.com/it/rassegne/ops-rassegna-di-circo-contemporaneo/","startDate":"2026-12-26","title":"OPS! Rassegna di circo contemporaneo","venue":"Auditorium Parco della Musica","zone":"Flaminio"},{"address":"Piazza di Sant'Apollonia, 11","category":"teatro","city":"Roma","description":"Per il centenario di Dario Fo, il Teatro Belli ripropone l'atto unico di Fo e Franca Rame con Francesca Bianco, per la regia di Carlo Emilio Lerici. Le repliche attraversano le feste dal 27 dicembre al 1° gennaio. La sera di San Silvestro spettacolo alle 19:30, poi brindisi e panettone con la compagnia.","endDate":"2027-01-01","hours":"27-28/12 17:30; 29-30/12 21:00; 31/12 19:30; 1/1 17:30","id":1197,"imageUrl":"","images":[],"lat":41.88991,"lng":12.47083,"parking":[{"address":"Via Urbano VIII, Roma","lat":41.8987,"lng":12.45995,"name":"Parcheggio Gianicolo","note":"A circa 1,3 km, fuori dalla ZTL di Trastevere"},{"address":"Viale del Galoppatoio, 33, Roma","lat":41.90942,"lng":12.48313,"name":"Parcheggio Saba Villa Borghese","note":"Alternativa custodita, poi bus"},{"address":"Vicolo di Santa Maria in Trastevere, 18, Roma","lat":41.889411,"lng":12.47052,"name":"Parcheggio Vicolo di Santa Maria in Trastevere","note":"Circa 60 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Turismo Roma (DMO ufficiale Roma Capitale)","sourceUrl":"https://www.turismoroma.it/en/node/181498","startDate":"2026-12-27","title":"Grasso è bello! Capodanno al Teatro Belli","venue":"Teatro Belli","zone":"Trastevere"},{"address":"Piazza Giovanni Agnelli, 10","category":"altro","city":"Roma","description":"Spettacolo scientifico sotto la cupola del Planetario all'EUR che riproduce le luci del Nord e spiega come nascono le aurore. Due repliche nel ciclo natalizio, il 29 dicembre e il 3 gennaio.","endDate":"2027-01-03","hours":"29 dic ore 18:00; 3 gen ore 17:00","id":2310,"imageUrl":"https://www.planetarioroma.it/sites/default/files/f_mostraevento/La%20Magia%20dell%27Aurora%20Boreale.png","images":["https://www.planetarioroma.it/sites/default/files/f_mostraevento/La%20Magia%20dell%27Aurora%20Boreale.png"],"lat":41.83125,"lng":12.47766,"parking":[{"address":"Piazza Umberto Elia Terracini 8, Roma Eur","lat":41.82988,"lng":12.46656,"name":"APCOA Parking Piazza Terracini","note":"Al Laghetto dell'Eur, poi a piedi al Planetario"},{"address":"Via del Serafico 200, Roma","lat":41.8319,"lng":12.49169,"name":"Saba Parcheggi Via del Serafico","note":"Comodo per uscire verso la Laurentina"}],"price":"Intero 8,50 euro; ridotto 6,50 euro","region":"Lazio","scope":"roma","sourceName":"Turismo Roma (DMO ufficiale Roma Capitale)","sourceUrl":"https://www.turismoroma.it/it/eventi/la-magia-dellaurora-boreale-11","startDate":"2026-12-29","title":"La magia dell'aurora boreale al Planetario di Roma","venue":"Planetario di Roma","zone":"Eur"},{"address":"Via del Circo Massimo, Roma","bigEvent":true,"category":"musica","city":"Roma","description":"Grande concerto gratuito di Capodanno di Roma Capitale al Circo Massimo: Fiorella Mannoia, Mannarino, Noemi e Gigi D’Agostino, conducono Francesca Romana D’Andrea e Filippo Ferraro (RDS). Ingresso gratuito.","endDate":"2026-12-31","hours":"Dalle 21:00","id":644,"imageCredit":"Roma Capitale","imageUrl":"https://www.comune.roma.it/web-resources/cms/images/card_concertone_circo_massimo_2027_d0.jpg","images":["https://www.comune.roma.it/web-resources/cms/images/card_concertone_circo_massimo_2027_d0.jpg"],"lat":41.88385,"lng":12.48722,"parking":[{"address":"Piazza della Bocca della Verità 18, Roma","lat":41.88805,"lng":12.48132,"name":"Parcheggio Piazza della Bocca della Verità","note":"Circa 700 m a piedi; verificare chiusure/ZTL di San Silvestro"},{"address":"Via Ostilia 48, Roma","lat":41.887997,"lng":12.49486,"name":"Park Colosseo","note":"Circa 1 km a piedi, fuori ZTL"},{"address":"Via Galvani 57, Roma","lat":41.877267,"lng":12.475321,"name":"MuoviAmo Testaccio","note":"Circa 1,4 km a piedi, fuori ZTL"}],"price":"Gratuito","region":"Lazio","scope":"roma","sourceName":"Roma Capitale","sourceUrl":"https://www.comune.roma.it/web/it/notizia/mannoia-noemi-mannarino-e-dagostino--concertone-circo-massimo.page","startDate":"2026-12-31","title":"Capodanno 2027 al Circo Massimo – Mannoia, Mannarino, Noemi e Gigi D’Agostino","venue":"Circo Massimo","zone":"Centro storico / Aventino"},{"address":"Piazzale dell'Aquilone 4, 00122 Lido di Ostia","category":"festa","city":"Roma","description":"Cena di gala di Capodanno sul mare di Ostia nella storica La Vecchia Pineta, con dinner show, live performer Damiano Centos, DJ set di Domenico Conte e brindisi di mezzanotte. Serata elegante per pubblico adulto.","endDate":"2027-01-01","hours":"20:30-04:30 (start cena ore 21:00)","id":2295,"imageUrl":"https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199192431%252F215180194828%252F1%252Foriginal.20261204-111051%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D730bb38cc2b453b4e1166824970a5679&w=1880&q=75","images":["https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199192431%252F215180194828%252F1%252Foriginal.20261204-111051%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D730bb38cc2b453b4e1166824970a5679&w=1880&q=75"],"lat":41.7178,"lng":12.30625,"parking":[{"address":null,"lat":41.71856,"lng":12.30435,"name":"Parcheggio","note":"circa 3 min a piedi dall'evento"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Eventbrite","sourceUrl":"https://www.eventbrite.com/e/2005956103705/","startDate":"2026-12-31","title":"Capodanno Roma 2027 – Ci Vorrebbe il Mare (La Vecchia Pineta, Ostia)","venue":"La Vecchia Pineta","zone":"Lido di Ostia"},{"address":null,"category":"festa","city":"Roma","description":"Notte di San Silvestro nel parco con attrazioni aperte fino a tardi, cene e cenoni a tema, spettacoli, concerti e dj set su più stage. A mezzanotte brindisi e fuochi d'artificio in Piazza delle Fontane, poi musica fino alla chiusura. Tra gli ospiti annunciati Tony Effe al Teatro 1.","endDate":"2026-12-31","hours":"dalle 18:00, 12 ore di festa","id":1167,"imageUrl":"https://www.cinecittaworld.it/Content/Media/Eventi/36.jpg","images":["https://www.cinecittaworld.it/Content/Media/Eventi/36.jpg"],"lat":41.70991,"lng":12.44653,"parking":[{"address":"Via di Castel Romano, 200, Roma","lat":41.70991,"lng":12.44653,"name":"Parcheggio Cinecittà World","note":"Parcheggio del parco; arriva presto la sera di San Silvestro"},{"address":"Via del Ponte di Piscina Cupa 64, Roma","lat":41.716961,"lng":12.444651,"name":"Parcheggio Castel Romano Designer Outlet","note":"Circa 800 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Cinecittà World","sourceUrl":"https://www.cinecittaworld.it/pk/eventi/calendario-eventi","startDate":"2026-12-31","title":"Capodanno a Cinecittà World","venue":"Cinecittà World","zone":"Cinecittà"},{"address":"Via Giovanni Giolitti, 36","category":"cibo","city":"Roma","description":"Serata di San Silvestro tra le botteghe del Mercato Centrale, con DJ set, animazione, balli di gruppo e brindisi di mezzanotte. In alternativa cena servita al ristorante al primo piano con menu dedicati.","endDate":"2026-12-31","hours":"19:00-01:00","id":981,"imageUrl":"https://www.liveofficialrome.it/wp-content/uploads/2026/12/capodanno-mercato-centrale-roma-31-dicembre-2026.jpg","images":["https://www.liveofficialrome.it/wp-content/uploads/2026/12/capodanno-mercato-centrale-roma-31-dicembre-2026.jpg"],"lat":41.89872,"lng":12.50361,"parking":[{"address":"Via Urbana, 172","lat":41.89947,"lng":12.4968,"name":"Autorimessa-via Urbana","note":"circa 550 m a piedi; attenzione alla ZTL"},{"address":"V. Cairòli, 125","lat":41.89475,"lng":12.50829,"name":"Parking Street","note":"circa 600 m a piedi; attenzione alla ZTL"},{"address":"Via Marsala, 29, 00185 Roma","lat":41.90172,"lng":12.50302,"name":"Parcheggio Roma Termini","note":"Circa 340 m a piedi"}],"price":"festa tra le botteghe 40 € a persona, bambini 6-12 anni 20 €; cena al ristorante 50 €, bambini 20 €","region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://turismoroma.it/it/node/180862","startDate":"2026-12-31","title":"Capodanno al Mercato Centrale Roma","venue":"Mercato Centrale Roma","zone":"Esquilino"},{"address":"Via dei Pallottini 10, Roma","category":"teatro","city":"Roma","description":"La commedia di Stefania Graniero saluta l'ultimo giorno dell'anno con due repliche speciali. Quella delle 19:00 prevede panettone e brindisi con gli attori, la serata delle 22:45 include buffet e mezzanotte in teatro.","endDate":"2026-12-31","hours":"repliche alle 19:00 e alle 22:45","id":2465,"imageUrl":null,"images":[],"lat":41.73113,"lng":12.2836,"parking":[{"address":"Piazzale della Stazione del Lido, Ostia","lat":41.73295,"lng":12.28379,"name":"Piazzale della Stazione del Lido","note":"Area di sosta vicino alla stazione, a pochi minuti a piedi"}],"price":"Replica 19:00: €45; replica 22:45: €78","region":"Lazio","scope":"roma","sourceName":"Turismo Roma","sourceUrl":"https://www.turismoroma.it/it/node/181762","startDate":"2026-12-31","title":"Capodanno con Confusi e felici","venue":"Teatro Nino Manfredi","zone":"Lido di Ostia"},{"address":"Via Tor de' Schiavi 331","category":"cibo","city":"Roma","description":"Cenone di San Silvestro a Centocelle tra sapori di mare e di terra, con carpaccio di ricciola, guancia brasata e bauletti di pesce spada. Chiusura con mousse al cioccolato e, a mezzanotte, lenticchie e zampone.","endDate":"2026-12-31","hours":null,"id":994,"imageUrl":"https://2night.s3.eu-west-1.amazonaws.com/pics/articles/original/000/69afef0a2c96c018a15455e6.jpg","images":["https://2night.s3.eu-west-1.amazonaws.com/pics/articles/original/000/69afef0a2c96c018a15455e6.jpg"],"lat":41.89241,"lng":12.55963,"parking":[{"address":"Via Acquafondata, 14","lat":41.87616,"lng":12.56303,"name":"Garage","note":"circa 1850 m a piedi"},{"address":"Via Casilina, 700","lat":41.875,"lng":12.55438,"name":"L.G.P. Camper Parking","note":"circa 2000 m a piedi"},{"address":"Via Vincenzo Cesati, 35, Roma","lat":41.89302688,"lng":12.56089884,"name":"Parcheggio Via Vincenzo Cesati","note":"Circa 130 m a piedi"}],"price":"90 euro a persona","region":"Lazio","scope":"roma","sourceName":"2night.it","sourceUrl":"https://2night.it/b4e58b-/natale-capodanno-2026-ninfa-bistrot-centocelle.html","startDate":"2026-12-31","title":"Cenone di Capodanno al Ninfa Bistrot, Centocelle","venue":"Ninfa Bistrot","zone":"Centocelle"},{"address":null,"category":"teatro","city":"Roma","description":"Maurizio Battista festeggia la notte di San Silvestro all'Olimpico, con la partecipazione straordinaria dell'illusionista Heldin. Serata di comicità per salutare il vecchio anno a teatro.","endDate":"2027-01-01","hours":"31 dicembre 21:45 – 1 gennaio 1:30","id":883,"imageCredit":"Teatro Olimpico","imageUrl":"https://www.teatroolimpico.it/wp-content/uploads/2026/06/BATTISTA_CAPODANNO2627-scaled.jpg","images":["https://www.teatroolimpico.it/wp-content/uploads/2026/06/BATTISTA_CAPODANNO2627-scaled.jpg"],"lat":41.92638,"lng":12.46181,"parking":[{"address":"Viale Pinturicchio, 180/182, Roma","lat":41.92961465,"lng":12.46322389,"name":"Parcheggio Viale Pinturicchio","note":"Circa 380 m a piedi; attenzione alla ZTL, verifica varchi e orari"},{"address":"Viale Tiziano, 104, Roma","lat":41.93295995,"lng":12.46832847,"name":"Parcheggio Viale Tiziano","note":"Circa 910 m a piedi; attenzione alla ZTL, verifica varchi e orari"},{"address":"Piazza Antonio Mancini 19, Roma","lat":41.92998,"lng":12.46382,"name":"Parcheggio Piazza Antonio Mancini","note":"Circa 430 m a piedi"}],"price":null,"region":"Lazio","scope":"roma","sourceName":"Teatro Olimpico","sourceUrl":"https://www.teatroolimpico.it/eventi/categoria/stagione-2026-2027/2026-12/","startDate":"2026-12-31","title":"Maurizio Battista – Speciale Capodanno","venue":"Teatro Olimpico","zone":"Flaminio"}],"updatedAt":"2026-12-31T11:25:00+01:00"}
+{
+ "count": 1358,
+ "events": [
+  {
+   "address": "Via di Centocelle 195, Roma",
+   "category": "sport",
+   "city": "Roma",
+   "description": "Torneo di calcio per le categorie della scuola calcio dedicato alla memoria di Mario Di Bello, con decine di società e circa mille giovani atleti attesi. Accanto ai campi anche un villaggio di Natale e un'area ristoro per le famiglie.",
+   "endDate": "2027-01-01",
+   "hours": "partite ogni giorno; orari da verificare con gli organizzatori",
+   "id": 1222,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.87102,
+   "lng": 12.54988,
+   "parking": [
+    {
+     "address": "Via Casilina, 700",
+     "lat": 41.875,
+     "lng": 12.55438,
+     "name": "L.G.P. Camper Parking",
+     "note": "Circa 580 m a piedi"
+    },
+    {
+     "address": "Viale della Primavera, Roma",
+     "lat": 41.88263,
+     "lng": 12.56033,
+     "name": "Parcheggio coperto Centro Commerciale Primavera",
+     "note": "Circa 1,6 km a piedi"
+    },
+    {
+     "address": "Viale della Primavera",
+     "lat": 41.88261,
+     "lng": 12.56079,
+     "name": "Parcheggio Primavera",
+     "note": "Circa 1,6 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "ASD Atletico 2000 (Facebook ufficiale organizzatore)",
+   "sourceUrl": "https://www.facebook.com/asdatletico2000/posts/pfbid034B8seDdkTxv4YHt4A8bDhvYbcg97QahVmKgBynNzVyE3dqDzuUkFcAJsTmzQAqX5l",
+   "startDate": "2026-12-01",
+   "title": "Memorial Mario Di Bello – Torneo giovanile",
+   "venue": "Impianto sportivo Via di Centocelle 195",
+   "zone": "Centocelle"
+  },
+  {
+   "address": "Via Alberto Lionello 201, Roma",
+   "category": "sport",
+   "city": "Roma",
+   "description": "Pista di pattinaggio invernale alla Galleria Porta di Roma, alla Bufalotta, da abbinare a negozi e ristoranti del centro commerciale. La scheda segnala la chiusura del centro il 25 e 26 dicembre e il 1° gennaio.",
+   "endDate": "2027-01-31",
+   "hours": "galleria tutti i giorni 10:00-22:00; orari pista da verificare",
+   "id": 1232,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.97172,
+   "lng": 12.53929,
+   "parking": [
+    {
+     "address": "Via Alberto Lionello 201, Roma",
+     "lat": 41.97172,
+     "lng": 12.53929,
+     "name": "Parcheggio Galleria Porta di Roma",
+     "note": "Parcheggio del centro commerciale"
+    },
+    {
+     "address": "Via Alberto Lionello",
+     "lat": 41.97493,
+     "lng": 12.53674,
+     "name": "Parcheggio Porta di Roma",
+     "note": "Circa 410 m a piedi"
+    },
+    {
+     "address": "Via Franco Sacchetti 18",
+     "lat": 41.95011,
+     "lng": 12.5464,
+     "name": "Parcheggio in Via Franco Sacchetti",
+     "note": "Circa 2,5 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Roma Capitale – 060608",
+   "sourceUrl": "https://060608.comune.roma.it/eventi/manifestazioni/pista-di-pattinaggio-alla-galleria-commerciale-porta-di-roma-1869961",
+   "startDate": "2026-12-01",
+   "title": "Pattini ai piedi a Porta di Roma",
+   "venue": "Galleria Commerciale Porta di Roma",
+   "zone": "Bufalotta"
+  },
+  {
+   "address": "Piazza Giovanni Agnelli 10",
+   "category": "altro",
+   "city": "Roma",
+   "description": "Sotto la cupola del Planetario all'EUR spettacoli per famiglie e appassionati tra pianeti, aurore boreali e stelle. Il calendario cambia di giorno in giorno, con più proiezioni tra mattina e pomeriggio.",
+   "endDate": "2027-01-03",
+   "hours": "Spettacoli a orari variabili secondo il programma giornaliero",
+   "id": 1044,
+   "imageUrl": "https://www.museiincomuneroma.it/sites/default/files/f_mostraevento/notte%20stellata%20planetario_1050x545.jpg",
+   "images": [
+    "https://www.museiincomuneroma.it/sites/default/files/f_mostraevento/notte%20stellata%20planetario_1050x545.jpg"
+   ],
+   "lat": 41.83125,
+   "lng": 12.47766,
+   "parking": [
+    {
+     "address": "Via delle Tre Fontane 100, Roma",
+     "lat": 41.838517,
+     "lng": 12.476471,
+     "name": "Parcheggio Luneur Park",
+     "note": "Circa 810 m a piedi"
+    },
+    {
+     "address": "Via Liszt, 21, Roma",
+     "lat": 41.83384116,
+     "lng": 12.46794332,
+     "name": "Parcheggio Via Liszt",
+     "note": "Circa 860 m a piedi"
+    },
+    {
+     "address": "Via della Chimica, 10",
+     "lat": 41.8337,
+     "lng": 12.46582,
+     "name": "Eur Garage",
+     "note": "Circa 1,0 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Culture Roma",
+   "sourceUrl": "http://culture.roma.it/appuntamento/programmazione-del-planetario-dal-1dicembre-al-3-gennaio-2027/",
+   "startDate": "2026-12-01",
+   "title": "Programmazione del Planetario di Roma per le feste",
+   "venue": "Planetario di Roma",
+   "zone": "EUR"
+  },
+  {
+   "address": null,
+   "category": "altro",
+   "city": "Roma",
+   "description": "Visita guidata al set realizzato nel 2004 per la serie Rome, con Basilica Giulia, Curia, Tribuna dei Rostri e Tempio di Venere. Solo con guida del Dipartimento educativo, prenotazione consigliata; date anche il 27 e 31 dicembre e nel weekend 16-17 gennaio.",
+   "endDate": "2027-01-31",
+   "hours": "visite in date elencate (27-31 dicembre; 2-6, 9, 10, 16, 17 gennaio) alle 10:30, 12:00 e 15:00",
+   "id": 2288,
+   "imageUrl": "https://cinecitta.com/wp-content/uploads/2024/06/Set-Roma_081-marzo-2024-768x356.webp",
+   "images": [
+    "https://cinecitta.com/wp-content/uploads/2024/06/Set-Roma_081-marzo-2024-768x356.webp"
+   ],
+   "lat": 41.84954,
+   "lng": 12.57442,
+   "parking": [
+    {
+     "address": "Via Tuscolana, 1570/1580",
+     "lat": 41.84953,
+     "lng": 12.57348,
+     "name": "Parcheggio ATAC Cinecittà",
+     "note": "circa 1 min a piedi dall'evento"
+    },
+    {
+     "address": "Via Vincenzo Lamaro, 51",
+     "lat": 41.85251,
+     "lng": 12.57421,
+     "name": "Area di parcheggio",
+     "note": "circa 5 min a piedi dall'evento"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Cinecittà",
+   "sourceUrl": "https://cinecitta.com/visita/eventi/visite-guidate-al-set-di-roma-antica/",
+   "startDate": "2026-12-01",
+   "title": "Visite guidate al set di Roma antica – Cinecittà si Mostra",
+   "venue": "Cinecittà si Mostra – set di Roma antica",
+   "zone": "Cinecittà"
+  },
+  {
+   "address": "Via del Commercio 9/11, Roma",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Parco d'arte immersivo intorno al Gazometro con oltre 60 opere di light art e pista di pattinaggio multimediale.",
+   "endDate": "2027-01-09",
+   "hours": "Tutti i giorni 17:00-24:00, ultimo ingresso 23:00",
+   "id": 653,
+   "imageUrl": "https://turismoroma.it/sites/default/files/art%20is%20light.jpeg",
+   "images": [
+    "https://turismoroma.it/sites/default/files/art%20is%20light.jpeg"
+   ],
+   "lat": 41.870523,
+   "lng": 12.478337,
+   "parking": [
+    {
+     "address": "Via del Commercio 8, Roma",
+     "lat": 41.870457,
+     "lng": 12.478711,
+     "name": "Parcheggio Via del Commercio",
+     "note": "Di fronte all'ingresso, posti limitati"
+    },
+    {
+     "address": "Piazzale 12 Ottobre 1492, Roma",
+     "lat": 41.870825,
+     "lng": 12.488824,
+     "name": "Parcheggio Eataly Ostiense",
+     "note": "Circa 900 m a piedi; verificare orari serali"
+    },
+    {
+     "address": "Via Galvani 57, Roma",
+     "lat": 41.877267,
+     "lng": 12.475321,
+     "name": "MuoviAmo Testaccio",
+     "note": "Circa 800 m a piedi"
+    }
+   ],
+   "price": "Intero 18-22 euro secondo giorno",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://turismoroma.it/en/node/179600",
+   "startDate": "2026-12-04",
+   "title": "Art is Light",
+   "venue": "Gazometro Ostiense",
+   "zone": "Ostiense"
+  },
+  {
+   "address": "Via Valle Corteno 75, Roma",
+   "category": "musica",
+   "city": "Roma",
+   "description": "Visita guidata di circa 90 minuti alla Casa Museo Wunderkammer Artificialia, tra opere neogotiche e romantiche, seguita da un concerto di pianoforte di Marco Lo Muscio. Un'esperienza insolita a Montesacro.",
+   "endDate": "2027-01-03",
+   "hours": "dal venerdì alla domenica alle ore 18:30",
+   "id": 596,
+   "imageUrl": "https://78c878eef4.clvaw-cdnwnd.com/132933594b87bda19298bc04c3770ff7/200001954-528cb528cc/DIC1_page-0001.jpeg",
+   "images": [
+    "https://78c878eef4.clvaw-cdnwnd.com/132933594b87bda19298bc04c3770ff7/200001954-528cb528cc/DIC1_page-0001.jpeg"
+   ],
+   "lat": 41.93675,
+   "lng": 12.52768,
+   "parking": [
+    {
+     "address": "Piazza Conca d'Oro 37, Roma",
+     "lat": 41.93906,
+     "lng": 12.52835,
+     "name": "Parcheggio Conca d'Oro",
+     "note": "Circa 250 m a piedi"
+    },
+    {
+     "address": "Viale Tirreno 176",
+     "lat": 41.94148788,
+     "lng": 12.52906276,
+     "name": "Parcheggio Viale Tirreno",
+     "note": "Circa 550 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/180492",
+   "startDate": "2026-12-04",
+   "title": "Concerto di pianoforte nella Casa Museo Wunderkammer",
+   "venue": "Casa Museo Wunderkammer Artificialia",
+   "zone": "Montesacro"
+  },
+  {
+   "address": "Via Giovanni Giolitti, 36",
+   "category": "cibo",
+   "city": "Roma",
+   "description": "Il Mercato Centrale alla Stazione Termini celebra le feste con appuntamenti dedicati a gusto, creatività e convivialità tra le sue botteghe. Il clou è il Capodanno del 31 dicembre, dalle 19:00 all'1:00, con due formule: festa al piano terra tra DJ set e brindisi, o cena servita al primo piano. Tavolo riservato per tutta la serata in entrambe le opzioni.",
+   "endDate": "2026-12-31",
+   "hours": "Capodanno 31/12 19:00-01:00",
+   "id": 1198,
+   "imageUrl": "https://www.mercatocentrale.it/wp-content/uploads/2026/12/MC26_EV_Orari-Natale_slider-1440x709-2-1024x503.png",
+   "images": [
+    "https://www.mercatocentrale.it/wp-content/uploads/2026/12/MC26_EV_Orari-Natale_slider-1440x709-2-1024x503.png"
+   ],
+   "lat": 41.89869,
+   "lng": 12.50355,
+   "parking": [
+    {
+     "address": "Via Marsala, Roma",
+     "lat": 41.90199,
+     "lng": 12.50297,
+     "name": "Parcheggio Termini",
+     "note": "A circa 370 m, fuori dalla ZTL"
+    },
+    {
+     "address": "Via Modena, Roma",
+     "lat": 41.90194,
+     "lng": 12.49381,
+     "name": "Garage Esedra",
+     "note": "Alternativa custodita verso Piazza della Repubblica"
+    },
+    {
+     "address": "Via Marsala, 29, 00185 Roma",
+     "lat": 41.90172,
+     "lng": 12.50302,
+     "name": "Parcheggio Roma Termini",
+     "note": "Circa 340 m a piedi"
+    }
+   ],
+   "price": "Capodanno: festa piano terra 40 € adulti, 20 € bambini 6-12 anni; cena primo piano 50 € adulti, 20 € bambini 6-12 anni",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Mercato Centrale",
+   "sourceUrl": "https://www.mercatocentrale.it/news/le-feste-hanno-piu-gusto-al-mercato-centrale-roma/",
+   "startDate": "2026-12-04",
+   "title": "Dicembre al Mercato Centrale Roma",
+   "venue": "Mercato Centrale Roma",
+   "zone": "Esquilino"
+  },
+  {
+   "address": "Via Guido Reni 4, Roma",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Nuovo allestimento della collezione del MAXXI con opere di 17 artisti italiani e stranieri intorno ai temi rivedere, riconoscere e ricucire. Il percorso non ha un ordine fisso e si visita liberamente.",
+   "endDate": "2027-09-05",
+   "hours": "Martedì-domenica 11:00-19:00, lunedì chiuso",
+   "id": 1078,
+   "imageUrl": "https://www.maxxi.art/wp-content/uploads/2026/11/ritrovarsivg.jpg",
+   "images": [
+    "https://www.maxxi.art/wp-content/uploads/2026/11/ritrovarsivg.jpg"
+   ],
+   "lat": 41.92837,
+   "lng": 12.46734,
+   "parking": [
+    {
+     "address": "Piazza Antonio Mancini 19, Roma",
+     "lat": 41.92998,
+     "lng": 12.46382,
+     "name": "Parcheggio Piazza Antonio Mancini",
+     "note": "Circa 340 m a piedi"
+    },
+    {
+     "address": "Viale Pinturicchio, 180/182, Roma",
+     "lat": 41.92961465,
+     "lng": 12.46322389,
+     "name": "Parcheggio Viale Pinturicchio",
+     "note": "Circa 370 m a piedi"
+    },
+    {
+     "address": "Viale Pinturicchio, 180/182",
+     "lat": 41.92961,
+     "lng": 12.46322,
+     "name": "Parcheggio Viale Pinturicchio",
+     "note": "Circa 370 m a piedi"
+    }
+   ],
+   "price": "Intero 15 € in biglietteria, 14 € online",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "MAXXI",
+   "sourceUrl": "https://www.maxxi.art/events/collezione-maxxi-ritrovarsi/",
+   "startDate": "2026-12-04",
+   "title": "Ritrovarsi. Opere dalla Collezione del MAXXI",
+   "venue": "MAXXI - Museo nazionale delle arti del XXI secolo",
+   "zone": "Flaminio"
+  },
+  {
+   "address": "Piazza Navona, Roma",
+   "category": "mercatino",
+   "city": "Roma",
+   "description": "Il tradizionale mercatino natalizio con 63 stand di presepi, decorazioni fatte a mano, libri antichi e Befane. In piazza anche albero, presepe, teatro dei burattini, spettacoli e giochi per bambini.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 583,
+   "imageUrl": "https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_presepe_gualtieri_baglio_d0.jpeg",
+   "images": [
+    "https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_presepe_gualtieri_baglio_d0.jpeg",
+    "https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_gualtieri_baglio_d0.jpeg",
+    "https://www.comune.roma.it/web-resources/cms/images/piazza_navona_festa_befana_2026_2027_card_d0.jpeg"
+   ],
+   "lat": 41.89781,
+   "lng": 12.47319,
+   "parking": [
+    {
+     "address": "Via Ludovisi 60, Roma",
+     "lat": 41.90621,
+     "lng": 12.48619,
+     "name": "Parking Ludovisi",
+     "note": "Garage fuori dal cuore della piazza; attenzione alla ZTL del centro storico, proseguire a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Roma Capitale",
+   "sourceUrl": "https://www.comune.roma.it/web/it/notizia/festa-piazza-navona-2026-2027.page",
+   "startDate": "2026-12-05",
+   "title": "Festa di Piazza Navona 2026",
+   "venue": "Piazza Navona",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza dei Re di Roma, Roma",
+   "category": "sport",
+   "city": "Roma",
+   "description": "Pista di pattinaggio sul ghiaccio coperta in Piazza Re di Roma, con pattinaggio libero, corsi e lezioni.",
+   "endDate": "2027-01-10",
+   "hours": "Tutti i giorni 10:00-24:00",
+   "id": 654,
+   "imageUrl": "https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-8.jpg",
+   "images": [
+    "https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-8.jpg",
+    "https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-7.jpg",
+    "https://www.iceparkweb.it/wp-content/uploads/2022/12/re-di-roma-56.jpg"
+   ],
+   "lat": 41.882448,
+   "lng": 12.513762,
+   "parking": [
+    {
+     "address": "Largo Vercelli 9bis, Roma",
+     "lat": 41.881981,
+     "lng": 12.515499,
+     "name": "Parking Re di Roma",
+     "note": "Circa 200 m a piedi, fuori ZTL"
+    },
+    {
+     "address": "Via Alba 44, Roma",
+     "lat": 41.88014,
+     "lng": 12.52016,
+     "name": "Parcheggio San Giovanni - Re di Roma",
+     "note": "Circa 700 m a piedi, fuori ZTL"
+    },
+    {
+     "address": "Via Concordia 44, Roma",
+     "lat": 41.87673,
+     "lng": 12.50934,
+     "name": "Garage Concordia",
+     "note": "Circa 900 m a piedi, garage coperto h24"
+    }
+   ],
+   "price": "12 euro con pattini e 1 ora in pista",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "IcePark (operatore)",
+   "sourceUrl": "https://www.iceparkweb.it/villaggi/piazza-re-di-roma/",
+   "startDate": "2026-12-05",
+   "title": "Ice Park Piazza Re di Roma",
+   "venue": "Piazza dei Re di Roma",
+   "zone": "San Giovanni / Appio Latino"
+  },
+  {
+   "address": "Viale Pietro De Coubertin 30",
+   "category": "musica",
+   "city": "Roma",
+   "description": "Rassegna natalizia con concerti nelle sale dell'Auditorium: Bollani e Rava il 23 dicembre, Giovanni Allevi e Max Gazzè dal 26 dicembre, Fabio Concato, Fabrizio Bosso, Luca Barbarossa e Nicola Piovani a gennaio. Torna il Roma Gospel Festival, con Harlem Gospel Choir il 25 dicembre, e ci sono concerti gratuiti in Cavea, teatro e circo contemporaneo. Chiusura il 5 e 6 gennaio con La ChiaraStella di Ambrogio Sparagna.",
+   "endDate": "2027-01-06",
+   "hours": "Orari variabili secondo l'appuntamento",
+   "id": 1133,
+   "imageUrl": "https://www.spettacolo.eu/wp-content/uploads/2026/12/natale-auditorium-roma-2026-cavea.webp",
+   "images": [
+    "https://www.spettacolo.eu/wp-content/uploads/2026/12/natale-auditorium-roma-2026-cavea.webp"
+   ],
+   "lat": 41.92967,
+   "lng": 12.47419,
+   "parking": [
+    {
+     "address": "Viale Tiziano 104",
+     "lat": 41.93296,
+     "lng": 12.46833,
+     "name": "Parcheggio in Viale Tiziano",
+     "note": "Vicino all'Auditorium, fuori dalla ZTL"
+    },
+    {
+     "address": "Via Germania 13",
+     "lat": 41.93314,
+     "lng": 12.473,
+     "name": "Parcheggio stadio",
+     "note": "Verso lo Stadio Olimpico"
+    },
+    {
+     "address": "Viale Pietro De Coubertin 30, Roma",
+     "lat": 41.92967,
+     "lng": 12.47419,
+     "name": "Parcheggio Auditorium Parco della Musica",
+     "note": "Circa 0 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Spettacolo.eu",
+   "sourceUrl": "https://www.spettacolo.eu/natale-auditorium-2026-programma/",
+   "startDate": "2026-12-05",
+   "title": "Natale all'Auditorium Parco della Musica",
+   "venue": "Auditorium Parco della Musica Ennio Morricone",
+   "zone": "Flaminio"
+  },
+  {
+   "address": "Largo Ascianghi 5, Roma",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Mostra fotografica di Bryan Adams con circa 130 opere in quattro sezioni al WeGil di Trastevere.",
+   "endDate": "2027-01-24",
+   "hours": "Tutti i giorni 10:00-19:00",
+   "id": 658,
+   "imageUrl": "https://wegil.it/app/uploads/2026/11/%C2%A9-Bryan-Adams-Bryan-Adams-Driving-Vancouver-2021-Kopie.jpg",
+   "images": [
+    "https://wegil.it/app/uploads/2026/11/%C2%A9-Bryan-Adams-Bryan-Adams-Driving-Vancouver-2021-Kopie.jpg"
+   ],
+   "lat": 41.884513,
+   "lng": 12.472447,
+   "parking": [
+    {
+     "address": "Viale di Trastevere 183, Roma",
+     "lat": 41.8831,
+     "lng": 12.46927,
+     "name": "Garage Trastevere",
+     "note": "Circa 350 m a piedi, h24, fuori ZTL"
+    },
+    {
+     "address": "Via degli Orti di Trastevere 15, Roma",
+     "lat": 41.88232,
+     "lng": 12.47044,
+     "name": "Garage Ripa",
+     "note": "Circa 400 m a piedi, fuori ZTL"
+    },
+    {
+     "address": "Via dell'Arco de' Tolomei 26, Roma",
+     "lat": 41.88907,
+     "lng": 12.47647,
+     "name": "Parcheggio Trastevere",
+     "note": "Circa 750 m a piedi; dentro ZTL Trastevere, verificare varchi"
+    }
+   ],
+   "price": "15 euro",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "WeGil / LAZIOcrea",
+   "sourceUrl": "https://wegil.it/attivita/bryan-adams-mostra-shotbyadams/",
+   "startDate": "2026-12-06",
+   "title": "Bryan Adams. #SHOTBYADAMS",
+   "venue": "WeGil",
+   "zone": "Trastevere"
+  },
+  {
+   "address": "Lungomare Duca degli Abruzzi 84, Ostia, Roma",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Prima edizione della mostra di presepi al Porto Turistico di Roma, tra tradizione e fede, con concerti corali nel periodo delle feste. Appuntamenti musicali il 27 dicembre e il 3 gennaio alle 17:00.",
+   "endDate": "2027-01-10",
+   "hours": "Concerti alle 17:00 il 27 dicembre e il 3 gennaio",
+   "id": 613,
+   "imageCredit": "Porto Turistico di Roma",
+   "imageUrl": "https://portoturisticodiroma.it/api/public/media/e2474a07-ed62-461e-9565-9940d0bf1672",
+   "images": [
+    "https://portoturisticodiroma.it/api/public/media/e2474a07-ed62-461e-9565-9940d0bf1672"
+   ],
+   "lat": 41.73749,
+   "lng": 12.24971,
+   "parking": [
+    {
+     "address": "Piazza Marco Vipsanio Agrippa, Ostia, Roma",
+     "lat": 41.73614,
+     "lng": 12.26576,
+     "name": "Parcheggio Piazza Marco Vipsanio Agrippa",
+     "note": "Alternativa in centro a Ostia, poi lungomare a piedi"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Porto Turistico di Roma",
+   "sourceUrl": "https://portoturisticodiroma.it/offerte/4d7b0f37-6798-4dd7-aaae-304bc4035df1",
+   "startDate": "2026-12-08",
+   "title": "Mostra internazionale dei Presepi a Ostia",
+   "venue": "Porto Turistico di Roma",
+   "zone": "Ostia"
+  },
+  {
+   "address": "Piazza San Pietro, Roma",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Mostra internazionale con 126 presepi da 26 Paesi sotto il Colonnato del Bernini in Piazza San Pietro.",
+   "endDate": "2027-01-08",
+   "hours": "Tutti i giorni 10:00-19:00; 24 e 31 dicembre fino alle 17:00",
+   "id": 647,
+   "imageUrl": "https://www.turismoroma.it/sites/default/files/Piazza%20del%20Popolo%20Natale%202025_1.jpg",
+   "images": [
+    "https://www.turismoroma.it/sites/default/files/Piazza%20del%20Popolo%20Natale%202025_1.jpg"
+   ],
+   "lat": 41.902357,
+   "lng": 12.457291,
+   "parking": [
+    {
+     "address": "Via Urbano VIII 16/C, Roma",
+     "lat": 41.90022,
+     "lng": 12.45932,
+     "name": "Terminal Vaticano / Terminal Gianicolo",
+     "note": "5-10 minuti a piedi tramite gallerie pedonali"
+    },
+    {
+     "address": "Piazza Cavour, Roma",
+     "lat": 41.90601,
+     "lng": 12.47072,
+     "name": "Parcheggio Piazza Cavour",
+     "note": "Circa 1,2 km a piedi"
+    },
+    {
+     "address": "Via del Gianicolo 2, Roma",
+     "lat": 41.89892,
+     "lng": 12.46132,
+     "name": "Parking Gran Meliá",
+     "note": "Circa 600 m a piedi"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/179690",
+   "startDate": "2026-12-09",
+   "title": "100 Presepi in Vaticano",
+   "venue": "Colonnato di Piazza San Pietro",
+   "zone": "Vaticano / Borgo"
+  },
+  {
+   "address": "Via Policastro, 24",
+   "category": "altro",
+   "city": "Roma",
+   "description": "Tor Pignattara celebra i cento anni dall'ingresso nel comune chiuso di Roma con 100 eventi e progetti culturali diffusi tra strade, piazze, scuole, parchi e siti archeologici del quartiere. Il programma, promosso dall'Ecomuseo Casilino e dalle realtà locali, mescola mostre, concerti, visite guidate, passeggiate patrimoniali e attività per le scuole. Si prosegue fino all'estate 2027, con appuntamenti in tutto il territorio tra Marranella, Villa Certosa e Vigne Alessandrine.",
+   "endDate": "2027-07-17",
+   "hours": null,
+   "id": 1199,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.88255,
+   "lng": 12.54409,
+   "parking": [
+    {
+     "address": "Piazzale della Stazione Tuscolana, Roma",
+     "lat": 41.87946,
+     "lng": 12.52333,
+     "name": "Parcheggio Roma Tuscolana",
+     "note": "A circa 1,8 km, poi tram verso Tor Pignattara"
+    },
+    {
+     "address": "Viale Giorgio Morandi, Roma",
+     "lat": 41.89753,
+     "lng": 12.58328,
+     "name": "Parcheggio Viale Giorgio Morandi",
+     "note": "A nord-est, fuori dal quartiere"
+    },
+    {
+     "address": "Via Casilina, 700",
+     "lat": 41.875,
+     "lng": 12.55438,
+     "name": "L.G.P. Camper Parking",
+     "note": "Circa 1,2 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/180914",
+   "startDate": "2026-12-12",
+   "title": "100 Volte Tor Pigna: 100 eventi per i 100 anni di Tor Pignattara",
+   "venue": "Tor Pignattara (luoghi vari del quartiere)",
+   "zone": "Tor Pignattara"
+  },
+  {
+   "address": null,
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Giallo interattivo del Teatro Stabile del Giallo ambientato in una grande villa, tra ospiti stravaganti, indizi e colpi di scena. Il pubblico è chiamato a osservare e a provare a individuare il colpevole.",
+   "endDate": "2027-01-10",
+   "hours": null,
+   "id": 834,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.96434,
+   "lng": 12.44547,
+   "parking": [
+    {
+     "address": "Via Cassia 692, Roma",
+     "lat": 41.96434,
+     "lng": 12.44547,
+     "name": "Parcheggio privato gratuito Teatro Ciak",
+     "note": "Circa 0 m a piedi; parcheggio del teatro"
+    },
+    {
+     "address": "Via di Grottarossa 290, Roma",
+     "lat": 41.972724,
+     "lng": 12.448988,
+     "name": "Studio7 Parking",
+     "note": "Circa 980 m a piedi"
+    },
+    {
+     "address": "Via Santa Giovanna Elisabetta 34D, Roma",
+     "lat": 41.960591,
+     "lng": 12.455841,
+     "name": "Mani da Cielo (parcheggio privato)",
+     "note": "Circa 950 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Laura Scarpellini",
+   "sourceUrl": "https://scarpellinilaura.it/2026/12/11/natale-con-delitto-teatro-ciak-roma/",
+   "startDate": "2026-12-12",
+   "title": "Natale con Delitto al Teatro Ciak",
+   "venue": "Teatro Ciak",
+   "zone": "Cassia"
+  },
+  {
+   "address": "Piazza del Risorgimento, Roma",
+   "category": "sport",
+   "city": "Roma",
+   "description": "Pista di ghiaccio coperta in Piazza Risorgimento, a due passi da San Pietro.",
+   "endDate": "2027-01-10",
+   "hours": "Tutti i giorni 10:00-24:00",
+   "id": 655,
+   "imageUrl": "https://www.iceparkweb.it/wp-content/uploads/2026/11/Piazza-Risorgimento-ghiaccio-e-luci-natalizie.webp",
+   "images": [
+    "https://www.iceparkweb.it/wp-content/uploads/2026/11/Piazza-Risorgimento-ghiaccio-e-luci-natalizie.webp"
+   ],
+   "lat": 41.906457,
+   "lng": 12.457801,
+   "parking": [
+    {
+     "address": "Via Vespasiano 22b, Roma",
+     "lat": 41.90708,
+     "lng": 12.45663,
+     "name": "Parking Risorgimento",
+     "note": "Circa 150 m a piedi, fuori ZTL"
+    },
+    {
+     "address": "Via dei Mocenigo 9, Roma",
+     "lat": 41.9081,
+     "lng": 12.45141,
+     "name": "Autorimessa Roma Prati Vaticano",
+     "note": "Circa 700 m a piedi, fuori ZTL"
+    },
+    {
+     "address": "Via dei Gracchi 140, Roma",
+     "lat": 41.90887,
+     "lng": 12.46565,
+     "name": "G.Au.to Parking Gracchi",
+     "note": "Circa 800-900 m a piedi, fuori ZTL"
+    }
+   ],
+   "price": "12 euro con pattini e 1 ora in pista",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "IcePark (operatore)",
+   "sourceUrl": "https://www.iceparkweb.it/villaggi/piazza-risorgimento/",
+   "startDate": "2026-12-13",
+   "title": "Ice Park Piazza Risorgimento",
+   "venue": "Piazza del Risorgimento",
+   "zone": "Prati / Borgo"
+  },
+  {
+   "address": "Viale Pietro de Coubertin 30, Roma",
+   "category": "musica",
+   "city": "Roma",
+   "description": "Festival gospel dell'Auditorium con cori internazionali, parte di Natale all'Auditorium.",
+   "endDate": "2027-01-01",
+   "hours": "Concerti alle 18:00 o 20:00 secondo la data",
+   "id": 659,
+   "imageUrl": "https://www.auditorium.com/wp-content/uploads/2026/09/GOSPEL-SITO-700x394.png",
+   "images": [
+    "https://www.auditorium.com/wp-content/uploads/2026/09/GOSPEL-SITO-700x394.png"
+   ],
+   "lat": 41.929618,
+   "lng": 12.474582,
+   "parking": [
+    {
+     "address": "Viale Pietro de Coubertin 30, Roma",
+     "lat": 41.92967,
+     "lng": 12.47419,
+     "name": "Parcheggio a raso Auditorium",
+     "note": "Di fronte all'ingresso, a pagamento"
+    },
+    {
+     "address": "Via Giulio Gaudini 5, Roma",
+     "lat": 41.928924,
+     "lng": 12.477202,
+     "name": "Parcheggio coperto Auditorium PARKIT",
+     "note": "Circa 300 m a piedi, a pagamento"
+    },
+    {
+     "address": "Via Donatello 67, Roma",
+     "lat": 41.92421,
+     "lng": 12.46838,
+     "name": "Garage Service Parking Olimpico",
+     "note": "Circa 950 m a piedi"
+    }
+   ],
+   "price": "A pagamento, da circa 25 euro",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Auditorium Parco della Musica",
+   "sourceUrl": "https://www.auditorium.com/it/festival/roma-gospel-festival-2026/",
+   "startDate": "2026-12-13",
+   "title": "Roma Gospel Festival 2026",
+   "venue": "Auditorium Parco della Musica - Sala Sinopoli",
+   "zone": "Flaminio"
+  },
+  {
+   "address": "Via Ostiense 106, Roma",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Mostra appena aperta alla Centrale Montemartini con oltre 100 opere tra quadri, disegni, costumi, grafica e bozzetti per teatro e cinema. Un percorso su sessant'anni di ricerca dell'artista romano.",
+   "endDate": "2027-05-02",
+   "hours": "dal martedì alla domenica 09:00-19:00, ultimo ingresso 18:00; chiuso lunedì e 25 dicembre",
+   "id": 587,
+   "imageUrl": "https://www.centralemontemartini.org/sites/default/files/f_mostraevento/Ecce%20Homo_Renzo%20Vespignani_1050x545.jpg",
+   "images": [
+    "https://www.centralemontemartini.org/sites/default/files/f_mostraevento/Ecce%20Homo_Renzo%20Vespignani_1050x545.jpg"
+   ],
+   "lat": 41.86685,
+   "lng": 12.47804,
+   "parking": [
+    {
+     "address": "Via Pellegrino Matteucci, 10",
+     "lat": 41.8722,
+     "lng": 12.48082,
+     "name": "Garage Matteucci",
+     "note": "Circa 650 m a piedi"
+    },
+    {
+     "address": "Piazzale 12 Ottobre 1492",
+     "lat": 41.87035,
+     "lng": 12.48769,
+     "name": "Parking Ostiense",
+     "note": "Circa 900 m a piedi"
+    },
+    {
+     "address": "Via Galvani, 57",
+     "lat": 41.87765,
+     "lng": 12.4761,
+     "name": "MUOVIAMO Testaccio",
+     "note": "Circa 1,2 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/180755",
+   "startDate": "2026-12-15",
+   "title": "Ecce Homo. Renzo Vespignani",
+   "venue": "Centrale Montemartini",
+   "zone": "Ostiense"
+  },
+  {
+   "address": "Viale Fiorello La Guardia 6, Roma",
+   "category": "bambini",
+   "city": "Roma",
+   "description": "Attività del programma Natale nei Musei civici al Museo Carlo Bilotti, all'Aranciera di Villa Borghese, per tutto il periodo delle feste. Visite guidate, laboratori creativi, percorsi interattivi e giochi per grandi e piccini, con prenotazioni allo 060608.",
+   "endDate": "2027-01-06",
+   "hours": "Mar-ven 10:00-16:00; sab-dom 10:00-19:00; 24 e 31 dicembre 10:00-14:00",
+   "id": 810,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.91329,
+   "lng": 12.4836,
+   "parking": [
+    {
+     "address": "Viale del Galoppatoio 33, Roma",
+     "lat": 41.90942,
+     "lng": 12.48313,
+     "name": "Parcheggio Saba Villa Borghese",
+     "note": "Dentro Villa Borghese, vicino al museo"
+    },
+    {
+     "address": "Viale del Galoppatoio 33, Roma",
+     "lat": 41.9094,
+     "lng": 12.48692,
+     "name": "Saba Villa Borghese",
+     "note": "Circa 510 m a piedi"
+    },
+    {
+     "address": "Via Ludovisi 60, Roma",
+     "lat": 41.90621,
+     "lng": 12.48619,
+     "name": "Parking Ludovisi",
+     "note": "Circa 820 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Culture Roma",
+   "sourceUrl": "https://culture.roma.it/appuntamento/natale-nei-musei-2026/",
+   "startDate": "2026-12-15",
+   "title": "Natale nei Musei 2026 – Diventa un'opera pop!",
+   "venue": "Museo Carlo Bilotti Aranciera di Villa Borghese",
+   "zone": "Villa Borghese"
+  },
+  {
+   "address": "Via di Sant'Apollinare, 46",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "A Palazzo Altemps una mostra celebra i cento anni di Nino Migliori e i suoi oltre settant'anni di sperimentazione fotografica. Il percorso ruota attorno al ciclo dei Muri e a cinque installazioni fotografiche raramente riallestite. Fotografia come indagine su materia, tempo, memoria e gesto, in dialogo con le sale e le sculture antiche del museo.",
+   "endDate": "2027-02-28",
+   "hours": "dal martedì alla domenica, dalle 9:00 alle 19:00",
+   "id": 1185,
+   "imageUrl": "https://www.turismoroma.it/sites/default/files/nino%20migliori%20codice%20tempo.jpg",
+   "images": [
+    "https://www.turismoroma.it/sites/default/files/nino%20migliori%20codice%20tempo.jpg"
+   ],
+   "lat": 41.90113,
+   "lng": 12.47316,
+   "parking": [
+    {
+     "address": "Viale del Galoppatoio, 33, Roma",
+     "lat": 41.90942,
+     "lng": 12.48313,
+     "name": "Parcheggio Saba Villa Borghese",
+     "note": "Fuori dalla ZTL, poi passeggiata in centro"
+    },
+    {
+     "address": "Via Ludovisi, 60, Roma",
+     "lat": 41.90621,
+     "lng": 12.48619,
+     "name": "Parking Ludovisi",
+     "note": "Garage custodito; attenzione alla ZTL"
+    },
+    {
+     "address": "Piazza Cavour, Roma",
+     "lat": 41.90601,
+     "lng": 12.47072,
+     "name": "Parcheggio Piazza Cavour",
+     "note": "Circa 580 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/eventi/nino-migliori-codice-tempo",
+   "startDate": "2026-12-15",
+   "title": "Nino Migliori. Codice Tempo",
+   "venue": "Palazzo Altemps",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Via della Conciliazione, 4",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Musical originale costruito su 21 canzoni di Umberto Tozzi, tra cui Gloria, Ti amo e Stella stai. Racconta una giovane aspirante cantante che lascia il futuro già scritto dalla famiglia per seguire la propria strada.",
+   "endDate": "2027-01-10",
+   "hours": "25 e 26 dic ore 18:00; 27 dic ore 17:00; 29 e 30 dic ore 21:00; 1 gen ore 18:00; 2 gen ore 21:00; 3 gen ore 17:00; 5 gen ore 21:00; 6 gen ore 18:00; 7-9 gen ore 21:00; 10 gen ore 17:00",
+   "id": 975,
+   "imageUrl": "https://www.turismoroma.it/sites/default/files/GLORIA%20%E2%80%93%20Il%20Musical.jpg",
+   "images": [
+    "https://www.turismoroma.it/sites/default/files/GLORIA%20%E2%80%93%20Il%20Musical.jpg"
+   ],
+   "lat": 41.90253,
+   "lng": 12.46356,
+   "parking": [
+    {
+     "address": "Via Orazio, 23",
+     "lat": 41.90703,
+     "lng": 12.46656,
+     "name": "Garage Via Orazio 23",
+     "note": "circa 550 m a piedi; attenzione alla ZTL"
+    },
+    {
+     "address": "Via Orazio, 23",
+     "lat": 41.90707,
+     "lng": 12.46654,
+     "name": "Orazio Parking",
+     "note": "circa 550 m a piedi; attenzione alla ZTL"
+    },
+    {
+     "address": "Via del Gianicolo, 2, Roma",
+     "lat": 41.899462,
+     "lng": 12.461136,
+     "name": "Parcheggio Via del Gianicolo",
+     "note": "Circa 400 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/en/node/175002",
+   "startDate": "2026-12-16",
+   "title": "GLORIA – Il Musical",
+   "venue": "Auditorium Conciliazione",
+   "zone": "Prati"
+  },
+  {
+   "address": "Viale del Monte Oppio, Roma",
+   "category": "sport",
+   "city": "Roma",
+   "description": "Pista di pattinaggio e curling gratuite nel Parco del Colle Oppio, con vista sul Colosseo, progetto Sport Illumina.",
+   "endDate": "2027-02-28",
+   "hours": "Tutti i giorni 10:00-13:40 e 15:00-20:00",
+   "id": 657,
+   "imageUrl": "https://www.sportesalute.eu/images/IMG_0074.jpeg#joomlaImage://local-images/IMG_0074.jpeg?width=1206&height=673",
+   "images": [
+    "https://www.sportesalute.eu/images/IMG_0074.jpeg#joomlaImage://local-images/IMG_0074.jpeg?width=1206&height=673"
+   ],
+   "lat": 41.891874,
+   "lng": 12.496093,
+   "parking": [
+    {
+     "address": "Via Angelo Poliziano 67/A, Roma",
+     "lat": 41.8913,
+     "lng": 12.5003,
+     "name": "T. Parkolosseum",
+     "note": "Circa 450 m a piedi; a ridosso ZTL Monti, verificare varchi"
+    },
+    {
+     "address": "Via Capo d'Africa 29c, Roma",
+     "lat": 41.88859,
+     "lng": 12.4959,
+     "name": "Park Services Colosseum",
+     "note": "Circa 450 m a piedi; dentro ZTL, verificare orari varchi"
+    },
+    {
+     "address": "Via Ostilia 48, Roma",
+     "lat": 41.88798,
+     "lng": 12.49491,
+     "name": "Park Colosseo",
+     "note": "Circa 550 m a piedi, fuori ZTL da Colombo/Appia"
+    }
+   ],
+   "price": "Gratuito, pattini inclusi, prenotazione online",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Sport e Salute",
+   "sourceUrl": "https://www.sportesalute.eu/illumina/ghiaccio-a-colle-oppio.html",
+   "startDate": "2026-12-16",
+   "title": "Spazio Illumina - Pattinaggio e curling al Colle Oppio",
+   "venue": "Parco del Colle Oppio",
+   "zone": "Monti / Colosseo"
+  },
+  {
+   "address": "Piazza Beniamino Gigli 7, Roma",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Il balletto di Čajkovskij torna al Teatro Costanzi con la coreografia di Benjamin Pech e l'orchestra del Teatro dell'Opera di Roma. Odette, Odile e il principe Siegfried sono i protagonisti della fiaba.",
+   "endDate": "2026-12-31",
+   "hours": "17, 18, 22, 23, 29 dicembre ore 20:00; 19 e 30 dicembre ore 15:00 e 20:30; 20 e 27 dicembre ore 16:30; 24 dicembre ore 11:00; 31 dicembre ore 18:00",
+   "id": 589,
+   "imageUrl": "https://www.turismoroma.it/sites/default/files/Il%20lago%20dei%20cigni%20courtesy%20of%20Teatro%20dell%27Opera%20di%20Roma%20630x473.jpg",
+   "images": [
+    "https://www.turismoroma.it/sites/default/files/Il%20lago%20dei%20cigni%20courtesy%20of%20Teatro%20dell%27Opera%20di%20Roma%20630x473.jpg"
+   ],
+   "lat": 41.90071,
+   "lng": 12.49579,
+   "parking": [
+    {
+     "address": "Via Ludovisi 60, Roma",
+     "lat": 41.90621,
+     "lng": 12.48619,
+     "name": "Parking Ludovisi",
+     "note": "Garage in zona centrale, poi a piedi o con i mezzi; attenzione alla ZTL"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/es/node/179806",
+   "startDate": "2026-12-17",
+   "title": "Il lago dei cigni",
+   "venue": "Teatro Costanzi - Teatro dell'Opera di Roma",
+   "zone": "Esquilino"
+  },
+  {
+   "address": "Via Lazzaro Spallanzani 1A, Roma",
+   "category": "bambini",
+   "city": "Roma",
+   "description": "Spettacolo per bambini dai 5 anni tratto dal libro del Premio Nobel Giorgio Parisi. Un nonno inventore racconta ai nipotini storie tra scienza, formule, animali parlanti e immaginazione.",
+   "endDate": "2027-01-06",
+   "hours": "Dal 26 al 30 dicembre ore 17:00; dal 2 al 6 gennaio ore 17:00",
+   "id": 1080,
+   "imageUrl": "https://www.teatrodiroma.net/app/uploads/2026/07/la-mosca-verdolina.png",
+   "images": [
+    "https://www.teatrodiroma.net/app/uploads/2026/07/la-mosca-verdolina.png"
+   ],
+   "lat": 41.91339,
+   "lng": 12.50977,
+   "parking": [
+    {
+     "address": "Via Marsala, 29, 00185 Roma",
+     "lat": 41.90172,
+     "lng": 12.50302,
+     "name": "Parcheggio Roma Termini",
+     "note": "Circa 1,4 km a piedi"
+    },
+    {
+     "address": "Via Parigi, 19, 00185 Roma",
+     "lat": 41.90445,
+     "lng": 12.49633,
+     "name": "International Garage",
+     "note": "Circa 1,5 km a piedi"
+    },
+    {
+     "address": "Via dei Sardi 25, Roma",
+     "lat": 41.8983254,
+     "lng": 12.51537983,
+     "name": "Parcheggio Tek",
+     "note": "Circa 1,7 km a piedi"
+    }
+   ],
+   "price": "Intero 10 €, ridotto 7 €",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Teatrionline",
+   "sourceUrl": "https://www.teatrionline.it/2026/12/teatro-torlonia-la-mosca-verdolina/",
+   "startDate": "2026-12-17",
+   "title": "La mosca Verdolina al Teatro Torlonia",
+   "venue": "Teatro Torlonia",
+   "zone": "Trieste/Salario"
+  },
+  {
+   "address": "Via Sistina 129, Roma",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Il musical con 24 hit degli ABBA torna al Teatro Sistina nella versione italiana di Massimo Romeo Piparo. La storia di Sophie e dei tre possibili padri si svolge su un'isoletta greca ricreata con acqua vera in scena.",
+   "endDate": "2027-01-17",
+   "hours": null,
+   "id": 588,
+   "imageUrl": "https://www.turismoroma.it/sites/default/files/Mamma%20Mia%21%20ph.%20Antonio%20Agostini%20630x473.jpg",
+   "images": [
+    "https://www.turismoroma.it/sites/default/files/Mamma%20Mia%21%20ph.%20Antonio%20Agostini%20630x473.jpg"
+   ],
+   "lat": 41.90419,
+   "lng": 12.48683,
+   "parking": [
+    {
+     "address": "Via Ludovisi 60, Roma",
+     "lat": 41.90621,
+     "lng": 12.48619,
+     "name": "Parking Ludovisi",
+     "note": "Garage a pochi minuti a piedi; attenzione alla ZTL del centro storico"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/174098",
+   "startDate": "2026-12-17",
+   "title": "Mamma Mia!",
+   "venue": "Teatro Sistina",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazza del Campidoglio 1",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Ai Musei Capitolini 37 opere da Tiepolo a Sartorio raccontano quattro secoli di pittura di paesaggio, da scenario ideale a specchio dell'interiorità umana.",
+   "endDate": "2027-02-21",
+   "hours": "tutti i giorni 9:30-19:30, ultimo ingresso 18:30; chiuso 25 dicembre",
+   "id": 908,
+   "imageUrl": "https://www.solomente.it/wp-content/uploads/2026/12/Annibale-Carracci-scuola-Paesaggio-con-la-Maddalena-penitente-Roma-Musei-Capitolini-Pinacoteca-700x540.jpg",
+   "images": [
+    "https://www.solomente.it/wp-content/uploads/2026/12/Annibale-Carracci-scuola-Paesaggio-con-la-Maddalena-penitente-Roma-Musei-Capitolini-Pinacoteca-700x540.jpg"
+   ],
+   "lat": 41.892692,
+   "lng": 12.483342,
+   "parking": [
+    {
+     "address": "Via della Consolazione 4, Roma",
+     "lat": 41.89193974,
+     "lng": 12.48373345,
+     "name": "Parcheggio Via della Consolazione",
+     "note": "Circa 90 m a piedi; attenzione alla ZTL, verifica varchi e orari"
+    },
+    {
+     "address": "Lungotevere Ripa 3, Roma",
+     "lat": 41.886929,
+     "lng": 12.47849903,
+     "name": "Parcheggio Lungotevere Ripa",
+     "note": "Circa 760 m a piedi; attenzione alla ZTL, verifica varchi e orari"
+    },
+    {
+     "address": "Largo Carlo Azeglio Ciampi 6, Roma",
+     "lat": 41.88596308,
+     "lng": 12.47958456,
+     "name": "Parcheggio Largo Carlo Azeglio Ciampi",
+     "note": "Circa 810 m a piedi; attenzione alla ZTL, verifica varchi e orari"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://turismoroma.it/en/node/181146",
+   "startDate": "2026-12-17",
+   "title": "Paesaggi dell'anima. Tra Rinascimento e Novecento",
+   "venue": "Musei Capitolini",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Viale di Porta Ardeatina 55, Roma",
+   "category": "musica",
+   "city": "Roma",
+   "description": "Rassegna natalizia alla Casa del Jazz: dodici concerti dal dixieland e swing fino al bebop.",
+   "endDate": "2027-01-06",
+   "hours": "Dodici concerti alle 18:00 o 19:30 secondo la data",
+   "id": 660,
+   "imageUrl": "https://www.casadeljazz.com/wp-content/uploads/2025/11/CHRISTMAS_IN_JAZZ-SITO.png",
+   "images": [
+    "https://www.casadeljazz.com/wp-content/uploads/2025/11/CHRISTMAS_IN_JAZZ-SITO.png"
+   ],
+   "lat": 41.873739,
+   "lng": 12.494591,
+   "parking": [
+    {
+     "address": "Viale di Porta Ardeatina 51, Roma",
+     "lat": 41.87355,
+     "lng": 12.4953,
+     "name": "Parcheggio adiacente Casa del Jazz",
+     "note": "Adiacente alla villa, circa 100 m"
+    },
+    {
+     "address": "Viale delle Terme di Caracalla 28, Roma",
+     "lat": 41.88014,
+     "lng": 12.49501,
+     "name": "Parcheggio Viale delle Terme di Caracalla 28",
+     "note": "Circa 850 m a piedi"
+    },
+    {
+     "address": "Via dei Conciatori 17, Roma",
+     "lat": 41.87449,
+     "lng": 12.47847,
+     "name": "Piramide Parking",
+     "note": "Circa 1,5 km o bus 714"
+    }
+   ],
+   "price": "20 euro biglietto unico",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Casa del Jazz",
+   "sourceUrl": "https://www.casadeljazz.com/rassegna/christmas-in-jazz-2026-2027/",
+   "startDate": "2026-12-18",
+   "title": "Christmas in Jazz 2026-2027",
+   "venue": "Casa del Jazz",
+   "zone": "Aventino / Porta Ardeatina"
+  },
+  {
+   "address": "Via Guido Reni, 4A",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Mostra MAXXI sui legami tra progettazione, conflitti e trasformazioni politiche. Mappe e installazioni su crisi e spazi collettivi.",
+   "endDate": null,
+   "hours": null,
+   "id": 678,
+   "imageUrl": "https://www.maxxi.art/wp-content/uploads/2026/12/frontiere_cover-scaled.png",
+   "images": [
+    "https://www.maxxi.art/wp-content/uploads/2026/12/frontiere_cover-scaled.png"
+   ],
+   "lat": 41.92837,
+   "lng": 12.46734,
+   "parking": [
+    {
+     "address": "Viale Pietro De Coubertin, 30, Roma",
+     "lat": 41.92967,
+     "lng": 12.47419,
+     "name": "Parcheggio Auditorium Parco della Musica",
+     "note": "Fuori ZTL, a piedi verso MAXXI"
+    },
+    {
+     "address": "Piazza Antonio Mancini 19, Roma",
+     "lat": 41.92998,
+     "lng": 12.46382,
+     "name": "Parcheggio Piazza Antonio Mancini",
+     "note": "Circa 340 m a piedi"
+    },
+    {
+     "address": "Via Donatello 67, Roma",
+     "lat": 41.92421,
+     "lng": 12.46838,
+     "name": "Garage Service Parking Olimpico",
+     "note": "Circa 470 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "inITALY",
+   "sourceUrl": "https://www.initaly.it/it/articolo/a-natale-roma-esplora-larte-contemporanea-al-maxxi-46658",
+   "startDate": "2026-12-18",
+   "title": "FRONTIERE. La Geopolitica dell'Architettura — MAXXI",
+   "venue": "MAXXI",
+   "zone": "Flaminio"
+  },
+  {
+   "address": "Via delle Sirene 22, Ostia, Roma",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Piccoli teatrini di marionette e brevi composizioni musicali accessibili tramite QR code nel foyer del teatro. Percorso tra archetipi e suggestioni dadaiste, a ingresso libero.",
+   "endDate": "2027-01-10",
+   "hours": "venerdì-domenica 17:00-20:00 e un'ora prima degli spettacoli",
+   "id": 615,
+   "imageUrl": "https://culture.roma.it/wp-content/uploads/2026/11/teatri-minuti.jpg",
+   "images": [
+    "https://culture.roma.it/wp-content/uploads/2026/11/teatri-minuti.jpg"
+   ],
+   "lat": 41.73276,
+   "lng": 12.2709,
+   "parking": [
+    {
+     "address": "Piazza Marco Vipsanio Agrippa, Ostia, Roma",
+     "lat": 41.73614,
+     "lng": 12.26576,
+     "name": "Parcheggio Piazza Marco Vipsanio Agrippa",
+     "note": "Vicino al centro di Ostia"
+    }
+   ],
+   "price": "Ingresso gratuito",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "ViviRoma",
+   "sourceUrl": "https://www.viviroma.it/index.php?option=com_community&view=groups&task=viewbulletin&groupid=208&bulletinid=22913&Itemid=188",
+   "startDate": "2026-12-18",
+   "title": "Teatri Minuti – mostra-installazione al Teatro del Lido",
+   "venue": "Teatro del Lido di Ostia",
+   "zone": "Ostia"
+  },
+  {
+   "address": "Viale dell'Oceano Atlantico 271, Roma",
+   "category": "bambini",
+   "city": "Roma",
+   "description": "Circo contemporaneo con teatro, danza e acqua vera in scena sotto il tendone all'EUR. Spettacolo per bambini e famiglie, con gran galà di Capodanno il 31 dicembre.",
+   "endDate": "2027-02-14",
+   "hours": "Weekend 16:00 e 18:30; in settimana 18:30; matinée 11:30 nei giorni di festa; 31 dicembre dalle 21:30",
+   "id": 610,
+   "imageUrl": "https://aquacirco.com/cartel-completo.webp",
+   "images": [
+    "https://aquacirco.com/cartel-completo.webp"
+   ],
+   "lat": 41.81831,
+   "lng": 12.46422,
+   "parking": [
+    {
+     "address": "Viale dell'Oceano Pacifico 83, Roma",
+     "lat": 41.81705,
+     "lng": 12.45928,
+     "name": "Parcheggio Euroma2",
+     "note": "Di fronte all'area del tendone"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/180339",
+   "startDate": "2026-12-20",
+   "title": "AQUA – Circo acquatico di Le Cirque Zoppis",
+   "venue": "Tendone AQUA fronte Euroma2",
+   "zone": "EUR"
+  },
+  {
+   "address": "Via di Santa Dorotea, 23",
+   "category": "altro",
+   "city": "Roma",
+   "description": "Ogni sera fino a San Silvestro la facciata barocca della Chiesa di Santa Dorotea a Trastevere si trasforma in uno schermo luminoso. Il progetto del filmmaker Armondo Linus Acosta, con il parroco Fra Michele Pellegrini, propone a rotazione il film sulla Natività, immagini dal backstage e riflessioni su fede e arte. Un appuntamento serale suggestivo nel cuore di Trastevere, anche la vigilia di Natale.",
+   "endDate": "2026-12-31",
+   "hours": "Tutti i giorni 18:00-24:00",
+   "id": 1190,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.89206,
+   "lng": 12.46824,
+   "parking": [
+    {
+     "address": "Via Urbano VIII, Roma",
+     "lat": 41.8987,
+     "lng": 12.45995,
+     "name": "Parcheggio Gianicolo",
+     "note": "A circa 1 km, fuori dalla ZTL di Trastevere"
+    },
+    {
+     "address": "Viale del Galoppatoio, 33, Roma",
+     "lat": 41.90942,
+     "lng": 12.48313,
+     "name": "Parcheggio Saba Villa Borghese",
+     "note": "Alternativa custodita, poi bus"
+    },
+    {
+     "address": "Vicolo di Santa Maria in Trastevere, 18, Roma",
+     "lat": 41.889411,
+     "lng": 12.47052,
+     "name": "Parcheggio Vicolo di Santa Maria in Trastevere",
+     "note": "Circa 350 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma (DMO ufficiale Roma Capitale)",
+   "sourceUrl": "https://www.turismoroma.it/it/node/181464",
+   "startDate": "2026-12-20",
+   "title": "Christ + Mass",
+   "venue": "Chiesa di Santa Dorotea",
+   "zone": "Trastevere"
+  },
+  {
+   "address": "Viale Lincoln 3",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Grande mostra diffusa sull'economia e i commerci del mondo romano: al MUCIV-Museo delle Civiltà all'EUR un percorso in 14 tappe con oltre 300 opere sulle origini dell'economia romana, le filiere produttive e i mestieri. La visita segna anche la riapertura delle sale dell'ex Museo dell'Alto Medioevo. L'accesso alla mostra è compreso nel biglietto del museo.",
+   "endDate": "2027-04-15",
+   "hours": null,
+   "id": 1140,
+   "imageUrl": "https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg",
+   "images": [
+    "https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg"
+   ],
+   "lat": 41.83304,
+   "lng": 12.47222,
+   "parking": [
+    {
+     "address": "Via Liszt 21",
+     "lat": 41.83384,
+     "lng": 12.46794,
+     "name": "Parcheggio in Via Liszt",
+     "note": "A due passi dal museo, fuori dalla ZTL"
+    },
+    {
+     "address": "Via Woolf",
+     "lat": 41.81076,
+     "lng": 12.48121,
+     "name": "Parcheggio in Via Woolf",
+     "note": "Alternativa verso il Maximo"
+    },
+    {
+     "address": "Via Liszt, 21, Roma",
+     "lat": 41.83384116,
+     "lng": 12.46794332,
+     "name": "Parcheggio Via Liszt",
+     "note": "Circa 370 m a piedi"
+    }
+   ],
+   "price": "Compresa nel biglietto d'ingresso del museo; combinato MUCIV + Castel Sant'Angelo €26, con Ostia antica €40",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "EZ Rome",
+   "sourceUrl": "https://www.ezrome.it/eventi-a-roma/mostre-a-roma/117887-negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-e-ostia",
+   "startDate": "2026-12-22",
+   "title": "NEGOTIVM. Roma e il mercato del mondo – Museo delle Civiltà, EUR",
+   "venue": "MUCIV – Museo delle Civiltà, ingresso ex Museo dell'Alto Medioevo",
+   "zone": "EUR"
+  },
+  {
+   "address": "Viale dei Romagnoli 717",
+   "category": "mostra",
+   "city": "Roma",
+   "description": "Tappa ostiense della mostra diffusa sui commerci dell'antica Roma: il Parco archeologico di Ostia antica diventa una mostra a cielo aperto in 23 tappe, dal Piazzale delle Corporazioni ai Grandi Horrea, fino al Museo Ostiense. Si visitano i luoghi originali del commercio dell'antico porto di Roma. L'accesso è compreso nel biglietto del parco.",
+   "endDate": "2027-04-15",
+   "hours": null,
+   "id": 1112,
+   "imageUrl": "https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg",
+   "images": [
+    "https://www.ezrome.it/wp-content/uploads/2026/12/negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-6638.jpg"
+   ],
+   "lat": 41.75939,
+   "lng": 12.30048,
+   "parking": [
+    {
+     "address": "Viale degli Scavi 1",
+     "lat": 41.75878,
+     "lng": 12.2992,
+     "name": "Parcheggio Area Archeologica di Ostia Antica",
+     "note": "All'ingresso degli scavi"
+    },
+    {
+     "address": "Via Giovanni Patroni",
+     "lat": 41.75983,
+     "lng": 12.30042,
+     "name": "Parcheggio sterrato Parco d'affaccio Ostia Antica",
+     "note": "Alternativa tranquilla"
+    }
+   ],
+   "price": "Compresa nel biglietto d'ingresso del parco; combinato MUCIV + Castel Sant'Angelo + Ostia antica €40",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "EZ Rome",
+   "sourceUrl": "https://www.ezrome.it/eventi-a-roma/mostre-a-roma/117887-negotivm-leconomia-dellantica-roma-in-mostra-tra-eur-centro-e-ostia",
+   "startDate": "2026-12-22",
+   "title": "NEGOTIVM. Roma e il mercato del mondo – Parco archeologico di Ostia antica",
+   "venue": "Parco archeologico di Ostia antica",
+   "zone": "Ostia Antica"
+  },
+  {
+   "address": "Via Guglielmo Pepe, 43, 00185 Roma",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Ferzan Özpetek firma il nuovo spettacolo all'Ambra Jovinelli, con Tosca D'Aquino, Luciano Scarpa, Erik Tonelli e Serra Yılmaz come ospite. Sette attori per una commedia dedicata a chi di solito sta ai margini della scena. Replica speciale di Capodanno il 31 dicembre alle 21:45.",
+   "endDate": "2027-01-10",
+   "hours": "21:00 il 22, 23 e 29 dicembre e 2, 7, 9 gennaio; 19:30 il 30 dicembre e 5, 8 gennaio; 18:00 il 26 dicembre e 6 gennaio; 17:00 il 27 dicembre e 3, 10 gennaio; 31 dicembre 21:45",
+   "id": 954,
+   "imageCredit": "Nuovo Teatro",
+   "imageUrl": "https://www.nuovoteatro.com/assets/img/ruoli-secondari/hero.jpg",
+   "images": [
+    "https://www.nuovoteatro.com/assets/img/ruoli-secondari/hero.jpg"
+   ],
+   "lat": 41.89575,
+   "lng": 12.50795,
+   "parking": [
+    {
+     "address": "Via Parigi, 19, 00185 Roma",
+     "lat": 41.90445,
+     "lng": 12.49633,
+     "name": "International Garage",
+     "note": "Garage custodito zona Termini, poi metro A; attenzione alla ZTL"
+    },
+    {
+     "address": "Via Marsala, 29, 00185 Roma",
+     "lat": 41.90172,
+     "lng": 12.50302,
+     "name": "Parcheggio Roma Termini",
+     "note": "Parcheggio in struttura presso la stazione, poi metro A"
+    },
+    {
+     "address": "Via dei Sardi 25, Roma",
+     "lat": 41.8983254,
+     "lng": 12.51537983,
+     "name": "Parcheggio Tek",
+     "note": "Circa 680 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Nuovo Teatro (produzione)",
+   "sourceUrl": "https://www.nuovoteatro.com/en/shows/ruoli-secondari.html",
+   "startDate": "2026-12-22",
+   "title": "Ruoli secondari – Ferzan Özpetek",
+   "venue": "Teatro Ambra Jovinelli",
+   "zone": "Esquilino"
+  },
+  {
+   "address": "Via Flaminia, 82",
+   "category": "bambini",
+   "city": "Roma",
+   "description": "Laboratori natalizi nel museo dei bambini, inclusi nel biglietto: renne da creare per i 3-5 e 6-11 anni fino al 31 dicembre, poi scopette della Befana dal 2 al 6 gennaio. In giardino anche un Christmas Quiz con QR code.",
+   "endDate": "2027-01-06",
+   "hours": "turni 10:00, 12:00, 15:00 e 17:00; 24 e 31 dic turni 10:00, 12:00, 15:00; chiuso 21 e 25 dic e 1 gen",
+   "id": 979,
+   "imageUrl": "https://mdbr.it/wp-content/uploads/2026/11/laboratori-di-natale-768x1024-1.jpg",
+   "images": [
+    "https://mdbr.it/wp-content/uploads/2026/11/laboratori-di-natale-768x1024-1.jpg"
+   ],
+   "lat": 41.9151,
+   "lng": 12.47475,
+   "parking": [
+    {
+     "address": "Via Luigi Luciani, 47",
+     "lat": 41.92252,
+     "lng": 12.48083,
+     "name": "Parking Luciani",
+     "note": "circa 950 m a piedi; attenzione alla ZTL"
+    },
+    {
+     "address": "Viale del Galoppatoio 33, Roma",
+     "lat": 41.90942,
+     "lng": 12.48313,
+     "name": "Parcheggio Saba Villa Borghese",
+     "note": "sotto Villa Borghese, fuori dalla ZTL"
+    },
+    {
+     "address": "Via degli Scipioni, 256/F",
+     "lat": 41.91026,
+     "lng": 12.46524,
+     "name": "Garage Scipioni",
+     "note": "Circa 950 m a piedi"
+    }
+   ],
+   "price": "attività comprese nel biglietto d'ingresso",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Explora",
+   "sourceUrl": "https://mdbr.it/gioca-nel-museo/attivita-ed-eventi/laboratori-delle-feste-4/",
+   "startDate": "2026-12-23",
+   "title": "Laboratori delle Feste a Explora",
+   "venue": "Explora – Il museo dei bambini di Roma",
+   "zone": "Flaminio"
+  },
+  {
+   "address": "Lungotevere Vittorio Gassman",
+   "category": "bambini",
+   "city": "Roma",
+   "description": "Letture sotto l'albero per grandi e piccini da testi di Rodari, Friot e Valente, con storie diverse ogni giorno e improvvisazioni con il pubblico.",
+   "endDate": "2027-01-06",
+   "hours": null,
+   "id": 903,
+   "imageUrl": "https://www.globalgames.it/wp-content/uploads/sites/23/2026/12/storie-di-natale-teatro-india-768x512.jpg",
+   "images": [
+    "https://www.globalgames.it/wp-content/uploads/sites/23/2026/12/storie-di-natale-teatro-india-768x512.jpg"
+   ],
+   "lat": 41.86872,
+   "lng": 12.47251,
+   "parking": [
+    {
+     "address": "Via Pietro Blaserna, Roma",
+     "lat": 41.86614,
+     "lng": 12.47144,
+     "name": "Parcheggio Via Pietro Blaserna",
+     "note": "Circa 300 m a piedi"
+    },
+    {
+     "address": "Lungotevere di Pietra Papa, 161, Roma",
+     "lat": 41.86603344,
+     "lng": 12.47129676,
+     "name": "Parcheggio Lungotevere di Pietra Papa",
+     "note": "Circa 320 m a piedi"
+    },
+    {
+     "address": "Lungotevere di Pietra Papa, 161, Portuense",
+     "lat": 41.86603344,
+     "lng": 12.47129676,
+     "name": "Parcheggio",
+     "note": "Circa 320 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Culture Roma",
+   "sourceUrl": "https://culture.roma.it/appuntamento/storie-di-natale-6/",
+   "startDate": "2026-12-23",
+   "title": "Storie di Natale al Teatro India",
+   "venue": "Teatro India",
+   "zone": "Portuense"
+  },
+  {
+   "address": "Via delle Fornaci, 37",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "A cento anni dalla scomparsa di Houdini, torna lo show di illusionismo dei Disguido, che festeggia dieci anni con un cast internazionale di otto fuoriclasse della magia. Tra manipolazione, grandi illusioni, trasformismo e comicità visuale, lo spettacolo attraversa tutte le feste, Capodanno compreso. Parte del ricavato sostiene N.A.M.O. Aps e Fondazione Telethon.",
+   "endDate": "2027-01-10",
+   "hours": "26/12 16:30 e 20:30; 27/12 16:30; 28/12 17:30; 29/12 16:30 e 20:30; 30/12 16:30; 31/12 18:30 e 22:30; 1/1 17:30; 2/1 16:30 e 20:30; 3/1 16:30; 5/1 16:30 e 20:30; 6/1 16:30; 7-8/1 20:30; 9/1 16:30 e 20:30; 10/1 16:30",
+   "id": 1194,
+   "imageUrl": "https://www.teatroghione.it/wp-content/uploads/2026/10/DSC_5321-1-1024x684.webp",
+   "images": [
+    "https://www.teatroghione.it/wp-content/uploads/2026/10/DSC_5321-1-1024x684.webp"
+   ],
+   "lat": 41.8988,
+   "lng": 12.45637,
+   "parking": [
+    {
+     "address": "Via Urbano VIII, Roma",
+     "lat": 41.8987,
+     "lng": 12.45995,
+     "name": "Parcheggio Gianicolo",
+     "note": "A circa 300 m dal teatro"
+    },
+    {
+     "address": "Via Gregorio VII, 58, Roma",
+     "lat": 41.89496,
+     "lng": 12.43005,
+     "name": "Parcheggio zona Stazione San Pietro",
+     "note": "A ovest, comodo per uscire verso l'Aurelia"
+    },
+    {
+     "address": "Via Urbano VIII 16/C, Roma",
+     "lat": 41.90022,
+     "lng": 12.45932,
+     "name": "Terminal Vaticano / Terminal Gianicolo",
+     "note": "Circa 290 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Teatro Ghione",
+   "sourceUrl": "https://www.teatroghione.it/spettacoli/abracadabra-2026/",
+   "startDate": "2026-12-26",
+   "title": "Abracadabra, la notte dei miracoli al Teatro Ghione",
+   "venue": "Teatro Ghione",
+   "zone": "Aurelio"
+  },
+  {
+   "address": "Piazzale del Giardino Zoologico, 1",
+   "category": "bambini",
+   "city": "Roma",
+   "description": "Da Santo Stefano all'Epifania attività per famiglie per conoscere gli animali giocando: visite guidate, pasti degli animali e laboratori didattici. Il 26 dicembre Tombola degli animali e il 6 gennaio caccia al tesoro della Befana.",
+   "endDate": "2027-01-06",
+   "hours": "attività 11:00-15:15; pasti animali 11:00 giraffe, 11:30 lemuri, 12:00 elefanti, 14:00 scimpanzé, 15:00 otarie, 15:30 pinguini",
+   "id": 978,
+   "imageUrl": "https://petnews24.it/wp-content/uploads/2026/12/MDG_2500-SURICATI-e-il-NATALE_ok-850x491.jpg",
+   "images": [
+    "https://petnews24.it/wp-content/uploads/2026/12/MDG_2500-SURICATI-e-il-NATALE_ok-850x491.jpg"
+   ],
+   "lat": 41.91688,
+   "lng": 12.48779,
+   "parking": [
+    {
+     "address": "Via Luigi Luciani, 47",
+     "lat": 41.92252,
+     "lng": 12.48083,
+     "name": "Parking Luciani",
+     "note": "circa 850 m a piedi; attenzione alla ZTL"
+    },
+    {
+     "address": "Viale del Galoppatoio 33, Roma",
+     "lat": 41.90942,
+     "lng": 12.48313,
+     "name": "Parcheggio Saba Villa Borghese",
+     "note": "sotto Villa Borghese, fuori dalla ZTL"
+    },
+    {
+     "address": "Via Ludovisi 60, Roma",
+     "lat": 41.90621,
+     "lng": 12.48619,
+     "name": "Parking Ludovisi",
+     "note": "Circa 1,2 km a piedi; limite ZTL Tridente"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/181246",
+   "startDate": "2026-12-26",
+   "title": "Festività Natalizie al Bioparco di Roma",
+   "venue": "Bioparco di Roma",
+   "zone": "Flaminio"
+  },
+  {
+   "address": "Via Giuseppe De Santis, 29",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Commedia di Francis Veber scelta come spettacolo delle feste dal teatro di quartiere di Montesacro, con regia di Flavio De Paola e la Compagnia degli Audaci. Un Capodanno a teatro a prezzo contenuto, senza attraversare la città.",
+   "endDate": "2027-01-24",
+   "hours": "giovedì, venerdì e sabato 21:00, domenica 17:30",
+   "id": 2289,
+   "imageUrl": "https://www.teatrodegliaudaci.it/wp-content/uploads/2026/08/Il-rompiballe-locandina-1080x1080-1-930x620.jpg",
+   "images": [
+    "https://www.teatrodegliaudaci.it/wp-content/uploads/2026/08/Il-rompiballe-locandina-1080x1080-1-930x620.jpg"
+   ],
+   "lat": 41.9659,
+   "lng": 12.53843,
+   "parking": [
+    {
+     "address": null,
+     "lat": 41.9655,
+     "lng": 12.53659,
+     "name": "Parcheggio",
+     "note": "circa 3 min a piedi dall'evento"
+    },
+    {
+     "address": "Via Franco Fabrizi, 74",
+     "lat": 41.96802,
+     "lng": 12.53649,
+     "name": "Parking Via Franco Fabrizi 74",
+     "note": "circa 5 min a piedi dall'evento"
+    }
+   ],
+   "price": "Biglietto intero 20 € (riduzioni 18 €, under 14 12 €)",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Estate Romana",
+   "sourceUrl": "https://www.estateromana.com/proposte/teatro-degli-audaci-stagione-2026-2027-teatro-degli-audaci/",
+   "startDate": "2026-12-26",
+   "title": "Il rompiballe – Teatro degli Audaci",
+   "venue": "Teatro degli Audaci",
+   "zone": "Montesacro"
+  },
+  {
+   "address": "Via Tirso, 89",
+   "category": "bambini",
+   "city": "Roma",
+   "description": "Spettacolo per famiglie della compagnia GattaNera ispirato alla storia di Charlie Bucket e del biglietto d'oro per la fabbrica di Willy Wonka. Repliche quasi quotidiane per tutte le feste, in mattinata e in alcuni giorni anche il pomeriggio. Molte date risultano già esaurite: conviene prenotare presto.",
+   "endDate": "2027-01-10",
+   "hours": "Tutti i giorni 11:15; repliche aggiuntive 28/12 15:00, 29/12 17:30, 5-6/1 15:00",
+   "id": 1196,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.91715,
+   "lng": 12.50019,
+   "parking": [
+    {
+     "address": "Viale del Galoppatoio, 33, Roma",
+     "lat": 41.90942,
+     "lng": 12.48313,
+     "name": "Parcheggio Saba Villa Borghese",
+     "note": "A circa 1,7 km, poi bus verso il Salario"
+    },
+    {
+     "address": "Via Ludovisi, 60, Roma",
+     "lat": 41.90621,
+     "lng": 12.48619,
+     "name": "Parking Ludovisi",
+     "note": "Garage custodito a sud"
+    },
+    {
+     "address": "Viale del Galoppatoio 33, Roma",
+     "lat": 41.9094,
+     "lng": 12.48692,
+     "name": "Saba Villa Borghese",
+     "note": "Circa 1,4 km a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "GattaNera Teatro",
+   "sourceUrl": "https://www.instagram.com/p/DhV9FgBqZzP/",
+   "startDate": "2026-12-26",
+   "title": "La fabbrica di cioccolata - Wonka is back",
+   "venue": "Teatro Tirso",
+   "zone": "Regina Margherita"
+  },
+  {
+   "address": "Via Nazionale, 183",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Violante Placido veste i panni di Marilyn Monroe in un monologo con musica dal vivo, tra recitazione e canto, della durata di 70 minuti senza intervallo. Lo spettacolo è in cartellone per tutte le feste al Teatro Eliseo. La sera del 31 dicembre replica speciale alle 22:00, con brindisi di mezzanotte insieme alla compagnia.",
+   "endDate": "2027-01-03",
+   "hours": "26/12 20:30; 27/12 16:00; 28-29/12 20:30; 31/12 22:00 (speciale Capodanno); 1/1 18:00; 2/1 20:30; 3/1 16:00",
+   "id": 1195,
+   "imageUrl": "https://eliseoteatro.it/wp-content/uploads/2026/12/MARILYN-1080X1080.jpg",
+   "images": [
+    "https://eliseoteatro.it/wp-content/uploads/2026/12/MARILYN-1080X1080.jpg"
+   ],
+   "lat": 41.89828,
+   "lng": 12.48935,
+   "parking": [
+    {
+     "address": "Via Modena, Roma",
+     "lat": 41.90194,
+     "lng": 12.49381,
+     "name": "Garage Esedra",
+     "note": "A circa 550 m; attenzione alla ZTL"
+    },
+    {
+     "address": "Via Marsala, Roma",
+     "lat": 41.90199,
+     "lng": 12.50297,
+     "name": "Parcheggio Termini",
+     "note": "Fuori dalla ZTL, poi metro o passeggiata"
+    },
+    {
+     "address": "Via Urbana, 172",
+     "lat": 41.89947,
+     "lng": 12.4968,
+     "name": "Autorimessa-via Urbana",
+     "note": "Circa 630 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Teatro Eliseo",
+   "sourceUrl": "https://eliseoteatro.it/spettacoli/stagione-2026-2027/speciale-capodanno-marilyn/",
+   "startDate": "2026-12-26",
+   "title": "Marilyn",
+   "venue": "Teatro Eliseo",
+   "zone": "Centro storico"
+  },
+  {
+   "address": "Piazzale dello Sport, 1",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Il musical con musiche di Riccardo Cocciante torna a Roma per le feste, nella storia di Quasimodo, Esmeralda, Febo e Frollo tratta da Victor Hugo. Repliche pomeridiane e serali tra Santo Stefano e l'11 gennaio. Nel 2027 lo spettacolo celebra il venticinquesimo anniversario.",
+   "endDate": "2027-01-11",
+   "hours": "repliche ore 16:00, 17:00 o 21:00 secondo il giorno; porte 2 ore prima",
+   "id": 1165,
+   "imageUrl": "https://www.turismoroma.it/sites/default/files/NDP%20630x473.jpg",
+   "images": [
+    "https://www.turismoroma.it/sites/default/files/NDP%20630x473.jpg"
+   ],
+   "lat": 41.82447,
+   "lng": 12.46614,
+   "parking": [
+    {
+     "address": "Viale Oscar Sinigaglia, Roma",
+     "lat": 41.82147,
+     "lng": 12.48361,
+     "name": "Parcheggio Viale Oscar Sinigaglia",
+     "note": "A circa 1,5 km, evita l'uscita di massa dal piazzale"
+    },
+    {
+     "address": "Via Achille Campanile, 85, Roma",
+     "lat": 41.81611,
+     "lng": 12.47906,
+     "name": "Parcheggio Via Achille Campanile",
+     "note": "Alternativa verso sud"
+    },
+    {
+     "address": "Piazzale dello Sport 1, Roma",
+     "lat": 41.82447,
+     "lng": 12.46614,
+     "name": "Parcheggio Palazzo dello Sport",
+     "note": "Circa 0 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/171420",
+   "startDate": "2026-12-26",
+   "title": "Notre Dame de Paris al Palazzo dello Sport",
+   "venue": "Palazzo dello Sport",
+   "zone": "EUR"
+  },
+  {
+   "address": "Viale Pietro de Coubertin 30, Roma",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Rassegna di circo contemporaneo all'Auditorium tra acrobazia, magia, teatro e musica dal vivo, fino al 9 gennaio.",
+   "endDate": "2027-01-09",
+   "hours": "Spettacoli alle 18:00 o 20:00 secondo la data",
+   "id": 661,
+   "imageUrl": "https://www.auditorium.com/wp-content/uploads/2026/11/OPS26-1920x1080-2-scaled.jpg",
+   "images": [
+    "https://www.auditorium.com/wp-content/uploads/2026/11/OPS26-1920x1080-2-scaled.jpg"
+   ],
+   "lat": 41.929618,
+   "lng": 12.474582,
+   "parking": [
+    {
+     "address": "Viale Pietro de Coubertin 30, Roma",
+     "lat": 41.92967,
+     "lng": 12.47419,
+     "name": "Parcheggio a raso Auditorium",
+     "note": "Di fronte all'ingresso, a pagamento"
+    },
+    {
+     "address": "Via Giulio Gaudini 5, Roma",
+     "lat": 41.928924,
+     "lng": 12.477202,
+     "name": "Parcheggio coperto Auditorium PARKIT",
+     "note": "Circa 300 m a piedi"
+    },
+    {
+     "address": "Via Donatello 67, Roma",
+     "lat": 41.92421,
+     "lng": 12.46838,
+     "name": "Garage Service Parking Olimpico",
+     "note": "Circa 950 m a piedi"
+    }
+   ],
+   "price": "A pagamento, da 18 euro",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Auditorium Parco della Musica",
+   "sourceUrl": "https://www.auditorium.com/it/rassegne/ops-rassegna-di-circo-contemporaneo/",
+   "startDate": "2026-12-26",
+   "title": "OPS! Rassegna di circo contemporaneo",
+   "venue": "Auditorium Parco della Musica",
+   "zone": "Flaminio"
+  },
+  {
+   "address": "Piazza di Sant'Apollonia, 11",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Per il centenario di Dario Fo, il Teatro Belli ripropone l'atto unico di Fo e Franca Rame con Francesca Bianco, per la regia di Carlo Emilio Lerici. Le repliche attraversano le feste dal 27 dicembre al 1° gennaio. La sera di San Silvestro spettacolo alle 19:30, poi brindisi e panettone con la compagnia.",
+   "endDate": "2027-01-01",
+   "hours": "27-28/12 17:30; 29-30/12 21:00; 31/12 19:30; 1/1 17:30",
+   "id": 1197,
+   "imageUrl": "",
+   "images": [],
+   "lat": 41.88991,
+   "lng": 12.47083,
+   "parking": [
+    {
+     "address": "Via Urbano VIII, Roma",
+     "lat": 41.8987,
+     "lng": 12.45995,
+     "name": "Parcheggio Gianicolo",
+     "note": "A circa 1,3 km, fuori dalla ZTL di Trastevere"
+    },
+    {
+     "address": "Viale del Galoppatoio, 33, Roma",
+     "lat": 41.90942,
+     "lng": 12.48313,
+     "name": "Parcheggio Saba Villa Borghese",
+     "note": "Alternativa custodita, poi bus"
+    },
+    {
+     "address": "Vicolo di Santa Maria in Trastevere, 18, Roma",
+     "lat": 41.889411,
+     "lng": 12.47052,
+     "name": "Parcheggio Vicolo di Santa Maria in Trastevere",
+     "note": "Circa 60 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma (DMO ufficiale Roma Capitale)",
+   "sourceUrl": "https://www.turismoroma.it/en/node/181498",
+   "startDate": "2026-12-27",
+   "title": "Grasso è bello! Capodanno al Teatro Belli",
+   "venue": "Teatro Belli",
+   "zone": "Trastevere"
+  },
+  {
+   "address": "Piazza Giovanni Agnelli, 10",
+   "category": "altro",
+   "city": "Roma",
+   "description": "Spettacolo scientifico sotto la cupola del Planetario all'EUR che riproduce le luci del Nord e spiega come nascono le aurore. Due repliche nel ciclo natalizio, il 29 dicembre e il 3 gennaio.",
+   "endDate": "2027-01-03",
+   "hours": "29 dic ore 18:00; 3 gen ore 17:00",
+   "id": 2310,
+   "imageUrl": "https://www.planetarioroma.it/sites/default/files/f_mostraevento/La%20Magia%20dell%27Aurora%20Boreale.png",
+   "images": [
+    "https://www.planetarioroma.it/sites/default/files/f_mostraevento/La%20Magia%20dell%27Aurora%20Boreale.png"
+   ],
+   "lat": 41.83125,
+   "lng": 12.47766,
+   "parking": [
+    {
+     "address": "Piazza Umberto Elia Terracini 8, Roma Eur",
+     "lat": 41.82988,
+     "lng": 12.46656,
+     "name": "APCOA Parking Piazza Terracini",
+     "note": "Al Laghetto dell'Eur, poi a piedi al Planetario"
+    },
+    {
+     "address": "Via del Serafico 200, Roma",
+     "lat": 41.8319,
+     "lng": 12.49169,
+     "name": "Saba Parcheggi Via del Serafico",
+     "note": "Comodo per uscire verso la Laurentina"
+    }
+   ],
+   "price": "Intero 8,50 euro; ridotto 6,50 euro",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma (DMO ufficiale Roma Capitale)",
+   "sourceUrl": "https://www.turismoroma.it/it/eventi/la-magia-dellaurora-boreale-11",
+   "startDate": "2026-12-29",
+   "title": "La magia dell'aurora boreale al Planetario di Roma",
+   "venue": "Planetario di Roma",
+   "zone": "Eur"
+  },
+  {
+   "address": "Via del Circo Massimo, Roma",
+   "bigEvent": true,
+   "category": "musica",
+   "city": "Roma",
+   "description": "Grande concerto gratuito di Capodanno di Roma Capitale al Circo Massimo: Fiorella Mannoia, Mannarino, Noemi e Gigi D’Agostino, conducono Francesca Romana D’Andrea e Filippo Ferraro (RDS). Ingresso gratuito.",
+   "endDate": "2026-12-31",
+   "hours": "Dalle 21:00",
+   "id": 644,
+   "imageCredit": "Roma Capitale",
+   "imageUrl": "https://www.comune.roma.it/web-resources/cms/images/card_concertone_circo_massimo_2027_d0.jpg",
+   "images": [
+    "https://www.comune.roma.it/web-resources/cms/images/card_concertone_circo_massimo_2027_d0.jpg"
+   ],
+   "lat": 41.88385,
+   "lng": 12.48722,
+   "parking": [
+    {
+     "address": "Piazza della Bocca della Verità 18, Roma",
+     "lat": 41.88805,
+     "lng": 12.48132,
+     "name": "Parcheggio Piazza della Bocca della Verità",
+     "note": "Circa 700 m a piedi; verificare chiusure/ZTL di San Silvestro"
+    },
+    {
+     "address": "Via Ostilia 48, Roma",
+     "lat": 41.887997,
+     "lng": 12.49486,
+     "name": "Park Colosseo",
+     "note": "Circa 1 km a piedi, fuori ZTL"
+    },
+    {
+     "address": "Via Galvani 57, Roma",
+     "lat": 41.877267,
+     "lng": 12.475321,
+     "name": "MuoviAmo Testaccio",
+     "note": "Circa 1,4 km a piedi, fuori ZTL"
+    }
+   ],
+   "price": "Gratuito",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Roma Capitale",
+   "sourceUrl": "https://www.comune.roma.it/web/it/notizia/mannoia-noemi-mannarino-e-dagostino--concertone-circo-massimo.page",
+   "startDate": "2026-12-31",
+   "title": "Capodanno 2027 al Circo Massimo – Mannoia, Mannarino, Noemi e Gigi D’Agostino",
+   "venue": "Circo Massimo",
+   "zone": "Centro storico / Aventino"
+  },
+  {
+   "address": "Piazzale dell'Aquilone 4, 00122 Lido di Ostia",
+   "category": "festa",
+   "city": "Roma",
+   "description": "Cena di gala di Capodanno sul mare di Ostia nella storica La Vecchia Pineta, con dinner show, live performer Damiano Centos, DJ set di Domenico Conte e brindisi di mezzanotte. Serata elegante per pubblico adulto.",
+   "endDate": "2027-01-01",
+   "hours": "20:30-04:30 (start cena ore 21:00)",
+   "id": 2295,
+   "imageUrl": "https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199192431%252F215180194828%252F1%252Foriginal.20261204-111051%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D730bb38cc2b453b4e1166824970a5679&w=1880&q=75",
+   "images": [
+    "https://www.eventbrite.it/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1199192431%252F215180194828%252F1%252Foriginal.20261204-111051%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D1880%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D730bb38cc2b453b4e1166824970a5679&w=1880&q=75"
+   ],
+   "lat": 41.7178,
+   "lng": 12.30625,
+   "parking": [
+    {
+     "address": null,
+     "lat": 41.71856,
+     "lng": 12.30435,
+     "name": "Parcheggio",
+     "note": "circa 3 min a piedi dall'evento"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Eventbrite",
+   "sourceUrl": "https://www.eventbrite.com/e/2005956103705/",
+   "startDate": "2026-12-31",
+   "title": "Capodanno Roma 2027 – Ci Vorrebbe il Mare (La Vecchia Pineta, Ostia)",
+   "venue": "La Vecchia Pineta",
+   "zone": "Lido di Ostia"
+  },
+  {
+   "address": null,
+   "category": "festa",
+   "city": "Roma",
+   "description": "Notte di San Silvestro nel parco con attrazioni aperte fino a tardi, cene e cenoni a tema, spettacoli, concerti e dj set su più stage. A mezzanotte brindisi e fuochi d'artificio in Piazza delle Fontane, poi musica fino alla chiusura. Tra gli ospiti annunciati Tony Effe al Teatro 1.",
+   "endDate": "2026-12-31",
+   "hours": "dalle 18:00, 12 ore di festa",
+   "id": 1167,
+   "imageUrl": "https://www.cinecittaworld.it/Content/Media/Eventi/36.jpg",
+   "images": [
+    "https://www.cinecittaworld.it/Content/Media/Eventi/36.jpg"
+   ],
+   "lat": 41.70991,
+   "lng": 12.44653,
+   "parking": [
+    {
+     "address": "Via di Castel Romano, 200, Roma",
+     "lat": 41.70991,
+     "lng": 12.44653,
+     "name": "Parcheggio Cinecittà World",
+     "note": "Parcheggio del parco; arriva presto la sera di San Silvestro"
+    },
+    {
+     "address": "Via del Ponte di Piscina Cupa 64, Roma",
+     "lat": 41.716961,
+     "lng": 12.444651,
+     "name": "Parcheggio Castel Romano Designer Outlet",
+     "note": "Circa 800 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Cinecittà World",
+   "sourceUrl": "https://www.cinecittaworld.it/pk/eventi/calendario-eventi",
+   "startDate": "2026-12-31",
+   "title": "Capodanno a Cinecittà World",
+   "venue": "Cinecittà World",
+   "zone": "Cinecittà"
+  },
+  {
+   "address": "Via Giovanni Giolitti, 36",
+   "category": "cibo",
+   "city": "Roma",
+   "description": "Serata di San Silvestro tra le botteghe del Mercato Centrale, con DJ set, animazione, balli di gruppo e brindisi di mezzanotte. In alternativa cena servita al ristorante al primo piano con menu dedicati.",
+   "endDate": "2026-12-31",
+   "hours": "19:00-01:00",
+   "id": 981,
+   "imageUrl": "https://www.liveofficialrome.it/wp-content/uploads/2026/12/capodanno-mercato-centrale-roma-31-dicembre-2026.jpg",
+   "images": [
+    "https://www.liveofficialrome.it/wp-content/uploads/2026/12/capodanno-mercato-centrale-roma-31-dicembre-2026.jpg"
+   ],
+   "lat": 41.89872,
+   "lng": 12.50361,
+   "parking": [
+    {
+     "address": "Via Urbana, 172",
+     "lat": 41.89947,
+     "lng": 12.4968,
+     "name": "Autorimessa-via Urbana",
+     "note": "circa 550 m a piedi; attenzione alla ZTL"
+    },
+    {
+     "address": "V. Cairòli, 125",
+     "lat": 41.89475,
+     "lng": 12.50829,
+     "name": "Parking Street",
+     "note": "circa 600 m a piedi; attenzione alla ZTL"
+    },
+    {
+     "address": "Via Marsala, 29, 00185 Roma",
+     "lat": 41.90172,
+     "lng": 12.50302,
+     "name": "Parcheggio Roma Termini",
+     "note": "Circa 340 m a piedi"
+    }
+   ],
+   "price": "festa tra le botteghe 40 € a persona, bambini 6-12 anni 20 €; cena al ristorante 50 €, bambini 20 €",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://turismoroma.it/it/node/180862",
+   "startDate": "2026-12-31",
+   "title": "Capodanno al Mercato Centrale Roma",
+   "venue": "Mercato Centrale Roma",
+   "zone": "Esquilino"
+  },
+  {
+   "address": "Via dei Pallottini 10, Roma",
+   "category": "teatro",
+   "city": "Roma",
+   "description": "La commedia di Stefania Graniero saluta l'ultimo giorno dell'anno con due repliche speciali. Quella delle 19:00 prevede panettone e brindisi con gli attori, la serata delle 22:45 include buffet e mezzanotte in teatro.",
+   "endDate": "2026-12-31",
+   "hours": "repliche alle 19:00 e alle 22:45",
+   "id": 2465,
+   "imageUrl": null,
+   "images": [],
+   "lat": 41.73113,
+   "lng": 12.2836,
+   "parking": [
+    {
+     "address": "Piazzale della Stazione del Lido, Ostia",
+     "lat": 41.73295,
+     "lng": 12.28379,
+     "name": "Piazzale della Stazione del Lido",
+     "note": "Area di sosta vicino alla stazione, a pochi minuti a piedi"
+    }
+   ],
+   "price": "Replica 19:00: €45; replica 22:45: €78",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Turismo Roma",
+   "sourceUrl": "https://www.turismoroma.it/it/node/181762",
+   "startDate": "2026-12-31",
+   "title": "Capodanno con Confusi e felici",
+   "venue": "Teatro Nino Manfredi",
+   "zone": "Lido di Ostia"
+  },
+  {
+   "address": "Via Tor de' Schiavi 331",
+   "category": "cibo",
+   "city": "Roma",
+   "description": "Cenone di San Silvestro a Centocelle tra sapori di mare e di terra, con carpaccio di ricciola, guancia brasata e bauletti di pesce spada. Chiusura con mousse al cioccolato e, a mezzanotte, lenticchie e zampone.",
+   "endDate": "2026-12-31",
+   "hours": null,
+   "id": 994,
+   "imageUrl": "https://2night.s3.eu-west-1.amazonaws.com/pics/articles/original/000/69afef0a2c96c018a15455e6.jpg",
+   "images": [
+    "https://2night.s3.eu-west-1.amazonaws.com/pics/articles/original/000/69afef0a2c96c018a15455e6.jpg"
+   ],
+   "lat": 41.89241,
+   "lng": 12.55963,
+   "parking": [
+    {
+     "address": "Via Acquafondata, 14",
+     "lat": 41.87616,
+     "lng": 12.56303,
+     "name": "Garage",
+     "note": "circa 1850 m a piedi"
+    },
+    {
+     "address": "Via Casilina, 700",
+     "lat": 41.875,
+     "lng": 12.55438,
+     "name": "L.G.P. Camper Parking",
+     "note": "circa 2000 m a piedi"
+    },
+    {
+     "address": "Via Vincenzo Cesati, 35, Roma",
+     "lat": 41.89302688,
+     "lng": 12.56089884,
+     "name": "Parcheggio Via Vincenzo Cesati",
+     "note": "Circa 130 m a piedi"
+    }
+   ],
+   "price": "90 euro a persona",
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "2night.it",
+   "sourceUrl": "https://2night.it/b4e58b-/natale-capodanno-2026-ninfa-bistrot-centocelle.html",
+   "startDate": "2026-12-31",
+   "title": "Cenone di Capodanno al Ninfa Bistrot, Centocelle",
+   "venue": "Ninfa Bistrot",
+   "zone": "Centocelle"
+  },
+  {
+   "address": null,
+   "category": "teatro",
+   "city": "Roma",
+   "description": "Maurizio Battista festeggia la notte di San Silvestro all'Olimpico, con la partecipazione straordinaria dell'illusionista Heldin. Serata di comicità per salutare il vecchio anno a teatro.",
+   "endDate": "2027-01-01",
+   "hours": "31 dicembre 21:45 – 1 gennaio 1:30",
+   "id": 883,
+   "imageCredit": "Teatro Olimpico",
+   "imageUrl": "https://www.teatroolimpico.it/wp-content/uploads/2026/06/BATTISTA_CAPODANNO2627-scaled.jpg",
+   "images": [
+    "https://www.teatroolimpico.it/wp-content/uploads/2026/06/BATTISTA_CAPODANNO2627-scaled.jpg"
+   ],
+   "lat": 41.92638,
+   "lng": 12.46181,
+   "parking": [
+    {
+     "address": "Viale Pinturicchio, 180/182, Roma",
+     "lat": 41.92961465,
+     "lng": 12.46322389,
+     "name": "Parcheggio Viale Pinturicchio",
+     "note": "Circa 380 m a piedi; attenzione alla ZTL, verifica varchi e orari"
+    },
+    {
+     "address": "Viale Tiziano, 104, Roma",
+     "lat": 41.93295995,
+     "lng": 12.46832847,
+     "name": "Parcheggio Viale Tiziano",
+     "note": "Circa 910 m a piedi; attenzione alla ZTL, verifica varchi e orari"
+    },
+    {
+     "address": "Piazza Antonio Mancini 19, Roma",
+     "lat": 41.92998,
+     "lng": 12.46382,
+     "name": "Parcheggio Piazza Antonio Mancini",
+     "note": "Circa 430 m a piedi"
+    }
+   ],
+   "price": null,
+   "region": "Lazio",
+   "scope": "roma",
+   "sourceName": "Teatro Olimpico",
+   "sourceUrl": "https://www.teatroolimpico.it/eventi/categoria/stagione-2026-2027/2026-12/",
+   "startDate": "2026-12-31",
+   "title": "Maurizio Battista – Speciale Capodanno",
+   "venue": "Teatro Olimpico",
+   "zone": "Flaminio"
+  }
+ ],
+ "updatedAt": "2026-12-31T11:25:00+01:00"
+}
