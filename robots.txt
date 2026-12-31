@@ -2,31 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /prepared/
 
-# Text and data mining riservato (art. 70-quater L. 633/1941):
-# vietato usare contenuti e banca dati per training o servizi concorrenti.
-# Motori di ricerca e citazioni con link restano consentiti.
-User-agent: GPTBot
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
-User-agent: Google-Extended
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: Meta-ExternalAgent
-Disallow: /
-
 Sitemap: https://giroventi.it/sitemap.xml
