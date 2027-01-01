@@ -197,7 +197,9 @@ const state = {
   cap: null,             // {code,name,lat,lng} oppure {code,unresolved:true}
   userPos: null,         // {lat,lng}
   radius: 10,
-  radiusChosen: false,
+  radiusChosen: false,   // raggio toccato a mano (per il default CAP)
+  lastManualRadius: null,
+  areaRadius: false,     // true dopo un tocco sul raggio con città/regione cercata
   view: "tutti" // tutti | preferiti
 };
 
@@ -582,6 +584,25 @@ function areaOk(e) {
   // con zona Ostia: senza questo, cercare Ostia dava zero risultati.
   return norm(state.area.name) === "ostia" && norm(e.zone || "").includes("ostia");
 }
+function areaCenter() {
+  if (!state.area) return null;
+  const c = PLACE_COORDS[state.area.name];
+  if (c) return { lat: c[0], lng: c[1] };
+  const pts = state.events.filter((e) => areaOk(e) &&
+    typeof e.lat === "number" && typeof e.lng === "number");
+  if (!pts.length) return null;
+  const med = (vals) => { const v = vals.slice().sort((a, b) => a - b);
+    return v.length % 2 ? v[(v.length - 1) / 2] : (v[v.length / 2 - 1] + v[v.length / 2]) / 2; };
+  return { lat: med(pts.map((e) => e.lat)), lng: med(pts.map((e) => e.lng)) };
+}
+function radiusCenter() {
+  // Centro del raggio attivo: CAP, posizione, oppure città/regione cercata
+  // dopo un tocco sul selettore km (prima la città resta esatta).
+  if (state.cap && !state.cap.unresolved) return state.cap;
+  if (state.userPos && !state.area && !norm(state.query)) return state.userPos;
+  if (state.area && state.areaRadius) return areaCenter();
+  return null;
+}
 function filteredEvents() {
   if (state.view === "preferiti") {
     let list = state.events.filter((e) =>
@@ -600,15 +621,24 @@ function filteredEvents() {
       .sort((a, b) => a.km - b.km)
       .map((x) => Object.assign({}, x.e, { _capKm: x.km }));
   }
+  if (state.area && state.areaRadius) {
+    // Raggio sulla città/regione cercata: entro X km dal suo centro,
+    // comuni vicini inclusi, ordinati per distanza dal centro.
+    const center = areaCenter();
+    if (center) return state.events
+      .filter((e) => typeof e.lat === "number" && typeof e.lng === "number")
+      .map((e) => ({ e, km: haversineKm(center, e) }))
+      .filter((x) => x.km <= state.radius && dateOk(x.e) &&
+        (state.category === "tutti" || x.e.category === state.category))
+      .sort((a, b) => a.km - b.km)
+      .map((x) => Object.assign({}, x.e, { _areaKm: x.km }));
+  }
   let list = state.events.filter((e) =>
     areaOk(e) && queryOk(e) && dateOk(e) &&
     (state.category === "tutti" || e.category === state.category));
-  if (state.userPos) {
-    // Il raggio "vicino a me" non deve nascondere i risultati di una
-    // ricerca testuale o di una città/regione scelta a mano.
-    const applyRadius = !norm(state.query) && !state.area && !state.cap;
+  if (state.userPos && !state.area && !norm(state.query)) {
     list = list.map((e) => ({ e, km: haversineKm(state.userPos, e) }))
-      .filter((x) => !applyRadius || state.radius == null || x.km <= state.radius)
+      .filter((x) => x.km <= state.radius)
       .sort((a, b) => a.km - b.km)
       .map((x) => Object.assign({}, x.e, { _km: x.km }));
   } else {
@@ -737,8 +767,14 @@ function renderMap(list) {
   if (state.userPos) pts.push([state.userPos.lat, state.userPos.lng]);
   drawMarkers();
   map.invalidateSize(false);
-  if (state.cap && !state.cap.unresolved) {
-    map.setView([state.cap.lat, state.cap.lng], 12);
+  const rc = radiusCenter();
+  if (rc) {
+    // Inquadra l'area reale del raggio (centro ± km), non uno zoom fisso:
+    // a 3 km la mappa stringe sul paese, a 25 si allarga di conseguenza.
+    const dLat = state.radius / 111.32;
+    const dLng = state.radius / (111.32 * Math.max(0.2, Math.cos(rc.lat * Math.PI / 180)));
+    map.fitBounds([[rc.lat - dLat, rc.lng - dLng], [rc.lat + dLat, rc.lng + dLng]],
+      { paddingTopLeft: [24, 84], paddingBottomRight: [24, 36] });
   } else if (state.area && PLACE_COORDS[state.area.name] && !state.userPos) {
     // Città/regione cercata: mappa centrata esattamente lì.
     map.setView(PLACE_COORDS[state.area.name], state.area.kind === "region" ? 8 : 12);
@@ -847,6 +883,8 @@ function cardFor(e) {
     body.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
   if (typeof e._capKm === "number")
     body.appendChild(el("span", "badge", "A " + fmtKm(e._capKm) + " dal CAP"));
+  if (typeof e._areaKm === "number" && state.area)
+    body.appendChild(el("span", "badge", "A " + fmtKm(e._areaKm) + " dal centro di " + state.area.name));
   if (e.bigEvent) body.appendChild(el("span", "badge big-event", "⭐ Grande evento"));
   if (e.price)
     body.appendChild(el("span", "badge price", "🎟️ " + e.price));
@@ -900,6 +938,10 @@ function latestContext() {
       ? { title: "Ultimi pubblicati vicino al " + capLabel, empty: "CAP non riconosciuto: controlla le 5 cifre." }
       : { title: "Ultimi pubblicati vicino al " + capLabel, empty: "Nessun evento pubblicato entro " + state.radius + " km da questo CAP con questi filtri." };
   }
+  if (state.area && state.areaRadius) return {
+    title: "Ultimi pubblicati entro " + state.radius + " km da " + state.area.name,
+    empty: "Nessun evento pubblicato entro " + state.radius + " km da " + state.area.name + " con questi filtri."
+  };
   if (state.area) return {
     title: state.area.kind === "city" ? "Ultimi pubblicati a " + state.area.name : "Ultimi pubblicati · " + state.area.name,
     empty: "Nessun evento pubblicato in questa zona con questi filtri."
@@ -932,6 +974,7 @@ function renderLatest(list) {
     else b.appendChild(el("span","latest-thumb",catOf(e).icon));
     const body=el("span");
     const distance = typeof e._capKm === "number" ? " · a " + fmtKm(e._capKm) + " dal CAP"
+      : typeof e._areaKm === "number" && state.area ? " · a " + fmtKm(e._areaKm) + " dal centro di " + state.area.name
       : typeof e._km === "number" ? " · a " + fmtKm(e._km) + " da te" : "";
     body.append(el("h3",null,e.title),el("p",null,"📍 "+[e.city,e.zone].filter(Boolean).join(" · ")+distance),el("p",null,"🗓️ "+dateRange(e)));
     b.appendChild(body); b.addEventListener("click",()=>openDetail(e)); els.latestList.appendChild(b);
@@ -955,7 +998,9 @@ function syncZoneInputs(force) {
   if (els.zoneClear) els.zoneClear.hidden = !active;
   if (els.zoneNote) {
     els.zoneNote.textContent = state.area
-      ? (state.area.kind === "city" ? "Zona attiva: " + state.area.name : "Regione attiva: " + state.area.name)
+      ? (state.areaRadius
+          ? "Entro " + state.radius + " km dal centro di " + state.area.name
+          : (state.area.kind === "city" ? "Zona attiva: " + state.area.name : "Regione attiva: " + state.area.name))
       : state.cap
         ? (state.cap.unresolved ? "CAP " + state.cap.code + " non riconosciuto"
           : "Entro " + state.radius + " km dal CAP " + state.cap.code + (state.cap.name ? " (" + state.cap.name + ")" : ""))
@@ -972,14 +1017,17 @@ function render() {
     ? (state.cap.unresolved
         ? "CAP " + state.cap.code + " non trovato"
         : "Eventi vicino al CAP " + state.cap.code + (state.cap.name ? " (" + state.cap.name + ")" : ""))
-    : state.userPos
+    : state.userPos && !state.area && !norm(state.query)
     ? "Eventi vicino a te"
+    : areaLabel && state.areaRadius ? "Eventi entro " + state.radius + " km da " + areaLabel
     : areaLabel ? "Eventi a " + areaLabel : "Eventi";
   els.listSub.textContent = (list.length === 1
     ? "1 evento trovato"
     : list.length + " eventi trovati") +
     (state.view === "preferiti" ? " salvati nel tuo account"
-      : state.cap && !state.cap.unresolved ? " entro " + state.radius + " km dal CAP" : "");
+      : state.cap && !state.cap.unresolved ? " entro " + state.radius + " km dal CAP"
+      : state.area && state.areaRadius ? " entro " + state.radius + " km dal centro di " + state.area.name
+      : state.userPos && !state.area && !norm(state.query) ? " entro " + state.radius + " km da te" : "");
   if (els.favAlert) {
     const closingFavs = state.events.filter((e) => isFav(e) && isClosing(e));
     els.favAlert.hidden = !closingFavs.length;
@@ -1016,6 +1064,12 @@ function render() {
       els.emptyState.appendChild(el("strong", null, "Nessun preferito salvato"));
       els.emptyState.appendChild(el("p", null,
         "Tocca il cuore 🤍 su una scheda o nella pagina dell'evento per salvarlo qui. I preferiti sono legati al tuo account."));
+    } else if (state.area && state.areaRadius) {
+      els.emptyState.appendChild(el("strong", null,
+        "Nessun evento entro " + state.radius + " km da " + state.area.name));
+      els.emptyState.appendChild(el("p", null,
+        state.radius < 25 ? "Prova ad allargare il raggio qui sopra fino a 25 km."
+          : "Prova a cambiare data o categoria, oppure segnala un evento con il pulsante \u201cAggiungi un evento\u201d."));
     } else if (missing) {
       els.emptyState.appendChild(el("strong", null, "Eventi a " + missing + " non ancora caricati"));
       els.emptyState.appendChild(el("p", null,
@@ -1030,7 +1084,7 @@ function render() {
   } else {
     startChunkedList(list);
   }
-  els.radiusRow.hidden = state.view !== "tutti" || !(state.userPos || (state.cap && !state.cap.unresolved));
+  els.radiusRow.hidden = state.view !== "tutti";
   els.clearPos.hidden = !state.userPos;
   syncZoneInputs(false);
   renderMap(list);
@@ -1073,6 +1127,8 @@ function openDetail(e) {
     box.appendChild(el("span", "badge", "A " + fmtKm(e._km) + " da te"));
   if (typeof e._capKm === "number")
     box.appendChild(el("span", "badge", "A " + fmtKm(e._capKm) + " dal CAP"));
+  if (typeof e._areaKm === "number" && state.area)
+    box.appendChild(el("span", "badge", "A " + fmtKm(e._areaKm) + " dal centro di " + state.area.name));
   [
     fact("🗓️ Quando:", dateRange(e)),
     fact("🕐 Orari:", e.hours || "Da verificare sulla fonte"),
@@ -1163,13 +1219,20 @@ function syncChips() {
   els.catChips.replaceChildren(...cats);
 
   els.radiusChips.replaceChildren(...RADII.map((r) =>
-    chip(r + " km", state.radius === r, () => { state.radius = r; state.radiusChosen = true; render(); })));
+    chip(r + " km", state.radius === r, () => {
+      state.radius = r; state.radiusChosen = true; state.lastManualRadius = r;
+      // Con una città/regione cercata il tocco attiva il raggio dal suo
+      // centro (prima restava esatta); senza zona resta memorizzato.
+      if (state.area) state.areaRadius = true;
+      render();
+    })));
 
   els.shortcutChips.replaceChildren(...SHORTCUTS.map((name) =>
     chip(name, !!state.area && norm(state.area.name) === norm(name), () => setArea(name))));
 }
 function setArea(name) {
   state.view = "tutti";
+  state.areaRadius = false;
   state.cap = null;
   state.query = "";
   state.userPos = null;
@@ -1203,6 +1266,9 @@ function askPosition() {
   els.geoConfirm.textContent = "Ti sto localizzando…";
   const done = (lat, lng) => {
     state.userPos = { lat, lng };
+    state.area = null; state.areaRadius = false; state.cap = null; state.query = "";
+    els.regionSelect.value = ""; els.citySelect.value = "";
+    state.radius = 3; // Vicino a me riparte sempre da 3 km
     els.radiusRow.hidden = false;
     els.clearPos.hidden = false;
     els.geoOverlay.hidden = true;
@@ -1313,6 +1379,7 @@ function bindEvents() {
     // periodo e categoria già scelti restano attivi (zona + data insieme).
     state.view = "tutti";
     state.cap = null;
+    state.areaRadius = false;
     state.userPos = null;
     state.query = "";
     state.area = REGIONS.some((r) => norm(r) === norm(name))
@@ -1345,8 +1412,11 @@ function bindEvents() {
     state.view = "tutti";
     state.query = "";
     state.area = null;
+    state.areaRadius = false;
     state.userPos = null;
-    if (!state.radiusChosen) state.radius = 25;
+    // CAP: 25 km di default o ultimo raggio scelto a mano; il 3 km di
+    // Vicino a me non si trascina nel CAP.
+    state.radius = state.lastManualRadius || 25;
     els.radiusRow.hidden = false;
     els.clearPos.hidden = true;
     els.regionSelect.value = "";
@@ -1373,8 +1443,7 @@ function bindEvents() {
     if (seq !== capSeq) return; // l'utente ha già cambiato ricerca
     state.cap = found || { code, unresolved: true };
     if (found && found.name) trackAnalytics("/citta-cercata/" + analyticsSlug(found.name));
-    render();
-    if (map && found) map.setView([found.lat, found.lng], 12);
+    render(); // renderMap inquadra già centro CAP ± raggio
   };
   const cittaParam = new URLSearchParams(location.search).get("citta");
   if (cittaParam) {
@@ -1400,7 +1469,7 @@ function bindEvents() {
   const clearZoneFilter = (focusEl) => {
     capSeq++;
     clearTimeout(searchTimer);
-    state.query = ""; state.area = null; state.cap = null; state.userPos = null;
+    state.query = ""; state.area = null; state.areaRadius = false; state.cap = null; state.userPos = null;
     els.regionSelect.value = ""; els.citySelect.value = "";
     if (els.searchInput) els.searchInput.value = "";
     if (els.zoneInput) els.zoneInput.value = "";
@@ -1427,7 +1496,7 @@ function bindEvents() {
       if (place) { goToPlace(place); return; }
       if (norm(state.query)) {
         // La ricerca testuale vince su area scelta dai menu.
-        state.area = null;
+        state.area = null; state.areaRadius = false;
         els.regionSelect.value = "";
         els.citySelect.value = "";
       }
@@ -1469,7 +1538,7 @@ function bindEvents() {
     els.geoOverlay.hidden = true; els.searchInput.focus();
   });
   els.clearPos.addEventListener("click", () => {
-    state.userPos = null; els.radiusRow.hidden = true; render();
+    state.userPos = null; render();
   });
   els.regionSelect.addEventListener("change", () => setArea(els.regionSelect.value || null));
   els.citySelect.addEventListener("change", () => setArea(els.citySelect.value || null));
